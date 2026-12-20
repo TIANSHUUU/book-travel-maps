@@ -17,6 +17,7 @@ import glob
 import os
 import posixpath
 import re
+import shutil
 import subprocess
 import sys
 import urllib.parse
@@ -24,9 +25,12 @@ import xml.etree.ElementTree as ET
 import zipfile
 from html.parser import HTMLParser
 
+from book_data import ID_PATTERN
+
 BLOCK_TAGS = {"p", "div", "br", "h1", "h2", "h3", "h4", "h5", "h6",
-              "li", "tr", "section", "blockquote"}
-SKIP_TAGS = {"head", "script", "style"}
+              "li", "tr", "section", "blockquote",
+              "td", "th", "dt", "dd", "ul", "ol", "pre", "hr", "figcaption"}
+SKIP_TAGS = {"head", "script", "style", "rt", "rp"}
 NS = {
     "c": "urn:oasis:names:tc:opendocument:xmlns:container",
     "opf": "http://www.idpf.org/2007/opf",
@@ -74,8 +78,13 @@ def _resolve(base, href):
     return posixpath.normpath(posixpath.join(base, urllib.parse.unquote(href.split("#")[0])))
 
 
-def epub_sections(path):
-    """Return [(label, text)] in reading order, one per table-of-contents entry."""
+def epub_sections(path, notes=None):
+    """Return [(label, text)] in reading order, one per table-of-contents entry.
+
+    Human-readable notes about skipped or odd content are appended to `notes`.
+    """
+    if notes is None:
+        notes = []
     with zipfile.ZipFile(path) as z:
         container = ET.fromstring(z.read("META-INF/container.xml"))
         opf_path = container.find(".//c:rootfile", NS).get("full-path")
@@ -96,26 +105,49 @@ def epub_sections(path):
         ncx_dir = posixpath.dirname(ncx_path)
 
         starts, seen = [], set()
+        entries = unmatched = shared = 0
         for nav in ncx.iter("{%s}navPoint" % NS["ncx"]):
+            entries += 1
             label = (nav.findtext("ncx:navLabel/ncx:text", default="", namespaces=NS) or "").strip()
             target = _resolve(ncx_dir, nav.find("ncx:content", NS).get("src"))
-            if target in spine and target not in seen:
+            if target not in spine:
+                unmatched += 1
+            elif target in seen:
+                shared += 1
+            else:
                 seen.add(target)
-                starts.append((spine.index(target), label))
+                starts.append((spine.index(target), " ".join(label.split())))
         starts.sort()
+        if not starts:
+            raise ValueError("no table-of-contents entry matches a file in the spine")
+        if unmatched:
+            notes.append("%d of %d contents entries did not match a spine file" % (unmatched, entries))
+        if shared:
+            notes.append("%d contents entries share a file with an earlier entry" % shared)
+
+        front = [z.read(name).decode("utf-8", errors="replace") for name in spine[:starts[0][0]]]
+        front_chars = sum(len(html_to_text(h)) for h in front)
+        if front_chars:
+            notes.append("skipped %d spine file(s) before the first contents entry (%d characters)"
+                         % (len(front), front_chars))
 
         sections = []
         for k, (first, label) in enumerate(starts):
             last = starts[k + 1][0] if k + 1 < len(starts) else len(spine)
             texts = [html_to_text(z.read(name).decode("utf-8", errors="replace"))
                      for name in spine[first:last]]
-            sections.append((label, "\n".join(t for t in texts if t)))
+            sections.append((label or "第 %d 节" % (k + 1), "\n".join(t for t in texts if t)))
         return sections
 
 
 def run_pdftotext(path):
-    result = subprocess.run(["pdftotext", "-enc", "UTF-8", path, "-"],
-                            check=True, capture_output=True)
+    if shutil.which("pdftotext") is None:
+        raise ValueError("pdftotext is not installed")
+    try:
+        result = subprocess.run(["pdftotext", "-enc", "UTF-8", path, "-"],
+                                check=True, capture_output=True)
+    except subprocess.CalledProcessError as e:
+        raise ValueError("pdftotext failed: " + e.stderr.decode("utf-8", errors="replace").strip())
     return result.stdout.decode("utf-8", errors="replace")
 
 
@@ -130,7 +162,7 @@ def pdf_sections(path, runner=run_pdftotext):
 
 
 def text_sections(path):
-    with open(path, encoding="utf-8") as f:
+    with open(path, encoding="utf-8-sig") as f:
         return [(os.path.basename(path), f.read().strip())]
 
 
@@ -157,10 +189,18 @@ def main(argv=None):
     parser.add_argument("--out", default=default_out)
     args = parser.parse_args(argv)
 
+    if not re.fullmatch(ID_PATTERN, args.book_id):
+        print("invalid book id: use lowercase letters, digits and hyphens", file=sys.stderr)
+        return 2
+    if not os.path.isfile(args.file):
+        print("not found: %s" % args.file, file=sys.stderr)
+        return 2
+
     ext = os.path.splitext(args.file)[1].lower()
+    notes = []
     try:
         if ext == ".epub":
-            sections = epub_sections(args.file)
+            sections = epub_sections(args.file, notes)
         elif ext == ".pdf":
             sections = pdf_sections(args.file)
         elif ext in (".txt", ".md"):
@@ -175,6 +215,12 @@ def main(argv=None):
             subprocess.CalledProcessError) as e:
         print("cannot extract: %s" % e, file=sys.stderr)
         return 2
+
+    if not sections or all(not text for _, text in sections):
+        print("cannot extract: no text found", file=sys.stderr)
+        return 2
+    for note in notes:
+        print("note: %s" % note, file=sys.stderr)
 
     out_dir = os.path.normpath(os.path.join(args.out, args.book_id))
     write_sections(sections, out_dir)

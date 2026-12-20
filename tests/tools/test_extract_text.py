@@ -108,5 +108,60 @@ class MainTest(unittest.TestCase):
         self.assertEqual(extract_text.main(["book.mobi", "demo"]), 2)
 
 
+def replace_entry(src, dst, name, old, new):
+    with zipfile.ZipFile(src) as zin:
+        text = zin.read(name).decode("utf-8")
+    with zipfile.ZipFile(src) as zin, zipfile.ZipFile(dst, "w") as zout:
+        for item in zin.infolist():
+            data = text.replace(old, new).encode("utf-8") if item.filename == name \
+                else zin.read(item.filename)
+            zout.writestr(item.filename, data)
+
+
+class ReviewFixesTest(unittest.TestCase):
+    def test_empty_text_file_is_refused_without_writing(self):
+        with tempfile.TemporaryDirectory() as d:
+            path = os.path.join(d, "empty.txt")
+            with open(path, "w", encoding="utf-8") as f:
+                f.write("")
+            out = os.path.join(d, "out")
+            self.assertEqual(extract_text.main([path, "demo", "--out", out]), 2)
+            self.assertFalse(os.path.exists(os.path.join(out, "demo")))
+
+    def test_contents_pointing_outside_spine_raises(self):
+        with tempfile.TemporaryDirectory() as d:
+            src = os.path.join(d, "book.epub")
+            dst = os.path.join(d, "bad.epub")
+            make_epub(src)
+            replace_entry(src, dst, "OEBPS/toc.ncx",
+                          'src="Text/c1.xhtml#a"', 'src="Text/nope.xhtml"')
+            replace_entry(dst, dst + ".2", "OEBPS/toc.ncx",
+                          'src="Text/c2a.xhtml"', 'src="Text/nope2.xhtml"')
+            with self.assertRaises(ValueError):
+                extract_text.epub_sections(dst + ".2")
+
+    def test_skipped_front_matter_is_reported(self):
+        with tempfile.TemporaryDirectory() as d:
+            path = os.path.join(d, "book.epub")
+            make_epub(path)
+            notes = []
+            extract_text.epub_sections(path, notes)
+        self.assertEqual(len(notes), 1)
+        self.assertTrue(notes[0].startswith("skipped 1 spine file"))
+
+    def test_invalid_book_id_writes_nothing(self):
+        with tempfile.TemporaryDirectory() as d:
+            path = os.path.join(d, "book.epub")
+            make_epub(path)
+            out = os.path.join(d, "out")
+            os.makedirs(out)
+            self.assertEqual(extract_text.main([path, "../esc", "--out", out]), 2)
+            self.assertEqual(os.listdir(out), [])
+            self.assertFalse(os.path.exists(os.path.join(d, "esc")))
+
+    def test_missing_pdf_returns_2(self):
+        self.assertEqual(extract_text.main(["/nonexistent/x.pdf", "demo"]), 2)
+
+
 if __name__ == "__main__":
     unittest.main()
