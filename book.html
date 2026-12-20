@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>读书地图</title>
+<link rel="stylesheet" href="assets/vendor/leaflet/leaflet.css">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body class="book-page">
+<div class="layout" id="layout" hidden>
+  <aside class="sidebar" id="sidebar">
+    <header class="sidebar-head">
+      <button class="drawer-toggle" id="drawer-toggle" type="button">目录</button>
+      <a class="back" href="index.html">← 书架</a>
+      <h1 class="serif" id="book-title"></h1>
+      <p class="orig" id="book-orig"></p>
+      <p class="meta" id="book-meta"></p>
+    </header>
+    <div class="sidebar-body" id="sidebar-body"></div>
+  </aside>
+  <div class="map-wrap">
+    <div id="map"></div>
+    <div class="notice" id="tile-notice" hidden>底图加载失败：需要联网，或换一种底图</div>
+    <article class="card" id="card" hidden></article>
+  </div>
+</div>
+<div class="error-box" id="error" hidden>
+  <h1 class="serif">找不到这本书</h1>
+  <p id="error-detail"></p>
+  <p><a href="index.html">返回书架</a></p>
+</div>
+<script src="assets/vendor/leaflet/leaflet.js"></script>
+<script src="assets/logic.js"></script>
+<script src="assets/map-view.js"></script>
+<script src="assets/panels.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

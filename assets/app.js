@@ -1,0 +1,128 @@
+/* Book page: reads ?book=, loads books/<id>.js, keeps the state and wires
+   MapView and Panels together. */
+(function () {
+  'use strict';
+  var BL = window.BookLogic;
+  var state = { book: null, progress: null, chapter: null, place: null, country: null };
+  var mapView = null;
+
+  function $(id) { return document.getElementById(id); }
+
+  function showError(detail) {
+    $('layout').hidden = true;
+    $('error').hidden = false;
+    $('error-detail').textContent = detail;
+  }
+
+  function loadProgress(id) {
+    try { return localStorage.getItem('progress:' + id); } catch (e) { return null; }
+  }
+
+  function saveProgress(id, n) {
+    try {
+      localStorage.setItem('progress:' + id, String(n));
+    } catch (e) {
+      // Storage unavailable: progress lasts for this visit only.
+    }
+  }
+
+  function start() {
+    var id = BL.parseBookId(location.search);
+    if (!id) {
+      showError('网址里没有有效的书籍编号。');
+      return;
+    }
+    var script = document.createElement('script');
+    script.src = 'books/' + id + '.js';
+    script.onload = function () {
+      var book = window.BOOK_DATA && window.BOOK_DATA[id];
+      if (!book) {
+        showError('数据文件里没有这本书：' + id);
+      } else if (!book.chapters.length) {
+        showError('这本书还没有章节数据。');
+      } else {
+        init(book);
+      }
+    };
+    script.onerror = function () { showError('没有找到数据文件 books/' + id + '.js'); };
+    document.body.appendChild(script);
+  }
+
+  function init(book) {
+    state.book = book;
+    document.title = book.title + ' · 读书地图';
+    $('book-title').textContent = book.title;
+    $('book-orig').textContent = [book.original_title, book.author_original].filter(Boolean).join(' · ');
+    $('book-meta').textContent = book.author + (book.travel_year ? ' · ' + book.travel_year + ' 年旅行' : '');
+    $('drawer-toggle').addEventListener('click', toggleDrawer);
+    $('layout').hidden = false;
+    mapView = window.MapView.create($('map'), {
+      onPlaceClick: selectPlace,
+      onTileError: function () {
+        $('tile-notice').hidden = false;
+        setTimeout(function () { $('tile-notice').hidden = true; }, 8000);
+      }
+    });
+    state.progress = BL.clampProgress(loadProgress(book.id), book.chapters.length);
+    render();
+    fitAll();
+  }
+
+  function fitAll() {
+    if (state.progress) mapView.fitPlaces(state.book, BL.visiblePlaceIds(state.book, state.progress));
+  }
+
+  function setProgress(n) {
+    state.progress = n;
+    saveProgress(state.book.id, n);
+    if (state.chapter && state.chapter > n) state.chapter = null;
+    if (state.place && BL.visiblePlaceIds(state.book, n).indexOf(state.place) < 0) state.place = null;
+    if (state.country && BL.visibleCountryCodes(state.book, n).indexOf(state.country) < 0) state.country = null;
+    render();
+  }
+
+  function selectChapter(n) {
+    state.chapter = state.chapter === n ? null : n;
+    render();
+    if (state.chapter) mapView.fitPlaces(state.book, BL.chapterPlaceIds(state.book, n));
+  }
+
+  function selectPlace(id) {
+    state.place = id;
+    renderCard();
+  }
+
+  function render() {
+    renderSidebar();
+    mapView.draw(state.book, state.progress, state.chapter);
+    renderCard();
+  }
+
+  function renderSidebar() {
+    window.Panels.sidebar($('sidebar-body'), state, {
+      onFirstRun: function (n) { setProgress(n); fitAll(); },
+      onProgress: setProgress,
+      onChapter: selectChapter,
+      onCloseCountry: function () { state.country = null; renderSidebar(); }
+    });
+  }
+
+  function renderCard() {
+    window.Panels.card($('card'), state, {
+      onClose: function () { state.place = null; renderCard(); },
+      onCountry: function (code) {
+        state.country = code;
+        renderSidebar();
+        $('sidebar').classList.remove('collapsed');
+        mapView.resize();
+      }
+    });
+  }
+
+  function toggleDrawer() {
+    $('sidebar').classList.toggle('collapsed');
+    mapView.resize();
+  }
+
+  start();
+})();
