@@ -1,13 +1,17 @@
 import copy
+import json
 import os
 import sys
 import tempfile
 import unittest
+import urllib.error
 from pathlib import Path
+from unittest import mock
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "tools"))
 
+import book_data  # noqa: E402
 import check_book  # noqa: E402
 
 BBOXES = {"PE": [-81.4, -18.35, -68.65, -0.04]}
@@ -184,8 +188,126 @@ class GeocodeTest(unittest.TestCase):
         def broken(name, country):
             raise OSError("offline")
         warnings = check_book.geocode_warnings(valid_book(), {}, broken)
-        self.assertEqual(len(warnings), 3)
+        self.assertEqual(len(warnings), 4)  # three failures, then the back-off notice
         self.assertIn("lookup failed (offline)", warnings[0])
+        self.assertIn("geocoding aborted", warnings[-1])
+
+
+MALFORMED = {
+    "chapter is a string": lambda b: b["chapters"].__setitem__(0, "x"),
+    "stop is None": lambda b: b["chapters"][0]["stops"].__setitem__(1, None),
+    "stop place is a list": lambda b: b["chapters"][0]["stops"][0].__setitem__("place", ["lima"]),
+    "place is None": lambda b: b["places"].__setitem__("lima", None),
+    "visit is a string": lambda b: b["places"]["lima"]["visits"].__setitem__(0, "x"),
+    "place country is a list": lambda b: b["places"]["lima"].__setitem__("country", ["PE"]),
+    "country is a string": lambda b: b["countries"].__setitem__("PE", "x"),
+    "chapter n is True": lambda b: b["chapters"][0].__setitem__("n", True),
+    "chapter n is a string": lambda b: b["chapters"][0].__setitem__("n", "1"),
+}
+
+
+class MalformedTest(unittest.TestCase):
+    def test_malformed_books_give_errors_not_crashes(self):
+        for name, mutate in MALFORMED.items():
+            with self.subTest(case=name):
+                book = valid_book()
+                mutate(book)
+                errors, _ = check_book.check_book(book, BBOXES)
+                self.assertTrue(errors, "expected at least one error")
+
+
+class GeocodeRobustnessTest(unittest.TestCase):
+    COORDS = {"Lima": [-12.05, -77.04], "Huancayo": [-12.07, -75.21], "Cusco": [-13.53, -71.97]}
+
+    def fake(self, coords):
+        calls = []
+
+        def fetch(name, country):
+            calls.append((name, country))
+            return coords.get(name)
+        return fetch, calls
+
+    def test_bad_cached_value_is_fetched_again(self):
+        fetch, calls = self.fake(self.COORDS)
+        cache = {"Lima|PE": "x"}
+        check_book.geocode_warnings(valid_book(), cache, fetch)
+        self.assertIn("Lima", [name for name, _ in calls])
+        self.assertEqual(cache["Lima|PE"], [-12.05, -77.04])
+
+    def test_http_429_aborts_after_one_call(self):
+        calls = []
+
+        def limited(name, country):
+            calls.append(name)
+            raise urllib.error.HTTPError("https://x", 429, "Too Many Requests", None, None)
+        warnings = check_book.geocode_warnings(valid_book(), {}, limited)
+        self.assertEqual(len(calls), 1)
+        self.assertTrue(any("geocoding aborted" in w for w in warnings), warnings)
+
+    def test_three_consecutive_failures_abort(self):
+        calls = []
+
+        def down(name, country):
+            calls.append(name)
+            raise OSError("offline")
+        warnings = check_book.geocode_warnings(valid_book(), {}, down)
+        self.assertEqual(len(calls), 3)
+        self.assertTrue(any("geocoding aborted" in w for w in warnings), warnings)
+
+
+class MainGeocodeTest(unittest.TestCase):
+    COORDS = {"Lima": [-12.05, -77.04], "Huancayo": [-12.07, -75.21], "Cusco": [-13.53, -71.97]}
+
+    def run_main(self, cache_path, fetch):
+        with tempfile.TemporaryDirectory() as d:
+            book_path = os.path.join(d, "demo-trip.js")
+            book_data.save_book(book_path, valid_book())
+            with mock.patch.object(check_book, "CACHE_PATH", cache_path), \
+                    mock.patch.object(check_book, "nominatim_fetch", fetch):
+                return check_book.main([book_path, "--geocode"])
+
+    def test_corrupt_cache_is_ignored_with_a_note(self):
+        with tempfile.TemporaryDirectory() as d:
+            cache_path = os.path.join(d, "cache.json")
+            with open(cache_path, "w", encoding="utf-8") as f:
+                f.write("{not json")
+            fetch = lambda name, country: self.COORDS.get(name)
+            out = io_capture(lambda: self.assertEqual(self.run_main(cache_path, fetch), 0))
+            self.assertIn("note: ignoring unreadable geocode cache", out)
+            with open(cache_path, encoding="utf-8") as f:
+                self.assertEqual(json.load(f)["Lima|PE"], [-12.05, -77.04])
+
+    def test_geocode_run_rewrites_cache_as_valid_json(self):
+        with tempfile.TemporaryDirectory() as d:
+            cache_path = os.path.join(d, "cache.json")
+            fetch = lambda name, country: self.COORDS.get(name)
+            self.assertEqual(self.run_main(cache_path, fetch), 0)
+            with open(cache_path, encoding="utf-8") as f:
+                cache = json.load(f)
+            self.assertEqual(cache["Cusco|PE"], [-13.53, -71.97])
+            self.assertFalse(os.path.exists(cache_path + ".tmp"))
+
+
+def io_capture(fn):
+    import contextlib
+    import io
+    buf = io.StringIO()
+    with contextlib.redirect_stdout(buf):
+        fn()
+    return buf.getvalue()
+
+
+class BboxFileTest(unittest.TestCase):
+    def test_every_bbox_is_sane(self):
+        for code, box in check_book.load_bboxes().items():
+            with self.subTest(country=code):
+                self.assertEqual(len(box), 4)
+                min_lng, min_lat, max_lng, max_lat = box
+                self.assertTrue(all(isinstance(v, (int, float)) for v in box))
+                self.assertLess(min_lng, max_lng)
+                self.assertLess(min_lat, max_lat)
+                self.assertTrue(-180 <= min_lng and max_lng <= 180)
+                self.assertTrue(-90 <= min_lat and max_lat <= 90)
 
 
 class MainTest(unittest.TestCase):

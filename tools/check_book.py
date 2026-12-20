@@ -13,6 +13,7 @@ import os
 import re
 import sys
 import time
+import urllib.error
 import urllib.parse
 import urllib.request
 
@@ -42,10 +43,21 @@ def _num(value):
     return isinstance(value, (int, float)) and not isinstance(value, bool)
 
 
+def _is_int(value):
+    return isinstance(value, int) and not isinstance(value, bool)
+
+
+def _valid_coords(value):
+    return isinstance(value, list) and len(value) == 2 and all(_num(v) for v in value)
+
+
 def check_book(book, bboxes):
     """Return (errors, warnings), both lists of strings."""
     errors, warnings = [], []
     err = errors.append
+    if not isinstance(book, dict):
+        err("book: must be an object")
+        return errors, warnings
 
     if not (isinstance(book.get("id"), str) and ID_RE.match(book["id"])):
         err("book: id must use lowercase letters, digits and hyphens")
@@ -62,8 +74,14 @@ def check_book(book, bboxes):
 
     stops_by_chapter = {}
     for expected, ch in enumerate(chapters, 1):
+        if not isinstance(ch, dict):
+            err("chapter %d: must be an object" % expected)
+            continue
         n = ch.get("n")
         where = "chapter %s" % n
+        if not _is_int(n):
+            err("chapter %s: n must be a whole number" % (n,))
+            continue
         if n != expected:
             err("%s: chapters must be numbered 1, 2, 3... in order (expected %d)" % (where, expected))
         for key in ("title", "summary"):
@@ -75,7 +93,16 @@ def check_book(book, bboxes):
             continue
         ids = stops_by_chapter.setdefault(n, set())
         for stop in stops:
+            if not isinstance(stop, dict):
+                err("%s: stop must be an object" % where)
+                continue
             pid, mode = stop.get("place"), stop.get("mode")
+            if not isinstance(pid, str):
+                err("%s: stop place must be a string" % where)
+                continue
+            if mode is not None and not isinstance(mode, str):
+                err("%s: stop mode must be a string (stop %r)" % (where, pid))
+                continue
             ids.add(pid)
             if pid not in places:
                 err("%s: stop %r is not in places" % (where, pid))
@@ -84,8 +111,11 @@ def check_book(book, bboxes):
 
     for pid, p in places.items():
         where = "place %s" % pid
+        if not isinstance(p, dict):
+            err("%s: must be an object" % where)
+            continue
         appears = sorted(n for n, ids in stops_by_chapter.items()
-                         if pid in ids and isinstance(n, int))
+                         if pid in ids and _is_int(n))
         if not ID_RE.match(pid):
             err("%s: id must use lowercase letters, digits and hyphens" % where)
         for key in PLACE_TEXT:
@@ -101,16 +131,27 @@ def check_book(book, bboxes):
         if not isinstance(visits, list) or not visits:
             err("%s: needs at least one visit" % where)
             visits = []
+        good_visits = []
         for visit in visits:
+            if not isinstance(visit, dict):
+                err("%s: visit must be an object" % where)
+                continue
             c = visit.get("chapter")
+            if not _is_int(c):
+                err("%s: visit chapter must be a whole number" % where)
+                continue
+            good_visits.append(visit)
             if not _text(visit.get("text")):
                 err("%s: visit in chapter %s has no text" % (where, c))
             if c not in appears:
                 err("%s: visit in chapter %s, but the place is not in that chapter's stops" % (where, c))
-        if appears and not any(v.get("chapter") == appears[0] for v in visits):
+        if appears and not any(v.get("chapter") == appears[0] for v in good_visits):
             err("%s: first appears in chapter %d but has no visit for it" % (where, appears[0]))
         code = p.get("country")
-        if code not in countries:
+        if not isinstance(code, str):
+            err("%s: country must be a string" % where)
+            code = None
+        elif code not in countries:
             err("%s: country %r is not in countries" % (where, code))
         lat, lng = p.get("lat"), p.get("lng")
         if not (_num(lat) and _num(lng) and -90 <= lat <= 90 and -180 <= lng <= 180):
@@ -124,6 +165,9 @@ def check_book(book, bboxes):
             err("%s: tools/country_bbox.json has no entry for %s" % (where, code))
 
     for code, c in countries.items():
+        if not isinstance(c, dict):
+            err("country %s: must be an object" % code)
+            continue
         for key in COUNTRY_TEXT:
             if not _text(c.get(key)):
                 err("country %s: missing %s" % (code, key))
@@ -180,17 +224,29 @@ def nominatim_fetch(name, country):
     return [float(data[0]["lat"]), float(data[0]["lon"])] if data else None
 
 
-def geocode_warnings(book, cache, fetch=nominatim_fetch):
-    """Compare each place with OpenStreetMap. Fills cache: "name|CC" -> [lat, lng] or None."""
+def geocode_warnings(book, cache, fetch=None):
+    """Compare each place with OpenStreetMap. Fills cache: "name|CC" -> [lat, lng] or None.
+
+    Stops looking up new names after a 403/429 response or three failures in a row."""
+    fetch = fetch or nominatim_fetch
     out = []
+    failures, aborted = 0, False
     for pid, p in book.get("places", {}).items():
+        if not isinstance(p, dict):
+            continue
         name, country = p.get("name_original", ""), p.get("country", "")
         key = "%s|%s" % (name, country)
-        if key not in cache:
+        if key not in cache or not (cache[key] is None or _valid_coords(cache[key])):
+            if aborted:
+                continue
             try:
                 cache[key] = fetch(name, country)
+                failures = 0
             except Exception as e:  # network trouble must not stop the check
                 out.append("place %s: lookup failed (%s)" % (pid, e))
+                failures += 1
+                if (isinstance(e, urllib.error.HTTPError) and e.code in (403, 429)) or failures >= 3:
+                    aborted = True
                 continue
         found = cache[key]
         if found is None:
@@ -200,6 +256,8 @@ def geocode_warnings(book, cache, fetch=nominatim_fetch):
         if km > GEOCODE_LIMIT_KM.get(p.get("precision"), 50):
             out.append("place %s: %d km from OpenStreetMap's %r at (%.4f, %.4f)"
                        % (pid, km, name, found[0], found[1]))
+    if aborted:
+        out.append("geocoding aborted after repeated failures; rerun later")
     return out
 
 
@@ -227,18 +285,30 @@ def main(argv=None):
     except (OSError, ValueError) as e:
         print("ERROR %s" % e)
         return 1
-    errors, warnings = check_book(book, load_bboxes())
+    try:
+        errors, warnings = check_book(book, load_bboxes())
+    except Exception as e:
+        print("ERROR internal: %s: %s" % (type(e).__name__, e))
+        return 1
     if args.geocode and not errors:
         cache = {}
         if os.path.exists(CACHE_PATH):
-            with open(CACHE_PATH, encoding="utf-8") as f:
-                cache = json.load(f)
+            try:
+                with open(CACHE_PATH, encoding="utf-8") as f:
+                    cache = json.load(f)
+                if not isinstance(cache, dict):
+                    raise ValueError("not an object")
+            except (OSError, ValueError):
+                print("note: ignoring unreadable geocode cache")
+                cache = {}
         try:
             warnings.extend(geocode_warnings(book, cache))
         finally:
             os.makedirs(os.path.dirname(CACHE_PATH), exist_ok=True)
-            with open(CACHE_PATH, "w", encoding="utf-8") as f:
+            tmp = CACHE_PATH + ".tmp"
+            with open(tmp, "w", encoding="utf-8") as f:
                 json.dump(cache, f, ensure_ascii=False, indent=1)
+            os.replace(tmp, CACHE_PATH)
     report(errors, warnings)
     return 1 if errors else 0
 
