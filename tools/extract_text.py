@@ -1,0 +1,186 @@
+#!/usr/bin/env python3
+"""Split a book into plain-text sections so Claude can read it chapter by chapter.
+
+Usage:
+  python3 tools/extract_text.py <file> <book-id> [--out work]
+
+Writes <out>/<book-id>/secNN.txt and toc.txt, one line per section:
+"NN<TAB>label<TAB>characters".
+
+  .epub      one section per table-of-contents entry; front matter before the
+             first entry is skipped; spine files after an entry belong to it
+  .pdf       one section per page (needs pdftotext); scanned PDFs are refused
+  .txt .md   one section
+"""
+import argparse
+import glob
+import os
+import posixpath
+import re
+import subprocess
+import sys
+import urllib.parse
+import xml.etree.ElementTree as ET
+import zipfile
+from html.parser import HTMLParser
+
+BLOCK_TAGS = {"p", "div", "br", "h1", "h2", "h3", "h4", "h5", "h6",
+              "li", "tr", "section", "blockquote"}
+SKIP_TAGS = {"head", "script", "style"}
+NS = {
+    "c": "urn:oasis:names:tc:opendocument:xmlns:container",
+    "opf": "http://www.idpf.org/2007/opf",
+    "ncx": "http://www.daisy.org/z3986/2005/ncx/",
+}
+MIN_CHARS_PER_PAGE = 50
+
+
+class _TextParser(HTMLParser):
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.parts = []
+        self.skip = 0
+
+    def handle_starttag(self, tag, attrs):
+        if tag in SKIP_TAGS:
+            self.skip += 1
+        elif tag in BLOCK_TAGS:
+            self.parts.append("\n")
+
+    def handle_startendtag(self, tag, attrs):
+        if tag in BLOCK_TAGS:
+            self.parts.append("\n")
+
+    def handle_endtag(self, tag):
+        if tag in SKIP_TAGS:
+            self.skip = max(0, self.skip - 1)
+        elif tag in BLOCK_TAGS:
+            self.parts.append("\n")
+
+    def handle_data(self, data):
+        if not self.skip:
+            self.parts.append(data)
+
+
+def html_to_text(html):
+    parser = _TextParser()
+    parser.feed(html)
+    parser.close()
+    lines = (re.sub(r"\s+", " ", line).strip() for line in "".join(parser.parts).split("\n"))
+    return "\n".join(line for line in lines if line)
+
+
+def _resolve(base, href):
+    return posixpath.normpath(posixpath.join(base, urllib.parse.unquote(href.split("#")[0])))
+
+
+def epub_sections(path):
+    """Return [(label, text)] in reading order, one per table-of-contents entry."""
+    with zipfile.ZipFile(path) as z:
+        container = ET.fromstring(z.read("META-INF/container.xml"))
+        opf_path = container.find(".//c:rootfile", NS).get("full-path")
+        opf_dir = posixpath.dirname(opf_path)
+        opf = ET.fromstring(z.read(opf_path))
+        manifest = {item.get("id"): item for item in opf.find("opf:manifest", NS)}
+        spine_el = opf.find("opf:spine", NS)
+        spine = [_resolve(opf_dir, manifest[ref.get("idref")].get("href")) for ref in spine_el]
+
+        ncx_item = manifest.get(spine_el.get("toc") or "")
+        if ncx_item is None:
+            ncx_item = next((m for m in manifest.values()
+                             if m.get("media-type") == "application/x-dtbncx+xml"), None)
+        if ncx_item is None:
+            raise ValueError("epub has no NCX table of contents")
+        ncx_path = _resolve(opf_dir, ncx_item.get("href"))
+        ncx = ET.fromstring(z.read(ncx_path))
+        ncx_dir = posixpath.dirname(ncx_path)
+
+        starts, seen = [], set()
+        for nav in ncx.iter("{%s}navPoint" % NS["ncx"]):
+            label = (nav.findtext("ncx:navLabel/ncx:text", default="", namespaces=NS) or "").strip()
+            target = _resolve(ncx_dir, nav.find("ncx:content", NS).get("src"))
+            if target in spine and target not in seen:
+                seen.add(target)
+                starts.append((spine.index(target), label))
+        starts.sort()
+
+        sections = []
+        for k, (first, label) in enumerate(starts):
+            last = starts[k + 1][0] if k + 1 < len(starts) else len(spine)
+            texts = [html_to_text(z.read(name).decode("utf-8", errors="replace"))
+                     for name in spine[first:last]]
+            sections.append((label, "\n".join(t for t in texts if t)))
+        return sections
+
+
+def run_pdftotext(path):
+    result = subprocess.run(["pdftotext", "-enc", "UTF-8", path, "-"],
+                            check=True, capture_output=True)
+    return result.stdout.decode("utf-8", errors="replace")
+
+
+def pdf_sections(path, runner=run_pdftotext):
+    pages = runner(path).split("\f")
+    if pages and not pages[-1].strip():
+        pages.pop()
+    texts = ["\n".join(line.strip() for line in p.splitlines() if line.strip()) for p in pages]
+    if not texts or sum(len(t) for t in texts) < MIN_CHARS_PER_PAGE * len(texts):
+        raise ValueError("this PDF has almost no text layer (scanned?); it needs OCR first")
+    return [("第 %d 页" % (i + 1), t) for i, t in enumerate(texts)]
+
+
+def text_sections(path):
+    with open(path, encoding="utf-8") as f:
+        return [(os.path.basename(path), f.read().strip())]
+
+
+def write_sections(sections, out_dir):
+    os.makedirs(out_dir, exist_ok=True)
+    for stale in glob.glob(os.path.join(out_dir, "sec*.txt")):
+        os.remove(stale)
+    width = max(2, len(str(len(sections))))
+    toc = []
+    for i, (label, text) in enumerate(sections, 1):
+        num = str(i).zfill(width)
+        with open(os.path.join(out_dir, "sec%s.txt" % num), "w", encoding="utf-8") as f:
+            f.write(text + "\n")
+        toc.append("%s\t%s\t%d" % (num, label, len(text)))
+    with open(os.path.join(out_dir, "toc.txt"), "w", encoding="utf-8") as f:
+        f.write("\n".join(toc) + "\n")
+
+
+def main(argv=None):
+    default_out = os.path.join(os.path.dirname(os.path.abspath(__file__)), os.pardir, "work")
+    parser = argparse.ArgumentParser(description="Split a book into plain-text sections.")
+    parser.add_argument("file")
+    parser.add_argument("book_id")
+    parser.add_argument("--out", default=default_out)
+    args = parser.parse_args(argv)
+
+    ext = os.path.splitext(args.file)[1].lower()
+    try:
+        if ext == ".epub":
+            sections = epub_sections(args.file)
+        elif ext == ".pdf":
+            sections = pdf_sections(args.file)
+        elif ext in (".txt", ".md"):
+            sections = text_sections(args.file)
+        else:
+            print("unsupported file type: %s" % (ext or args.file), file=sys.stderr)
+            return 2
+    except FileNotFoundError as e:
+        print("not found: %s" % e.filename, file=sys.stderr)
+        return 2
+    except (ValueError, KeyError, zipfile.BadZipFile, ET.ParseError,
+            subprocess.CalledProcessError) as e:
+        print("cannot extract: %s" % e, file=sys.stderr)
+        return 2
+
+    out_dir = os.path.normpath(os.path.join(args.out, args.book_id))
+    write_sections(sections, out_dir)
+    print("%d sections written to %s" % (len(sections), out_dir))
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
