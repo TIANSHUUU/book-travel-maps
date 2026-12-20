@@ -1,13 +1,20 @@
 #!/usr/bin/env python3
 """Check a book data file. Prints warnings and errors; exits 1 if there are errors.
 
-Usage: python3 tools/check_book.py books/<id>.js
+Usage: python3 tools/check_book.py books/<id>.js [--geocode]
+
+--geocode looks each place up on OpenStreetMap's Nominatim (one request per
+second, cached in work/geocode_cache.json) and warns when it is far away.
 """
 import argparse
 import json
+import math
 import os
 import re
 import sys
+import time
+import urllib.parse
+import urllib.request
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
@@ -20,6 +27,11 @@ PRECISIONS = {"exact", "approx"}
 PLACE_TEXT = ("name", "name_original", "country", "about", "then_now")
 COUNTRY_TEXT = ("name", "overview", "food", "peoples", "music", "at_the_time")
 BBOX_TOLERANCE = 0.5
+LONG_LEG_KM = 1500
+GEOCODE_LIMIT_KM = {"exact": 50, "approx": 200}
+NOMINATIM_URL = "https://nominatim.openstreetmap.org/search"
+USER_AGENT = "book-maps-checker/1.0"
+CACHE_PATH = os.path.join(HERE, os.pardir, "work", "geocode_cache.json")
 
 
 def _text(value):
@@ -115,7 +127,80 @@ def check_book(book, bboxes):
         for key in COUNTRY_TEXT:
             if not _text(c.get(key)):
                 err("country %s: missing %s" % (code, key))
+    if not errors:
+        warnings.extend(leg_warnings(book))
     return errors, warnings
+
+
+def haversine_km(a, b):
+    lat1, lng1 = math.radians(a[0]), math.radians(a[1])
+    lat2, lng2 = math.radians(b[0]), math.radians(b[1])
+    h = (math.sin((lat2 - lat1) / 2) ** 2
+         + math.cos(lat1) * math.cos(lat2) * math.sin((lng2 - lng1) / 2) ** 2)
+    return 2 * 6371.0 * math.asin(math.sqrt(h))
+
+
+def build_legs(book):
+    """Same rule as BookLogic.buildLegs: a stop with a mode is joined to the
+    stop before it in reading order, across chapter boundaries."""
+    legs, prev = [], None
+    for ch in sorted(book.get("chapters", []), key=lambda c: c.get("n", 0)):
+        for stop in ch.get("stops", []):
+            if prev is not None and stop.get("mode"):
+                legs.append({"from": prev, "to": stop.get("place"),
+                             "mode": stop["mode"], "chapter": ch.get("n")})
+            prev = stop.get("place")
+    return legs
+
+
+def leg_warnings(book):
+    places = book.get("places", {})
+    out = []
+    for leg in build_legs(book):
+        a, b = places.get(leg["from"]), places.get(leg["to"])
+        if not a or not b or leg["mode"] == "plane":
+            continue
+        km = haversine_km((a["lat"], a["lng"]), (b["lat"], b["lng"]))
+        if km > LONG_LEG_KM:
+            out.append("chapter %s: %s -> %s by %s is %d km"
+                       % (leg["chapter"], leg["from"], leg["to"], leg["mode"], km))
+    return out
+
+
+def nominatim_fetch(name, country):
+    query = urllib.parse.urlencode({"q": name, "countrycodes": country.lower(),
+                                    "format": "json", "limit": 1})
+    request = urllib.request.Request(NOMINATIM_URL + "?" + query,
+                                     headers={"User-Agent": USER_AGENT})
+    try:
+        with urllib.request.urlopen(request, timeout=20) as response:
+            data = json.load(response)
+    finally:
+        time.sleep(1)  # Nominatim usage policy: at most one request per second
+    return [float(data[0]["lat"]), float(data[0]["lon"])] if data else None
+
+
+def geocode_warnings(book, cache, fetch=nominatim_fetch):
+    """Compare each place with OpenStreetMap. Fills cache: "name|CC" -> [lat, lng] or None."""
+    out = []
+    for pid, p in book.get("places", {}).items():
+        name, country = p.get("name_original", ""), p.get("country", "")
+        key = "%s|%s" % (name, country)
+        if key not in cache:
+            try:
+                cache[key] = fetch(name, country)
+            except Exception as e:  # network trouble must not stop the check
+                out.append("place %s: lookup failed (%s)" % (pid, e))
+                continue
+        found = cache[key]
+        if found is None:
+            out.append("place %s: OpenStreetMap found nothing for %r" % (pid, name))
+            continue
+        km = haversine_km((p["lat"], p["lng"]), found)
+        if km > GEOCODE_LIMIT_KM.get(p.get("precision"), 50):
+            out.append("place %s: %d km from OpenStreetMap's %r at (%.4f, %.4f)"
+                       % (pid, km, name, found[0], found[1]))
+    return out
 
 
 def load_bboxes():
@@ -134,6 +219,8 @@ def report(errors, warnings):
 def main(argv=None):
     parser = argparse.ArgumentParser(description="Check a book data file.")
     parser.add_argument("path")
+    parser.add_argument("--geocode", action="store_true",
+                        help="compare coordinates with OpenStreetMap (slow, needs network)")
     args = parser.parse_args(argv)
     try:
         book = load_book(args.path)
@@ -141,6 +228,17 @@ def main(argv=None):
         print("ERROR %s" % e)
         return 1
     errors, warnings = check_book(book, load_bboxes())
+    if args.geocode and not errors:
+        cache = {}
+        if os.path.exists(CACHE_PATH):
+            with open(CACHE_PATH, encoding="utf-8") as f:
+                cache = json.load(f)
+        try:
+            warnings.extend(geocode_warnings(book, cache))
+        finally:
+            os.makedirs(os.path.dirname(CACHE_PATH), exist_ok=True)
+            with open(CACHE_PATH, "w", encoding="utf-8") as f:
+                json.dump(cache, f, ensure_ascii=False, indent=1)
     report(errors, warnings)
     return 1 if errors else 0
 
