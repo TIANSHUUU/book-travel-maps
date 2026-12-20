@@ -23,7 +23,7 @@
     BL.paragraphs(text).forEach(function (t) { parent.appendChild(el('p', null, t)); });
   }
 
-  // h: { onFirstRun(n), onProgress(n), onChapter(n), onCloseCountry() }
+  // h: { onFirstRun(n), onProgress(n), onChapter(n), onPlace(id), onCloseCountry() }
   function sidebar(root, state, h) {
     if (state.country) {
       renderCountry(root, state, h);
@@ -42,7 +42,14 @@
       root.appendChild(el('ol', 'chapter-list'));
     }
     updateProgress(progress, state);
+    var active = document.activeElement;
+    var focusN = active && active.dataset && active.dataset.n && root.contains(active) &&
+      active.closest('.chapter-list') ? active.dataset.n : null;
     renderChapterList(root.querySelector('.chapter-list'), state, h);
+    if (focusN) {
+      var again = root.querySelector('.chapter-list button[data-n="' + focusN + '"]');
+      if (again) again.focus();
+    }
   }
 
   function renderFirstRun(root, state, h) {
@@ -92,6 +99,7 @@
         var b = button(null, null, function () { h.onChapter(ch.n); });
         b.appendChild(el('span', 'num', String(ch.n)));
         b.appendChild(el('span', null, ch.title));
+        b.dataset.n = String(ch.n);
         b.setAttribute('aria-expanded', String(state.chapter === ch.n));
         li.appendChild(b);
         if (state.chapter === ch.n) {
@@ -99,6 +107,13 @@
           BL.paragraphs(ch.summary).forEach(function (t) {
             li.appendChild(el('p', 'chapter-summary', t));
           });
+          var places = el('ul', 'chapter-places');
+          BL.chapterPlaceIds(state.book, ch.n).forEach(function (id) {
+            var item = el('li');
+            item.appendChild(button(null, state.book.places[id].name, function () { h.onPlace(id); }));
+            places.appendChild(item);
+          });
+          li.appendChild(places);
         }
       }
       list.appendChild(li);
@@ -107,6 +122,10 @@
 
   function renderCountry(root, state, h) {
     var c = state.book.countries[state.country];
+    if (!c) {
+      h.onCloseCountry();
+      return;
+    }
     root.textContent = '';
     var panel = el('section', 'country-panel');
     panel.appendChild(button('link-button', '← 回到章节目录', h.onCloseCountry));
@@ -135,8 +154,11 @@
   }
 
   // h: { onClose(), onCountry(code) }
+  var lastPlace = null;
+
   function card(box, state, h) {
     if (!state.place || !state.progress) {
+      lastPlace = null;
       box.hidden = true;
       box.textContent = '';
       return;
@@ -149,12 +171,14 @@
     close.setAttribute('aria-label', '关闭');
     box.appendChild(close);
     box.appendChild(el('h2', 'serif', p.name));
-    box.appendChild(el('p', 'orig', p.name_original));
+    if (p.name_original) box.appendChild(el('p', 'orig', p.name_original));
 
     var meta = el('p', 'meta');
-    meta.appendChild(button('link-button', country ? country.name : p.country, function () {
-      h.onCountry(p.country);
-    }));
+    if (country) {
+      meta.appendChild(button('link-button', country.name, function () { h.onCountry(p.country); }));
+    } else {
+      meta.appendChild(document.createTextNode(p.country));
+    }
     var chapters = BL.chaptersOfPlace(state.book, state.place, state.progress);
     meta.appendChild(document.createTextNode(
       ' · 第 ' + chapters.join('、') + ' 章' + (p.precision === 'approx' ? ' · 位置为大致估计' : '')));
@@ -177,7 +201,8 @@
     links.appendChild(link(BL.googleMapsUrl(p), '在 Google 地图中打开'));
     box.appendChild(links);
     box.hidden = false;
-    box.scrollTop = 0;
+    if (lastPlace !== state.place) box.scrollTop = 0;
+    lastPlace = state.place;
   }
 
   window.Panels = { sidebar: sidebar, card: card };

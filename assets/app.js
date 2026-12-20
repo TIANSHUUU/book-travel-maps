@@ -38,10 +38,15 @@
       var book = window.BOOK_DATA && window.BOOK_DATA[id];
       if (!book) {
         showError('数据文件里没有这本书：' + id);
-      } else if (!book.chapters.length) {
+      } else if (!(book.chapters && book.chapters.length)) {
         showError('这本书还没有章节数据。');
       } else {
-        init(book);
+        try {
+          init(book);
+        } catch (e) {
+          showError('这本书的数据有问题：' + e.message);
+          console.error(e);
+        }
       }
     };
     script.onerror = function () { showError('没有找到数据文件 books/' + id + '.js'); };
@@ -55,6 +60,13 @@
     $('book-orig').textContent = [book.original_title, book.author_original].filter(Boolean).join(' · ');
     $('book-meta').textContent = book.author + (book.travel_year ? ' · ' + book.travel_year + ' 年旅行' : '');
     $('drawer-toggle').addEventListener('click', toggleDrawer);
+    syncDrawerState();
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && state.place && !$('card').hidden) {
+        state.place = null;
+        renderCard();
+      }
+    });
     $('layout').hidden = false;
     mapView = window.MapView.create($('map'), {
       onPlaceClick: selectPlace,
@@ -81,9 +93,15 @@
     render();
   }
 
+  function syncDrawerState() {
+    $('drawer-toggle').setAttribute('aria-expanded',
+      String(!$('sidebar').classList.contains('collapsed')));
+  }
+
   function collapseDrawerIfNarrow() {
     if (window.matchMedia('(max-width: 760px)').matches) {
       $('sidebar').classList.add('collapsed');
+      syncDrawerState();
       mapView.resize();
     }
   }
@@ -91,7 +109,6 @@
   function selectChapter(n) {
     state.chapter = state.chapter === n ? null : n;
     render();
-    if (state.chapter) collapseDrawerIfNarrow();
     if (state.chapter) mapView.fitPlaces(state.book, BL.chapterPlaceIds(state.book, n));
   }
 
@@ -112,6 +129,7 @@
       onFirstRun: function (n) { setProgress(n); fitAll(); },
       onProgress: setProgress,
       onChapter: selectChapter,
+      onPlace: selectPlace,
       onCloseCountry: function () { state.country = null; renderSidebar(); }
     });
   }
@@ -123,6 +141,7 @@
         state.country = code;
         renderSidebar();
         $('sidebar').classList.remove('collapsed');
+        syncDrawerState();
         mapView.resize();
       }
     });
@@ -130,6 +149,7 @@
 
   function toggleDrawer() {
     $('sidebar').classList.toggle('collapsed');
+    syncDrawerState();
     mapView.resize();
   }
 

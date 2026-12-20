@@ -102,6 +102,15 @@
           .bindTooltip(label, { permanent: true, direction: 'right', offset: [6, 0], className: 'place-label' })
           .on('click', function () { handlers.onPlaceClick(id); })
           .addTo(placeLayer);
+        // Larger invisible target so markers are easy to tap.
+        L.circleMarker([p.lat, p.lng], {
+          radius: 12,
+          stroke: false,
+          fillColor: '#000',
+          fillOpacity: 0.001
+        })
+          .on('click', function () { handlers.onPlaceClick(id); })
+          .addTo(placeLayer);
       });
     }
 
