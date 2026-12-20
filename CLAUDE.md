@@ -1,0 +1,83 @@
+# 读书地图
+
+把游记和地理书里作者走过的路线做成交互地图。设计文档：`docs/superpowers/specs/2026-12-20-book-travel-maps-design.md`；实施计划：`docs/superpowers/plans/2026-12-21-book-travel-maps.md`。
+
+## 打开和测试
+
+- 直接双击 `index.html` 即可使用。
+- 需要本地服务时（比如在内置浏览器里调试），在终端里运行 `python3 -m http.server 8765 --bind 127.0.0.1`，再打开 http://localhost:8765/ 。`.claude/launch.json` 里的 `maps` 配置用不了：macOS 不允许由 App 启动的 Python 读取“文稿”文件夹。内置浏览器直接打开 file:// 页面时也不会执行页面脚本，所以调试要走 http。
+- 底图：简洁为 Esri 街道图（CARTO 现在需要 API key），地形为 OpenTopoMap，卫星为 Esri 影像；地址都在 `assets/map-view.js` 开头的 `BASEMAPS` 里。
+- Python 测试：`python3 -m unittest discover -s tests/tools -v`
+- JS 测试：`node --test tests/js/logic.test.js`
+- 示例书 `book.html?book=demo-trip` 不在书架上，开发和测试用，不要删
+
+## 加一本书
+
+1. 抽原文：`python3 tools/extract_text.py <书的路径> <id>`，生成 `work/<id>/secNN.txt` 和 `toc.txt`。先看 `toc.txt`，弄清每一节对应哪一章。扫描版 PDF 会被拒绝，需要先做文字识别。文章可以把正文存成 `.txt` 再抽取。
+2. 建数据文件：`python3 tools/book_data.py new books/<id>.js --id <id> --title <中文书名> --author <作者> --year <旅行年份> --original-title <原书名> --author-original <作者原名>`。旅行年份要从书里核实。
+3. 一章一章地做，步骤见下面的“加一章”。
+4. 前两章做完后，在 `books/catalog.js` 里加一条：`{"id": ..., "title": ..., "original_title": ..., "author": ..., "travel_year": ..., "region": "地区，用顿号隔开"}`。
+5. 全部章节做完后运行 `python3 tools/check_book.py books/<id>.js --geocode`（每个地点大约一秒，放到后台跑），逐条处理警告。
+6. 在内置浏览器里检查，提交，然后 `git push`。
+
+## 加一章
+
+1. 读完 `work/<id>/secNN.txt` 全文。
+2. 写片段 `work/<id>/fragments/chNN.json`，格式见下面。
+3. “旅行当年与今天”和国家页里会随时间变化的事实（铁路是否还在运营、人口、政体等），先用 WebSearch 查证再写。
+4. 合并：`python3 tools/book_data.py merge books/<id>.js work/<id>/fragments/chNN.json`
+5. 检查：`python3 tools/check_book.py books/<id>.js`，必须是 0 个错误，警告要逐条看过。
+6. 每做完一组章节就提交一次（`work/` 不提交）。
+
+## 片段格式
+
+```json
+{
+  "chapter": {
+    "n": 16,
+    "title": "山脉列车",
+    "summary": "两三句本章概要。",
+    "stops": [
+      {"place": "lima"},
+      {"place": "ticlio", "mode": "train"},
+      {"place": "huancayo", "mode": "train"}
+    ]
+  },
+  "places": {
+    "huancayo": {
+      "name": "万卡约", "name_original": "Huancayo", "country": "PE",
+      "lat": -12.0651, "lng": -75.2049, "precision": "exact",
+      "visits": [{"chapter": 16, "text": "书中经历，一到三句。"}],
+      "about": "这是个什么地方，两到四句。",
+      "then_now": "旅行当年与今天，一到三句。",
+      "wiki": "https://zh.wikipedia.org/wiki/万卡约"
+    },
+    "lima": {"visits": [{"chapter": 16, "text": "已有地点只需给出本章的经历。"}]}
+  },
+  "countries": {
+    "PE": {"name": "秘鲁", "overview": "…", "food": "…", "peoples": "…", "music": "…", "at_the_time": "…"}
+  }
+}
+```
+
+- `title` 不带“第几章”字样。
+- `stops` 只列作者在本章按顺序实际到过的地方。`mode` 是从上一站（可以是上一章的最后一站）到这一站的交通方式，取值 `train`、`bus`、`car`、`boat`、`plane`、`walk`。本章第一站和上一章最后一站是同一个地方，或者不知道是怎么过去的，就不写 `mode`，也就不画线。
+- 一个地点第一次出现的那一章必须写经历；之后再经过时，有值得记的事才写。
+- `countries` 只在某个国家第一次出现时给出；如果 `tools/country_bbox.json` 里还没有这个国家，要先补上（`[最小经度, 最小纬度, 最大经度, 最大纬度]`）。
+- 地点编号：用原文名转成小写字母、数字和连字符，比如 `la-paz`、`huancayo`；同一个地方在全书里只用一个编号。重名时加上国家或地区，比如 `san-jose-cr`。
+- 坐标保留四位小数：城市取市中心，车站或港口取它本身的位置。书里说得模糊、只能大致定位的，`precision` 写 `approx`。
+- `wiki` 可以不写。写的话优先用中文维基百科条目，没有中文条目就用英文的。
+
+## 写作规则
+
+- 全部用中文；地名写中文名，原文名放在 `name_original` 里。
+- 概要和经历都用自己的话写，不摘抄原文；只在必要时引用很短的词组，并加引号。
+- 篇幅：章节概要两三句；经历一到三句；“这是个什么地方”两到四句；“旅行当年与今天”一到三句；国家页每个字段两到四句。
+- 只收作者实际到过的地方；只是回忆或顺口提到的地方不收。
+- 会随时间变化的事实要查证；查不到或者不确定的就写得含糊些，不要编造。
+
+## 注意
+
+- `work/` 里有书的原文，已写进 `.gitignore`，不要提交，也不要部署。
+- `books/*.js` 里赋值号右边必须是严格的 JSON。尽量用 `tools/book_data.py merge` 修改，不要手改。
+- 地点在页面上可以从两处打开：地图上的圆点，以及选中章节后出现的地点按钮。
