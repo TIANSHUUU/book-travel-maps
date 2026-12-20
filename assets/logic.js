@@ -32,7 +32,7 @@
   }
 
   function unique(list) {
-    var seen = {};
+    var seen = Object.create(null);
     return list.filter(function (x) {
       if (seen[x]) return false;
       seen[x] = true;
@@ -46,7 +46,7 @@
     var legs = [];
     var prev = null;
     sortedChapters(book).forEach(function (ch) {
-      if (ch.n > progress) return;
+      if (!(ch.n <= progress)) return;
       ch.stops.forEach(function (stop) {
         if (prev !== null && stop.mode) {
           legs.push({ from: prev, to: stop.place, mode: stop.mode, chapter: ch.n });
@@ -60,7 +60,7 @@
   function visiblePlaceIds(book, progress) {
     var ids = [];
     sortedChapters(book).forEach(function (ch) {
-      if (ch.n > progress) return;
+      if (!(ch.n <= progress)) return;
       ch.stops.forEach(function (stop) { ids.push(stop.place); });
     });
     return unique(ids);
@@ -96,7 +96,7 @@
   }
 
   function legStyle(mode) {
-    return LEG_STYLES[mode] || LEG_STYLES.train;
+    return Object.prototype.hasOwnProperty.call(LEG_STYLES, mode) ? LEG_STYLES[mode] : LEG_STYLES.train;
   }
 
   // Quadratic curve from a to b ([lat, lng]), bowed sideways by 15% of the gap.
@@ -127,8 +127,8 @@
   }
 
   function wikiUrl(place) {
-    return place.wiki ||
-      'https://en.wikipedia.org/w/index.php?search=' + encodeURIComponent(place.name_original);
+    if (typeof place.wiki === 'string' && place.wiki.indexOf('https://') === 0) return place.wiki;
+    return 'https://en.wikipedia.org/w/index.php?search=' + encodeURIComponent(place.name_original);
   }
 
   function paragraphs(text) {

@@ -89,3 +89,38 @@ test('paragraphs splits on blank lines and trims', () => {
   assert.deepEqual(BL.paragraphs('a\n\n b \n'), ['a', 'b']);
   assert.deepEqual(BL.paragraphs(undefined), []);
 });
+
+test('progress that is undefined, NaN or null shows nothing', () => {
+  for (const p of [undefined, NaN, null]) {
+    assert.deepEqual(BL.buildLegs(book, p), []);
+    assert.deepEqual(BL.visiblePlaceIds(book, p), []);
+    assert.deepEqual(BL.visibleCountryCodes(book, p), []);
+    assert.deepEqual(BL.visibleVisits(book.places.lima, p), []);
+  }
+});
+
+test('legStyle ignores inherited object properties', () => {
+  assert.deepEqual(BL.legStyle('toString'), BL.legStyle('train'));
+});
+
+test('visiblePlaceIds handles a place whose id is "constructor"', () => {
+  const tiny = {
+    chapters: [{ n: 1, title: 't', summary: 's', stops: [{ place: 'constructor' }] }],
+    places: {
+      constructor: { name: 'x', name_original: 'X', country: 'PE', lat: 0, lng: 0,
+        precision: 'exact', visits: [], about: '', then_now: '' }
+    }
+  };
+  assert.deepEqual(BL.visiblePlaceIds(tiny, 1), ['constructor']);
+});
+
+test('wikiUrl only uses an https wiki link', () => {
+  assert.equal(BL.wikiUrl({ name_original: 'Lima', wiki: 'javascript:alert(1)' }),
+    'https://en.wikipedia.org/w/index.php?search=Lima');
+});
+
+test('spoiler checks: later legs and country codes stay within progress', () => {
+  assert.ok(BL.buildLegs(book, 3).some(l =>
+    l.from === 'machu-picchu' && l.to === 'cusco' && l.mode === 'train' && l.chapter === 3));
+  assert.deepEqual(BL.visibleCountryCodes(book, 1), ['PE']);
+});
