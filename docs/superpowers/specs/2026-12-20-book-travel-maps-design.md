@@ -187,7 +187,7 @@ window.BOOK_CATALOG = [
 
 - 使用本地的 Leaflet 1.9.4。
 - 底图三选一，右上角切换，地址和版权声明都集中写在 `app.js` 开头的一处配置里：
-  - 简洁（默认）：CARTO Voyager
+  - 简洁（默认）：Esri World Street Map（CARTO 现在需要 API key）
   - 地形：OpenTopoMap
   - 卫星：Esri World Imagery
 - 第一次打开时，自动缩放到已读路线的范围。

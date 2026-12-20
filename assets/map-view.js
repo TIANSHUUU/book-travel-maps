@@ -8,10 +8,10 @@
   var BASEMAPS = [
     {
       name: '简洁',
-      url: 'https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png',
+      url: 'https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}',
       options: {
-        subdomains: 'abcd', maxZoom: 20,
-        attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors &copy; <a href="https://carto.com/attributions">CARTO</a>'
+        maxZoom: 19,
+        attribution: 'Tiles &copy; Esri &mdash; Source: Esri, DeLorme, NAVTEQ, USGS, Intermap, iPC, NRCAN, Esri Japan, METI, Esri China (Hong Kong), Esri (Thailand), TomTom, 2012'
       }
     },
     {
@@ -116,7 +116,7 @@
     }
 
     function resize() {
-      setTimeout(function () { map.invalidateSize(); }, 0);
+      map.invalidateSize();
     }
 
     return { draw: draw, fitPlaces: fitPlaces, resize: resize };

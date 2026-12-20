@@ -81,14 +81,23 @@
     render();
   }
 
+  function collapseDrawerIfNarrow() {
+    if (window.matchMedia('(max-width: 760px)').matches) {
+      $('sidebar').classList.add('collapsed');
+      mapView.resize();
+    }
+  }
+
   function selectChapter(n) {
     state.chapter = state.chapter === n ? null : n;
     render();
+    if (state.chapter) collapseDrawerIfNarrow();
     if (state.chapter) mapView.fitPlaces(state.book, BL.chapterPlaceIds(state.book, n));
   }
 
   function selectPlace(id) {
     state.place = id;
+    collapseDrawerIfNarrow();
     renderCard();
   }
 
