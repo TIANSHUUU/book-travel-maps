@@ -19,9 +19,10 @@ import re
 import sys
 
 HEADER = "window.BOOK_DATA = window.BOOK_DATA || {};\n"
+ID_PATTERN = r"[a-z0-9]+(?:-[a-z0-9]+)*"
 WRAPPER_RE = re.compile(
     r'^\s*window\.BOOK_DATA\s*=\s*window\.BOOK_DATA\s*\|\|\s*\{\};\s*'
-    r'window\.BOOK_DATA\["([a-z0-9-]+)"\]\s*=\s*(.*?);?\s*$',
+    r'window\.BOOK_DATA\["(' + ID_PATTERN + r')"\]\s*=\s*(.*?);?\s*$',
     re.S,
 )
 
@@ -48,8 +49,10 @@ def load_book(path):
 
 
 def save_book(path, book):
-    with open(path, "w", encoding="utf-8") as f:
+    tmp = path + ".tmp"
+    with open(tmp, "w", encoding="utf-8") as f:
         f.write(dump_book_js(book))
+    os.replace(tmp, path)
 
 
 def new_book(book_id, title, author, year, original_title="", author_original=""):
@@ -70,6 +73,24 @@ def _filled(value):
     return value not in (None, "", [], {})
 
 
+def _check_fragment(fragment):
+    chapter = fragment.get("chapter")
+    if chapter is not None and not (isinstance(chapter, dict) and isinstance(chapter.get("n"), int)):
+        raise ValueError('"chapter" must be an object with an integer "n"')
+    for key in ("places", "countries"):
+        if key in fragment and not isinstance(fragment[key], dict):
+            raise ValueError('"%s" must be an object' % key)
+    for pid, place in fragment.get("places", {}).items():
+        if not isinstance(place, dict):
+            raise ValueError('place "%s" must be an object' % pid)
+        visits = place.get("visits")
+        if visits is None:
+            continue
+        if not isinstance(visits, list) or not all(
+                isinstance(v, dict) and isinstance(v.get("chapter"), int) for v in visits):
+            raise ValueError('visits of place "%s" must be a list of objects with an integer "chapter"' % pid)
+
+
 def merge_fragment(book, fragment):
     """Merge one chapter's fragment into book (in place) and return book.
 
@@ -78,16 +99,14 @@ def merge_fragment(book, fragment):
     keeps a field unless the fragment gives a non-empty value for it. Visits are
     merged by chapter; the fragment's visit wins.
     """
+    _check_fragment(fragment)
     chapter = fragment.get("chapter")
     if chapter:
         others = [c for c in book["chapters"] if c["n"] != chapter["n"]]
         book["chapters"] = sorted(others + [chapter], key=lambda c: c["n"])
 
     for pid, place in fragment.get("places", {}).items():
-        current = book["places"].get(pid)
-        if current is None:
-            book["places"][pid] = place
-            continue
+        current = book["places"].setdefault(pid, {})
         for key, value in place.items():
             if key == "visits":
                 by_chapter = {v["chapter"]: v for v in current.get("visits", [])}
@@ -122,6 +141,9 @@ def main(argv=None):
     args = parser.parse_args(argv)
 
     if args.cmd == "new":
+        if not re.fullmatch(ID_PATTERN, args.id):
+            print("invalid id: use lowercase letters, digits and hyphens", file=sys.stderr)
+            return 1
         if os.path.exists(args.path):
             print("refusing to overwrite %s" % args.path, file=sys.stderr)
             return 1
@@ -130,9 +152,13 @@ def main(argv=None):
         print("created %s" % args.path)
         return 0
 
-    book = load_book(args.path)
-    with open(args.fragment, encoding="utf-8") as f:
-        merge_fragment(book, json.load(f))
+    try:
+        book = load_book(args.path)
+        with open(args.fragment, encoding="utf-8") as f:
+            merge_fragment(book, json.load(f))
+    except (ValueError, OSError) as e:
+        print("cannot merge %s: %s" % (args.fragment, e), file=sys.stderr)
+        return 1
     save_book(args.path, book)
     print("merged %s into %s" % (args.fragment, args.path))
     return 0

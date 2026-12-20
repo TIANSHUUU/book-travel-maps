@@ -98,5 +98,59 @@ class CliTest(unittest.TestCase):
             self.assertEqual(book_data.main(args), 1)
 
 
+class HardeningTest(unittest.TestCase):
+    def test_save_is_atomic_and_leaves_no_tmp_file(self):
+        with tempfile.TemporaryDirectory() as d:
+            path = os.path.join(d, "demo-trip.js")
+            book = book_data.new_book("demo-trip", "示例", "作者", 1978)
+            book_data.save_book(path, book)
+            self.assertFalse(os.path.exists(path + ".tmp"))
+            self.assertEqual(book_data.load_book(path), book)
+
+    def test_new_rejects_invalid_id_without_creating_file(self):
+        with tempfile.TemporaryDirectory() as d:
+            path = os.path.join(d, "Lima_Trip.js")
+            args = ["new", path, "--id", "Lima_Trip", "--title", "t", "--author", "a", "--year", "1"]
+            self.assertEqual(book_data.main(args), 1)
+            self.assertFalse(os.path.exists(path))
+
+    def test_chapter_without_n_raises_value_error(self):
+        book = book_data.new_book("demo-trip", "示例", "作者", 1978)
+        with self.assertRaises(ValueError):
+            book_data.merge_fragment(book, {"chapter": {"title": "无编号"}})
+
+    def test_non_dict_places_and_countries_raise_value_error(self):
+        book = book_data.new_book("demo-trip", "示例", "作者", 1978)
+        with self.assertRaises(ValueError):
+            book_data.merge_fragment(book, {"places": []})
+        with self.assertRaises(ValueError):
+            book_data.merge_fragment(book, {"countries": "PE"})
+
+    def test_visits_must_be_list_of_dicts_with_int_chapter(self):
+        book = book_data.new_book("demo-trip", "示例", "作者", 1978)
+        with self.assertRaises(ValueError):
+            book_data.merge_fragment(book, {"places": {"lima": {"visits": "x"}}})
+        with self.assertRaises(ValueError):
+            book_data.merge_fragment(book, {"places": {"lima": {"visits": [{"text": "t"}]}}})
+
+    def test_invalid_fragment_json_leaves_book_unchanged(self):
+        with tempfile.TemporaryDirectory() as d:
+            path = os.path.join(d, "demo-trip.js")
+            book_data.main(["new", path, "--id", "demo-trip", "--title", "示例",
+                            "--author", "作者", "--year", "1978"])
+            before = open(path, "rb").read()
+            frag = os.path.join(d, "bad.json")
+            with open(frag, "w", encoding="utf-8") as f:
+                f.write("{not json")
+            self.assertEqual(book_data.main(["merge", path, frag]), 1)
+            self.assertEqual(open(path, "rb").read(), before)
+
+    def test_new_place_visits_are_sorted_by_chapter(self):
+        book = book_data.new_book("demo-trip", "示例", "作者", 1978)
+        book_data.merge_fragment(book, {"places": {"lima": {
+            "name": "利马", "visits": [{"chapter": 3, "text": "c3"}, {"chapter": 1, "text": "c1"}]}}})
+        self.assertEqual([v["chapter"] for v in book["places"]["lima"]["visits"]], [1, 3])
+
+
 if __name__ == "__main__":
     unittest.main()
