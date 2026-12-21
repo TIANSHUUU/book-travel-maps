@@ -29,6 +29,7 @@ PLACE_TEXT = ("name", "name_original", "country", "about", "then_now")
 COUNTRY_TEXT = ("name", "overview", "food", "peoples", "music", "at_the_time")
 BBOX_TOLERANCE = 0.5
 LONG_LEG_KM = 1500
+SAME_SPOT_KM = 0.5
 GEOCODE_LIMIT_KM = {"exact": 50, "approx": 200}
 NOMINATIM_URL = "https://nominatim.openstreetmap.org/search"
 USER_AGENT = "book-maps-checker/1.0"
@@ -205,7 +206,11 @@ def leg_warnings(book):
         if not a or not b or leg["mode"] == "plane":
             continue
         km = haversine_km((a["lat"], a["lng"]), (b["lat"], b["lng"]))
-        if km > LONG_LEG_KM:
+        if km < SAME_SPOT_KM:
+            # usually a mode on a chapter's first stop that repeats the previous chapter's last stop
+            out.append("chapter %s: %s -> %s by %s is under %s km; drop the mode if he didn't travel"
+                       % (leg["chapter"], leg["from"], leg["to"], leg["mode"], SAME_SPOT_KM))
+        elif km > LONG_LEG_KM:
             out.append("chapter %s: %s -> %s by %s is %d km"
                        % (leg["chapter"], leg["from"], leg["to"], leg["mode"], km))
     return out

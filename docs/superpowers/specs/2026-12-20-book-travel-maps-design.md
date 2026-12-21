@@ -186,7 +186,7 @@ window.BOOK_CATALOG = [
 ### 5.2 地图
 
 - 使用本地的 Leaflet 1.9.4。
-- 底图三选一，右上角切换，地址和版权声明都集中写在 `app.js` 开头的一处配置里：
+- 底图三选一，右上角切换，地址和版权声明都集中写在 `assets/map-view.js` 开头的 `BASEMAPS` 配置里：
   - 简洁（默认）：Esri World Street Map（CARTO 现在需要 API key）
   - 地形：OpenTopoMap
   - 卫星：Esri World Imagery
@@ -225,7 +225,7 @@ window.BOOK_CATALOG = [
 ## 7. 加书流程
 
 1. 用户给出书的路径（epub 或 PDF），如果是文章，就给链接或粘贴正文。
-2. `extract_text.py <文件> <id>` 把原文按章节写到 `work/<id>/ch01.txt`、`ch02.txt`……
+2. `extract_text.py <文件> <id>` 把原文按章节写到 `work/<id>/sec01.txt`、`sec02.txt`……，并写一个 `toc.txt` 说明每一节对应哪个目录条目
    - epub：只用 Python 标准库。按 OPF 的阅读顺序和 NCX 目录切分章节，去掉标签。
    - 有文字层的 PDF：调用本机已装的 `pdftotext`（/usr/local/bin），按页输出，章节边界人工确定。
    - 没有文字层的 PDF（`pdftotext` 抽出的文字几乎为空）：报错并说明需要先做文字识别（第一版不做）。

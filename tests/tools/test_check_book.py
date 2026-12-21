@@ -113,6 +113,17 @@ class CheckTest(unittest.TestCase):
         self.assertError(book, "country PE: missing food")
 
 
+class SameSpotLegTest(unittest.TestCase):
+    def test_leg_between_nearly_the_same_spot_warns(self):
+        book = {"chapters": [{"n": 1, "stops": [{"place": "a"}, {"place": "b", "mode": "train"}]},
+                             {"n": 2, "stops": [{"place": "b", "mode": "bus"}]}],
+                "places": {"a": {"lat": 0, "lng": 0}, "b": {"lat": 0, "lng": 0.003}}}
+        warnings = check_book.leg_warnings(book)
+        self.assertEqual(len(warnings), 2)
+        self.assertIn("chapter 1: a -> b by train is under 0.5 km", warnings[0])
+        self.assertIn("chapter 2: b -> b by bus is under 0.5 km", warnings[1])
+
+
 class LegTest(unittest.TestCase):
     def test_haversine_one_degree_on_equator(self):
         self.assertAlmostEqual(check_book.haversine_km((0, 0), (0, 1)), 111.19, delta=0.5)
