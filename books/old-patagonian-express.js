@@ -568,7 +568,7 @@ window.BOOK_DATA["old-patagonian-express"] = {
       ],
       "about": "乔利埃特是芝加哥西南的工业城市，位于德斯普兰斯河畔，是多条铁路线的汇合点。",
       "then_now": "乔利埃特的盖特威站今天仍有美铁列车和通勤列车停靠。",
-      "wiki": "https://zh.wikipedia.org/wiki/乔利埃特"
+      "wiki": "https://en.wikipedia.org/wiki/Joliet,_Illinois"
     },
     "streator": {
       "name": "斯特里特",
@@ -618,7 +618,7 @@ window.BOOK_DATA["old-patagonian-express"] = {
       ],
       "about": "麦迪逊堡是艾奥瓦州东南角的小城，在密西西比河西岸，铁路桥横跨河面。",
       "then_now": "麦迪逊堡车站今天仍有美铁“西南酋长”号停靠。",
-      "wiki": "https://zh.wikipedia.org/wiki/麦迪逊堡_(艾奥瓦州)"
+      "wiki": "https://en.wikipedia.org/wiki/Fort_Madison,_Iowa"
     },
     "ponca-city": {
       "name": "庞卡城",
@@ -667,7 +667,7 @@ window.BOOK_DATA["old-patagonian-express"] = {
       ],
       "about": "诺曼是俄克拉荷马州的大学城，俄克拉荷马大学所在地，位于俄克拉荷马市南面。",
       "then_now": "诺曼今天有“心地飞行者”号（Heartland Flyer）停靠，往返俄克拉荷马市与沃思堡。",
-      "wiki": "https://zh.wikipedia.org/wiki/诺曼_(俄克拉荷马州)"
+      "wiki": "https://en.wikipedia.org/wiki/Norman,_Oklahoma"
     },
     "oklahoma-city": {
       "name": "俄克拉荷马市",
@@ -733,7 +733,7 @@ window.BOOK_DATA["old-patagonian-express"] = {
       ],
       "about": "盖恩斯维尔是得州北部紧挨俄克拉荷马边界的小城，早年是奇泽姆牛车道上的一个重要点。",
       "then_now": "盖恩斯维尔今天有“心地飞行者”号停靠。",
-      "wiki": "https://zh.wikipedia.org/wiki/盖恩斯维尔_(得克萨斯州)"
+      "wiki": "https://en.wikipedia.org/wiki/Gainesville,_Texas"
     },
     "fort-worth": {
       "name": "沃思堡",
@@ -767,7 +767,7 @@ window.BOOK_DATA["old-patagonian-express"] = {
       ],
       "about": "拉雷多是得克萨斯州南端格兰德河北岸的边境城市，美国与墨西哥之间最繁忙的陆路贸易口岸之一。",
       "then_now": "当年的美铁客运线早已不再通到这里，如今拉雷多是货运和公路贸易的大口岸；城里没有美铁长途列车。",
-      "wiki": "https://zh.wikipedia.org/wiki/拉雷多_(得克萨斯州)"
+      "wiki": "https://en.wikipedia.org/wiki/Laredo,_Texas"
     },
     "nuevo-laredo": {
       "name": "新拉雷多",
@@ -851,7 +851,7 @@ window.BOOK_DATA["old-patagonian-express"] = {
       ],
       "about": "图拉位于墨西哥中部伊达尔戈州，附近的托尔特克人遗址（图拉遗址）以那些高大的“战士”石像闻名，约在公元十世纪到十二世纪兴盛。",
       "then_now": "遗址今天对游客开放，是伊达尔戈州的主要考古景点之一。",
-      "wiki": "https://zh.wikipedia.org/wiki/图拉_(伊达尔戈州)"
+      "wiki": "https://en.wikipedia.org/wiki/Tula_de_Allende"
     },
     "mexico-city": {
       "name": "墨西哥城",
@@ -906,7 +906,7 @@ window.BOOK_DATA["old-patagonian-express"] = {
       ],
       "about": "圣胡安德乌卢阿是西班牙人在十六世纪建在韦拉克鲁斯港口岛屿上的要塞，后来成了监狱，也是多次外国入侵的目标。",
       "then_now": "城堡今天是博物馆，对游客开放，随着港口淤积和填海，与城区之间的联系比当年更加紧密。",
-      "wiki": "https://zh.wikipedia.org/wiki/圣胡安德乌卢阿"
+      "wiki": "https://en.wikipedia.org/wiki/San_Juan_de_Ul%C3%BAa"
     },
     "mocambo": {
       "name": "莫坎博海滩",
