@@ -1365,7 +1365,7 @@ window.BOOK_DATA["old-patagonian-express"] = {
       "visits": [
         {
           "chapter": 10,
-          "text": "他在这座整洁安稳的首都逗留了一阵，在酒吧里结识了华人店主，以及喝酒的美国飞行员、当过警察的得州人等流亡者，同时留意到街头正值选举过后。他后来搭中午的班车去了利蒙，最后又包出租车回到这里。"
+          "text": "他在这座整洁安稳的首都逗留了一阵，在酒吧里遇到并聊了一位华人，以及喝酒的美国飞行员、当过警察的得州人等流亡者，同时留意到街头正值选举过后。他后来搭中午的班车去了利蒙，最后又包出租车回到这里。"
         },
         {
           "chapter": 11,
@@ -1382,7 +1382,7 @@ window.BOOK_DATA["old-patagonian-express"] = {
       "country": "CR",
       "lat": 9.8644,
       "lng": -83.9194,
-      "precision": "approx",
+      "precision": "exact",
       "visits": [
         {
           "chapter": 10,
@@ -1410,28 +1410,28 @@ window.BOOK_DATA["old-patagonian-express"] = {
       "then_now": "大西洋线的客运早已停止，沿线村庄今天主要靠公路连接外界。"
     },
     "batan": {
-      "name": "巴坦",
+      "name": "巴坦安",
       "name_original": "Batán",
       "country": "CR",
       "lat": 10.0833,
       "lng": -83.35,
-      "precision": "approx",
+      "precision": "exact",
       "visits": [
         {
           "chapter": 10,
           "text": "火车经过这个村子时，同车的索恩伯利先生提起菲律宾也有同名的地方，并联想到巴丹行军。"
         }
       ],
-      "about": "巴坦是利蒙省内的香蕉产区小镇，在利蒙西北方的低地上，铁路与公路都经过这里。",
+      "about": "巴坦安是利蒙省内的香蕉产区小镇，在利蒙西北方的低地上，铁路与公路都经过这里。",
       "then_now": "这一带今天仍是香蕉种植区，货运铁路与公路仍穿过。"
     },
     "liverpool-cr": {
       "name": "利物浦",
       "name_original": "Liverpool",
       "country": "CR",
-      "lat": 10.0178,
-      "lng": -83.1278,
-      "precision": "approx",
+      "lat": 9.9885,
+      "lng": -83.131,
+      "precision": "exact",
       "visits": [
         {
           "chapter": 10,
@@ -1456,14 +1456,14 @@ window.BOOK_DATA["old-patagonian-express"] = {
       ],
       "about": "利蒙是哥斯达黎加加勒比海岸最大的港口，也是利蒙省的首府。城里有很多讲英语的牙买加裔居民，香蕉和咖啡由这里出口。",
       "then_now": "一九九一年的地震损坏了通往利蒙的铁路，客运列车此后没有恢复，货运由港口和公路承担。今天利蒙仍是哥斯达黎加最重要的港口之一。",
-      "wiki": "https://zh.wikipedia.org/wiki/利蒙_(哥斯达黎加)"
+      "wiki": "https://zh.wikipedia.org/wiki/利蒙"
     },
     "barra-de-matina": {
       "name": "马蒂纳河口",
       "name_original": "Barra de Matina",
       "country": "CR",
-      "lat": 10.08,
-      "lng": -83.26,
+      "lat": 10.115,
+      "lng": -83.225,
       "precision": "approx",
       "visits": [
         {
@@ -1478,9 +1478,9 @@ window.BOOK_DATA["old-patagonian-express"] = {
       "name": "奥霍德阿瓜",
       "name_original": "Ojo de Agua",
       "country": "CR",
-      "lat": 10.0,
-      "lng": -84.22,
-      "precision": "approx",
+      "lat": 9.9724,
+      "lng": -84.223,
+      "precision": "exact",
       "visits": [
         {
           "chapter": 11,
@@ -1496,7 +1496,7 @@ window.BOOK_DATA["old-patagonian-express"] = {
       "country": "CR",
       "lat": 9.978,
       "lng": -84.3786,
-      "precision": "approx",
+      "precision": "exact",
       "visits": [
         {
           "chapter": 11,
@@ -1504,7 +1504,7 @@ window.BOOK_DATA["old-patagonian-express"] = {
         }
       ],
       "about": "阿特纳是阿拉胡埃拉省的一座小城，在中央谷地西缘，以气候宜人和咖啡种植闻名。它是太平洋线上的一个传统车站。",
-      "then_now": "太平洋线通往蓬塔雷纳斯的客运已经废弃，如今只有阿特纳附近偶尔开行旅游性质的列车。"
+      "then_now": "太平洋线通往蓬塔雷纳斯的客运约在一九九五年前后停止，旧线路后来废弃。"
     },
     "puntarenas": {
       "name": "蓬塔雷纳斯",
@@ -1521,7 +1521,7 @@ window.BOOK_DATA["old-patagonian-express"] = {
       ],
       "about": "蓬塔雷纳斯在尼科亚湾内一条狭长的沙嘴上，是哥斯达黎加太平洋一侧的老港口，也是本省首府。它长期是咖啡出口港，如今以渡轮、海滩和游客为主。",
       "then_now": "咖啡出口的主要港口职能后来移到了附近的卡尔德拉港，蓬塔雷纳斯则成为游轮和度假的目的地。通往圣何塞的旧铁路已经废弃。",
-      "wiki": "https://zh.wikipedia.org/wiki/蓬塔雷纳斯"
+      "wiki": "https://zh.wikipedia.org/wiki/蓬塔雷納斯"
     },
     "miraflores": {
       "name": "米拉弗洛雷斯",
@@ -1545,7 +1545,7 @@ window.BOOK_DATA["old-patagonian-express"] = {
       "country": "PA",
       "lat": 8.9824,
       "lng": -79.5199,
-      "precision": "approx",
+      "precision": "exact",
       "visits": [
         {
           "chapter": 12,
@@ -1562,7 +1562,7 @@ window.BOOK_DATA["old-patagonian-express"] = {
       "country": "PA",
       "lat": 8.95,
       "lng": -79.5667,
-      "precision": "approx",
+      "precision": "exact",
       "visits": [
         {
           "chapter": 12,
@@ -1585,7 +1585,7 @@ window.BOOK_DATA["old-patagonian-express"] = {
           "text": "火车离开米拉弗洛雷斯后，运河隐在山后，到佩德罗米格尔才重新出现。船闸边停着挖泥船，在烟雾里像老式的密西西比河船。"
         }
       ],
-      "about": "佩德罗米格尔在运河的中段，是靠近太平洋一侧的一级船闸，把船只送上加通湖和库莱布拉河段之间的水位。",
+      "about": "佩德罗米格尔是运河靠太平洋一侧的单级船闸，把船只从米拉弗洛雷斯湖升到库莱布拉河段（加通湖水位）。",
       "then_now": "这里仍是运河的现役船闸。"
     },
     "culebra": {
@@ -1601,7 +1601,7 @@ window.BOOK_DATA["old-patagonian-express"] = {
           "text": "火车在这里穿过大陆分水岭，他看到两艘船正缓缓通过运河，想到当年为开凿这段水道所花的巨大人力。"
         }
       ],
-      "about": "库莱布拉是运河切开大陆分水岭的河段，后来改称加亚尔多河段，是开凿时工程最艰巨的一段，曾发生多次塌方。",
+      "about": "库莱布拉是运河切开大陆分水岭的河段，后来改称加亚尔多河段，是开凿时工程最艰巨的一段，曾发生多次塌方。运河在二〇〇〇年前后移交巴拿马时，库莱布拉这个名字被恢复使用。",
       "then_now": "这一段至今仍是运河最窄的区段，扩建后也仍在使用。"
     },
     "gamboa": {
