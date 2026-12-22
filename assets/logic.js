@@ -5,13 +5,14 @@
   'use strict';
 
   var ID_RE = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
-  var MODES = ['train', 'bus', 'car', 'boat', 'plane', 'walk'];
+  var MODES = ['train', 'bus', 'car', 'boat', 'plane', 'walk', 'horse'];
   var LEG_STYLES = {
     train: { weight: 3, dashArray: null },
     bus: { weight: 3, dashArray: '8 6' },
     car: { weight: 3, dashArray: '8 6' },
     boat: { weight: 3, dashArray: '1 7' },
     walk: { weight: 2, dashArray: '3 5' },
+    horse: { weight: 2.5, dashArray: '2 4 8 4' },
     plane: { weight: 1.5, dashArray: null }
   };
 

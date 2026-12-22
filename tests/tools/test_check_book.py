@@ -66,6 +66,11 @@ class CheckTest(unittest.TestCase):
         book["chapters"][0]["stops"].append({"place": "nowhere", "mode": "bus"})
         self.assertError(book, "'nowhere' is not in places")
 
+    def test_horse_is_a_known_mode(self):
+        book = valid_book()
+        book["chapters"][0]["stops"][1]["mode"] = "horse"
+        self.assertEqual(self.errors_of(book), [])
+
     def test_unknown_mode_is_an_error(self):
         book = valid_book()
         book["chapters"][0]["stops"][1]["mode"] = "rocket"

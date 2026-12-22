@@ -23,7 +23,7 @@ sys.path.insert(0, HERE)
 from book_data import load_book  # noqa: E402
 
 ID_RE = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
-MODES = {"train", "bus", "car", "boat", "plane", "walk"}
+MODES = {"train", "bus", "car", "boat", "plane", "walk", "horse"}
 PRECISIONS = {"exact", "approx"}
 PLACE_TEXT = ("name", "name_original", "country", "about", "then_now")
 COUNTRY_TEXT = ("name", "overview", "food", "peoples", "music", "at_the_time")

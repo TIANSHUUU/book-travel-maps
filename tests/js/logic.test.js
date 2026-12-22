@@ -58,6 +58,8 @@ test('chapterPlaceIds includes where the chapter starts from', () => {
 test('legStyle gives each mode a line style', () => {
   assert.equal(BL.legStyle('train').dashArray, null);
   assert.equal(BL.legStyle('bus').dashArray, '8 6');
+  assert.equal(BL.legStyle('horse').dashArray, '2 4 8 4');
+  assert.ok(BL.MODES.includes('horse'));
   assert.equal(BL.legStyle('plane').weight, 1.5);
   assert.deepEqual(BL.legStyle('rocket'), BL.legStyle('train'));
 });
