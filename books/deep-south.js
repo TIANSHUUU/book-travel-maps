@@ -948,7 +948,7 @@ window.BOOK_DATA["deep-south"] = {
       "lat": 33.2096,
       "lng": -87.5675,
       "precision": "exact",
-      "about": "亚拉巴马州中西部城市，亚拉巴马大学所在地，大学橄榄球在当地影响极大。",
+      "about": "亚拉巴马州中西部城市，坐落在布莱克沃里尔河边，亚拉巴马大学所在地，大学橄榄球在当地影响极大。1826年至1846年间，它曾是亚拉巴马州的首府。",
       "then_now": "2011年4月的龙卷风重创了城区部分地段，书中看到的空房就是灾后景象。",
       "wiki": "https://en.wikipedia.org/wiki/Tuscaloosa,_Alabama",
       "visits": [
@@ -981,7 +981,7 @@ window.BOOK_DATA["deep-south"] = {
       "lat": 33.1823,
       "lng": -87.5443,
       "precision": "exact",
-      "about": "塔斯卡卢萨南部郊外布鲁克斯戴尔大道上的一座黑人浸信会教堂。",
+      "about": "塔斯卡卢萨南部郊外布鲁克斯戴尔大道上的一座黑人浸信会教堂。名称里的“全福音浸信会”，指浸信会中吸收灵恩派敬拜方式的一支。",
       "visits": [
         {
           "chapter": 1,
@@ -1043,7 +1043,7 @@ window.BOOK_DATA["deep-south"] = {
       "lat": 38.9179,
       "lng": -78.1918,
       "precision": "exact",
-      "about": "弗吉尼亚州北部的小镇，位于谢南多厄河谷北端，是长空大道的北入口。",
+      "about": "弗吉尼亚州北部的小镇，位于谢南多厄河谷北端，是长空大道的北入口。谢南多厄河的南北两条支流在这里附近汇合。",
       "wiki": "https://en.wikipedia.org/wiki/Front_Royal,_Virginia",
       "visits": [
         {
@@ -1077,7 +1077,7 @@ window.BOOK_DATA["deep-south"] = {
       "lat": 38.6479,
       "lng": -78.6714,
       "precision": "exact",
-      "about": "谢南多厄河谷里的小镇，南北战争期间打过一场有名的战役。",
+      "about": "谢南多厄河谷里的小镇，南北战争期间打过一场有名的战役。1864年那一仗里，弗吉尼亚军事学院的学员也被调上战场，后来常被人提起。",
       "wiki": "https://en.wikipedia.org/wiki/New_Market,_Virginia",
       "visits": [
         {
@@ -1111,7 +1111,7 @@ window.BOOK_DATA["deep-south"] = {
       "lat": 36.948,
       "lng": -81.087,
       "precision": "exact",
-      "about": "弗吉尼亚西南部山区小镇，两条州际公路在此交会。",
+      "about": "弗吉尼亚西南部山区小镇，威思县的县治，两条州际公路在此交会。美国总统伍德罗·威尔逊的第二任妻子伊迪丝出生在这里。",
       "wiki": "https://en.wikipedia.org/wiki/Wytheville,_Virginia",
       "visits": [
         {
@@ -1128,7 +1128,7 @@ window.BOOK_DATA["deep-south"] = {
       "lat": 36.596,
       "lng": -82.1885,
       "precision": "exact",
-      "about": "弗吉尼亚与田纳西交界处的城市，州界从主街中间穿过，以乡村音乐发源地之一闻名。",
+      "about": "弗吉尼亚与田纳西交界处的城市，州界从主街中间穿过。1927年在这里进行的一批录音推出了卡特家族等歌手，它因此常被称作乡村音乐的发源地之一。",
       "wiki": "https://en.wikipedia.org/wiki/Bristol,_Virginia",
       "visits": [
         {
@@ -1149,7 +1149,7 @@ window.BOOK_DATA["deep-south"] = {
       "lat": 36.6229,
       "lng": -82.5621,
       "precision": "exact",
-      "about": "弗吉尼亚西南角靠近田纳西州界的小镇。",
+      "about": "弗吉尼亚西南角靠近田纳西州界的小镇，23号公路从这里经过。镇名据说是当地一位加油站老板从广播喜剧节目里借来的玩笑。",
       "wiki": "https://en.wikipedia.org/wiki/Weber_City,_Virginia",
       "visits": [
         {
@@ -1166,7 +1166,7 @@ window.BOOK_DATA["deep-south"] = {
       "lat": 36.8678,
       "lng": -82.7742,
       "precision": "exact",
-      "about": "弗吉尼亚西南部怀斯县的煤矿区小镇，群山环绕，鲍尔河的支流绕镇而过。",
+      "about": "弗吉尼亚西南部怀斯县的煤矿区小镇，群山环绕，鲍尔河的支流绕镇而过。小说《孤松小径》的作者小约翰·福克斯曾住在这里，这部小说让阿巴拉契亚山区广为人知。",
       "then_now": "书中作为镇上社交中心的互济药店（Mutual Drug）已于2013年停业。",
       "wiki": "https://en.wikipedia.org/wiki/Big_Stone_Gap,_Virginia",
       "visits": [
@@ -1199,7 +1199,7 @@ window.BOOK_DATA["deep-south"] = {
       "lat": 35.5954,
       "lng": -82.5508,
       "precision": "exact",
-      "about": "北卡罗来纳西部蓝岭山中的城市，小说家托马斯·沃尔夫的故乡，以艺术氛围和度假环境著称。",
+      "about": "北卡罗来纳西部蓝岭山中的城市，小说家托马斯·沃尔夫的故乡，以艺术氛围和度假环境著称。范德比尔特家族建造的比尔特莫尔庄园就在城边。",
       "then_now": "2024年9月飓风“海伦”引发的洪水让阿什维尔及周边受到严重破坏。",
       "wiki": "https://en.wikipedia.org/wiki/Asheville,_North_Carolina",
       "visits": [
@@ -1232,7 +1232,7 @@ window.BOOK_DATA["deep-south"] = {
       "lat": 35.2712,
       "lng": -82.4415,
       "precision": "exact",
-      "about": "阿什维尔以南的山区小镇，桑德堡在这里的康内马拉农场度过最后二十二年。",
+      "about": "阿什维尔以南的山区小镇，桑德堡在这里的康内马拉农场度过最后二十二年。19世纪时，查尔斯顿一带的富裕种植园主常到这里避暑。",
       "wiki": "https://en.wikipedia.org/wiki/Flat_Rock,_Henderson_County,_North_Carolina",
       "visits": [
         {
@@ -1249,7 +1249,7 @@ window.BOOK_DATA["deep-south"] = {
       "lat": 35.2418,
       "lng": -82.4162,
       "precision": "exact",
-      "about": "北卡罗来纳南部靠近州界的山区小村。",
+      "about": "北卡罗来纳南部靠近州界的山区小村，在亨德森维尔以南约十公里。村名来自当地出产的锆石。",
       "wiki": "https://en.wikipedia.org/wiki/Zirconia,_North_Carolina",
       "visits": [
         {
@@ -1266,7 +1266,7 @@ window.BOOK_DATA["deep-south"] = {
       "lat": 34.8514,
       "lng": -82.3985,
       "precision": "exact",
-      "about": "南卡罗来纳西北部城市，主街餐馆酒吧密集。",
+      "about": "南卡罗来纳西北部城市，主街餐馆酒吧密集。里迪河的瀑布从市中心穿过，这座城市过去以纺织业闻名。",
       "wiki": "https://en.wikipedia.org/wiki/Greenville,_South_Carolina",
       "visits": [
         {
@@ -1283,7 +1283,7 @@ window.BOOK_DATA["deep-south"] = {
       "lat": 34.0008,
       "lng": -81.0352,
       "precision": "exact",
-      "about": "南卡罗来纳州首府，南卡罗来纳大学所在地。",
+      "about": "南卡罗来纳州首府，南卡罗来纳大学所在地。城市建在两河汇成康加里河的地方，1865年南北战争末期大片城区毁于火灾。",
       "wiki": "https://en.wikipedia.org/wiki/Columbia,_South_Carolina",
       "visits": [
         {
@@ -1321,7 +1321,7 @@ window.BOOK_DATA["deep-south"] = {
       "lat": 32.9021,
       "lng": -80.6673,
       "precision": "exact",
-      "about": "南卡罗来纳低地科勒顿县的县治。",
+      "about": "南卡罗来纳低地科勒顿县的县治。18世纪末，附近的种植园主为躲避沼泽地带的疟疾来这里消夏，小城由此发端。",
       "wiki": "https://en.wikipedia.org/wiki/Walterboro,_South_Carolina",
       "visits": [
         {
@@ -1392,7 +1392,7 @@ window.BOOK_DATA["deep-south"] = {
       "lat": 32.8653,
       "lng": -80.0204,
       "precision": "exact",
-      "about": "位于北查尔斯顿的会展场馆，书中的周末枪支和刀具展在此举办。",
+      "about": "位于北查尔斯顿的会展场馆，书中的周末枪支和刀具展在此举办。它与当地的体育馆和演艺厅连成一片，离机场不远。",
       "visits": [
         {
           "chapter": 18,
@@ -1408,7 +1408,7 @@ window.BOOK_DATA["deep-south"] = {
       "lat": 32.7884,
       "lng": -79.9399,
       "precision": "exact",
-      "about": "南卡罗来纳的港口古城，以老宅、教堂、种植园和美食吸引游客，萨姆特堡是南北战争打响的地方。",
+      "about": "南卡罗来纳的港口古城，以老宅、教堂、种植园和美食吸引游客，萨姆特堡是南北战争打响的地方。殖民地时代和建国初期，它也是北美输入非洲奴隶的最主要港口之一。",
       "wiki": "https://zh.wikipedia.org/wiki/查尔斯顿_(南卡罗来纳州)",
       "visits": [
         {
@@ -1458,7 +1458,7 @@ window.BOOK_DATA["deep-south"] = {
       "lat": 33.1978,
       "lng": -87.5857,
       "precision": "exact",
-      "about": "塔斯卡卢萨西部的一所学院，创办于1876年，历史上是黑人学院，书中说如今也有一些白人学生。",
+      "about": "塔斯卡卢萨西部的一所学院，创办于1876年，历史上是黑人学院，书中说如今也有一些白人学生。它由长老会设立，最初的目的是培养黑人牧师。",
       "wiki": "https://en.wikipedia.org/wiki/Stillman_College",
       "visits": [
         {
@@ -1582,7 +1582,7 @@ window.BOOK_DATA["deep-south"] = {
       "lat": 32.5178,
       "lng": -87.8368,
       "precision": "exact",
-      "about": "亚拉巴马州西部黑人地带的小城，在汤比格比河与布莱克沃里尔河汇合处附近。",
+      "about": "亚拉巴马州西部黑人地带的小城，在汤比格比河与布莱克沃里尔河汇合处附近。最早的移民中有一批拿破仑失败后流亡美国的法国人，他们曾打算在这里种葡萄和橄榄。",
       "wiki": "https://zh.wikipedia.org/wiki/迪莫波利斯",
       "visits": [
         {
@@ -1599,7 +1599,7 @@ window.BOOK_DATA["deep-south"] = {
       "lat": 32.3643,
       "lng": -88.7037,
       "precision": "exact",
-      "about": "密西西比州东部靠近亚拉巴马州界的城市，劳德代尔县县治。",
+      "about": "密西西比州东部靠近亚拉巴马州界的城市，劳德代尔县县治。它靠铁路交会兴起，1864年被谢尔曼的军队大肆破坏；乡村歌手吉米·罗杰斯出生在这一带。",
       "wiki": "https://zh.wikipedia.org/wiki/默里迪恩_(密西西比州)",
       "visits": [
         {
@@ -1616,7 +1616,7 @@ window.BOOK_DATA["deep-south"] = {
       "lat": 32.4967,
       "lng": -88.8479,
       "precision": "exact",
-      "about": "默里迪恩西北、19号公路沿线的小村镇。",
+      "about": "默里迪恩西北、19号公路沿线的小村镇。它没有建制，属劳德代尔县；顺这条公路往西北可到费镇。",
       "wiki": "https://zh.wikipedia.org/wiki/科林斯維爾_(密西西比州)",
       "visits": [
         {
@@ -1654,7 +1654,7 @@ window.BOOK_DATA["deep-south"] = {
       "lat": 32.7735,
       "lng": -89.203,
       "precision": "exact",
-      "about": "密西西比乔克托印第安人部落经营的赌场度假村，在费镇以西约十公里的16号公路旁（书中说在费镇北边），雇用许多部落成员。",
+      "about": "密西西比乔克托印第安人部落经营的赌场度假村，在费镇以西约十公里的16号公路旁（书中说在费镇北边），雇用许多部落成员。度假村里有银星和金月两家赌场酒店。",
       "then_now": "度假村的银星赌场酒店1994年开业。",
       "wiki": "https://en.wikipedia.org/wiki/Pearl_River_Resort",
       "visits": [
@@ -1675,7 +1675,7 @@ window.BOOK_DATA["deep-south"] = {
       "lat": 32.7326,
       "lng": -89.5362,
       "precision": "exact",
-      "about": "利克县县治，位于费镇与杰克逊之间。",
+      "about": "利克县县治，位于费镇与杰克逊之间。早期移民用田纳西州老家的镇名给它命名，如今当地有大型的鸡肉加工厂。",
       "wiki": "https://zh.wikipedia.org/wiki/迦太基_(密西西比州)",
       "visits": [
         {
@@ -1692,8 +1692,8 @@ window.BOOK_DATA["deep-south"] = {
       "lat": 32.2999,
       "lng": -90.183,
       "precision": "exact",
-      "about": "密西西比州首府和最大城市。",
-      "then_now": "书中提到的希望信用联合组织2011年在尤蒂卡开设了分行，填补当地银行关闭后的空缺。",
+      "about": "密西西比州首府和最大城市，位于珍珠河畔，以安德鲁·杰克逊的名字命名。它是民权运动的重要现场，活动家梅德加·埃弗斯1963年在这里的家门口遇刺。",
+      "then_now": "书中提到的希望信用联合组织2011年在尤蒂卡开设了分行，填补当地银行关闭后的空缺。城市人口在1980年超过20万，此后持续减少，2020年约15万；2022年8月珍珠河泛滥，主要水厂瘫痪，全城供水一度中断。",
       "wiki": "https://zh.wikipedia.org/wiki/杰克逊_(密西西比州)",
       "visits": [
         {
@@ -1709,7 +1709,7 @@ window.BOOK_DATA["deep-south"] = {
       "lat": 31.8204,
       "lng": -91.0501,
       "precision": "exact",
-      "about": "杰斐逊县的一个乡村小镇，在纳齐兹以北的61号公路附近。",
+      "about": "杰斐逊县的一个乡村小镇，在纳齐兹以北的61号公路附近。历史悠久的黑人高校阿尔肯州立大学就用洛曼作通信地址。",
       "wiki": "https://zh.wikipedia.org/wiki/洛曼_(密西西比州)",
       "visits": [
         {
@@ -1730,7 +1730,7 @@ window.BOOK_DATA["deep-south"] = {
       "lat": 31.7115,
       "lng": -91.0607,
       "precision": "exact",
-      "about": "杰斐逊县县治，纳齐兹东北的一座小镇。",
+      "about": "杰斐逊县县治，纳齐兹东北的一座小镇。1969年，查尔斯·埃弗斯在这里当选市长，是重建时期以后密西西比黑人与白人混居城镇的第一位黑人市长。",
       "wiki": "https://zh.wikipedia.org/wiki/費耶特_(密西西比州)",
       "visits": [
         {
@@ -1776,7 +1776,7 @@ window.BOOK_DATA["deep-south"] = {
       "lat": 31.5614,
       "lng": -91.4052,
       "precision": "exact",
-      "about": "纳齐兹市中心主街上的会议展览场馆。",
+      "about": "纳齐兹市中心主街上的会议展览场馆。所在的纳齐兹位于密西西比河高岸上，内战前靠棉花和河运积聚了大量财富。",
       "visits": [
         {
           "chapter": 38,
@@ -1792,7 +1792,7 @@ window.BOOK_DATA["deep-south"] = {
       "lat": 31.961,
       "lng": -90.984,
       "precision": "exact",
-      "about": "克莱本县县治，纳齐兹与维克斯堡之间61号公路上的小城，保存了一些南北战争前的建筑。",
+      "about": "克莱本县县治，纳齐兹与维克斯堡之间61号公路上的小城，保存了一些南北战争前的建筑。1960年代当地黑人抵制白人商家，由此引出的诉讼在1982年由最高法院裁定抵制受宪法保护。",
       "wiki": "https://zh.wikipedia.org/wiki/吉布森港_(密西西比州)",
       "visits": [
         {
@@ -1826,7 +1826,7 @@ window.BOOK_DATA["deep-south"] = {
       "lat": 32.35,
       "lng": -90.8776,
       "precision": "exact",
-      "about": "维克斯堡一家以南方家常菜和“圆桌”合餐闻名的小餐馆，任何人都可以入座与陌生人共享一桌菜。",
+      "about": "维克斯堡一家以南方家常菜和“圆桌”合餐闻名的小餐馆，任何人都可以入座与陌生人共享一桌菜。店名“核桃山”也是维克斯堡一带的旧称。",
       "visits": [
         {
           "chapter": 40,
@@ -1867,7 +1867,7 @@ window.BOOK_DATA["deep-south"] = {
       "lat": 32.974,
       "lng": -90.8245,
       "precision": "exact",
-      "about": "罗灵福克以北约八公里的小镇。",
+      "about": "罗灵福克以北约八公里的小镇。它属沙基县，61号公路经过这里，周围是三角洲的农田。",
       "wiki": "https://zh.wikipedia.org/wiki/安圭拉_(密西西比州)",
       "visits": [
         {
@@ -1884,7 +1884,7 @@ window.BOOK_DATA["deep-south"] = {
       "lat": 33.169,
       "lng": -90.854,
       "precision": "exact",
-      "about": "华盛顿县南部61号公路沿线的小镇，在格林维尔以南。",
+      "about": "华盛顿县南部61号公路沿线的小镇，在格林维尔以南。鹿溪从镇边流过，蓝调乐手萨姆·查特蒙晚年长期住在这里。",
       "then_now": "2020年人口普查时全镇约2300人。",
       "wiki": "https://zh.wikipedia.org/wiki/霍蘭代爾_(密西西比州)",
       "visits": [
@@ -1901,7 +1901,7 @@ window.BOOK_DATA["deep-south"] = {
       "lat": 33.2698,
       "lng": -90.8798,
       "precision": "exact",
-      "about": "华盛顿县的一个很小的镇子，旧61号公路曾弯弯曲曲穿过主街。",
+      "about": "华盛顿县的一个很小的镇子，旧61号公路曾弯弯曲曲穿过主街。有语言学者认为，地名可能来自乔克托语里表示“罐子”的词。",
       "wiki": "https://zh.wikipedia.org/wiki/阿科拉_(密西西比州)",
       "visits": [
         {
@@ -1922,7 +1922,7 @@ window.BOOK_DATA["deep-south"] = {
       "lat": 33.4044,
       "lng": -90.8987,
       "precision": "exact",
-      "about": "格林维尔以东的小城，以蓝调音乐传统知名，福克纳小说里的人物也从这里坐火车北上。",
+      "about": "格林维尔以东的小城，以蓝调音乐传统知名，福克纳小说里的人物也从这里坐火车北上。它坐落在鹿溪边，是61号与82号公路相交的地方。",
       "wiki": "https://zh.wikipedia.org/wiki/利蘭_(密西西比州)",
       "visits": [
         {
@@ -1976,7 +1976,7 @@ window.BOOK_DATA["deep-south"] = {
       "lat": 32.806,
       "lng": -90.9268,
       "precision": "exact",
-      "about": "沙基县南部、61号公路沿线的一个很小的镇子，周围是大片棉田。",
+      "about": "沙基县南部、61号公路沿线的一个很小的镇子，周围是大片棉田。它在罗灵福克以南，是三角洲典型的农业小聚落。",
       "then_now": "2020年人口普查时只有两百多人。",
       "wiki": "https://en.wikipedia.org/wiki/Cary,_Mississippi",
       "visits": [
@@ -2026,7 +2026,7 @@ window.BOOK_DATA["deep-south"] = {
       "lat": 33.4751,
       "lng": -80.4865,
       "precision": "exact",
-      "about": "南卡罗来纳州奥兰治堡县的一座小镇，靠近马里恩湖，301号公路和95号州际公路在这一带经过。",
+      "about": "南卡罗来纳州奥兰治堡县的一座小镇，靠近马里恩湖，301号公路和95号州际公路在这一带经过。1940年代筑坝蓄水形成湖泊后，这里发展出钓鱼和高尔夫度假业。",
       "wiki": "https://en.wikipedia.org/wiki/Santee,_South_Carolina",
       "visits": [
         {
@@ -2043,7 +2043,7 @@ window.BOOK_DATA["deep-south"] = {
       "lat": 33.2971,
       "lng": -81.0348,
       "precision": "exact",
-      "about": "南卡罗来纳州低地区的小城，班贝格县的县治，在奥兰治堡西南。",
+      "about": "南卡罗来纳州低地区的小城，班贝格县的县治，在奥兰治堡西南。城名来自当地一位早期居民的姓氏，301号公路从城中经过。",
       "wiki": "https://en.wikipedia.org/wiki/Bamberg,_South_Carolina",
       "visits": [
         {
@@ -2093,7 +2093,7 @@ window.BOOK_DATA["deep-south"] = {
       "lat": 33.2782,
       "lng": -86.355,
       "precision": "exact",
-      "about": "亚拉巴马州中部塔拉德加县的小城，靠近库萨河。",
+      "about": "亚拉巴马州中部塔拉德加县的小城，靠近库萨河。这里早在1540年西班牙探险家到来时就有原住民村落，二战期间又因一座大型军火厂而兴旺。",
       "wiki": "https://en.wikipedia.org/wiki/Childersburg,_Alabama",
       "visits": [
         {
@@ -2110,7 +2110,7 @@ window.BOOK_DATA["deep-south"] = {
       "lat": 33.2342,
       "lng": -86.4836,
       "precision": "exact",
-      "about": "亚拉巴马州谢尔比县的一座小镇，靠近库萨河。",
+      "about": "亚拉巴马州谢尔比县的一座小镇，靠近库萨河。镇名取自最早在此定居的移民伊莱沙·威尔逊，25号州公路穿过镇中心。",
       "wiki": "https://en.wikipedia.org/wiki/Wilsonville,_Alabama",
       "visits": [
         {
@@ -2127,7 +2127,7 @@ window.BOOK_DATA["deep-south"] = {
       "lat": 33.1782,
       "lng": -86.6072,
       "precision": "exact",
-      "about": "亚拉巴马州谢尔比县的县治，一座小城。",
+      "about": "亚拉巴马州谢尔比县的县治，一座小城。它在1826年就被选为县治，老县政府楼现在是县博物馆。",
       "wiki": "https://en.wikipedia.org/wiki/Columbiana,_Alabama",
       "visits": [
         {
@@ -2144,7 +2144,7 @@ window.BOOK_DATA["deep-south"] = {
       "lat": 33.103,
       "lng": -86.751,
       "precision": "exact",
-      "about": "亚拉巴马州中部谢尔比县的一座城镇，在伯明翰以南。",
+      "about": "亚拉巴马州中部谢尔比县的一座城镇，在伯明翰以南。地名是西班牙语的“石灰场”，指当地丰富的石灰岩。",
       "wiki": "https://en.wikipedia.org/wiki/Calera,_Alabama",
       "visits": [
         {
@@ -2178,7 +2178,7 @@ window.BOOK_DATA["deep-south"] = {
       "lat": 32.7236,
       "lng": -87.6423,
       "precision": "exact",
-      "about": "格林斯伯勒西北郊外、亚拉巴马14号公路边树林里的一家包早餐旅馆，是一栋方正的大房子。",
+      "about": "格林斯伯勒西北郊外、亚拉巴马14号公路边树林里的一家包早餐旅馆，是一栋方正的大房子。从这里到镇中心的主街有几公里路。",
       "visits": [
         {
           "chapter": 54,
@@ -2198,7 +2198,7 @@ window.BOOK_DATA["deep-south"] = {
       "lat": 32.7038,
       "lng": -87.5953,
       "precision": "exact",
-      "about": "格林斯伯勒主街街角的咖啡店，以自制馅饼闻名，是非营利机构“英雄”（HERO）的项目之一。",
+      "about": "格林斯伯勒主街街角的咖啡店，以自制馅饼闻名，是非营利机构“英雄”（HERO）的项目之一。它起初由一群年轻设计师在2009年办起，想让镇上的人坐到一起。",
       "then_now": "这家店在2020年关门。",
       "wiki": "https://en.wikipedia.org/wiki/PieLab",
       "visits": [
@@ -2215,7 +2215,7 @@ window.BOOK_DATA["deep-south"] = {
       "lat": 31.6829,
       "lng": -90.7876,
       "precision": "exact",
-      "about": "密西西比州杰斐逊县东部的一个乡村小社区，早年由苏格兰移民聚居而成。",
+      "about": "密西西比州杰斐逊县东部的一个乡村小社区，19世纪初由从北卡罗来纳迁来的苏格兰移民聚居而成。地名据说源于两个教会会众的联合。",
       "wiki": "https://en.wikipedia.org/wiki/Union_Church,_Mississippi",
       "visits": [
         {
@@ -2249,7 +2249,7 @@ window.BOOK_DATA["deep-south"] = {
       "lat": 33.5162,
       "lng": -90.1795,
       "precision": "exact",
-      "about": "密西西比三角洲东缘的城市，勒弗洛尔县的县治，历史上是棉花交易中心。",
+      "about": "密西西比三角洲东缘的城市，勒弗洛尔县的县治，历史上是棉花交易中心。1966年民权游行途经此地时，斯托克利·卡迈克尔在这里喊出了“黑人权力”的口号。",
       "wiki": "https://en.wikipedia.org/wiki/Greenwood,_Mississippi",
       "visits": [
         {
@@ -2300,7 +2300,7 @@ window.BOOK_DATA["deep-south"] = {
       "lat": 33.8288,
       "lng": -90.2916,
       "precision": "exact",
-      "about": "设在格伦多拉一座旧轧棉厂里的纪念馆，陈列提尔案的相关展品，也介绍出生在当地的蓝调乐手“索尼男孩”威廉姆森。",
+      "about": "设在格伦多拉一座旧轧棉厂里的纪念馆。馆内陈列提尔案的相关展品，也介绍出生在当地的蓝调乐手“索尼男孩”威廉姆森。",
       "visits": [
         {
           "chapter": 62,
@@ -2333,7 +2333,7 @@ window.BOOK_DATA["deep-south"] = {
       "lat": 34.9874,
       "lng": -90.0035,
       "precision": "exact",
-      "about": "密西西比州北端的城市，紧挨田纳西州界，是孟菲斯的郊区。",
+      "about": "密西西比州北端的城市，紧挨田纳西州界，是孟菲斯的郊区。它1980年才正式建市，之后随郊区化迅速扩张。",
       "wiki": "https://en.wikipedia.org/wiki/Southaven,_Mississippi",
       "visits": [
         {
@@ -2384,7 +2384,7 @@ window.BOOK_DATA["deep-south"] = {
       "lat": 34.3598,
       "lng": -89.5247,
       "precision": "exact",
-      "about": "福克纳在牛津镇的故居，一座带白色门廊柱的老房子，名字是他自己取的。",
+      "about": "福克纳在牛津镇的故居，一座带白色门廊柱的老房子，名字是他自己取的。他1930年买下这处房产，一直住到1962年去世。",
       "then_now": "故居由密西西比大学管理，对外开放参观。",
       "wiki": "https://en.wikipedia.org/wiki/Rowan_Oak",
       "visits": [
@@ -2401,7 +2401,7 @@ window.BOOK_DATA["deep-south"] = {
       "lat": 34.2576,
       "lng": -88.7034,
       "precision": "exact",
-      "about": "密西西比州东北部的城市，歌手“猫王”普雷斯利1935年在这里出生。",
+      "about": "密西西比州东北部的城市，歌手“猫王”普雷斯利1935年在这里出生。它在1930年代率先用上田纳西河流域管理局的电力，1936年又遭遇过一场毁灭性的龙卷风。",
       "wiki": "https://en.wikipedia.org/wiki/Tupelo,_Mississippi",
       "visits": [
         {
@@ -2456,7 +2456,7 @@ window.BOOK_DATA["deep-south"] = {
       "lat": 35.9604,
       "lng": -83.921,
       "precision": "exact",
-      "about": "田纳西州东部的主要城市，在田纳西河上游，是田纳西大学和田纳西河流域管理局总部所在地。",
+      "about": "田纳西州东部的主要城市，在田纳西河上游，是田纳西大学和田纳西河流域管理局总部所在地。作家詹姆斯·艾吉也出生在这里。",
       "then_now": "今天仍是东田纳西的经济和文化中心。",
       "wiki": "https://en.wikipedia.org/wiki/Knoxville,_Tennessee",
       "visits": [
