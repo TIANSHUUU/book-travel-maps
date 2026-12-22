@@ -605,6 +605,323 @@ window.BOOK_DATA["deep-south"] = {
           "mode": "car"
         }
       ]
+    },
+    {
+      "n": 44,
+      "title": "冰点",
+      "summary": "一月，科德角积雪严寒，作者再次开车南下。他顶着风雪穿过康涅狄格、新泽西和特拉华，赶了六百英里路，第二天在阳光里继续向南。",
+      "stops": [
+        {
+          "place": "cape-cod-ma"
+        },
+        {
+          "place": "motel-north-richmond",
+          "mode": "car"
+        }
+      ]
+    },
+    {
+      "n": 45,
+      "title": "兰伯顿",
+      "summary": "作者想在兰伯顿洗车，被一位老人拦住，两人喝着咖啡谈了大约一个小时。老人是拉姆毕人、越战老兵，讲起隔离、三K党和这里不变的偏见。",
+      "stops": [
+        {
+          "place": "lumberton-nc",
+          "mode": "car"
+        }
+      ]
+    },
+    {
+      "n": 46,
+      "title": "乡村道路",
+      "summary": "洗完车后，作者走小路上了破败冷清的301号公路，向南卡罗来纳开去。沿途天气和暖，路边的棚屋和生锈的活动房屋却让他高兴不起来。",
+      "stops": [
+        {
+          "place": "santee-sc",
+          "mode": "car"
+        }
+      ]
+    },
+    {
+      "n": 47,
+      "title": "西克莫的周日早晨",
+      "summary": "周日早晨，作者从奥兰治堡一带南下，去西克莫赴雷夫·约翰逊的礼拜。礼拜开始前，他坐下来和一桌喝咖啡的当地人聊天。",
+      "stops": [
+        {
+          "place": "orangeburg-sc",
+          "mode": "car"
+        },
+        {
+          "place": "bamberg-sc",
+          "mode": "car"
+        },
+        {
+          "place": "allendale-sc",
+          "mode": "car"
+        }
+      ]
+    },
+    {
+      "n": 48,
+      "title": "“我们爱你——对此你无能为力！”",
+      "summary": "作者在西克莫的启示录事工教堂参加礼拜，听雷夫·约翰逊布道。他由此认识到，教堂在南方乡村是社区的中心和希望所在。",
+      "stops": [
+        {
+          "place": "revelation-ministries-sycamore",
+          "mode": "car"
+        }
+      ]
+    },
+    {
+      "n": 49,
+      "title": "吉祥",
+      "summary": "作者在乡村道路上开过了路口，停在一间修枪铺前问路，和店主吉祥聊枪、试枪。吉祥很穷，却过得挺开心。",
+      "stops": [
+        {
+          "place": "lucky-gun-repair",
+          "mode": "car"
+        }
+      ]
+    },
+    {
+      "n": 50,
+      "title": "未来是一首消寂的歌",
+      "summary": "阴冷的早晨，阿伦达街上空无一人。作者约威尔伯·凯福吃午饭，听他讲隔离时代的求学经历和眼下的扶贫住房工作。",
+      "stops": [
+        {
+          "place": "allendale-sc",
+          "mode": "car"
+        }
+      ]
+    },
+    {
+      "n": 51,
+      "title": "躲也躲不掉的帕特尔先生",
+      "summary": "阿伦达的便利店、加油站和汽车旅馆几乎都由姓帕特尔的印度移民经营。作者借此谈起南方的印度裔店主，以及他们与当地社会的隔阂。",
+      "stops": [
+        {
+          "place": "allendale-sc"
+        }
+      ]
+    },
+    {
+      "n": 52,
+      "title": "脱离生活",
+      "summary": "作者从阿伦达开车穿过佐治亚返回亚拉巴马，在乡村公路上蜿蜒走了一天，回到格林斯伯勒，感觉像回了家。",
+      "stops": [
+        {
+          "place": "childersburg-al",
+          "mode": "car"
+        },
+        {
+          "place": "wilsonville-al",
+          "mode": "car"
+        },
+        {
+          "place": "columbiana-al",
+          "mode": "car"
+        },
+        {
+          "place": "calera-al",
+          "mode": "car"
+        },
+        {
+          "place": "greensboro-al",
+          "mode": "car"
+        }
+      ]
+    },
+    {
+      "n": 53,
+      "title": "罗森瓦尔德的馈赠",
+      "summary": "作者在格林斯伯勒城外看到一座修复的旧校舍，听雷夫·莱尔斯讲它的来历：这是一所罗森瓦尔德学校，莱尔斯小时候就在那里上学。",
+      "stops": [
+        {
+          "place": "emory-school-greensboro",
+          "mode": "car"
+        },
+        {
+          "place": "lyles-barber-shop-greensboro",
+          "mode": "car"
+        }
+      ]
+    },
+    {
+      "n": 54,
+      "title": "棉花小姐",
+      "summary": "作者在格林斯伯勒借住“蓝色阴影”民宿。年过八十的女主人独自经营旅馆，为人热情，也照旧认为黑人和白人本来就各过各的。",
+      "stops": [
+        {
+          "place": "blue-shadows-bnb"
+        }
+      ]
+    },
+    {
+      "n": 55,
+      "title": "而今之人不知过往",
+      "summary": "卫理公会教堂办聚餐的那个晚上，作者却在雷夫·莱尔斯的理发店里长谈。莱尔斯回忆隔离年代的遭遇和马丁·路德·金到访本地的往事，也谈起眼下经济上的难处。",
+      "stops": [
+        {
+          "place": "lyles-barber-shop-greensboro"
+        }
+      ]
+    },
+    {
+      "n": 56,
+      "title": "我们的兰德尔·科博",
+      "summary": "经民宿女主人介绍，作者拜访本地历史学者兰德尔·科博，在满屋藏书中谈艾吉那部写佃农的名著、种族与教堂，也聊到作家玛丽·沃德·布朗。",
+      "stops": [
+        {
+          "place": "blue-shadows-bnb"
+        },
+        {
+          "place": "greensboro-al",
+          "mode": "car"
+        }
+      ]
+    },
+    {
+      "n": 57,
+      "title": "格林斯伯勒的英雄",
+      "summary": "非营利机构“英雄”的创办人帕姆·杜尔向作者介绍她在当地翻修房屋、开设商店、用竹子做自行车的种种尝试。这些做法也招来一些本地人的反感。",
+      "stops": [
+        {
+          "place": "pielab-greensboro"
+        }
+      ]
+    },
+    {
+      "n": 58,
+      "title": "“来访原因”",
+      "summary": "作者开车去塔斯卡卢萨的一家社区服务机构，翻看来访登记，和辛西娅·伯顿谈住房项目、地方选举和种族暴力的记忆。",
+      "stops": [
+        {
+          "place": "tuscaloosa-al",
+          "mode": "car"
+        }
+      ]
+    },
+    {
+      "n": 59,
+      "title": "“黑色日子”",
+      "summary": "作者离开亚拉巴马，穿过密西西比的乡村道路到达维克斯堡，在核桃山餐厅的圆桌上先后和两拨女士同桌聊天。",
+      "stops": [
+        {
+          "place": "fayette-ms",
+          "mode": "car"
+        },
+        {
+          "place": "union-church-ms",
+          "mode": "car"
+        },
+        {
+          "place": "walnut-hills-vicksburg",
+          "mode": "car"
+        }
+      ]
+    },
+    {
+      "n": 60,
+      "title": "塞德里克",
+      "summary": "吃完饭后，作者在停车场上考虑去留，侍者塞德里克追出来，原来是要补收一块六毛钱的税。",
+      "stops": [
+        {
+          "place": "vicksburg-military-park"
+        },
+        {
+          "place": "walnut-hills-vicksburg"
+        }
+      ]
+    },
+    {
+      "n": 61,
+      "title": "三角洲的冬天",
+      "summary": "作者沿61号公路北上进入冬天的三角洲。树叶落尽的土地显得荒凉空旷，路边没落的村镇更加触目。",
+      "stops": [
+        {
+          "place": "arcola-ms",
+          "mode": "car"
+        },
+        {
+          "place": "leland-ms",
+          "mode": "car"
+        }
+      ]
+    },
+    {
+      "n": 62,
+      "title": "南方最可怕的建筑物",
+      "summary": "作者从利兰转去曼尼，寻访1955年爱默特·提尔遇害案的现场。他细述案情、无罪判决和各方反应，又到格伦多拉参观纪念馆。",
+      "stops": [
+        {
+          "place": "greenwood-ms",
+          "mode": "car"
+        },
+        {
+          "place": "bryants-grocery-money",
+          "mode": "car"
+        },
+        {
+          "place": "glendora-ms",
+          "mode": "car"
+        },
+        {
+          "place": "till-museum-glendora"
+        },
+        {
+          "place": "sumner-courthouse-ms"
+        }
+      ]
+    },
+    {
+      "n": 63,
+      "title": "“那些以前不想要枪的人现在都在买枪”",
+      "summary": "纽敦小学枪击案六周后，作者在南亚文看他此行的第三场枪展。枪支和弹药涨价，人们抢购，他也观察到南方白人抱团、自觉受轻视的情绪。",
+      "stops": [
+        {
+          "place": "southaven-ms",
+          "mode": "car"
+        }
+      ]
+    },
+    {
+      "n": 64,
+      "title": "山楸橡树别业",
+      "summary": "作者到牛津镇参观福克纳故居，一边走一边长篇评说福克纳：他的文风、酗酒与好莱坞编剧生涯，以及他在种族融合问题上的渐进主张。",
+      "stops": [
+        {
+          "place": "oxford-ms",
+          "mode": "car"
+        },
+        {
+          "place": "university-of-mississippi"
+        },
+        {
+          "place": "rowan-oak",
+          "mode": "car"
+        }
+      ]
+    },
+    {
+      "n": 65,
+      "title": "图珀洛蓝调",
+      "summary": "作者开车去图珀洛，一路想着约翰·李·胡克唱的《图珀洛蓝调》。日落后他住进一家汽车旅馆，老板又是一位帕特尔先生。",
+      "stops": [
+        {
+          "place": "tupelo-ms",
+          "mode": "car"
+        }
+      ]
+    },
+    {
+      "n": 66,
+      "title": "蓝草音乐",
+      "summary": "作者从图珀洛走曲折的乡间道路北上，听着蓝草音乐，经亨特斯维尔、查塔努加、诺克斯维尔和布里斯托，在雨雪中沿阿巴拉契亚山脉返回北方。",
+      "stops": [
+        {
+          "place": "tupelo-ms"
+        }
+      ]
     }
   ],
   "places": {
@@ -634,6 +951,10 @@ window.BOOK_DATA["deep-south"] = {
         {
           "chapter": 25,
           "text": "动身深入乡村之前，作者回顾了把他引到亚拉巴马中部的那本书。辛西娅·伯顿告诉他，这片地区的名称既指黑色的沃土，也同当年大量奴隶的后代聚居有关。"
+        },
+        {
+          "chapter": 58,
+          "text": "登记簿上写得最多的来访原因是“食物”。伯顿对“英雄”的做法不以为然，又讲起黑人法官阿瑟·克劳福德靠选民手写姓名胜选，以及1981年莫比尔青年迈克尔·唐纳德遭三K党私刑杀害的旧案。"
         }
       ]
     },
@@ -691,6 +1012,10 @@ window.BOOK_DATA["deep-south"] = {
         {
           "chapter": 6,
           "text": "作者清空冰箱，带上食物、书、帐篷和睡袋，从家里开车出发。"
+        },
+        {
+          "chapter": 44,
+          "text": "家门外冰柱垂挂、雪积得又厚又硬，气温零下。作者巴不得立刻离开寒冷，上路开始冬天的旅行。"
         }
       ],
       "then_now": "科德角至今仍是热门的避暑度假地。"
@@ -1004,6 +1329,18 @@ window.BOOK_DATA["deep-south"] = {
         {
           "chapter": 16,
           "text": "作者在“活力阿伦达”的活动板房办公室见到凯福，随他走街串巷，再到镇边的“尝尝看”餐馆吃炸鸡和鲶鱼。"
+        },
+        {
+          "chapter": 47,
+          "text": "在铁路大道的哈迪斯快餐店，作者和十个人同桌。桑尼·布莱恩特讲起儿时摘棉花、在亚特兰大为马丁·路德·金粉刷房子和戒掉毒瘾的经历；一位同桌不相信他一天能摘五百磅棉花。"
+        },
+        {
+          "chapter": 50,
+          "text": "凯福在灵魂料理餐厅回忆，当年他是巴恩维尔高中仅有的几名黑人学生之一，还有一次看完球赛回家时被一车白人追赶。他主持的“活力阿伦达”帮人翻修住房；他说本县是全美第十贫困的县。作者想拜访受助家庭，对方尚未准备好。"
+        },
+        {
+          "chapter": 51,
+          "text": "作者在一家加油站便利店付款时见到苏雷什·帕特尔。帕特尔两年前从印度古吉拉特邦的布罗奇移居来此，在印度原是药剂师。"
         }
       ]
     },
@@ -1166,6 +1503,14 @@ window.BOOK_DATA["deep-south"] = {
         {
           "chapter": 33,
           "text": "作者和玛丽·霍奇沿主街往南走时，遇到正要去法院的律师。玛丽事后说，他的儿子是乘船出意外去世的。"
+        },
+        {
+          "chapter": 52,
+          "text": "穿过奥克姆吉森林瘦高的松树林，沿主街向南回到镇上。"
+        },
+        {
+          "chapter": 56,
+          "text": "作者把车停在科博家草坪上。科博视力极差，仍爱买书，是作者南方之行中唯一事先读过他作品的人。他认为如今的情况比艾吉来时好得多，并建议作者以后去见96岁上下的短篇小说家玛丽·沃德·布朗。"
         }
       ]
     },
@@ -1198,6 +1543,14 @@ window.BOOK_DATA["deep-south"] = {
         {
           "chapter": 34,
           "text": "作者请雷夫·莱尔斯理了发，又到隔壁他家的餐车饭店一起吃午饭。莱尔斯说学校至今实际上仍是隔离的，并邀请作者再来听故事。"
+        },
+        {
+          "chapter": 53,
+          "text": "雷夫·莱尔斯说自己1940年入读埃默里学校，学费常用庄稼和鸡蛋抵付；学校以捐地人早逝的儿子命名。他还说爷爷生于1850年，经历过奴隶制。"
+        },
+        {
+          "chapter": 55,
+          "text": "莱尔斯说他从不被白人教堂欢迎，年轻时在主街白人理发店门口站一下都不行；1962年他顶着阻力借钱开了自己的理发店。他还给作者看一本记载1965年格林斯伯勒三K党袭击游行者事件的书。"
         }
       ],
       "then_now": "这家理发店此后是否还在营业，没有查到可靠资料。"
@@ -1367,6 +1720,10 @@ window.BOOK_DATA["deep-south"] = {
         {
           "chapter": 40,
           "text": "北上时再次经过。"
+        },
+        {
+          "chapter": 59,
+          "text": "穿过林肯县进入杰斐逊县，再到县治费耶特。作者说这是全美最贫困的县之一。"
         }
       ],
       "then_now": "2020年人口普查时约1400人。"
@@ -1454,6 +1811,14 @@ window.BOOK_DATA["deep-south"] = {
         {
           "chapter": 40,
           "text": "作者和陌生人同坐一张带转盘的大圆桌吃家常菜。一位年长妇人指责北方人让他们挨饿吃老鼠，一位退休的农机销售员则说采棉机夺走了工作。"
+        },
+        {
+          "chapter": 59,
+          "text": "作者在圆桌上遇到从路易斯安那过河来的母女和朋友，之后又遇到两位纳齐兹的黑人女律师和一位长辈。其中的狄波拉回忆在密西西比大学法学院受到的排挤，认为黑人和白人一直是邻居，改变要从心里开始。"
+        },
+        {
+          "chapter": 60,
+          "text": "停车场上，作者跟塞德里克聊起围城战，对方局促许久才开口：账单上的二十元没有含税。"
         }
       ],
       "then_now": "从近年的资料看，餐厅仍在营业，去之前宜先确认。"
@@ -1522,6 +1887,10 @@ window.BOOK_DATA["deep-south"] = {
         {
           "chapter": 41,
           "text": "作者离开公路开进旧主街，店铺几乎全用木板封住，只有邮局还开着。"
+        },
+        {
+          "chapter": 61,
+          "text": "作者到邮局找上次旅行中别人介绍的局长鲁比·约翰逊，她这周不上班。顶班的薇薇安·韦斯顿说这里挺好，也提到霍兰代尔养鱼场关闭后人们失业。"
         }
       ],
       "then_now": "2020年人口普查时约300人，比2010年更少。"
@@ -1539,6 +1908,10 @@ window.BOOK_DATA["deep-south"] = {
         {
           "chapter": 42,
           "text": "往格林维尔途中经过这座以蓝调历史闻名的农业城镇。苏·伊文斯说她母亲在这里开过一家音乐俱乐部。"
+        },
+        {
+          "chapter": 61,
+          "text": "在十字路口打电话约苏·伊文斯见面，对方正忙，请他下次再来。"
         }
       ],
       "then_now": "2020年人口普查时约4000人。"
@@ -1592,6 +1965,435 @@ window.BOOK_DATA["deep-south"] = {
           "text": "作者由这里驶进沙基县的棉花地带，路面变得又平又直，地里却看不到一个干活的人。"
         }
       ]
+    },
+    "motel-north-richmond": {
+      "name": "里士满北部的汽车旅馆",
+      "name_original": "A motel north of Richmond, Virginia",
+      "country": "US",
+      "lat": 37.758,
+      "lng": -77.48,
+      "precision": "approx",
+      "about": "弗吉尼亚州府里士满以北公路边的一家汽车旅馆。书里没有写店名，具体位置无法确定，暂标在里士满北郊一带。",
+      "visits": [
+        {
+          "chapter": 44,
+          "text": "冒着雨雪赶了一整天路，作者在弗吉尼亚州里士满以北投宿一晚。"
+        }
+      ],
+      "then_now": "书里没有写店名，这家旅馆今天的情况无从查证。"
+    },
+    "lumberton-nc": {
+      "name": "兰伯顿",
+      "name_original": "Lumberton, North Carolina",
+      "country": "US",
+      "lat": 34.6183,
+      "lng": -79.0082,
+      "precision": "exact",
+      "about": "北卡罗来纳州南部罗伯逊县的县治，在兰伯河边。这一带是美洲原住民拉姆毕人的主要聚居地。",
+      "then_now": "作者来访时，拉姆毕人虽被承认是原住民，却享受不到相应的联邦待遇。2025年12月，拉姆毕部落经国会立法获得联邦政府的全面承认。",
+      "wiki": "https://en.wikipedia.org/wiki/Lumberton,_North_Carolina",
+      "visits": [
+        {
+          "chapter": 45,
+          "text": "拉姆毕人罗伯特·洛克利尔劝作者别在这家洗车店洗车。他说自己参加过越战，后来当织布工，工厂关门后无以为生；在他看来，当地人对拉姆毕人的憎恶至今没变。他还讲起1958年拉姆毕人赶走三K党的事。"
+        }
+      ]
+    },
+    "santee-sc": {
+      "name": "桑蒂",
+      "name_original": "Santee, South Carolina",
+      "country": "US",
+      "lat": 33.4751,
+      "lng": -80.4865,
+      "precision": "exact",
+      "about": "南卡罗来纳州奥兰治堡县的一座小镇，靠近马里恩湖，301号公路和95号州际公路在这一带经过。",
+      "wiki": "https://en.wikipedia.org/wiki/Santee,_South_Carolina",
+      "visits": [
+        {
+          "chapter": 46,
+          "text": "沿301号公路南下，一路是废弃的汽车旅馆和加油站。在桑蒂，一个人说这里从不下雪，他妻子则说十年前下过一点。"
+        }
+      ],
+      "then_now": "今天仍是公路边的一座小镇。"
+    },
+    "bamberg-sc": {
+      "name": "班贝格",
+      "name_original": "Bamberg, South Carolina",
+      "country": "US",
+      "lat": 33.2971,
+      "lng": -81.0348,
+      "precision": "exact",
+      "about": "南卡罗来纳州低地区的小城，班贝格县的县治，在奥兰治堡西南。",
+      "wiki": "https://en.wikipedia.org/wiki/Bamberg,_South_Carolina",
+      "visits": [
+        {
+          "chapter": 47,
+          "text": "从奥兰治堡经班贝格，沿“邦联公路”南下，去赴西克莫的礼拜。"
+        }
+      ],
+      "then_now": "今天仍是班贝格县的县治。"
+    },
+    "revelation-ministries-sycamore": {
+      "name": "启示录事工教堂",
+      "name_original": "Revelation Ministries church, Sycamore, South Carolina",
+      "country": "US",
+      "lat": 33.0357,
+      "lng": -81.2221,
+      "precision": "approx",
+      "about": "雷夫·约翰逊主持的一座黑人教堂，在阿伦达县的小村镇西克莫。查不到教堂的确切位置，暂标在西克莫一带。",
+      "wiki": "https://en.wikipedia.org/wiki/Sycamore,_South_Carolina",
+      "visits": [
+        {
+          "chapter": 48,
+          "text": "教堂斜对面是一座挂着邦联旗的礼拜堂。堂内约三百人逐一向这位外来客问好拥抱；平日做律师的威尔金·小约翰逊以牧师身份布道，反复宣讲上帝对每个人早有计划。"
+        }
+      ],
+      "then_now": "没有查到关于这座教堂现状的公开资料。"
+    },
+    "lucky-gun-repair": {
+      "name": "吉祥枪支维修店",
+      "name_original": "Lucky's gun repair shop, near Allendale, South Carolina",
+      "country": "US",
+      "lat": 33.095,
+      "lng": -81.29,
+      "precision": "approx",
+      "about": "公路交叉处一间棚屋式的修枪铺，离阿伦达大约六英里。具体位置无法确定，暂标在阿伦达以北一带。",
+      "visits": [
+        {
+          "chapter": 49,
+          "text": "作者进店打听去阿伦达的路。店主吉祥拿出一把在修的点四五手枪，让他对着一堆离公路不远的旧轮胎试射。作者嫌枪太大没有买，付了子弹钱。"
+        }
+      ],
+      "then_now": "这间铺子的位置和现状都无从查证。"
+    },
+    "childersburg-al": {
+      "name": "柴尔德斯堡",
+      "name_original": "Childersburg, Alabama",
+      "country": "US",
+      "lat": 33.2782,
+      "lng": -86.355,
+      "precision": "exact",
+      "about": "亚拉巴马州中部塔拉德加县的小城，靠近库萨河。",
+      "wiki": "https://en.wikipedia.org/wiki/Childersburg,_Alabama",
+      "visits": [
+        {
+          "chapter": 52,
+          "text": "作者从塔拉德加国家森林出来走乡村公路，经柴尔德斯堡时天色阴沉、下着冷雨。"
+        }
+      ],
+      "then_now": "今天仍是塔拉德加县的一座小城。"
+    },
+    "wilsonville-al": {
+      "name": "威尔逊维尔",
+      "name_original": "Wilsonville, Alabama",
+      "country": "US",
+      "lat": 33.2342,
+      "lng": -86.4836,
+      "precision": "exact",
+      "about": "亚拉巴马州谢尔比县的一座小镇，靠近库萨河。",
+      "wiki": "https://en.wikipedia.org/wiki/Wilsonville,_Alabama",
+      "visits": [
+        {
+          "chapter": 52,
+          "text": "沿乡村公路途经的小镇之一。"
+        }
+      ],
+      "then_now": "今天仍是谢尔比县的一座小镇。"
+    },
+    "columbiana-al": {
+      "name": "哥伦比亚纳",
+      "name_original": "Columbiana, Alabama",
+      "country": "US",
+      "lat": 33.1782,
+      "lng": -86.6072,
+      "precision": "exact",
+      "about": "亚拉巴马州谢尔比县的县治，一座小城。",
+      "wiki": "https://en.wikipedia.org/wiki/Columbiana,_Alabama",
+      "visits": [
+        {
+          "chapter": 52,
+          "text": "同样在冬雨里显得阴郁的小城。"
+        }
+      ],
+      "then_now": "今天仍是谢尔比县的县治。"
+    },
+    "calera-al": {
+      "name": "卡莱拉",
+      "name_original": "Calera, Alabama",
+      "country": "US",
+      "lat": 33.103,
+      "lng": -86.751,
+      "precision": "exact",
+      "about": "亚拉巴马州中部谢尔比县的一座城镇，在伯明翰以南。",
+      "wiki": "https://en.wikipedia.org/wiki/Calera,_Alabama",
+      "visits": [
+        {
+          "chapter": 52,
+          "text": "作者在十字路口的典当行打听枪支，店主说不能卖给外州人，又为他没带枪在这一带开车而担心。作者还在一家鸡肉餐馆和一位刚退役的海军陆战队员攀谈。"
+        }
+      ],
+      "then_now": "今天仍是谢尔比县的一座城镇，属于伯明翰周边地区。"
+    },
+    "emory-school-greensboro": {
+      "name": "埃默里学校",
+      "name_original": "Emory School (Tunstall School), Hale County, Alabama",
+      "country": "US",
+      "lat": 32.6128,
+      "lng": -87.6967,
+      "precision": "exact",
+      "about": "格林斯伯勒西南乡间的一座白色木构校舍，1910年代建起的罗森瓦尔德黑人学校。罗森瓦尔德基金与当地社区合力，在南方各州建了约五千所这样的学校。",
+      "then_now": "作者来访前不久，校舍刚修复为社区中心。它在1998年列入美国国家史迹名录。",
+      "wiki": "https://en.wikipedia.org/wiki/Emory_School",
+      "visits": [
+        {
+          "chapter": 53,
+          "text": "16号县道边一座古老的白色木屋刚修缮过，改作社区中心。作者打听到它原是1910年代办起的两间房黑人学校。"
+        }
+      ]
+    },
+    "blue-shadows-bnb": {
+      "name": "蓝色阴影民宿",
+      "name_original": "Blue Shadows bed and breakfast, Greensboro, Alabama",
+      "country": "US",
+      "lat": 32.699,
+      "lng": -87.605,
+      "precision": "approx",
+      "about": "格林斯伯勒郊外树林里的一家包早餐旅馆，一栋方正的大房子。确切位置无法确定，暂标在镇郊一带。",
+      "visits": [
+        {
+          "chapter": 54,
+          "text": "女主人珍妮特·梅太太早年得过“棉花小姐”称号，在纽约当过模特。她说教堂的家常晚餐会从没有黑人参加。一场猛烈的暴风雨里，作者只能待在屋中。"
+        },
+        {
+          "chapter": 56,
+          "text": "早餐时，珍妮特·梅被作者的连串问题难住，打电话替他约了兰德尔·科博。"
+        }
+      ],
+      "then_now": "没有查证这家民宿今天是否还在经营。"
+    },
+    "pielab-greensboro": {
+      "name": "馅饼实验室",
+      "name_original": "PieLab, Greensboro, Alabama",
+      "country": "US",
+      "lat": 32.7038,
+      "lng": -87.5953,
+      "precision": "exact",
+      "about": "格林斯伯勒主街街角的咖啡店，以自制馅饼闻名，是非营利机构“英雄”（HERO）的项目之一。",
+      "then_now": "这家店在2020年关门。",
+      "wiki": "https://en.wikipedia.org/wiki/PieLab",
+      "visits": [
+        {
+          "chapter": 57,
+          "text": "作者在店里偶遇从加州来的帕姆·杜尔。她说“英雄”盖房、帮人建立信用，并开办了多家店铺；也有不少人反对和辱骂他们。作者还到自行车作坊和经理帕特里克·凯利聊过。"
+        }
+      ]
+    },
+    "union-church-ms": {
+      "name": "联合教堂镇",
+      "name_original": "Union Church, Mississippi",
+      "country": "US",
+      "lat": 31.6829,
+      "lng": -90.7876,
+      "precision": "exact",
+      "about": "密西西比州杰斐逊县东部的一个乡村小社区，早年由苏格兰移民聚居而成。",
+      "wiki": "https://en.wikipedia.org/wiki/Union_Church,_Mississippi",
+      "visits": [
+        {
+          "chapter": 59,
+          "text": "从费耶特转到这个有几座大教堂的小镇。"
+        }
+      ],
+      "then_now": "今天仍是一个没有建制的乡村社区。"
+    },
+    "vicksburg-military-park": {
+      "name": "维克斯堡国家军事公园",
+      "name_original": "Vicksburg National Military Park",
+      "country": "US",
+      "lat": 32.3466,
+      "lng": -90.8498,
+      "precision": "exact",
+      "about": "纪念1863年维克斯堡围城战的战场公园。这场战役以联邦军攻下城市告终，是南北战争的转折点之一。",
+      "wiki": "https://en.wikipedia.org/wiki/Vicksburg_National_Military_Park",
+      "visits": [
+        {
+          "chapter": 60,
+          "text": "这天早上作者参观了战场，得知黑人联邦军士兵在米利肯河湾之战中起过重要作用。"
+        }
+      ],
+      "then_now": "今天仍由美国国家公园管理局管理，对外开放。"
+    },
+    "greenwood-ms": {
+      "name": "格林伍德",
+      "name_original": "Greenwood, Mississippi",
+      "country": "US",
+      "lat": 33.5162,
+      "lng": -90.1795,
+      "precision": "exact",
+      "about": "密西西比三角洲东缘的城市，勒弗洛尔县的县治，历史上是棉花交易中心。",
+      "wiki": "https://en.wikipedia.org/wiki/Greenwood,_Mississippi",
+      "visits": [
+        {
+          "chapter": 62,
+          "text": "从利兰向东开约四十英里到格林伍德，再转曼尼公路北上。"
+        }
+      ],
+      "then_now": "今天仍是勒弗洛尔县的县治和三角洲东部的重要城市。"
+    },
+    "bryants-grocery-money": {
+      "name": "布莱恩特杂货店遗址",
+      "name_original": "Bryant's Grocery & Meat Market, Money, Mississippi",
+      "country": "US",
+      "lat": 33.6525,
+      "lng": -90.2089,
+      "precision": "exact",
+      "about": "密西西比州小社区曼尼的一座废弃杂货店。1955年，来自芝加哥的14岁黑人少年爱默特·提尔在这里的一次经历招来杀身之祸，此案推动了美国民权运动。",
+      "then_now": "建筑多年来不断坍塌，产权在私人手里，修复一直没有谈成。2023年设立的爱默特·提尔国家纪念地没有把它包括在内。",
+      "wiki": "https://en.wikipedia.org/wiki/Money,_Mississippi",
+      "visits": [
+        {
+          "chapter": 62,
+          "text": "傍晚，作者找到屋顶塌陷的旧杂货店，抄下门前自由之路标牌的文字。他少年时从杂志上读到此案，和提尔同龄。随后他向东寻找提尔叔公家旧址，没有找到。"
+        }
+      ]
+    },
+    "glendora-ms": {
+      "name": "格伦多拉",
+      "name_original": "Glendora, Mississippi",
+      "country": "US",
+      "lat": 33.8293,
+      "lng": -90.2931,
+      "precision": "exact",
+      "about": "密西西比州塔拉哈奇县的一个贫困小村镇。提尔案中的凶手之一J.W.米拉姆当年住在这里。",
+      "wiki": "https://en.wikipedia.org/wiki/Glendora,_Mississippi",
+      "visits": [
+        {
+          "chapter": 62,
+          "text": "离开曼尼时天色已暗，作者见到路牌便拐了过去。后来一个晴天他又回到这里，看到满街破败和醉酒的人，也感到一股敌意。"
+        }
+      ],
+      "then_now": "米拉姆住过的房子在作者来访时已经拆掉，原地立有标志牌。"
+    },
+    "till-museum-glendora": {
+      "name": "爱默特·提尔英勇事迹历史中心",
+      "name_original": "Emmett Till Historic Intrepid Center, Glendora, Mississippi",
+      "country": "US",
+      "lat": 33.8283,
+      "lng": -90.2925,
+      "precision": "approx",
+      "about": "设在格伦多拉一座旧轧棉厂里的纪念馆，陈列提尔案的相关展品，也介绍出生在当地的蓝调乐手“索尼男孩”威廉姆森。标记位置为大致位置。",
+      "visits": [
+        {
+          "chapter": 62,
+          "text": "作者在馆外遇到切蕾伊·奥茨，她说民权活动家范妮·劳·海默是她的阿姨，还说这里几乎没什么改变。29岁的馆长本杰明·索思贝里带他看展，说每周只有十来个参观者。"
+        }
+      ],
+      "then_now": "作者来访时，馆长说每周只有十来名参观者；之后的运营情况没有查证到。"
+    },
+    "sumner-courthouse-ms": {
+      "name": "萨姆纳的塔拉哈奇法庭",
+      "name_original": "Tallahatchie County Courthouse, Sumner, Mississippi",
+      "country": "US",
+      "lat": 33.9706,
+      "lng": -90.3696,
+      "precision": "exact",
+      "about": "1955年提尔案两名被告受审的县法院。全由白人组成的陪审团裁定他们无罪。",
+      "then_now": "2023年，这座法院成为爱默特·提尔与玛米·提尔-莫布利国家纪念地的一部分。2026年11月，县里的新法院启用，老法院转为历史场所。",
+      "wiki": "https://en.wikipedia.org/wiki/Sumner,_Mississippi",
+      "visits": [
+        {
+          "chapter": 62,
+          "text": "纪念馆的小册子推销提尔案遗址一日游，作者说其中的法庭等地点自己都已看过；书里没有另写参观经过。"
+        }
+      ]
+    },
+    "southaven-ms": {
+      "name": "南亚文",
+      "name_original": "Southaven, Mississippi",
+      "country": "US",
+      "lat": 34.9874,
+      "lng": -90.0035,
+      "precision": "exact",
+      "about": "密西西比州北端的城市，紧挨田纳西州界，是孟菲斯的郊区。",
+      "wiki": "https://en.wikipedia.org/wiki/Southaven,_Mississippi",
+      "visits": [
+        {
+          "chapter": 63,
+          "text": "作者在汽车旅馆遇到一位来打野鸭的猎手，又去逛体育馆里的枪展。商家因他是外州人不肯卖枪；两位卖电击器的黑人说生意惨淡。看完后他决定去福克纳的牛津镇。"
+        }
+      ],
+      "then_now": "今天仍是孟菲斯都会区的一部分。"
+    },
+    "oxford-ms": {
+      "name": "牛津镇",
+      "name_original": "Oxford, Mississippi",
+      "country": "US",
+      "lat": 34.3664,
+      "lng": -89.5188,
+      "precision": "exact",
+      "about": "密西西比州拉斐特县的县治和大学城。作家福克纳长期生活在这里，它是小说中“杰斐逊镇”的原型。",
+      "wiki": "https://en.wikipedia.org/wiki/Oxford,_Mississippi",
+      "visits": [
+        {
+          "chapter": 64,
+          "text": "从南亚文开车约一小时到达。公路噪声不断，作者觉得它与福克纳笔下与世隔绝的约克纳帕塔法县相去很远。"
+        }
+      ],
+      "then_now": "今天仍是拉斐特县的县治和密西西比大学所在地。"
+    },
+    "university-of-mississippi": {
+      "name": "密西西比大学",
+      "name_original": "University of Mississippi",
+      "country": "US",
+      "lat": 34.3655,
+      "lng": -89.5385,
+      "precision": "exact",
+      "about": "位于牛津镇的州立大学，19世纪中叶建校。1962年，詹姆斯·梅雷迪斯在联邦政府护送下成为它的第一名黑人学生，入学时发生了致命的骚乱。",
+      "wiki": "https://en.wikipedia.org/wiki/University_of_Mississippi",
+      "visits": [
+        {
+          "chapter": 64,
+          "text": "校园的古典建筑之美让作者意外。他指出福克纳生前从未公开呼吁立即让黑人学生入学。"
+        }
+      ],
+      "then_now": "今天仍是密西西比州的主要公立大学，校园里立有梅雷迪斯的铜像。"
+    },
+    "rowan-oak": {
+      "name": "山楸橡树别业",
+      "name_original": "Rowan Oak, Oxford, Mississippi",
+      "country": "US",
+      "lat": 34.3598,
+      "lng": -89.5247,
+      "precision": "exact",
+      "about": "福克纳在牛津镇的故居，一座带白色门廊柱的老房子，名字是他自己取的。",
+      "then_now": "故居由密西西比大学管理，对外开放参观。",
+      "wiki": "https://en.wikipedia.org/wiki/Rowan_Oak",
+      "visits": [
+        {
+          "chapter": 64,
+          "text": "作者看了陈设简朴的房间、打字机和写在墙上的《寓言》情节提纲，直到讲解员说快关门。想到福克纳在这里的苦苦写作，他深受触动。"
+        }
+      ]
+    },
+    "tupelo-ms": {
+      "name": "图珀洛",
+      "name_original": "Tupelo, Mississippi",
+      "country": "US",
+      "lat": 34.2576,
+      "lng": -88.7034,
+      "precision": "exact",
+      "about": "密西西比州东北部的城市，歌手“猫王”普雷斯利1935年在这里出生。",
+      "wiki": "https://en.wikipedia.org/wiki/Tupelo,_Mississippi",
+      "visits": [
+        {
+          "chapter": 65,
+          "text": "暮色中的城市仍很忙碌，到处是快餐店和猫王的名声。作者打算次日早晨去看猫王出生的小屋；书里没有写后来是否去了。"
+        },
+        {
+          "chapter": 66,
+          "text": "从这里启程北上。到田纳西东部天气转冷下雪，进入弗吉尼亚时积雪已深。"
+        }
+      ],
+      "then_now": "今天猫王的出生地仍是当地吸引游客的地方。"
     }
   },
   "countries": {
