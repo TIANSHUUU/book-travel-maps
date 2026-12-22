@@ -9,7 +9,8 @@
 
   // Pineapple traveller images, e.g. 'assets/pineapple-traveler.png'.
   // Leave null until the files exist, so the page never requests a missing image.
-  var MASCOT = { avatar: null, full: null };
+  // For now the avatar is the coffee tracker's pineapple (sister site); swap in a travel version later.
+  var MASCOT = { avatar: 'assets/pineapple-coffee.png', full: null };
 
   var TEXT = {
     zh: {

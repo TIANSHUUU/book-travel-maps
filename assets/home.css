@@ -48,7 +48,11 @@ button { font: inherit; cursor: pointer; }
   border: 2px dashed var(--orange);
   background: center / cover no-repeat;
 }
-.avatar.has-image { border: 2px solid var(--ink); }
+.avatar.has-image {
+  border: 2px solid var(--ink); background-color: var(--paper);
+  /* zoom in on the face and crown so it reads at 44px */
+  background-size: 145%; background-position: 54% 22%;
+}
 .wordmark { font: 800 clamp(1.15rem, 2.4vw + 0.6rem, 1.9rem)/1 var(--font-display); letter-spacing: -0.02em; white-space: nowrap; }
 .wordmark em { font-style: normal; color: var(--orange); }
 .wordmark .emoji { font-size: 0.85em; }
