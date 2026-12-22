@@ -1190,6 +1190,401 @@ window.BOOK_DATA["deep-south"] = {
           "mode": "car"
         }
       ]
+    },
+    {
+      "n": 84,
+      "title": "追逐夏天",
+      "summary": "科德角的夏天走到尾声，草木枯黄，夜里转凉。作者决定锁上家门南下，去追逐还没结束的夏天，再访熟悉的道路和朋友。",
+      "stops": [
+        {
+          "place": "cape-cod-ma"
+        }
+      ]
+    },
+    {
+      "n": 85,
+      "title": "穿越南方",
+      "summary": "沿95号州际公路南下，穿过拥堵的城市和一段段隧道，开了十一个小时到弗吉尼亚。第二天看过地图，他改走乡间道路往佐治亚。",
+      "stops": [
+        {
+          "place": "bridgeport-ct",
+          "mode": "car"
+        },
+        {
+          "place": "bronx-ny",
+          "mode": "car"
+        },
+        {
+          "place": "washington-dc",
+          "mode": "car"
+        }
+      ]
+    },
+    {
+      "n": 86,
+      "title": "“他们拔掉了我的牙齿”",
+      "summary": "在北卡罗来纳亨德森附近的小餐厅，越战老兵罗伯·伯明翰讲述自己在越南的经历和退役后的病痛与委屈。四小时后他还打来电话问平安。",
+      "stops": [
+        {
+          "place": "henderson-nc",
+          "mode": "car"
+        }
+      ]
+    },
+    {
+      "n": 87,
+      "title": "末日",
+      "summary": "车上每个电台波段都在宣讲末世将至，反复引用《提摩太后书》。作者认为经文列举的贪婪与虚伪任何年代都有，算不得末日征兆。",
+      "stops": [
+        {
+          "place": "henderson-nc"
+        }
+      ]
+    },
+    {
+      "n": 88,
+      "title": "马索德：“我是造路缘石的”",
+      "summary": "在花岗岩城埃尔伯顿，来自德黑兰的企业家马索德·比沙拉特留作者住下。他拥有采石场和金刚石绳锯工厂，带作者参观，并介绍当地的石材生意。",
+      "stops": [
+        {
+          "place": "elberton-ga",
+          "mode": "car"
+        },
+        {
+          "place": "emax-elberton"
+        }
+      ]
+    },
+    {
+      "n": 89,
+      "title": "杰西：“人人都知道那种刺痛感会消失”",
+      "summary": "雨中的花岗岩采石场里，三十五岁的石工杰西·麦诺一边凿石一边讲自己的生活：和妻子分居、惦记女儿、过去走过弯路，如今只想让日子回到正轨。",
+      "stops": [
+        {
+          "place": "blue-sky-quarry"
+        }
+      ]
+    },
+    {
+      "n": 90,
+      "title": "巴迪·凯斯：“你什么也不能说”",
+      "summary": "马索德的管家、越战老兵巴迪·凯斯回忆1967年高中刚开始种族融合时，黑人学生被人踩手而没人敢出声。作者由此批评南方政客为选票迎合种族偏见。",
+      "stops": [
+        {
+          "place": "elberton-ga"
+        }
+      ]
+    },
+    {
+      "n": 91,
+      "title": "亚拉巴马传统：种族隔离妇女联谊会",
+      "summary": "经亚特兰大进入亚拉巴马，沿乡间公路到塔斯卡卢萨。亚拉巴马大学白人女生联谊会拒收黑人女生正闹上新闻，辛西娅·伯顿和学生们各有说法。",
+      "stops": [
+        {
+          "place": "atlanta-ga",
+          "mode": "car"
+        },
+        {
+          "place": "talladega-al",
+          "mode": "car"
+        },
+        {
+          "place": "childersburg-al",
+          "mode": "car"
+        },
+        {
+          "place": "columbiana-al",
+          "mode": "car"
+        },
+        {
+          "place": "calera-al",
+          "mode": "car"
+        },
+        {
+          "place": "montevallo-al",
+          "mode": "car"
+        },
+        {
+          "place": "west-blocton-al",
+          "mode": "car"
+        },
+        {
+          "place": "cottondale-al",
+          "mode": "car"
+        },
+        {
+          "place": "tuscaloosa-al",
+          "mode": "car"
+        },
+        {
+          "place": "university-of-alabama"
+        }
+      ]
+    },
+    {
+      "n": 92,
+      "title": "桑德拉·费尔：“一年年每况愈下”",
+      "summary": "西亚拉巴马社区服务组织的财务总监桑德拉·费尔介绍预算、救助和住房项目。她觉得黑人地带的穷人越来越多，情况并没有好转。",
+      "stops": [
+        {
+          "place": "tuscaloosa-al"
+        }
+      ]
+    },
+    {
+      "n": 93,
+      "title": "兰德尔·科博：“我的翅膀都被剪断了”",
+      "summary": "作者回格林斯伯勒看望朋友，觉得这座镇子仍在挣扎，但也在进步。作家兰德尔·科博却说自己陷入抑郁，并认为当地的种族隔阂比从前更深。",
+      "stops": [
+        {
+          "place": "greensboro-al",
+          "mode": "car"
+        },
+        {
+          "place": "pielab-greensboro"
+        }
+      ]
+    },
+    {
+      "n": 94,
+      "title": "布鲁克黑文——居家者的天堂",
+      "summary": "从亚拉巴马越过州界，经默里迪恩、罗瑞尔和84号公路来到布鲁克黑文。作者看了火车站和法院，又在礼服店和台球馆听人谈小镇生计。",
+      "stops": [
+        {
+          "place": "meridian-ms",
+          "mode": "car"
+        },
+        {
+          "place": "laurel-ms",
+          "mode": "car"
+        },
+        {
+          "place": "collins-ms",
+          "mode": "car"
+        },
+        {
+          "place": "prentiss-ms",
+          "mode": "car"
+        },
+        {
+          "place": "monticello-ms",
+          "mode": "car"
+        },
+        {
+          "place": "brookhaven-ms",
+          "mode": "car"
+        },
+        {
+          "place": "lincoln-county-courthouse-brookhaven"
+        }
+      ]
+    },
+    {
+      "n": 95,
+      "title": "生活就像一条大道",
+      "summary": "向比利问过路后，作者沿一条起伏的乡村公路离开布鲁克黑文。松林、沼泽、小教堂很可爱，树上钉着的大幅经文布告牌却像在恐吓路人。",
+      "stops": [
+        {
+          "place": "brookhaven-ms"
+        }
+      ]
+    },
+    {
+      "n": 96,
+      "title": "三角洲的夏天",
+      "summary": "盛夏的三角洲闷热、空旷而衰败。作者重走几个熟悉的小镇，夏天的破落比寒冬时更刺眼，不过当地人待客仍然和气。",
+      "stops": [
+        {
+          "place": "redwood-ms",
+          "mode": "car"
+        },
+        {
+          "place": "rolling-fork-ms",
+          "mode": "car"
+        },
+        {
+          "place": "anguilla-ms",
+          "mode": "car"
+        }
+      ]
+    },
+    {
+      "n": 97,
+      "title": "霍兰代尔的蓝调",
+      "summary": "傍晚路过荒凉的霍兰代尔，街头正办蓝调音乐节。镇长马尔文·威利斯热情接待作者，谈小镇的穷困和振兴的愿望。",
+      "stops": [
+        {
+          "place": "hollandale-ms",
+          "mode": "car"
+        }
+      ]
+    },
+    {
+      "n": 98,
+      "title": "多伊食肆",
+      "summary": "作者在格林维尔一条偏僻街道上找到多伊食肆。这家从杂货店、酒吧演变来的牛排馆喧闹又友善，当年黑人走前门，白人从后门进。",
+      "stops": [
+        {
+          "place": "greenville-ms",
+          "mode": "car"
+        },
+        {
+          "place": "does-eat-place",
+          "mode": "car"
+        }
+      ]
+    },
+    {
+      "n": 99,
+      "title": "蒙蒂塞洛的周日上午：教堂、鲶鱼、橄榄球",
+      "summary": "过密西西比河进入阿肯色，经麦吉到蒙蒂塞洛过周日：教堂、鲶鱼、橄榄球。退伍军人马尔文·霍伯森讲述摘棉花的童年和当地工厂外迁。",
+      "stops": [
+        {
+          "place": "mcgehee-ar",
+          "mode": "car"
+        },
+        {
+          "place": "monticello-ar",
+          "mode": "car"
+        },
+        {
+          "place": "shady-grove-ame-monticello"
+        },
+        {
+          "place": "rays-monticello"
+        }
+      ]
+    },
+    {
+      "n": 100,
+      "title": "温泉城——喜乐与悲惨",
+      "summary": "经一串萧条小镇来到山谷里的温泉城。作者回顾它的黑帮与妓院历史，读着克林顿自传走访黑人街区朗斯顿，认为这座两面的城市塑造了克林顿。",
+      "stops": [
+        {
+          "place": "warren-ar",
+          "mode": "car"
+        },
+        {
+          "place": "new-edinburg-ar",
+          "mode": "car"
+        },
+        {
+          "place": "fordyce-ar",
+          "mode": "car"
+        },
+        {
+          "place": "tulip-ar",
+          "mode": "car"
+        },
+        {
+          "place": "malvern-ar",
+          "mode": "car"
+        },
+        {
+          "place": "hot-springs-ar",
+          "mode": "car"
+        },
+        {
+          "place": "langston-hot-springs",
+          "mode": "car"
+        }
+      ]
+    },
+    {
+      "n": 101,
+      "title": "迪克西咖啡馆的旅途糖果",
+      "summary": "沿7号公路从温泉城北上，过阿肯色河到拉塞尔维尔。在迪克西咖啡馆，帕特里西娅·阿特金森回忆佃农大家庭里摘棉花、打猎的童年。",
+      "stops": [
+        {
+          "place": "jessieville-ar",
+          "mode": "car"
+        },
+        {
+          "place": "ola-ar",
+          "mode": "car"
+        },
+        {
+          "place": "dardanelle-ar",
+          "mode": "car"
+        },
+        {
+          "place": "russellville-ar",
+          "mode": "car"
+        },
+        {
+          "place": "dixie-cafe-russellville"
+        }
+      ]
+    },
+    {
+      "n": 102,
+      "title": "住房共建项目：“有些人自己都懒得动手，居然也想要别人帮忙”",
+      "summary": "帕特介绍她主持的住房机构：客户参与自建自修，申请者排队多年。她也抱怨大基金会把钱投往非洲，却看不到本地穷人。",
+      "stops": [
+        {
+          "place": "russellville-ar"
+        }
+      ]
+    },
+    {
+      "n": 103,
+      "title": "奎克斯迪尔小径上的小屋",
+      "summary": "在多佛城外的奎克斯迪尔小径，六十六岁的范妮·德阿尔巴展示自助项目帮她改建的小屋，和作者比试枪法，讲起身世与对原住民遭遇的愤懑。",
+      "stops": [
+        {
+          "place": "dover-ar",
+          "mode": "car"
+        }
+      ]
+    },
+    {
+      "n": 104,
+      "title": "通往上帝国度的乡村道路",
+      "summary": "帕特带作者到约翰逊县乡间见切斯特·斯卡格斯和妻子罗斯。夫妇俩健康不佳、生活清贫，对翻修一新的老屋很满意，屋里备着枪，也谈末世。",
+      "stops": [
+        {
+          "place": "holman-community-ar",
+          "mode": "car"
+        }
+      ]
+    },
+    {
+      "n": 105,
+      "title": "油炸巧克力",
+      "summary": "绕开小石城开到布林克利，发现主街几乎空了。在一家店里被一桌白人盯得赶紧离开，后来在基恩烧烤店尝到油炸巧克力馅饼。",
+      "stops": [
+        {
+          "place": "brinkley-ar",
+          "mode": "car"
+        },
+        {
+          "place": "genes-barbecue-brinkley"
+        }
+      ]
+    },
+    {
+      "n": 106,
+      "title": "要非常努力才能出人头地",
+      "summary": "在布林克利城外的法戈村，卡尔文·金博士讲述自己在三角洲务农大家庭的成长，以及他创办机构帮黑人农民保住土地、解决住房。",
+      "stops": [
+        {
+          "place": "brinkley-ar"
+        },
+        {
+          "place": "alfdc-fargo",
+          "mode": "car"
+        }
+      ]
+    },
+    {
+      "n": 107,
+      "title": "低薪阶层",
+      "summary": "阿肯色乡村贫困与缺粮问题突出。等着见农民之前，作者找到两位因工厂外迁失业的女性：福利斯特城电子厂的老工人迪和汽车旅馆职员朱莉。",
+      "stops": [
+        {
+          "place": "brinkley-ar"
+        }
+      ]
     }
   ],
   "places": {
@@ -1223,6 +1618,14 @@ window.BOOK_DATA["deep-south"] = {
         {
           "chapter": 58,
           "text": "登记簿上写得最多的来访原因是“食物”。伯顿对“英雄”的做法不以为然，又讲起黑人法官阿瑟·克劳福德靠选民手写姓名胜选，以及1981年莫比尔青年迈克尔·唐纳德遭三K党私刑杀害的旧案。"
+        },
+        {
+          "chapter": 91,
+          "text": "作者去拜访辛西娅·伯顿。伯顿讲起2001年入学的黑人优等生麦露迪·特威利申请白人女生联谊会被拒的往事，还提到校内一个叫“机器”的保守秘密团体，劝他亲自到校园看看。"
+        },
+        {
+          "chapter": 92,
+          "text": "桑德拉·费尔说机构一年预算约一千五百万美元，为西部八个县发放水电费补助、食品和住房援助。她住在皮肯斯县的戈多，说每年都见到许多从没来过的求助者。"
         }
       ]
     },
@@ -1288,6 +1691,10 @@ window.BOOK_DATA["deep-south"] = {
         {
           "chapter": 67,
           "text": "化雪和雨水排不下去，草坪成了泥坑，树皮上留着野鼠啃过的齿印，球茎刚刚冒芽。作者把行李放上后座，开始春天的旅行。"
+        },
+        {
+          "chapter": 84,
+          "text": "八月末，热浪未退，花草已现凋零，番茄压断了枝茎。作者认定这是锁门南行的最好时机。"
         }
       ],
       "then_now": "科德角至今仍是热门的避暑度假地。"
@@ -1831,6 +2238,10 @@ window.BOOK_DATA["deep-south"] = {
         {
           "chapter": 82,
           "text": "几近失明的兰德尔靠有声书继续阅读，正听着普鲁斯特的最后一卷。他说自己一辈子受抑郁困扰，最近几天连床都起不来，但仍打起精神订好了午餐座位。"
+        },
+        {
+          "chapter": 93,
+          "text": "市长仍盼着引来大超市，理发师雷夫·莱尔斯和作者叙旧几个小时，请他劝北方的有钱人来投资。奥本乡村工作坊还在盖低成本房屋。"
         }
       ]
     },
@@ -1917,6 +2328,10 @@ window.BOOK_DATA["deep-south"] = {
         {
           "chapter": 35,
           "text": "进入密西西比州后途经这座城市。"
+        },
+        {
+          "chapter": 94,
+          "text": "一早从亚拉巴马驱车越过州界到这里，随后南下。"
         }
       ],
       "then_now": "2020年人口普查时约3.5万人。"
@@ -2169,6 +2584,10 @@ window.BOOK_DATA["deep-south"] = {
         {
           "chapter": 41,
           "text": "尽管有人劝他别停车，作者还是在这里停下。百货店职员勒罗伊说蓝调歌手穆迪·沃特斯是本地人，并和两位妇女为学校哪年取消种族隔离争论起来。"
+        },
+        {
+          "chapter": 96,
+          "text": "和前几个季节来时一样阴郁破败，锈蚀的活动房屋和棚屋间偶尔能见到花环、许愿井之类的点缀。"
         }
       ]
     },
@@ -2185,6 +2604,10 @@ window.BOOK_DATA["deep-south"] = {
         {
           "chapter": 41,
           "text": "作者看到路边和田边散落着锈蚀的活动房屋，觉得像难民营。"
+        },
+        {
+          "chapter": 96,
+          "text": "继续北上经过这里，景象与罗灵福克相似。"
         }
       ],
       "then_now": "2020年人口普查时不到500人；2022年12月当地遭龙卷风袭击，一些房屋被毁。"
@@ -2203,6 +2626,10 @@ window.BOOK_DATA["deep-south"] = {
         {
           "chapter": 41,
           "text": "北上途中经过这座破败的小镇。"
+        },
+        {
+          "chapter": 97,
+          "text": "纪念蓝调乐手萨姆·查特蒙的音乐节上，波比·拉什正唱压轴曲，约两百人站在尘土里听。镇长说全镇税基只有三十万美元，工厂和医院都没了。作者的原注说，威利斯镇长一个月后查出癌症，2013年11月去世。"
         }
       ]
     },
@@ -2262,6 +2689,10 @@ window.BOOK_DATA["deep-south"] = {
         {
           "chapter": 42,
           "text": "阴冷的下午，作者在小街上一家银行的楼上听两位女职员介绍情况。苏·伊文斯说，她和B.B.金结过十年婚。"
+        },
+        {
+          "chapter": 98,
+          "text": "从市中心按详细指点穿过一条条街道去找吃饭的地方。"
         }
       ]
     },
@@ -2419,6 +2850,10 @@ window.BOOK_DATA["deep-south"] = {
         {
           "chapter": 78,
           "text": "又一次经过。"
+        },
+        {
+          "chapter": 91,
+          "text": "沿乡道继续西行时经过，路上是新补沥青被晒热的气味。"
         }
       ],
       "then_now": "2020年人口普查时有4754人，少于2010年的5175人。"
@@ -2453,6 +2888,10 @@ window.BOOK_DATA["deep-south"] = {
         {
           "chapter": 52,
           "text": "同样在冬雨里显得阴郁的小城。"
+        },
+        {
+          "chapter": 91,
+          "text": "乡间公路上开不快，作者慢慢穿过这里。"
         }
       ],
       "then_now": "今天仍是谢尔比县的县治。"
@@ -2470,6 +2909,10 @@ window.BOOK_DATA["deep-south"] = {
         {
           "chapter": 52,
           "text": "作者在十字路口的典当行打听枪支，店主说不能卖给外州人，又为他没带枪在这一带开车而担心。"
+        },
+        {
+          "chapter": 91,
+          "text": "经过这里，再往蒙特瓦洛去。"
         }
       ],
       "then_now": "今天仍是谢尔比县的一座城镇，属于伯明翰周边地区。"
@@ -2525,6 +2968,10 @@ window.BOOK_DATA["deep-south"] = {
         {
           "chapter": 57,
           "text": "作者在店里偶遇从加州来的帕姆·杜尔。她说“英雄”盖房、帮人建立信用，并开办了多家店铺；也有不少人反对和辱骂他们。作者还到自行车作坊和经理帕特里克·凯利聊过。"
+        },
+        {
+          "chapter": 93,
+          "text": "作者和几近失明的兰德尔·科博吃午饭，谈起已经去世的玛丽·沃德·布朗。兰德尔说自己像被剪断了翅膀，又说当地投票几乎完全按种族划线。饭后作者开车送他回家告别。"
         }
       ]
     },
@@ -2982,6 +3429,10 @@ window.BOOK_DATA["deep-south"] = {
         {
           "chapter": 78,
           "text": "取道这里前往格林斯伯勒。"
+        },
+        {
+          "chapter": 91,
+          "text": "又回到亚拉巴马的乡间道路，经过这里。"
         }
       ]
     },
@@ -3047,6 +3498,714 @@ window.BOOK_DATA["deep-south"] = {
         {
           "chapter": 83,
           "text": "玛丽·T说起黑人管家用酸奶救过幼年的她。谈到种族，她认为分裂仍在；兰德尔则说，比起民权斗争最激烈的年月，进步不小。"
+        }
+      ]
+    },
+    "bridgeport-ct": {
+      "name": "布里奇波特",
+      "name_original": "Bridgeport, Connecticut",
+      "country": "US",
+      "lat": 41.1793,
+      "lng": -73.1888,
+      "precision": "exact",
+      "about": "康涅狄格州人口最多的城市，位于长岛海峡边。95号州际公路从市区穿过。",
+      "then_now": "2020年人口普查时约14.9万人。",
+      "wiki": "https://zh.wikipedia.org/wiki/布里奇波特",
+      "visits": [
+        {
+          "chapter": 85,
+          "text": "南下途中穿过这里，桥梁、坡道和车流让作者觉得像在钻隧道。"
+        }
+      ]
+    },
+    "bronx-ny": {
+      "name": "布朗克斯",
+      "name_original": "The Bronx, New York",
+      "country": "US",
+      "lat": 40.8467,
+      "lng": -73.8786,
+      "precision": "exact",
+      "about": "纽约市五个行政区中最北的一个，也是唯一主要位于美国大陆上的一区。从新英格兰南下的车流常从这里穿过。",
+      "then_now": "2020年人口普查时约147万人。",
+      "wiki": "https://zh.wikipedia.org/wiki/布朗克斯",
+      "visits": [
+        {
+          "chapter": 85,
+          "text": "在密集的车流和闷热的尘气中穿过，一心想快些呼吸到南方的空气。"
+        }
+      ]
+    },
+    "washington-dc": {
+      "name": "华盛顿",
+      "name_original": "Washington, D.C.",
+      "country": "US",
+      "lat": 38.8951,
+      "lng": -77.0364,
+      "precision": "exact",
+      "about": "美国首都，位于波托马克河畔，夹在马里兰州和弗吉尼亚州之间。它是东海岸南北公路交通的必经节点。",
+      "then_now": "2020年人口普查时约69万人。",
+      "wiki": "https://zh.wikipedia.org/wiki/华盛顿哥伦比亚特区",
+      "visits": [
+        {
+          "chapter": 85,
+          "text": "从家到华盛顿一路要钻铁路、河流和港口下面的长隧道。五百英里路上几乎看不到可爱的景色。"
+        }
+      ]
+    },
+    "henderson-nc": {
+      "name": "亨德森",
+      "name_original": "Henderson, North Carolina",
+      "country": "US",
+      "lat": 36.3274,
+      "lng": -78.4027,
+      "precision": "approx",
+      "about": "北卡罗来纳州北部万斯县的县治，离弗吉尼亚州界不远。作者停留的餐厅在附近的小道上，具体位置无法确定，暂标在城区。",
+      "then_now": "2020年人口普查时约1.5万人。",
+      "wiki": "https://zh.wikipedia.org/wiki/亨德森_(北卡羅萊納州)",
+      "visits": [
+        {
+          "chapter": 86,
+          "text": "作者在路边餐厅和与自己年纪相仿的罗伯·伯明翰同坐。伯明翰说他1968至1969年在越南服役，认为橙剂损害了自己和儿孙的健康，也抱怨军方医院的对待。进入南卡罗来纳后，他打电话来叮嘱有事就联系。"
+        }
+      ]
+    },
+    "elberton-ga": {
+      "name": "埃尔伯顿",
+      "name_original": "Elberton, Georgia",
+      "country": "US",
+      "lat": 34.1112,
+      "lng": -82.8671,
+      "precision": "exact",
+      "about": "佐治亚州东北部埃尔伯特县的县治，靠近南卡罗来纳州界。地下有大片蓝色花岗岩，以墓碑和纪念碑石材闻名，自称世界花岗岩之都。",
+      "then_now": "2020年人口普查时约4600人。城外的地标“佐治亚引导石”2022年7月遭爆炸破坏后被拆除。",
+      "wiki": "https://zh.wikipedia.org/wiki/艾伯頓_(喬治亞州)",
+      "visits": [
+        {
+          "chapter": 88,
+          "text": "作者住进马索德家阁楼的空房，打算用三天了解他。厨房墙上挂着步枪，主人爱收藏枪、摩托车和画，说起自己的脾气也毫不遮掩。"
+        },
+        {
+          "chapter": 90,
+          "text": "巴迪说起越战战友每两年在皮金福奇的重聚，又回忆自己高二那年四名黑人学生坐在体育馆地上，手被路过的同学踩踏，最后都离开了学校。当晚在酒吧，艾薇说她当年上的是一所只收白人的私立学校。"
+        }
+      ]
+    },
+    "emax-elberton": {
+      "name": "埃马克斯",
+      "name_original": "Emax, Elberton, Georgia",
+      "country": "US",
+      "lat": 34.11,
+      "lng": -82.864,
+      "precision": "approx",
+      "about": "马索德·比沙拉特在埃尔伯顿开设的金刚石绳锯工厂，车间里既有流水作业，也像做实验的地方。具体位置没有查到，暂标在城区。",
+      "then_now": "没有查到这家工厂现状的可靠资料。",
+      "visits": [
+        {
+          "chapter": 88,
+          "text": "马索德带作者看自己开在偏僻小街上的工厂，约三十名工人把金刚石珠焊到钢索上做绳锯。他说手艺是他和表弟毕坚·阿米尼教出来的。"
+        }
+      ]
+    },
+    "blue-sky-quarry": {
+      "name": "蓝天采石场",
+      "name_original": "Blue Sky Quarries, Elberton, Georgia",
+      "country": "US",
+      "lat": 34.115,
+      "lng": -82.855,
+      "precision": "approx",
+      "about": "马索德·比沙拉特名下的花岗岩采石场，是埃尔伯顿一带较大的一家，用金刚石绳锯开采石料。具体位置没有查到，暂标在埃尔伯顿一带。",
+      "then_now": "埃尔伯顿花岗岩协会的会员名录仍列有 Blue Sky Quarries 公司。",
+      "visits": [
+        {
+          "chapter": 89,
+          "text": "八十英亩的场地上开着十个深坑，金刚石绳锯和轮锯在切路缘石。作者到石工棚避雨，杰西说他在这里干了十八个月，时薪从九美元涨到十一美元，眼下最放不下的是女儿。"
+        }
+      ]
+    },
+    "atlanta-ga": {
+      "name": "亚特兰大",
+      "name_original": "Atlanta, Georgia",
+      "country": "US",
+      "lat": 33.7545,
+      "lng": -84.3898,
+      "precision": "exact",
+      "about": "佐治亚州首府和最大城市，是美国东南部的交通枢纽，多条州际公路在此交会。",
+      "then_now": "2020年人口普查时约49.9万人。",
+      "wiki": "https://zh.wikipedia.org/wiki/亚特兰大",
+      "visits": [
+        {
+          "chapter": 91,
+          "text": "作者离开州际公路前驶过这里。"
+        }
+      ]
+    },
+    "montevallo-al": {
+      "name": "蒙特瓦洛",
+      "name_original": "Montevallo, Alabama",
+      "country": "US",
+      "lat": 33.1007,
+      "lng": -86.8642,
+      "precision": "exact",
+      "about": "亚拉巴马州中部谢尔比县的大学城，蒙特瓦洛大学在这里。",
+      "then_now": "2020年人口普查时约7200人。",
+      "wiki": "https://zh.wikipedia.org/wiki/蒙特瓦洛_(阿拉巴马州)",
+      "visits": [
+        {
+          "chapter": 91,
+          "text": "从这里继续向西布洛克顿开。"
+        }
+      ]
+    },
+    "west-blocton-al": {
+      "name": "西布洛克顿",
+      "name_original": "West Blocton, Alabama",
+      "country": "US",
+      "lat": 33.1182,
+      "lng": -87.125,
+      "precision": "exact",
+      "about": "比布县的小镇，建在旧时公司镇布洛克顿旁边。",
+      "then_now": "2020年人口普查时约1200人。",
+      "wiki": "https://zh.wikipedia.org/wiki/西布洛克顿_(阿拉巴马州)",
+      "visits": [
+        {
+          "chapter": 91,
+          "text": "经过犁过的田地和树林来到这里。"
+        }
+      ]
+    },
+    "cottondale-al": {
+      "name": "卡顿代尔",
+      "name_original": "Cottondale, Alabama",
+      "country": "US",
+      "lat": 33.1998,
+      "lng": -87.453,
+      "precision": "exact",
+      "about": "塔斯卡卢萨县的一处社区，如今与塔斯卡卢萨东郊连成一片。",
+      "then_now": "2020年人口普查时约3100人。",
+      "wiki": "https://zh.wikipedia.org/wiki/卡頓代爾_(阿拉巴馬州)",
+      "visits": [
+        {
+          "chapter": 91,
+          "text": "到塔斯卡卢萨之前经过的最后一镇。"
+        }
+      ]
+    },
+    "university-of-alabama": {
+      "name": "亚拉巴马大学",
+      "name_original": "University of Alabama, Tuscaloosa",
+      "country": "US",
+      "lat": 33.2121,
+      "lng": -87.5397,
+      "precision": "exact",
+      "about": "亚拉巴马州最早的公立大学，1831年开学，橄榄球队名声很大。1963年州长华莱士曾亲自挡在门口阻止黑人学生注册。",
+      "then_now": "2013年9月校报揭露女生联谊会排斥黑人后，校长要求改用可随时增收新成员的招募办法，一批黑人女生收到了邀请。",
+      "wiki": "https://zh.wikipedia.org/wiki/阿拉巴马大学",
+      "visits": [
+        {
+          "chapter": 91,
+          "text": "体育馆附近几百名联谊会女生正在嬉闹，清一色白人。与作者交谈的十几人说支持融合，把阻力归到出钱的校友会身上。"
+        }
+      ]
+    },
+    "laurel-ms": {
+      "name": "罗瑞尔",
+      "name_original": "Laurel, Mississippi",
+      "country": "US",
+      "lat": 31.6941,
+      "lng": -89.1306,
+      "precision": "exact",
+      "about": "密西西比州东南部城市，是琼斯县的两个县治之一，四周多松林。",
+      "then_now": "2020年人口普查时约1.7万人。",
+      "wiki": "https://zh.wikipedia.org/wiki/勞雷爾_(密西西比州)",
+      "visits": [
+        {
+          "chapter": 94,
+          "text": "从默里迪恩南下到此，再转乡间道路向西穿过松林。"
+        }
+      ]
+    },
+    "collins-ms": {
+      "name": "柯林斯",
+      "name_original": "Collins, Mississippi",
+      "country": "US",
+      "lat": 31.6458,
+      "lng": -89.5553,
+      "precision": "exact",
+      "about": "卡温顿县县治，位于默里迪恩西南、84号公路沿线。",
+      "then_now": "2020年人口普查时约2300人。",
+      "wiki": "https://zh.wikipedia.org/wiki/柯林斯_(密西西比州)",
+      "visits": [
+        {
+          "chapter": 94,
+          "text": "在这里过夜。第二天早上修轮胎，认识了大威廉、小威廉和雷，他们说曾远赴宾夕法尼亚盖过超市。"
+        }
+      ]
+    },
+    "prentiss-ms": {
+      "name": "普兰蒂斯",
+      "name_original": "Prentiss, Mississippi",
+      "country": "US",
+      "lat": 31.5985,
+      "lng": -89.867,
+      "precision": "exact",
+      "about": "杰斐逊·戴维斯县县治，一座松林地带的小镇。",
+      "then_now": "2020年人口普查时不到1000人。密西西比州第一条铁路改建的休闲步道 Longleaf Trace 经过镇上。",
+      "wiki": "https://zh.wikipedia.org/wiki/普蘭提斯_(密西西比州)",
+      "visits": [
+        {
+          "chapter": 94,
+          "text": "沿84号公路西行时经过。"
+        }
+      ]
+    },
+    "monticello-ms": {
+      "name": "蒙蒂塞洛",
+      "name_original": "Monticello, Mississippi",
+      "country": "US",
+      "lat": 31.5537,
+      "lng": -90.1073,
+      "precision": "exact",
+      "about": "劳伦斯县县治，位于珍珠河西岸。它和阿肯色州的蒙蒂塞洛同名。",
+      "then_now": "2020年人口普查时约1400人。",
+      "wiki": "https://zh.wikipedia.org/wiki/蒙蒂塞洛_(密西西比州)",
+      "visits": [
+        {
+          "chapter": 94,
+          "text": "沿84号公路经过这里，前往布鲁克黑文。"
+        }
+      ]
+    },
+    "brookhaven-ms": {
+      "name": "布鲁克黑文",
+      "name_original": "Brookhaven, Mississippi",
+      "country": "US",
+      "lat": 31.5791,
+      "lng": -90.4407,
+      "precision": "exact",
+      "about": "林肯县县治，十九世纪起就是芝加哥至新奥尔良铁路干线上的重要车站。",
+      "then_now": "美铁“新奥尔良市”号列车仍在此停靠。2020年人口普查时约1.17万人。",
+      "wiki": "https://zh.wikipedia.org/wiki/布魯克哈芬_(密西西比州)",
+      "visits": [
+        {
+          "chapter": 94,
+          "text": "主街旧招牌称这里是“居家者的天堂”。作者在老火车站逗留；出租礼服的“莉莎白华服”生意很好，他对儿童选美的打扮很反感。台球馆老板、消防员比利·谭波尔说生意惨淡，正要关门。"
+        },
+        {
+          "chapter": 95,
+          "text": "离开镇子走风景路线：路旁是小屋、活动房屋和单间大小的教堂，一所学校前飘着带邦联图案的州旗。松树上钉着一块块催人悔改的布告牌。"
+        }
+      ]
+    },
+    "lincoln-county-courthouse-brookhaven": {
+      "name": "林肯县法院",
+      "name_original": "Lincoln County Courthouse, Brookhaven",
+      "country": "US",
+      "lat": 31.5765,
+      "lng": -90.4413,
+      "precision": "exact",
+      "about": "位于布鲁克黑文市中心。1955年8月，为黑人投票奔走的拉马尔·史密斯在法院草坪上被枪杀，大陪审团最终没有起诉任何人。",
+      "then_now": "2023年8月，法院台阶前为史密斯的纪念牌举行了揭幕仪式。",
+      "visits": [
+        {
+          "chapter": 94,
+          "text": "黑人二战老兵拉马尔·史密斯支持黑人投票，1955年在法院前当众被枪杀，在场的人包括治安官都没有出手相助。"
+        }
+      ]
+    },
+    "redwood-ms": {
+      "name": "雷德伍德",
+      "name_original": "Redwood, Mississippi",
+      "country": "US",
+      "lat": 32.4776,
+      "lng": -90.8037,
+      "precision": "exact",
+      "about": "沃伦县61号公路边的一处小居民点，在维克斯堡以北约十英里，是进入三角洲的路口。",
+      "then_now": "2020年人口普查时只有几十人。",
+      "wiki": "https://zh.wikipedia.org/wiki/紅木_(密西西比州)",
+      "visits": [
+        {
+          "chapter": 96,
+          "text": "重返三角洲时开车穿过这里。"
+        }
+      ]
+    },
+    "does-eat-place": {
+      "name": "多伊食肆",
+      "name_original": "Doe's Eat Place, 502 Nelson Street, Greenville",
+      "country": "US",
+      "lat": 33.4156,
+      "lng": -91.0562,
+      "precision": "exact",
+      "about": "1903年盖的小楼原是席格纳家的杂货店，1941年改成只接待黑人的酒吧，后堂则悄悄招待白人吃玉米粽和牛排。多伊是创办人多米尼克·席格纳的外号。",
+      "then_now": "2007年获詹姆斯·比尔德基金会“美国经典”奖。从近年的报道看，老店仍在营业。",
+      "wiki": "https://en.wikipedia.org/wiki/Doe%27s_Eat_Place",
+      "visits": [
+        {
+          "chapter": 98,
+          "text": "油腻的老厨房和几间厢房就是店堂，牛排和煎炸食物成盘端出。作者吃了烤虾、辣椒、薯条，喝了三杯啤酒，脚步踉跄地走进夜色。"
+        }
+      ]
+    },
+    "mcgehee-ar": {
+      "name": "麦吉",
+      "name_original": "McGehee, Arkansas",
+      "country": "US",
+      "lat": 33.6294,
+      "lng": -91.3993,
+      "precision": "exact",
+      "about": "迪沙县的城市，因铁路而兴起，位于阿肯色东南部的三角洲平原上。",
+      "then_now": "2020年人口普查时约3800人。",
+      "wiki": "https://zh.wikipedia.org/wiki/麥吉_(阿肯色州)",
+      "visits": [
+        {
+          "chapter": 99,
+          "text": "过新桥后沿河走了一段，再从内陆公路经过这里。"
+        }
+      ]
+    },
+    "monticello-ar": {
+      "name": "蒙蒂塞洛",
+      "name_original": "Monticello, Arkansas",
+      "country": "US",
+      "lat": 33.6294,
+      "lng": -91.7913,
+      "precision": "exact",
+      "about": "阿肯色州东南部德鲁县县治，周围是林地和农田。阿肯色大学蒙蒂塞洛分校设在这里。",
+      "then_now": "2020年人口普查时约8400人。",
+      "wiki": "https://zh.wikipedia.org/wiki/蒙蒂塞洛_(阿肯色州)",
+      "visits": [
+        {
+          "chapter": 99,
+          "text": "穿过松林到达，在这里过了一天。老店多已变成廉价店和二手店，郊外典当行生意不错。"
+        }
+      ]
+    },
+    "shady-grove-ame-monticello": {
+      "name": "莎迪·格罗夫阿比西尼亚卫理公会教堂",
+      "name_original": "Shady Grove AME Church, Monticello",
+      "country": "US",
+      "lat": 33.625,
+      "lng": -91.785,
+      "precision": "approx",
+      "about": "蒙蒂塞洛一座属于非裔卫理公会主教派的教堂。具体位置没有核实到，暂标在蒙蒂塞洛一带。",
+      "then_now": "当地教堂名录中仍列有 Shady Grove AME 教堂。",
+      "visits": [
+        {
+          "chapter": 99,
+          "text": "作者在周日先来这里。牧师塞尔玛·汉普顿正组织一场让长凳坐满人的活动，一位教友建议他去雷伊餐厅。"
+        }
+      ]
+    },
+    "rays-monticello": {
+      "name": "雷伊鲶鱼烧烤店",
+      "name_original": "Ray's, Monticello, Arkansas",
+      "country": "US",
+      "lat": 33.6301,
+      "lng": -91.8028,
+      "precision": "approx",
+      "about": "1964年起经营的自助餐馆，卖鲶鱼和烤肉，是当地人周日礼拜后常去的地方。各处登记的地址不一。",
+      "then_now": "从旅游网站的介绍看，这家店仍在营业。",
+      "visits": [
+        {
+          "chapter": 99,
+          "text": "一百多位食客几乎全是白人，邻桌一位祖父高声主张成年人出门都该带枪。来买外卖的马尔文·霍伯森说，他小时候全家收两百英亩棉花，从军二十六年后返乡，几家大厂都已迁走或关门。"
+        }
+      ]
+    },
+    "warren-ar": {
+      "name": "沃伦",
+      "name_original": "Warren, Arkansas",
+      "country": "US",
+      "lat": 33.6126,
+      "lng": -92.0646,
+      "precision": "exact",
+      "about": "阿肯色州南部布拉德利县县治，位于林区。",
+      "then_now": "2020年人口普查时约5500人。",
+      "wiki": "https://zh.wikipedia.org/wiki/沃倫_(阿肯色州)",
+      "visits": [
+        {
+          "chapter": 100,
+          "text": "下午从蒙蒂塞洛出发，一路看到的多是破旧村镇。"
+        }
+      ]
+    },
+    "new-edinburg-ar": {
+      "name": "爱丁堡",
+      "name_original": "New Edinburg, Arkansas",
+      "country": "US",
+      "lat": 33.7573,
+      "lng": -92.2385,
+      "precision": "exact",
+      "about": "克利夫兰县西南部的一个未建制小居民点，位于沃伦和福代斯之间。",
+      "then_now": "2020年人口普查时只有134人。",
+      "wiki": "https://zh.wikipedia.org/wiki/新愛丁堡_(阿肯色州)",
+      "visits": [
+        {
+          "chapter": 100,
+          "text": "作者眼中这是个贫穷、没有生气的小地方。"
+        }
+      ]
+    },
+    "fordyce-ar": {
+      "name": "福代斯",
+      "name_original": "Fordyce, Arkansas",
+      "country": "US",
+      "lat": 33.8134,
+      "lng": -92.4132,
+      "precision": "exact",
+      "about": "达拉斯县县治，有1911年建成的县法院。",
+      "then_now": "人口持续减少，2020年普查约3400人，2010年为4300人。",
+      "wiki": "https://zh.wikipedia.org/wiki/福代斯_(阿肯色州)",
+      "visits": [
+        {
+          "chapter": 100,
+          "text": "据说是橄榄球名帅“大熊”布莱恩特的出生地。主街商店或关门或改卖廉价货。"
+        }
+      ]
+    },
+    "tulip-ar": {
+      "name": "小郁金香镇",
+      "name_original": "Tulip, Arkansas",
+      "country": "US",
+      "lat": 34.0823,
+      "lng": -92.6538,
+      "precision": "approx",
+      "about": "达拉斯县9号公路边的未建制居民点，建州初期就有人定居。译名与这个地名不完全对应，按行车方向推定是这里。",
+      "then_now": "现在仍是一处没有建制的乡村社区。",
+      "wiki": "https://en.wikipedia.org/wiki/Tulip,_Arkansas",
+      "visits": [
+        {
+          "chapter": 100,
+          "text": "经过这里时，似乎沾上了些许温泉城的活力。"
+        }
+      ]
+    },
+    "malvern-ar": {
+      "name": "莫尔文",
+      "name_original": "Malvern, Arkansas",
+      "country": "US",
+      "lat": 34.3626,
+      "lng": -92.8093,
+      "precision": "exact",
+      "about": "温泉县县治，位于沃希托山东缘，因铁路设站而兴，以用当地黏土烧砖出名。",
+      "then_now": "2020年人口普查时约1.09万人。",
+      "wiki": "https://zh.wikipedia.org/wiki/馬耳威恩_(阿肯色州)",
+      "visits": [
+        {
+          "chapter": 100,
+          "text": "进山前经过的最后一个镇子。"
+        }
+      ]
+    },
+    "hot-springs-ar": {
+      "name": "温泉城",
+      "name_original": "Hot Springs, Arkansas",
+      "country": "US",
+      "lat": 34.5038,
+      "lng": -93.0552,
+      "precision": "exact",
+      "about": "沃希托山区的疗养城市，因天然温泉得名。二十世纪前半叶以赌博、妓院和黑帮出没闻名，也是职业棒球队的春训地。",
+      "then_now": "2020年人口普查时约3.8万人。",
+      "wiki": "https://zh.wikipedia.org/wiki/温泉城_(阿肯色州)",
+      "visits": [
+        {
+          "chapter": 100,
+          "text": "沃希托山的岩谷间忽然出现温泉浴场大楼。宣传册津津乐道阿尔·卡彭等黑帮人物的到访。按自传，克林顿随母亲和酗酒的继父在此长大。作者认为他的圆滑和野心都与这座城有关。"
+        }
+      ]
+    },
+    "langston-hot-springs": {
+      "name": "朗斯顿街区",
+      "name_original": "Langston, Hot Springs",
+      "country": "US",
+      "lat": 34.5041,
+      "lng": -93.0419,
+      "precision": "approx",
+      "about": "温泉城的黑人社区，得名与当地的朗斯顿高中有关；这所黑人中学1913年设立，种族隔离时期很有声望，1970年停办。街区范围无法确定，暂标在朗斯顿学校附近。",
+      "then_now": "现在当地有一所沿用朗斯顿之名的磁石学校，老校友仍不时聚会。",
+      "wiki": "https://en.wikipedia.org/wiki/Langston_High_School_(Arkansas)",
+      "visits": [
+        {
+          "chapter": 100,
+          "text": "作者专门开车到城另一头的黑人街区，看到破街陋屋和贫困。他说五十年过去这里仍无人重视，克林顿的自传里也没有提到它。"
+        }
+      ]
+    },
+    "jessieville-ar": {
+      "name": "杰西维尔",
+      "name_original": "Jessieville, Arkansas",
+      "country": "US",
+      "lat": 34.7012,
+      "lng": -93.0616,
+      "precision": "exact",
+      "about": "加兰县7号公路上的小镇，在温泉城以北的山林间。",
+      "then_now": "镇上的小学、初中和高中同在一个校园。",
+      "wiki": "https://zh.wikipedia.org/wiki/傑西維爾_(阿肯色州)",
+      "visits": [
+        {
+          "chapter": 101,
+          "text": "夏日下午沿7号公路穿过农田和森林时经过。"
+        }
+      ]
+    },
+    "ola-ar": {
+      "name": "奥拉",
+      "name_original": "Ola, Arkansas",
+      "country": "US",
+      "lat": 35.0323,
+      "lng": -93.2232,
+      "precision": "exact",
+      "about": "耶尔县的小城，在拉塞尔维尔以南。",
+      "then_now": "2020年人口普查时约900人。",
+      "wiki": "https://zh.wikipedia.org/wiki/歐拉_(阿肯色州)",
+      "visits": [
+        {
+          "chapter": 101,
+          "text": "继续北上，经过这里。"
+        }
+      ]
+    },
+    "dardanelle-ar": {
+      "name": "达达尼尔",
+      "name_original": "Dardanelle, Arkansas",
+      "country": "US",
+      "lat": 35.2231,
+      "lng": -93.158,
+      "precision": "exact",
+      "about": "耶尔县的两个县治之一，位于阿肯色河南岸，隔河通往拉塞尔维尔。",
+      "then_now": "2020年人口普查时约4500人。",
+      "wiki": "https://zh.wikipedia.org/wiki/达达尼尔_(阿肯色州)",
+      "visits": [
+        {
+          "chapter": 101,
+          "text": "从这里跨过水势很大的深褐色阿肯色河。"
+        }
+      ]
+    },
+    "russellville-ar": {
+      "name": "拉塞尔维尔",
+      "name_original": "Russellville, Arkansas",
+      "country": "US",
+      "lat": 35.2784,
+      "lng": -93.1338,
+      "precision": "exact",
+      "about": "波普县县治和最大城市，靠着阿肯色河，是阿肯色理工大学和该州唯一核电站的所在地。",
+      "then_now": "2020年人口普查时约2.9万人。",
+      "wiki": "https://zh.wikipedia.org/wiki/拉塞爾維爾_(阿肯色州)",
+      "visits": [
+        {
+          "chapter": 101,
+          "text": "沿7号公路到达这座城市。"
+        },
+        {
+          "chapter": 102,
+          "text": "接下来几天，帕特带作者认识团队和客户。她说机构服务九个县，平均每年新建约三十间、翻新约五十间房屋，在册申请人约四百，有人没等到房子就去世了。"
+        }
+      ]
+    },
+    "dixie-cafe-russellville": {
+      "name": "迪克西咖啡馆",
+      "name_original": "Dixie Cafe, Russellville",
+      "country": "US",
+      "lat": 35.276,
+      "lng": -93.117,
+      "precision": "approx",
+      "about": "总部在小石城的家常菜连锁餐馆在拉塞尔维尔的分店。具体地址没有查到，暂标在市区东部。",
+      "then_now": "这个连锁在2017年底关闭了全部门店，拉塞尔维尔的旧店址2023年由当地另一家餐馆接手。",
+      "visits": [
+        {
+          "chapter": 101,
+          "text": "吃着鲶鱼和炸玉米棒，帕特讲她在休斯镇一个十五个孩子的佃农家排行十二，六七岁下地摘棉花，吃浣熊和松鼠，后来读大学，做到住房机构的执行总裁。"
+        }
+      ]
+    },
+    "dover-ar": {
+      "name": "多佛",
+      "name_original": "Dover, Arkansas",
+      "country": "US",
+      "lat": 35.4004,
+      "lng": -93.1143,
+      "precision": "exact",
+      "about": "波普县的小城，在拉塞尔维尔以北十几公里，背靠欧扎克山区。受访者住在城外乡间，这里只标出城镇。",
+      "then_now": "2020年人口普查时约1300人。",
+      "wiki": "https://zh.wikipedia.org/wiki/多佛_(阿肯色州)",
+      "visits": [
+        {
+          "chapter": 103,
+          "text": "这座安静小城因1987年12月的一桩灭门凶案为外人所知。城外约十英里土路尽头，范妮说她的活动房屋烧毁后，靠住房项目贷款改成小屋，钱已全部还清。两人拿啤酒罐当靶子，她赢了。"
+        }
+      ]
+    },
+    "holman-community-ar": {
+      "name": "霍尔曼社区",
+      "name_original": "Holman, Johnson County, Arkansas",
+      "country": "US",
+      "lat": 35.4845,
+      "lng": -93.311,
+      "precision": "approx",
+      "about": "约翰逊县欧扎克山脚下的乡村社区，也有人叫它希崎，投票站在附近的卢瑟维尔。受访者住宅不精确定位。",
+      "then_now": "没有查到这个社区近况的可靠资料。",
+      "visits": [
+        {
+          "chapter": 104,
+          "text": "切斯特说这栋约一百五十年的老屋原先破得像废墟，靠住房项目提供屋面材料、朋友出力修好。罗斯翻开《启示录》，认为世界已到末日。作者随后和切斯特在胡桃树下闲聊。"
+        }
+      ]
+    },
+    "brinkley-ar": {
+      "name": "布林克利",
+      "name_original": "Brinkley, Arkansas",
+      "country": "US",
+      "lat": 34.8879,
+      "lng": -91.1946,
+      "precision": "exact",
+      "about": "门罗县人口最多的城市，1872年作为铁路市镇建立，位于阿肯色三角洲。",
+      "then_now": "人口从2010年的约3200降到2020年的2700。",
+      "wiki": "https://zh.wikipedia.org/wiki/布林克利_(阿肯色州)",
+      "visits": [
+        {
+          "chapter": 105,
+          "text": "夜里抵达，白天才看清商店多已永久关闭。在一家卖运动用品的店里，一群工装打扮的白人食客默默盯着他，他买罐汽水就走了。"
+        },
+        {
+          "chapter": 106,
+          "text": "2005年有人宣布在附近沼泽林发现象牙喙啄木鸟，观鸟者蜂拥而来，热闹了约三年，如今又归于沉寂。"
+        },
+        {
+          "chapter": 107,
+          "text": "迪说她在附近福利斯特城的电视机厂干了四十二年，三洋接手后一度兴旺，北美自由贸易协定后生产转往墨西哥。作者在更西边一座小镇的旅馆遇到朱莉，她做过衬衣和橱柜，两个厂先后没了。"
+        }
+      ]
+    },
+    "genes-barbecue-brinkley": {
+      "name": "基恩烧烤店",
+      "name_original": "Gene's Barbeque, 1107 North Main Street, Brinkley",
+      "country": "US",
+      "lat": 34.9017,
+      "lng": -91.1966,
+      "precision": "exact",
+      "about": "布林克利主街北段的一家烧烤餐馆，供应烤肉和炸鲶鱼。",
+      "then_now": "从近年的网上介绍看，这家店仍是当地有名的烧烤店。",
+      "visits": [
+        {
+          "chapter": 105,
+          "text": "吃了一堆炸鲶鱼和豇豆，店员推荐裹面糊炸脆的巧克力馅饼。"
+        }
+      ]
+    },
+    "alfdc-fargo": {
+      "name": "阿肯色州土地和农场开发公司",
+      "name_original": "Arkansas Land and Farm Development Corporation, Fargo",
+      "country": "US",
+      "lat": 34.9528,
+      "lng": -91.1796,
+      "precision": "approx",
+      "about": "卡尔文·金创办的非营利机构，帮助三角洲农民保住土地，也做住房和青少年服务。办公室在布林克利北面的法戈村，暂标在村内。",
+      "then_now": "从公开的报税和组织资料看，机构近年仍在运作。",
+      "visits": [
+        {
+          "chapter": 106,
+          "text": "金博士排行十一个孩子中最小，九人上了大学。他说父亲从佃农做到拥有约一百英亩地，自己1980年成立机构。当地失业率是全国两倍，他说没收到过克林顿基金会的援款，并提议带作者去见农民。"
         }
       ]
     }
