@@ -3,17 +3,48 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>读书地图</title>
-<link rel="stylesheet" href="assets/style.css">
+<title>Travel with Books · 读书地图</title>
+<meta name="description" content="Travel with Books：把游记里作者走过的路线画在地图上，跟着阅读进度一章一章展开。Follow a travel book's route on a map, chapter by chapter.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Space+Grotesk:wght@400;500;700&family=Space+Mono:wght@400;700&family=Noto+Sans+SC:wght@400;700;900&display=swap">
+<link rel="stylesheet" href="assets/home.css">
 </head>
-<body>
-<main class="shelf">
-  <h1 class="serif">读书地图</h1>
-  <p class="lede">书里走过的路，画在地图上。</p>
-  <div id="shelf" class="shelf-grid"></div>
-  <p id="empty" class="empty" hidden>书架还是空的。把书交给 Claude，按 CLAUDE.md 里的流程做好数据，书就会出现在这里。</p>
+<body class="home">
+<header class="topbar">
+  <a class="brand" href="./">
+    <span class="avatar" id="avatar" aria-hidden="true"></span>
+    <span class="wordmark">Travel <em>with</em> Books <span class="emoji">📚</span></span>
+  </a>
+  <div class="lang" role="group" aria-label="语言 / Language">
+    <button type="button" data-lang="zh" aria-pressed="true">中</button>
+    <button type="button" data-lang="en" aria-pressed="false">EN</button>
+  </div>
+</header>
+
+<main class="page">
+  <section class="hero">
+    <div class="stamp" aria-hidden="true"><b id="stamp-count">2</b><span>books<br>on shelf</span></div>
+    <h1 class="headline" id="headline-box"><span class="ink" id="headline">漫游不止</span><span class="misprint" id="headline-shadow" aria-hidden="true">漫游不止</span></h1>
+    <p class="lede" id="lede">跟着书一章一章走：读到哪，路线就画到哪。火车、马帮、渡船，一本书一张车票。</p>
+    <p class="stats" id="stats"></p>
+  </section>
+
+  <section class="shelf" aria-labelledby="shelf-title">
+    <h2 class="shelf-title" id="shelf-title">书架</h2>
+    <div class="tickets" id="tickets"></div>
+    <p class="empty" id="empty" hidden></p>
+  </section>
 </main>
+
+<footer class="foot">
+  <p id="foot-text"></p>
+  <p><a href="https://github.com/TIANSHUUU/book-travel-maps" id="foot-source">GitHub</a></p>
+</footer>
+
+<img class="mascot" id="mascot" alt="" hidden>
 <script src="books/catalog.js"></script>
-<script src="assets/shelf.js"></script>
+<script src="assets/logic.js"></script>
+<script src="assets/home.js"></script>
 </body>
 </html>

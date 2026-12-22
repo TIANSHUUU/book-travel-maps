@@ -126,3 +126,47 @@ test('spoiler checks: later legs and country codes stay within progress', () => 
     l.from === 'machu-picchu' && l.to === 'cusco' && l.mode === 'train' && l.chapter === 3));
   assert.deepEqual(BL.visibleCountryCodes(book, 1), ['PE']);
 });
+
+test('haversineKm measures great-circle distance', () => {
+  assert.ok(Math.abs(BL.haversineKm([0, 0], [0, 1]) - 111.19) < 0.5);
+  assert.equal(BL.haversineKm([10, 20], [10, 20]), 0);
+});
+
+test('bookStats counts the whole book and sums legs by mode', () => {
+  const s = BL.bookStats(book);
+  assert.equal(s.chapters, 3);
+  assert.equal(s.places, 7);
+  assert.deepEqual(s.countries, ['PE', 'BO']);
+  assert.equal(s.firstPlace, 'lima');
+  assert.equal(s.lastPlace, 'la-paz');
+  const lima = book.places.lima, cusco = book.places.cusco;
+  assert.ok(Math.abs(s.kmByMode.plane - BL.haversineKm([lima.lat, lima.lng], [cusco.lat, cusco.lng])) < 1e-9);
+  const sum = Object.values(s.kmByMode).reduce((a, b) => a + b, 0);
+  assert.ok(Math.abs(s.km - sum) < 1e-9);
+  assert.equal(s.topMode, 'train');
+  assert.ok(Math.abs(s.topModeShare - s.kmByMode.train / s.km) < 1e-12);
+});
+
+test('routeSketch fits the route inside the box', () => {
+  const d = BL.routeSketch(book, 100, 140, 6);
+  assert.ok(d.startsWith('M'));
+  assert.equal((d.match(/M/g) || []).length, 1);
+  const nums = d.match(/-?\d+(?:\.\d+)?/g).map(Number);
+  for (let i = 0; i < nums.length; i += 2) {
+    assert.ok(nums[i] >= 5.9 && nums[i] <= 94.1, 'x ' + nums[i]);
+    assert.ok(nums[i + 1] >= 5.9 && nums[i + 1] <= 134.1, 'y ' + nums[i + 1]);
+  }
+});
+
+test('routeSketch breaks the line where no travel is drawn', () => {
+  const tiny = {
+    chapters: [
+      { n: 1, stops: [{ place: 'a' }, { place: 'b', mode: 'train' }] },
+      { n: 2, stops: [{ place: 'b' }, { place: 'c' }, { place: 'd', mode: 'bus' }] }
+    ],
+    places: { a: { lat: 0, lng: 0 }, b: { lat: 1, lng: 1 }, c: { lat: 2, lng: 0 }, d: { lat: 3, lng: 1 } }
+  };
+  const d = BL.routeSketch(tiny, 50, 50, 2);
+  assert.equal((d.match(/M/g) || []).length, 2);
+  assert.equal((d.match(/L/g) || []).length, 2);
+});

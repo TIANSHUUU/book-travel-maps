@@ -21,7 +21,7 @@
    - 识别结果有错字（“一”和“十”、破折号认成“一一”、生僻地名），读的时候要结合上下文判断，地名尤其要核对。
 2. 建数据文件：`python3 tools/book_data.py new books/<id>.js --id <id> --title <中文书名> --author <作者> --year <旅行年份> --original-title <原书名> --author-original <作者原名>`。旅行年份要从书里核实。
 3. 一章一章地做，步骤见下面的“加一章”。
-4. 前两章做完后，在 `books/catalog.js` 里加一条：`{"id": ..., "title": ..., "original_title": ..., "author": ..., "travel_year": ..., "region": "地区，用顿号隔开"}`。
+4. 前两章做完后，在 `books/catalog.js` 里加一条：`{"id": ..., "title": ..., "original_title": ..., "author": ..., "travel_year": ..., "region": "地区，用顿号隔开"}`。主页是中英双语的车票卡片，再补上英文字段：`title_en`、`author_en`、`region_en`（中文书可加拼音 `subtitle_en`），以及车票上的起止地名 `from`、`to`、`from_en`、`to_en`。章数、地点数、公里数和路线轮廓由主页从数据文件自动算出，不用手写。
 5. 全部章节做完后运行 `python3 tools/check_book.py books/<id>.js --geocode`（每个地点大约一秒，放到后台跑），逐条处理警告。
 6. 在内置浏览器里检查，提交，然后 `git push`。
 

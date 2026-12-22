@@ -138,6 +138,91 @@
       .filter(Boolean);
   }
 
+  function haversineKm(a, b) {
+    var r = Math.PI / 180;
+    var dLat = (b[0] - a[0]) * r;
+    var dLng = (b[1] - a[1]) * r;
+    var h = Math.pow(Math.sin(dLat / 2), 2) +
+      Math.cos(a[0] * r) * Math.cos(b[0] * r) * Math.pow(Math.sin(dLng / 2), 2);
+    return 2 * 6371 * Math.asin(Math.sqrt(h));
+  }
+
+  function latLng(book, id) {
+    var p = book.places[id];
+    return [p.lat, p.lng];
+  }
+
+  // Whole-book numbers for the bookshelf: chapters, places, countries and
+  // distance per travel mode (same legs as the map draws).
+  function bookStats(book) {
+    var kmByMode = {};
+    var km = 0;
+    buildLegs(book, Infinity).forEach(function (leg) {
+      var d = haversineKm(latLng(book, leg.from), latLng(book, leg.to));
+      kmByMode[leg.mode] = (kmByMode[leg.mode] || 0) + d;
+      km += d;
+    });
+    var topMode = null;
+    Object.keys(kmByMode).forEach(function (mode) {
+      if (topMode === null || kmByMode[mode] > kmByMode[topMode]) topMode = mode;
+    });
+    var chapters = sortedChapters(book);
+    var lastChapter = chapters[chapters.length - 1];
+    var ids = visiblePlaceIds(book, Infinity);
+    return {
+      chapters: chapters.length,
+      places: ids.length,
+      countries: visibleCountryCodes(book, Infinity),
+      km: km,
+      kmByMode: kmByMode,
+      topMode: topMode,
+      topModeShare: topMode ? kmByMode[topMode] / km : 0,
+      firstPlace: ids.length ? ids[0] : null,
+      lastPlace: lastChapter ? lastChapter.stops[lastChapter.stops.length - 1].place : null
+    };
+  }
+
+  // SVG path of the whole route fitted into width x height (minus pad),
+  // breaking the line wherever the map draws no leg.
+  function routeSketch(book, width, height, pad) {
+    pad = pad === undefined ? 4 : pad;
+    var pts = [];
+    var prev = null;
+    sortedChapters(book).forEach(function (ch) {
+      ch.stops.forEach(function (stop) {
+        if (prev !== null && !stop.mode) {
+          if (stop.place === prev) return;
+          pts.push(null);
+        }
+        pts.push(latLng(book, stop.place));
+        prev = stop.place;
+      });
+    });
+    var real = pts.filter(Boolean);
+    if (!real.length) return '';
+    var lat0 = real.reduce(function (sum, q) { return sum + q[0]; }, 0) / real.length;
+    var k = Math.cos(lat0 * Math.PI / 180);
+    var xs = real.map(function (q) { return q[1] * k; });
+    var ys = real.map(function (q) { return -q[0]; });
+    var minX = Math.min.apply(null, xs), maxX = Math.max.apply(null, xs);
+    var minY = Math.min.apply(null, ys), maxY = Math.max.apply(null, ys);
+    var spanX = maxX - minX || 1e-9;
+    var spanY = maxY - minY || 1e-9;
+    var scale = Math.min((width - 2 * pad) / spanX, (height - 2 * pad) / spanY);
+    var ox = (width - (maxX - minX) * scale) / 2;
+    var oy = (height - (maxY - minY) * scale) / 2;
+    var d = [];
+    var move = true;
+    pts.forEach(function (q) {
+      if (!q) { move = true; return; }
+      var x = ox + (q[1] * k - minX) * scale;
+      var y = oy + (-q[0] - minY) * scale;
+      d.push((move ? 'M' : 'L') + x.toFixed(1) + ' ' + y.toFixed(1));
+      move = false;
+    });
+    return d.join(' ');
+  }
+
   var api = {
     MODES: MODES,
     parseBookId: parseBookId,
@@ -153,7 +238,10 @@
     yearLabel: yearLabel,
     googleMapsUrl: googleMapsUrl,
     wikiUrl: wikiUrl,
-    paragraphs: paragraphs
+    paragraphs: paragraphs,
+    haversineKm: haversineKm,
+    bookStats: bookStats,
+    routeSketch: routeSketch
   };
 
   if (typeof module === 'object' && module.exports) {

@@ -1,0 +1,165 @@
+/* Bookshelf page: two-colour risograph print look, sister site of the coffee tracker. */
+:root {
+  --paper: oklch(96.5% 0.014 95);
+  --paper-2: oklch(93% 0.022 92);
+  --card: oklch(98.6% 0.008 95);
+  --ink: oklch(22% 0.03 255);
+  --muted: oklch(46% 0.03 255);
+  --orange: oklch(67% 0.205 47);
+  --blue: oklch(47% 0.15 252);
+  --rule: oklch(80% 0.03 250);
+  --font-display: "Bricolage Grotesque", "Noto Sans SC", system-ui, sans-serif;
+  --font-body: "Space Grotesk", "Noto Sans SC", "PingFang SC", system-ui, sans-serif;
+  --font-mono: "Space Mono", ui-monospace, "SFMono-Regular", monospace;
+  --font-cjk: "Noto Sans SC", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  color-scheme: light;
+}
+* { box-sizing: border-box; min-width: 0; }
+html { background: var(--paper); }
+body.home {
+  margin: 0;
+  color: var(--ink);
+  font: 16px/1.6 var(--font-body);
+  background-color: var(--paper);
+  background-image: radial-gradient(color-mix(in oklch, var(--ink) 10%, transparent) 0.7px, transparent 1.1px);
+  background-size: 7px 7px;
+  overflow-x: clip;
+}
+a { color: inherit; }
+button { font: inherit; cursor: pointer; }
+:focus-visible { outline: 3px solid var(--blue); outline-offset: 3px; }
+[hidden] { display: none !important; }
+.mono, .stats, .ticket-no, .chip, .ticket-nums, .stamp span, .lang button, .shelf-title, .foot {
+  font-family: var(--font-mono);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+/* top bar */
+.topbar {
+  display: flex; align-items: center; gap: 16px;
+  max-width: 1120px; margin: 0 auto; padding: 14px 20px;
+  border-bottom: 3px solid var(--ink);
+}
+.brand { display: flex; align-items: center; gap: 12px; text-decoration: none; }
+.avatar {
+  width: 44px; height: 44px; flex: none; border-radius: 50%;
+  border: 2px dashed var(--orange);
+  background: center / cover no-repeat;
+}
+.avatar.has-image { border: 2px solid var(--ink); }
+.wordmark { font: 800 clamp(1.15rem, 2.4vw + 0.6rem, 1.9rem)/1 var(--font-display); letter-spacing: -0.02em; white-space: nowrap; }
+.wordmark em { font-style: normal; color: var(--orange); }
+.wordmark .emoji { font-size: 0.85em; }
+.lang { margin-left: auto; display: flex; border: 2px solid var(--ink); }
+.lang button { border: 0; background: transparent; color: var(--ink); padding: 6px 12px; font-size: 13px; min-height: 36px; }
+.lang button[aria-pressed="true"] { background: var(--ink); color: var(--paper); }
+
+/* hero */
+.page { max-width: 1120px; margin: 0 auto; padding: 0 20px; }
+.hero { position: relative; padding: clamp(2.5rem, 7vw, 5rem) 0 2rem; border-bottom: 3px solid var(--ink); }
+.stamp {
+  position: absolute; right: 4px; top: clamp(1.2rem, 4vw, 2.6rem);
+  width: 118px; height: 118px; border-radius: 50%;
+  border: 2px solid var(--blue);
+  box-shadow: inset 0 0 0 5px var(--paper), inset 0 0 0 7px var(--blue);
+  color: var(--blue);
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  transform: rotate(-12deg);
+  background: color-mix(in oklch, var(--paper) 85%, transparent);
+}
+.stamp b { font: 800 2.4rem/1 var(--font-display); }
+.stamp span { font-size: 10px; text-align: center; line-height: 1.3; margin-top: 4px; }
+.headline {
+  position: relative; display: inline-block; margin: 0; max-width: calc(100% - 130px);
+  font: 900 clamp(3.4rem, 12vw, 8rem)/1.02 var(--font-cjk);
+  letter-spacing: 0.02em;
+}
+.headline.is-latin { font-family: var(--font-display); font-weight: 800; letter-spacing: -0.035em; }
+.headline .ink {
+  position: relative; z-index: 1; color: var(--ink);
+  /* a ring of paper between the ink and the orange, like a clean print gap */
+  text-shadow:
+    0.035em 0 var(--paper), -0.035em 0 var(--paper), 0 0.035em var(--paper), 0 -0.035em var(--paper),
+    0.025em 0.025em var(--paper), -0.025em -0.025em var(--paper), 0.025em -0.025em var(--paper), -0.025em 0.025em var(--paper);
+}
+.headline .misprint { position: absolute; left: 0.07em; top: 0.07em; width: 100%; z-index: 0; color: var(--orange); }
+.lede { font-size: clamp(1.05rem, 0.6vw + 0.95rem, 1.3rem); max-width: 34em; margin: 1.4rem 0 1.2rem; }
+.stats { font-size: 13px; display: flex; flex-wrap: wrap; gap: 6px 12px; margin: 0; }
+.stats .sep { color: var(--rule); }
+.stats .total { color: var(--orange); }
+
+/* shelf */
+.shelf { padding: 2.6rem 0 3rem; }
+.shelf-title {
+  display: inline-block; margin: 0 0 2rem; padding: 6px 14px;
+  background: var(--blue); color: var(--paper);
+  font-size: 15px; font-weight: 700;
+  box-shadow: 6px 6px 0 var(--orange);
+}
+.tickets { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 440px), 1fr)); gap: 2.4rem 2.2rem; }
+.ticket {
+  position: relative; display: grid; grid-template-columns: minmax(0, 1fr) 128px;
+  background: var(--card); border: 2px solid var(--ink);
+  text-decoration: none; color: inherit;
+  box-shadow: 10px 10px 0 -2px var(--paper), 10px 10px 0 0 var(--orange);
+  transition: transform 0.18s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.18s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.ticket:hover { transform: translate(-3px, -3px); box-shadow: 13px 13px 0 -2px var(--paper), 13px 13px 0 0 var(--orange); }
+.ticket-main { padding: 1.1rem 1.25rem 1.2rem; display: flex; flex-direction: column; gap: 0.35rem; }
+.ticket-no { font-size: 11px; color: var(--orange); font-weight: 700; }
+.ticket-title { margin: 0.1rem 0 0; font: 900 1.75rem/1.15 var(--font-cjk); }
+.ticket-title.is-latin { font: 800 1.6rem/1.1 var(--font-display); letter-spacing: -0.02em; }
+.ticket-sub { margin: 0; font-size: 0.85rem; color: var(--muted); }
+.ticket-route { margin: 0.55rem 0 0.2rem; font-weight: 700; font-size: 1.02rem; }
+.ticket-route .arrow { color: var(--orange); margin: 0 0.35em; }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.chip { font-size: 11px; border: 1.5px solid var(--blue); color: var(--blue); padding: 1px 7px; }
+.chip.warn { border-color: var(--orange); color: var(--orange); }
+.ticket-nums { font-size: 11.5px; margin-top: 0.6rem; padding-top: 0.55rem; border-top: 1.5px dashed var(--ink); }
+.ticket-cta {
+  align-self: flex-start; margin-top: 0.7rem; padding: 7px 14px;
+  background: var(--ink); color: var(--paper); font-size: 0.9rem; font-weight: 700;
+}
+.ticket:hover .ticket-cta { background: var(--orange); }
+.ticket-stub {
+  position: relative; border-left: 2px dashed var(--ink); background: var(--paper-2);
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; padding: 12px 8px;
+}
+.ticket-stub::before, .ticket-stub::after {
+  content: ""; position: absolute; left: -11px; width: 20px; height: 20px; border-radius: 50%;
+  background: var(--paper); border: 2px solid var(--ink);
+}
+.ticket-stub::before { top: -11px; }
+.ticket-stub::after { bottom: -11px; }
+.ticket-stub svg { width: 100%; max-width: 104px; height: auto; }
+.ticket-stub .route { fill: none; stroke: var(--orange); stroke-width: 3.2; stroke-linejoin: round; stroke-linecap: round; }
+.ticket-stub .start { fill: var(--ink); }
+.ticket-stub .end { fill: var(--blue); }
+.ticket-stub .stub-label { font: 700 10px var(--font-mono); letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); }
+.empty { color: var(--muted); }
+
+/* footer and mascot */
+.foot {
+  max-width: 1120px; margin: 0 auto; padding: 1.4rem 20px 2.4rem;
+  border-top: 3px solid var(--ink); font-size: 11.5px; line-height: 1.7; color: var(--muted);
+}
+.foot p { margin: 0 0 0.4rem; max-width: 70em; }
+.foot a { color: var(--blue); }
+.mascot { position: fixed; right: -3vw; bottom: -4vh; width: min(40vw, 440px); opacity: 0.13; pointer-events: none; z-index: -1; }
+
+@media (max-width: 640px) {
+  .stamp { width: 86px; height: 86px; top: 0.9rem; }
+  .stamp b { font-size: 1.8rem; }
+  .stamp span { font-size: 8px; }
+  .hero { padding-top: 6.6rem; }
+  .topbar { gap: 10px; }
+  .avatar { width: 36px; height: 36px; }
+  .headline { max-width: 100%; }
+  .ticket { grid-template-columns: minmax(0, 1fr) 92px; }
+  .ticket-title { font-size: 1.45rem; }
+  .ticket-title.is-latin { font-size: 1.35rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .ticket, .ticket:hover { transition: none; transform: none; }
+}
