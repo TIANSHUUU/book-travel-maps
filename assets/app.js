@@ -61,6 +61,7 @@
     $('book-meta').textContent = book.author + (book.travel_year ? ' · ' + book.travel_year + ' 年旅行' : '');
     $('drawer-toggle').addEventListener('click', toggleDrawer);
     syncDrawerState();
+    window.addEventListener('resize', keepAttributionVisible);
     document.addEventListener('keydown', function (e) {
       if (e.key === 'Escape' && state.place && !$('card').hidden) {
         state.place = null;
@@ -145,6 +146,22 @@
         mapView.resize();
       }
     });
+    keepAttributionVisible();
+  }
+
+  // On narrow screens the card is a bottom sheet; lift it above the map's
+  // bottom controls so the base-map attribution (a licence condition) stays visible.
+  function keepAttributionVisible() {
+    var card = $('card');
+    if (card.hidden || !window.matchMedia('(max-width: 760px)').matches) {
+      card.style.bottom = '';
+      return;
+    }
+    var lift = 0;
+    document.querySelectorAll('#map .leaflet-bottom').forEach(function (c) {
+      lift = Math.max(lift, c.offsetHeight);
+    });
+    card.style.bottom = lift + 'px';
   }
 
   function toggleDrawer() {
