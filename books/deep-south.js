@@ -938,6 +938,259 @@ window.BOOK_DATA["deep-south"] = {
           "mode": "car"
         }
       ]
+    },
+    {
+      "n": 67,
+      "title": "泥泞季节",
+      "summary": "早春冰雪消融，作者家门外一片泥泞。他踩着湿草地上车，开了两天南下，重返南卡罗来纳。",
+      "stops": [
+        {
+          "place": "cape-cod-ma"
+        },
+        {
+          "place": "fredericksburg-va",
+          "mode": "car"
+        },
+        {
+          "place": "aiken-sc",
+          "mode": "car"
+        }
+      ]
+    },
+    {
+      "n": 68,
+      "title": "艾肯镇的障碍马赛",
+      "summary": "作者赶上艾肯一年中最热闹的春季障碍马赛周末：盛装、帐篷宴会和冷雨中的狂欢。镇上黑人占三分之一，却大多住在破旧的街区，几乎不在这场庆典里。",
+      "stops": [
+        {
+          "place": "aiken-sc"
+        },
+        {
+          "place": "hotel-aiken"
+        },
+        {
+          "place": "aiken-racecourse"
+        }
+      ]
+    },
+    {
+      "n": 69,
+      "title": "一个种族隔离主义者的秘密生活",
+      "summary": "作者讲述长期鼓吹种族隔离的参议员斯特罗姆·瑟蒙德的往事：他与家中黑人女佣生有一女埃茜·梅，这个女儿直到他去世后才公开身世。",
+      "stops": [
+        {
+          "place": "aiken-sc"
+        },
+        {
+          "place": "edgefield-sc"
+        }
+      ]
+    },
+    {
+      "n": 70,
+      "title": "核电厂：“变异的蜘蛛”",
+      "summary": "艾肯人闲谈里的萨凡纳河核设施有泄漏、怪动物和保密传闻。作者查对官方记录和记者报告后认为实情更让人心惊，然后沿原子路穿过厂区离开。",
+      "stops": [
+        {
+          "place": "aiken-sc"
+        },
+        {
+          "place": "atomic-road-srs",
+          "mode": "car"
+        }
+      ]
+    },
+    {
+      "n": 71,
+      "title": "南方小说的奇特风格",
+      "summary": "作者评说南方小说：从考德威尔、福克纳到奥康纳、麦卡勒斯和波蒂斯，怪人怪事写得很多，种族暴力和贫困却往往被回避。他更看重玛丽·沃德·布朗和威廉·马奇的写实。",
+      "stops": [
+        {
+          "place": "atomic-road-srs"
+        }
+      ]
+    },
+    {
+      "n": 72,
+      "title": "爱之屋的大麻烦：“被指控等于有罪”",
+      "summary": "雨夜里，作者在奥兰治堡与威尔金·约翰逊牧师吃饭。约翰逊为种族隔离派政客开脱，又说起老友、阿伦达一位主教被指控猥亵未成年人。",
+      "stops": [
+        {
+          "place": "blackville-sc"
+        },
+        {
+          "place": "denmark-sc",
+          "mode": "car"
+        },
+        {
+          "place": "orangeburg-sc",
+          "mode": "car"
+        }
+      ]
+    },
+    {
+      "n": 73,
+      "title": "隐含主题的布道：“如果没有经历我的风暴，我又会怎么做？”",
+      "summary": "约翰逊在启示录事工教堂以“风暴”为题布道，不点名地劝教众不要抛弃被指控的主教。",
+      "stops": [
+        {
+          "place": "revelation-ministries-sycamore"
+        }
+      ]
+    },
+    {
+      "n": 74,
+      "title": "新月汽车旅馆",
+      "summary": "作者第三次来到阿伦达，发现一些地方有了起色，废弃模样的新月汽车旅馆里竟住着人。他也看到了小镇体面富裕的一角。",
+      "stops": [
+        {
+          "place": "allendale-sc",
+          "mode": "car"
+        },
+        {
+          "place": "crescent-motel-allendale"
+        },
+        {
+          "place": "christiana-estates",
+          "mode": "car"
+        }
+      ]
+    },
+    {
+      "n": 75,
+      "title": "吟诵谢恩祷告",
+      "summary": "威尔伯·凯福带作者走访住房项目的家庭前，两人边吃午饭边谈阿伦达县的贫困和出路。",
+      "stops": [
+        {
+          "place": "allendale-sc"
+        }
+      ]
+    },
+    {
+      "n": 76,
+      "title": "刀锋路",
+      "summary": "凯福带作者沿阿伦达最贫困地带的刀锋路（Razor Road）看一间住过六代人的老木屋。",
+      "stops": [
+        {
+          "place": "allendale-sc"
+        }
+      ]
+    },
+    {
+      "n": 77,
+      "title": "花径",
+      "summary": "在一片叫“花径”的泥泞空地上，作者走进一户四代同堂的人家。",
+      "stops": [
+        {
+          "place": "allendale-sc"
+        }
+      ]
+    },
+    {
+      "n": 78,
+      "title": "跌跤",
+      "summary": "作者离开阿伦达，一路开到亚拉巴马的格林斯伯勒，在那里重重摔了一跤。",
+      "stops": [
+        {
+          "place": "atomic-road-srs",
+          "mode": "car"
+        },
+        {
+          "place": "aiken-sc",
+          "mode": "car"
+        },
+        {
+          "place": "augusta-ga",
+          "mode": "car"
+        },
+        {
+          "place": "talladega-al",
+          "mode": "car"
+        },
+        {
+          "place": "childersburg-al",
+          "mode": "car"
+        },
+        {
+          "place": "greensboro-al",
+          "mode": "car"
+        },
+        {
+          "place": "demopolis-al",
+          "mode": "car"
+        }
+      ]
+    },
+    {
+      "n": 79,
+      "title": "福内尔·麦西",
+      "summary": "在汤比格比河边的迪莫波利斯，作者遇到一个一心想离开家乡的大学生。",
+      "stops": [
+        {
+          "place": "demopolis-al"
+        }
+      ]
+    },
+    {
+      "n": 80,
+      "title": "典当行",
+      "summary": "迪莫波利斯以南北战争前的大宅出名，可镇上最热闹的地方是一家典当行。",
+      "stops": [
+        {
+          "place": "demopolis-al"
+        },
+        {
+          "place": "trade-and-traffic-demopolis"
+        }
+      ]
+    },
+    {
+      "n": 81,
+      "title": "“血流得像只猪”",
+      "summary": "作者沿乡间道路回到紫荆盛开的格林斯伯勒，在街边长凳上听一位独臂老人讲从前的农家生活。",
+      "stops": [
+        {
+          "place": "greensboro-al",
+          "mode": "car"
+        }
+      ]
+    },
+    {
+      "n": 82,
+      "title": "麻木的绝望",
+      "summary": "兰德尔·科博约作者去见九十五岁的短篇小说家玛丽·沃德·布朗。出发前，两人在他堆满书的家里聊书，也聊到他的抑郁症。",
+      "stops": [
+        {
+          "place": "greensboro-al"
+        }
+      ]
+    },
+    {
+      "n": 83,
+      "title": "“你需要的是边缘共振”",
+      "summary": "作者和兰德尔到汉堡接上玛丽·沃德·布朗，在马里恩的洛蒂餐厅吃午饭，听她谈写作、童年和种族隔阂。大约一个月后她去世了。",
+      "stops": [
+        {
+          "place": "marion-al",
+          "mode": "car"
+        },
+        {
+          "place": "hamburg-al",
+          "mode": "car"
+        },
+        {
+          "place": "lotties-marion",
+          "mode": "car"
+        },
+        {
+          "place": "hamburg-al",
+          "mode": "car"
+        },
+        {
+          "place": "greensboro-al",
+          "mode": "car"
+        }
+      ]
     }
   ],
   "places": {
@@ -1032,6 +1285,10 @@ window.BOOK_DATA["deep-south"] = {
         {
           "chapter": 44,
           "text": "家门外冰柱垂挂、雪积得又厚又硬，气温零下。作者巴不得立刻离开寒冷，上路开始冬天的旅行。"
+        },
+        {
+          "chapter": 67,
+          "text": "化雪和雨水排不下去，草坪成了泥坑，树皮上留着野鼠啃过的齿印，球茎刚刚冒芽。作者把行李放上后座，开始春天的旅行。"
         }
       ],
       "then_now": "科德角至今仍是热门的避暑度假地。"
@@ -1361,6 +1618,22 @@ window.BOOK_DATA["deep-south"] = {
         {
           "chapter": 51,
           "text": "作者在一家加油站便利店付款时见到苏雷什·帕特尔。帕特尔两年前从印度古吉拉特邦的布罗奇移居来此，在印度原是药剂师。"
+        },
+        {
+          "chapter": 74,
+          "text": "电影院在修缮，南方主街上新开了黑人经营的“卡罗来纳餐厅”；奥斯瓦尔德大道上的爱之屋教堂却大门紧锁。作者反省说，走马观花的一次性游记常常失真。"
+        },
+        {
+          "chapter": 75,
+          "text": "在“尝尝看”餐厅，凯福说他的项目预算只有十万美元，靠修缮房屋出租自负盈亏。他说家具厂、纺织厂的岗位都搬去了中国和印度，并盼着退休人士来买地安家。"
+        },
+        {
+          "chapter": 76,
+          "text": "屋主梅尔文在这间屋里出生，住了五十六年，去年在凯福帮助下搬进两条街外的新房。老屋靠井水，厕所在屋外，堆满杂物，气味刺鼻。"
+        },
+        {
+          "chapter": 77,
+          "text": "暖和的春日里，一家人挤在开着煤气取暖器的小屋里看肥皂剧，屋顶漏水，厨房天花板塌了。女儿杰西卡带他们看房间，说九个人住在这里；凯福记下要修的地方，但说没有钱推倒重建。"
         }
       ]
     },
@@ -1381,6 +1654,10 @@ window.BOOK_DATA["deep-south"] = {
         {
           "chapter": 19,
           "text": "两人在路边的“露比星期二”餐馆吃饭长谈，约翰逊再次请作者去教堂看看。"
+        },
+        {
+          "chapter": 72,
+          "text": "在“露比星期二”，约翰逊说瑟蒙德那类言论只是“南方人做事就是这样”。他认为主教的案子是误会，但光是被指控就足以毁掉一个人；据原书注释，2014年对方撤回指控，案件悬而未决。"
         }
       ],
       "then_now": "当地的州立黑人大学至今仍纪念1968年事件中的遇难学生。"
@@ -1432,6 +1709,18 @@ window.BOOK_DATA["deep-south"] = {
         {
           "chapter": 20,
           "text": "守卫不肯回答问题。天色已晚，作者打算下次来时再仔细看。"
+        },
+        {
+          "chapter": 70,
+          "text": "沿路是松林，萨凡纳河在树间闪现。记者特伦托在报告中认为，这里存放着大量武器级钚，却只靠私营安保公司和铁丝网守卫。"
+        },
+        {
+          "chapter": 71,
+          "text": "考德威尔少年时住过的佐治亚小镇雷恩斯就在河对岸以西，作者由此谈起《烟草路》和“南方哥特”传统。"
+        },
+        {
+          "chapter": 78,
+          "text": "回程再走原子路。"
         }
       ]
     },
@@ -1531,6 +1820,18 @@ window.BOOK_DATA["deep-south"] = {
         {
           "chapter": 56,
           "text": "作者把车停在科博家草坪上。科博视力极差，仍爱买书，是作者南方之行中唯一事先读过他作品的人。他批评后来回访佃农后代的那两位作者有偏见，认为现在的情况比他们当年来时好得多，并建议作者以后去见96岁上下的短篇小说家玛丽·沃德·布朗。"
+        },
+        {
+          "chapter": 78,
+          "text": "在69号公路和国家大道交会处的一家破旅馆外，作者从人行道跌进水泥涵洞，手臂和双手擦破流血。他到附近药店买来用品自己包扎。"
+        },
+        {
+          "chapter": 81,
+          "text": "在“馅饼实验室”附近的长凳上，弗洛伊德·泰勒说自己打松鼠时猎枪走火轰掉了胳膊。他讲起佃租土地、用骡子犁地、自熬糖浆和熏肉，也说这里如今仍难找工作。"
+        },
+        {
+          "chapter": 82,
+          "text": "几近失明的兰德尔靠有声书继续阅读，正听着普鲁斯特的最后一卷。他说自己一辈子受抑郁困扰，最近几天连床都起不来，但仍打起精神订好了午餐座位。"
         }
       ]
     },
@@ -1588,6 +1889,18 @@ window.BOOK_DATA["deep-south"] = {
         {
           "chapter": 35,
           "text": "西行途中经过这里。"
+        },
+        {
+          "chapter": 78,
+          "text": "他给自己放一天假，开到这里找了家汽车旅馆，一觉睡了十二个小时。"
+        },
+        {
+          "chapter": 79,
+          "text": "学会计的福内尔·麦西口音极重，说自己从没出过亚拉巴马，想去纽约或任何别的地方。城外的棚屋和活动房让人看不出身处什么年代。"
+        },
+        {
+          "chapter": 80,
+          "text": "作者写到布拉夫大宅等奴隶建造的豪宅，也写到棚屋、停业的影院和挣扎求生的商铺。"
         }
       ],
       "then_now": "2020年人口普查时约7200人。"
@@ -2066,6 +2379,10 @@ window.BOOK_DATA["deep-south"] = {
         {
           "chapter": 48,
           "text": "教堂斜对面是一座挂着邦联旗的礼拜堂。堂内约三百人逐一向这位外来客问好拥抱；平日做律师的威尔金·小约翰逊以牧师身份布道，反复宣讲上帝对每个人早有计划。"
+        },
+        {
+          "chapter": 73,
+          "text": "这个星期天座位只坐了一半，教众少见地持保留态度，直到布道后段才热烈响应。约翰逊讲起自己当年是一百名白人学生中唯一的黑人；此后不久他宣布不为主教辩护，但帮对方找了别的律师。"
         }
       ],
       "then_now": "没有查到关于这座教堂现状的公开资料。"
@@ -2099,6 +2416,10 @@ window.BOOK_DATA["deep-south"] = {
         {
           "chapter": 52,
           "text": "作者从塔拉德加国家森林出来走乡村公路，经柴尔德斯堡时天色阴沉、下着冷雨。"
+        },
+        {
+          "chapter": 78,
+          "text": "又一次经过。"
         }
       ],
       "then_now": "今天仍是塔拉德加县的一座小城。"
@@ -2463,6 +2784,270 @@ window.BOOK_DATA["deep-south"] = {
         {
           "chapter": 66,
           "text": "田纳西东部很冷，接着下起小雪，公路旁的山崖上挂着粗大的冰柱。"
+        }
+      ]
+    },
+    "fredericksburg-va": {
+      "name": "弗雷德里克斯堡",
+      "name_original": "Fredericksburg, Virginia",
+      "country": "US",
+      "lat": 38.3032,
+      "lng": -77.4605,
+      "precision": "exact",
+      "about": "弗吉尼亚州拉帕汉诺克河畔的小城，大致位于华盛顿和里士满之间。南北战争中这一带发生过多场大战。",
+      "then_now": "老城区保存完好，周边的战场由国家公园管理局管理。",
+      "wiki": "https://zh.wikipedia.org/wiki/弗雷德里克斯堡_(弗吉尼亚州)",
+      "visits": [
+        {
+          "chapter": 67,
+          "text": "开了五百八十英里后，作者在这里睡了一觉。"
+        }
+      ]
+    },
+    "aiken-sc": {
+      "name": "艾肯",
+      "name_original": "Aiken, South Carolina",
+      "country": "US",
+      "lat": 33.5604,
+      "lng": -81.7196,
+      "precision": "exact",
+      "about": "南卡罗来纳西部的小城，由棉花种植园发展而来，街道异常宽阔，多为林荫道。它长期是北方富人的过冬地，以养马、马球和猎狐闻名，附近有萨凡纳河核设施。",
+      "then_now": "赛马、马球等马术传统延续至今，春秋两季仍举办障碍马赛。",
+      "wiki": "https://en.wikipedia.org/wiki/Aiken,_South_Carolina",
+      "visits": [
+        {
+          "chapter": 67,
+          "text": "又开了四百五十英里，作者离开州际公路，沿开着山茱萸、杜鹃和紫荆的乡村道路驶向艾肯。"
+        },
+        {
+          "chapter": 68,
+          "text": "作者住进镇边的“天天客栈”汽车旅馆，老板是自称麦克的帕特尔先生。他看到镇中心的豪宅林荫道和外围黑人的狭长小屋对比鲜明。"
+        },
+        {
+          "chapter": 69,
+          "text": "作者到来前几个月，《艾肯标准报》刊登了埃茜·梅的讣告。她1925年生在艾肯，由亲戚抚养长大，十六岁才见到生父；瑟蒙德此后私下资助她，她到2003年才公开此事。"
+        },
+        {
+          "chapter": 70,
+          "text": "格里高利说，上世纪五十年代政府为建厂迁走了丹巴顿镇等地的几千居民；他的朋友威利认为当地癌症和畸形高发。一位休假军人则说，林子和河里的动物颜色很怪。"
+        },
+        {
+          "chapter": 78,
+          "text": "途经这里，继续西行。"
+        }
+      ]
+    },
+    "hotel-aiken": {
+      "name": "艾肯大酒店",
+      "name_original": "Hotel Aiken, 235 Richland Avenue West, Aiken",
+      "country": "US",
+      "lat": 33.5612,
+      "lng": -81.7221,
+      "precision": "exact",
+      "about": "艾肯镇中心主街上的老式旅馆，建于1898年。书中说它宽敞简洁，有英国驿站式的朴实。",
+      "then_now": "酒店后来年久失修、停止营业。2025年市议会通过了改造方案，2026年施工已经开始。",
+      "visits": [
+        {
+          "chapter": 68,
+          "text": "前台阿曼达提醒他，这个周末两个酒吧加现场乐队会闹到凌晨两点，想睡觉得另找地方。在酒店酒吧，格里高利·杰弗逊说，他年轻时这里还是个种族隔离的镇子，现在哪里都能去了。"
+        }
+      ]
+    },
+    "aiken-racecourse": {
+      "name": "艾肯跑马场",
+      "name_original": "Ford Conger Field, Powderhouse Road, Aiken",
+      "country": "US",
+      "lat": 33.5377,
+      "lng": -81.708,
+      "precision": "approx",
+      "about": "艾肯春季障碍马赛当时使用的赛场。这项赛事1930年开始举办，中间停办多年，1967年重开。坐标取后来名为布鲁斯场的马术场地。",
+      "then_now": "这块场地后来改建为马术公园“布鲁斯场”，障碍马赛已迁到里奇兰大道东段的新场地。",
+      "visits": [
+        {
+          "chapter": 68,
+          "text": "赛前黄昏，为晚宴泊车的兄弟会学生陪作者看盛装宾客走进大帐篷，每人餐费一百二十美元。比赛当天下着冷雨，上千人照样在帐篷和烤肉架旁喝酒作乐，有陌生人坚持请他喝一杯。"
+        }
+      ]
+    },
+    "edgefield-sc": {
+      "name": "埃奇菲尔德",
+      "name_original": "Edgefield, South Carolina",
+      "country": "US",
+      "lat": 33.7896,
+      "lng": -81.9296,
+      "precision": "exact",
+      "about": "南卡罗来纳西部的小镇，埃奇菲尔德县县治，在艾肯以北，周围多桃园。斯特罗姆·瑟蒙德的家乡。",
+      "then_now": "镇中心的法院广场上立着瑟蒙德的铜像。",
+      "wiki": "https://en.wikipedia.org/wiki/Edgefield,_South_Carolina",
+      "visits": [
+        {
+          "chapter": 69,
+          "text": "瑟蒙德1902年生在这里，埃茜·梅的母亲当年就在他家帮佣。作者说，在艾肯和埃奇菲尔德，他思考着南方这种矛盾的特质。"
+        }
+      ]
+    },
+    "blackville-sc": {
+      "name": "布莱克维尔",
+      "name_original": "Blackville, South Carolina",
+      "country": "US",
+      "lat": 33.3551,
+      "lng": -81.2707,
+      "precision": "exact",
+      "about": "南卡罗来纳西南部巴恩维尔县的小镇。周围是农业地区。",
+      "then_now": "镇子附近的“治愈泉”至今有人专程去取水。",
+      "wiki": "https://en.wikipedia.org/wiki/Blackville,_South_Carolina",
+      "visits": [
+        {
+          "chapter": 72,
+          "text": "作者走乡道去奥兰治堡，途经这个小地方。"
+        }
+      ]
+    },
+    "denmark-sc": {
+      "name": "丹马克",
+      "name_original": "Denmark, South Carolina",
+      "country": "US",
+      "lat": 33.3226,
+      "lng": -81.1423,
+      "precision": "exact",
+      "about": "班贝格县的小镇，几条铁路曾在这里交会。镇上有一所历史悠久的黑人高校沃里斯。",
+      "then_now": "沃里斯学院于2022年改称沃里斯大学。",
+      "wiki": "https://en.wikipedia.org/wiki/Denmark,_South_Carolina",
+      "visits": [
+        {
+          "chapter": 72,
+          "text": "去奥兰治堡途中经过的另一个小镇。"
+        }
+      ]
+    },
+    "crescent-motel-allendale": {
+      "name": "新月汽车旅馆",
+      "name_original": "Crescent Motel, US Highway 301, Allendale",
+      "country": "US",
+      "lat": 33.005,
+      "lng": -81.3115,
+      "precision": "approx",
+      "about": "301号公路边的老汽车旅馆，在阿伦达镇中心以南。兴盛年代它有三十间客房和一个游泳池。具体门牌未能查到，坐标为大致位置。",
+      "then_now": "2014年前后的记录仍说它破败不堪但有人居住，之后的情况未能查明。",
+      "visits": [
+        {
+          "chapter": 74,
+          "text": "六十六岁的维修工利昂·威廉斯拄着拐杖照看这里，七间房有人住，周租八十美元。他说是州际公路害死了阿伦达。"
+        }
+      ]
+    },
+    "christiana-estates": {
+      "name": "克里斯蒂安娜庄园",
+      "name_original": "Christiana Estates, Allendale, South Carolina",
+      "country": "US",
+      "lat": 33.0039,
+      "lng": -81.3368,
+      "precision": "approx",
+      "about": "阿伦达镇西面的一处住宅区，大门并不起眼。书中说它是空旷地带上一片漂亮的房子。这里按名称认定为书中所说的地方，坐标为大致位置。",
+      "then_now": "它至今是一处住宅区。",
+      "visits": [
+        {
+          "chapter": 74,
+          "text": "作者开车向南几英里，看到这片从主路上望不见的漂亮住宅，说明阿伦达并非处处衰败。"
+        }
+      ]
+    },
+    "augusta-ga": {
+      "name": "奥古斯塔",
+      "name_original": "Augusta, Georgia",
+      "country": "US",
+      "lat": 33.471,
+      "lng": -81.9748,
+      "precision": "exact",
+      "about": "佐治亚州东部的城市，隔萨凡纳河与南卡罗来纳相望。以每年春天的高尔夫美国大师赛闻名。",
+      "then_now": "2024年9月飓风海伦重创全城，大量树木倒伏，停电持续多日。",
+      "wiki": "https://zh.wikipedia.org/wiki/奥古斯塔_(佐治亚州)",
+      "visits": [
+        {
+          "chapter": 78,
+          "text": "经过这里，随后横穿佐治亚州。"
+        }
+      ]
+    },
+    "talladega-al": {
+      "name": "塔拉迪加",
+      "name_original": "Talladega, Alabama",
+      "country": "US",
+      "lat": 33.4359,
+      "lng": -86.1058,
+      "precision": "exact",
+      "about": "亚拉巴马州中东部的小城，塔拉迪加县县治。城里有历史悠久的黑人高校塔拉迪加学院。",
+      "then_now": "它的名字如今更多让人想起附近的塔拉迪加超级赛道。",
+      "wiki": "https://en.wikipedia.org/wiki/Talladega,_Alabama",
+      "visits": [
+        {
+          "chapter": 78,
+          "text": "取道这里前往格林斯伯勒。"
+        }
+      ]
+    },
+    "trade-and-traffic-demopolis": {
+      "name": "“贸易与交通”典当行",
+      "name_original": "Trade and Traffic, 103 East Washington Street, Demopolis",
+      "country": "US",
+      "lat": 32.5174,
+      "lng": -87.8375,
+      "precision": "exact",
+      "about": "迪莫波利斯镇中心的典当行，位于华盛顿街和胡桃街拐角。作者说它是镇上最繁忙的商店。",
+      "then_now": "公开的持枪械执照商户名录中，这个地址仍登记着同一店名；目前是否营业未能确认。",
+      "visits": [
+        {
+          "chapter": 80,
+          "text": "华盛顿街和胡桃街拐角的这家店里，旧工具、衣物、军品和枪支摆得满满当当。早上九点多，顾客进进出出，有人拿着旧链锯来当钱。"
+        }
+      ]
+    },
+    "marion-al": {
+      "name": "马里恩",
+      "name_original": "Marion, Alabama",
+      "country": "US",
+      "lat": 32.6324,
+      "lng": -87.3192,
+      "precision": "exact",
+      "about": "亚拉巴马州佩里县县治，有军事学院和不少老教堂。科雷塔·斯科特·金在这一带长大。",
+      "then_now": "书中提到的杰德森学院已于2021年停办，马里恩军事学院仍在。",
+      "wiki": "https://en.wikipedia.org/wiki/Marion,_Alabama",
+      "visits": [
+        {
+          "chapter": 83,
+          "text": "这里的商店还开着，法院宏伟，比格林斯伯勒有生气。1965年黑人吉米·李·杰克逊在此遭州骑警枪击，事件随后促成了塞尔玛向州府蒙哥马利进发的游行。"
+        }
+      ]
+    },
+    "hamburg-al": {
+      "name": "汉堡",
+      "name_original": "Hamburg, Alabama",
+      "country": "US",
+      "lat": 32.5279,
+      "lng": -87.2864,
+      "precision": "approx",
+      "about": "佩里县马里恩以南的乡村小社区，四周是田野和树林。短篇小说家玛丽·沃德·布朗出生并长期生活在这里，她的住宅不作精确定位。",
+      "then_now": "它仍是一个房屋稀疏的乡村社区。",
+      "visits": [
+        {
+          "chapter": 83,
+          "text": "玛丽·T在她父亲1927年盖的小楼门廊上迎客，屋里满是书和画。三人举蓝莓酒相庆，聊起契诃夫和俄国小说与南方的相似。"
+        }
+      ]
+    },
+    "lotties-marion": {
+      "name": "洛蒂餐厅",
+      "name_original": "Lottie's Restaurant, 207 Washington Street, Marion",
+      "country": "US",
+      "lat": 32.6343,
+      "lng": -87.3192,
+      "precision": "exact",
+      "about": "马里恩主街上的灵魂料理餐馆，店面简朴。供应鸡肉、鲶鱼、通心粉奶酪和水煮青菜。",
+      "then_now": "公开的餐厅名录仍列着华盛顿街207号这个地址，是否营业说法不一。",
+      "visits": [
+        {
+          "chapter": 83,
+          "text": "玛丽·T说起黑人管家用酸奶救过幼年的她。谈到种族，她认为分裂仍在；兰德尔则说，比起民权斗争最激烈的年月，进步不小。"
         }
       ]
     }
