@@ -29,5 +29,20 @@ window.BOOK_CATALOG = [
     "to": "车里",
     "from_en": "Kunming",
     "to_en": "Cheli (Jinghong)"
+  },
+  {
+    "id": "deep-south",
+    "title": "美国深南之旅",
+    "original_title": "Deep South",
+    "title_en": "Deep South",
+    "author": "保罗·索鲁",
+    "author_en": "Paul Theroux",
+    "travel_year": 2012,
+    "region": "美国南部腹地",
+    "region_en": "The American Deep South",
+    "from": "科德角",
+    "to": "海伦娜",
+    "from_en": "Cape Cod",
+    "to_en": "Helena, Arkansas"
   }
 ];
