@@ -163,5 +163,51 @@ class ReviewFixesTest(unittest.TestCase):
         self.assertEqual(extract_text.main(["/nonexistent/x.pdf", "demo"]), 2)
 
 
+def make_nested_epub(path, second_anchor="s2"):
+    """A part file holding two headed sections, then a file with one more part."""
+    with tempfile.TemporaryDirectory() as d:
+        a, b = os.path.join(d, "a.epub"), os.path.join(d, "b.epub")
+        make_epub(a)
+        replace_entry(a, b, "OEBPS/Text/c1.xhtml", "<p>在波士顿上车。</p>",
+                      '<p>题词。</p><h2 class="x" id="s1">启程</h2><p>在波士顿上车。</p>'
+                      '<h2><a id="s2"></a>换车</h2><p>在纽约换车。</p>')
+        replace_entry(b, path, "OEBPS/toc.ncx", '<content src="Text/c1.xhtml#a"/>',
+                      '<content src="Text/c1.xhtml"/>'
+                      '<navPoint id="n1a"><navLabel><text>启程</text></navLabel>'
+                      '<content src="Text/c1.xhtml#s1"/></navPoint>'
+                      '<navPoint id="n1b"><navLabel><text>换车</text></navLabel>'
+                      '<content src="Text/c1.xhtml#%s"/></navPoint>' % second_anchor)
+
+
+class ByAnchorTest(unittest.TestCase):
+    def sections(self, notes=None, **kwargs):
+        with tempfile.TemporaryDirectory() as d:
+            path = os.path.join(d, "nested.epub")
+            make_nested_epub(path, **kwargs)
+            return extract_text.epub_sections(path, notes, by_anchor=True)
+
+    def test_entries_sharing_a_file_are_split_at_their_anchors(self):
+        self.assertEqual(self.sections(), [
+            ("第一章 出发", "第一章 出发\n题词。"),
+            ("启程", "启程\n在波士顿上车。"),
+            ("换车", "换车\n在纽约换车。"),
+            ("第二章 到达", "第二章 到达\n到了芝加哥。\n[1]译注。"),
+        ])
+
+    def test_missing_anchor_is_reported_and_its_text_kept(self):
+        notes = []
+        sections = self.sections(notes, second_anchor="nope")
+        self.assertEqual(sections[1], ("启程", "启程\n在波士顿上车。\n换车\n在纽约换车。"))
+        self.assertIn("anchor not found for: 换车", notes)
+
+    def test_command_line_flag(self):
+        with tempfile.TemporaryDirectory() as d:
+            path = os.path.join(d, "nested.epub")
+            make_nested_epub(path)
+            self.assertEqual(extract_text.main([path, "demo", "--by-anchor", "--out", d]), 0)
+            with open(os.path.join(d, "demo", "toc.txt"), encoding="utf-8") as f:
+                self.assertEqual(len(f.read().splitlines()), 4)
+
+
 if __name__ == "__main__":
     unittest.main()

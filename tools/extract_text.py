@@ -2,13 +2,15 @@
 """Split a book into plain-text sections so Claude can read it chapter by chapter.
 
 Usage:
-  python3 tools/extract_text.py <file> <book-id> [--out work]
+  python3 tools/extract_text.py <file> <book-id> [--by-anchor] [--out work]
 
 Writes <out>/<book-id>/secNN.txt and toc.txt, one line per section:
 "NN<TAB>label<TAB>characters".
 
   .epub      one section per table-of-contents entry; front matter before the
-             first entry is skipped; spine files after an entry belong to it
+             first entry is skipped; spine files after an entry belong to it.
+             Entries that share a file are one section, unless --by-anchor
+             splits the file where each entry's anchor is
   .pdf       one section per page (needs pdftotext); scanned PDFs are refused
   .txt .md   one section
 """
@@ -78,9 +80,16 @@ def _resolve(base, href):
     return posixpath.normpath(posixpath.join(base, urllib.parse.unquote(href.split("#")[0])))
 
 
-def epub_sections(path, notes=None):
+def _anchor_offset(html, anchor):
+    """Offset of the tag whose id or name is `anchor`, or None."""
+    match = re.search(r"""<[^<>]*\b(?:id|name)\s*=\s*(["'])%s\1""" % re.escape(anchor), html)
+    return match.start() if match else None
+
+
+def epub_sections(path, notes=None, by_anchor=False):
     """Return [(label, text)] in reading order, one per table-of-contents entry.
 
+    Entries that share a file are one section, unless `by_anchor` splits the file.
     Human-readable notes about skipped or odd content are appended to `notes`.
     """
     if notes is None:
@@ -104,19 +113,30 @@ def epub_sections(path, notes=None):
         ncx = ET.fromstring(z.read(ncx_path))
         ncx_dir = posixpath.dirname(ncx_path)
 
+        def read(name):
+            return z.read(name).decode("utf-8", errors="replace")
+
         starts, seen = [], set()
         entries = unmatched = shared = 0
         for nav in ncx.iter("{%s}navPoint" % NS["ncx"]):
             entries += 1
             label = (nav.findtext("ncx:navLabel/ncx:text", default="", namespaces=NS) or "").strip()
-            target = _resolve(ncx_dir, nav.find("ncx:content", NS).get("src"))
+            label = " ".join(label.split())
+            src = nav.find("ncx:content", NS).get("src")
+            target = _resolve(ncx_dir, src)
             if target not in spine:
                 unmatched += 1
-            elif target in seen:
-                shared += 1
-            else:
+            elif target not in seen:
                 seen.add(target)
-                starts.append((spine.index(target), " ".join(label.split())))
+                starts.append((spine.index(target), 0, label))
+            elif by_anchor:
+                offset = _anchor_offset(read(target), urllib.parse.unquote(src.partition("#")[2]))
+                if offset is None:
+                    notes.append("anchor not found for: %s" % label)
+                else:
+                    starts.append((spine.index(target), offset, label))
+            else:
+                shared += 1
         starts.sort()
         if not starts:
             raise ValueError("no table-of-contents entry matches a file in the spine")
@@ -125,17 +145,20 @@ def epub_sections(path, notes=None):
         if shared:
             notes.append("%d contents entries share a file with an earlier entry" % shared)
 
-        front = [z.read(name).decode("utf-8", errors="replace") for name in spine[:starts[0][0]]]
+        front = [read(name) for name in spine[:starts[0][0]]]
         front_chars = sum(len(html_to_text(h)) for h in front)
         if front_chars:
             notes.append("skipped %d spine file(s) before the first contents entry (%d characters)"
                          % (len(front), front_chars))
 
         sections = []
-        for k, (first, label) in enumerate(starts):
-            last = starts[k + 1][0] if k + 1 < len(starts) else len(spine)
-            texts = [html_to_text(z.read(name).decode("utf-8", errors="replace"))
-                     for name in spine[first:last]]
+        for k, (first, offset, label) in enumerate(starts):
+            last, end = starts[k + 1][:2] if k + 1 < len(starts) else (len(spine), 0)
+            pages = [read(name) for name in spine[first:last + 1]]
+            if last < len(spine):
+                pages[-1] = pages[-1][:end]
+            pages[0] = pages[0][offset:]
+            texts = [html_to_text(page) for page in pages]
             sections.append((label or "第 %d 节" % (k + 1), "\n".join(t for t in texts if t)))
         return sections
 
@@ -186,6 +209,8 @@ def main(argv=None):
     parser = argparse.ArgumentParser(description="Split a book into plain-text sections.")
     parser.add_argument("file")
     parser.add_argument("book_id")
+    parser.add_argument("--by-anchor", action="store_true",
+                        help="epub: split a file shared by several contents entries at their anchors")
     parser.add_argument("--out", default=default_out)
     args = parser.parse_args(argv)
 
@@ -200,7 +225,7 @@ def main(argv=None):
     notes = []
     try:
         if ext == ".epub":
-            sections = epub_sections(args.file, notes)
+            sections = epub_sections(args.file, notes, by_anchor=args.by_anchor)
         elif ext == ".pdf":
             sections = pdf_sections(args.file)
         elif ext in (".txt", ".md"):
