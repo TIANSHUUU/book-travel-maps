@@ -141,7 +141,14 @@ button { font: inherit; cursor: pointer; }
 .chips { display: flex; flex-wrap: wrap; gap: 6px; }
 .chip { font-size: 11px; border: 1.5px solid var(--blue); color: var(--blue); padding: 1px 7px; }
 .chip.warn { border-color: var(--orange); color: var(--orange); }
-.ticket-nums { font-size: 11.5px; margin-top: 0.6rem; padding-top: 0.55rem; border-top: 1.5px dashed var(--ink); }
+/* The "·" hangs left of each item; the one that starts a line is clipped away. */
+.ticket-nums {
+  --hang: 2em; display: flex; flex-wrap: wrap; font-size: 11.5px;
+  margin: 0.6rem 0 0 calc(-1 * var(--hang)); clip-path: inset(0 0 0 var(--hang));
+  padding-top: 0.55rem; border-top: 1.5px dashed var(--ink);
+}
+.ticket-nums span { position: relative; padding-left: var(--hang); }
+.ticket-nums span::before { content: "·"; position: absolute; left: 0; width: var(--hang); text-align: center; }
 .ticket-cta {
   align-self: flex-start; margin-top: 0.7rem; padding: 7px 14px;
   background: var(--ink); color: var(--paper); font-size: 0.9rem; font-weight: 700;

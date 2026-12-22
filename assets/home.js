@@ -23,7 +23,7 @@
         return [s.chapters + ' 章', s.places + ' 个地点', s.countries + ' 个国家'];
       },
       totalKm: function (km) { return '★ ' + km + ' 公里'; },
-      nums: function (s, km) { return s.chapters + ' 章 · ' + s.places + ' 地点 · ' + km + ' km'; },
+      nums: function (s, km) { return [s.chapters + ' 章', s.places + ' 地点', km + ' km']; },
       countries: function (n) { return n + ' 国'; },
       mapInChinese: '',
       open: '打开地图 →',
@@ -45,7 +45,7 @@
         return [s.chapters + ' chapters', s.places + ' places', s.countries + ' countries'];
       },
       totalKm: function (km) { return '★ ' + km + ' km'; },
-      nums: function (s, km) { return s.chapters + ' chapters · ' + s.places + ' places · ' + km + ' km'; },
+      nums: function (s, km) { return [s.chapters + ' chapters', s.places + ' places', km + ' km']; },
       countries: function (n) { return n + (n === 1 ? ' country' : ' countries'); },
       mapInChinese: 'Map in Chinese',
       open: 'Open map →',
@@ -167,7 +167,8 @@
     if (t.mapInChinese) chips.appendChild(el('span', 'chip warn', t.mapInChinese));
     main.appendChild(chips);
 
-    main.appendChild(el('div', 'ticket-nums', s ? t.nums(s, km(s.km)) : t.failed));
+    var nums = main.appendChild(el('div', 'ticket-nums'));
+    (s ? t.nums(s, km(s.km)) : [t.failed]).forEach(function (text) { nums.appendChild(el('span', null, text)); });
     main.appendChild(el('span', 'ticket-cta', t.open));
     card.appendChild(main);
 

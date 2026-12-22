@@ -43,6 +43,6 @@ window.BOOK_CATALOG = [
     "from": "科德角",
     "to": "海伦娜",
     "from_en": "Cape Cod",
-    "to_en": "Helena, Arkansas"
+    "to_en": "Helena"
   }
 ];
