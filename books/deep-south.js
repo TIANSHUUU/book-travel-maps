@@ -1585,6 +1585,302 @@ window.BOOK_DATA["deep-south"] = {
           "place": "brinkley-ar"
         }
       ]
+    },
+    {
+      "n": 108,
+      "title": "路上被轧死的动物",
+      "summary": "避开小石城之后，作者下了州际公路往西，来到阿肯色河谷以酿酒闻名的几个小镇。风景很美，村镇却很穷。",
+      "stops": [
+        {
+          "place": "altus-ar",
+          "mode": "car"
+        },
+        {
+          "place": "ozark-ar",
+          "mode": "car"
+        },
+        {
+          "place": "mulberry-ar",
+          "mode": "car"
+        }
+      ]
+    },
+    {
+      "n": 109,
+      "title": "磨洋工的小伙子：“就是一间小得不行的破旧冰毒实验室”",
+      "summary": "周日的布道和枪展因恶劣天气预报取消。作者开进71号公路旁的土路，和一个住在破屋里、打零工的年轻人聊了起来。",
+      "stops": [
+        {
+          "place": "alma-ar",
+          "mode": "car"
+        },
+        {
+          "place": "mountainburg-ar",
+          "mode": "car"
+        }
+      ]
+    },
+    {
+      "n": 110,
+      "title": "《旧约》天气：棒球大小的冰雹",
+      "summary": "预报说有龙卷风和大冰雹。作者在暴雨中向东开到小石城投宿，一夜睡过去。2014年4月27日的EF4级龙卷风重创了他白天路过一带的梅弗劳尔和维洛尼亚两镇，造成十多人死亡；他没有到灾区去。",
+      "stops": [
+        {
+          "place": "alma-ar"
+        },
+        {
+          "place": "conway-ar",
+          "mode": "car"
+        },
+        {
+          "place": "little-rock-ar",
+          "mode": "car"
+        }
+      ]
+    },
+    {
+      "n": 111,
+      "title": "阿肯色文学节",
+      "summary": "作者赶上小石城为期四天的阿肯色文学节，去图书馆打听，又听民权运动老将、众议员约翰·路易斯介绍图像回忆录《征途》第一卷，事后想和议员的随从搭话，却受到冷淡对待。",
+      "stops": [
+        {
+          "place": "cals-main-library"
+        },
+        {
+          "place": "mosaic-templars",
+          "mode": "car"
+        }
+      ]
+    },
+    {
+      "n": 112,
+      "title": "巴迪",
+      "summary": "在小石城，作者意外见到了他喜爱的小说家、《大地惊雷》的作者查尔斯·波蒂斯。",
+      "stops": [
+        {
+          "place": "little-rock-ar"
+        }
+      ]
+    },
+    {
+      "n": 113,
+      "title": "老人家",
+      "summary": "布林克利的烧烤店里，两位老年白人妇女记着六十年前的一句嘲笑，一位白人老人和一位黑人老人则边吃鲶鱼边聊各自的祖辈。",
+      "stops": [
+        {
+          "place": "genes-barbecue-brinkley"
+        }
+      ]
+    },
+    {
+      "n": 114,
+      "title": "雨天的农民",
+      "summary": "卡尔文·金召集几位黑人农民和作者见面。他们谈贷款难、农业部和银行的歧视、皮格福德集体诉讼，也谈起对三K党的戒心。",
+      "stops": [
+        {
+          "place": "alfdc-fargo"
+        }
+      ]
+    },
+    {
+      "n": 115,
+      "title": "“食品沙漠”",
+      "summary": "退休消防员里奇·伯恩和妻子玛丽·A种着一小片菜地，供应缺少新鲜蔬菜的城区。",
+      "stops": [
+        {
+          "place": "alfdc-fargo"
+        }
+      ]
+    },
+    {
+      "n": 116,
+      "title": "日落镇",
+      "summary": "听农民们谈起哈里森的三K党后，作者绕道欧扎克山区，沿途和当地白人聊种族问题，听到的话从反感三K党到公然的辱骂都有。",
+      "stops": [
+        {
+          "place": "bentonville-ar"
+        },
+        {
+          "place": "springdale-ar",
+          "mode": "car"
+        },
+        {
+          "place": "fayetteville-ar",
+          "mode": "car"
+        },
+        {
+          "place": "old-alabam-ar",
+          "mode": "car"
+        },
+        {
+          "place": "alpena-ar",
+          "mode": "car"
+        },
+        {
+          "place": "harrison-ar",
+          "mode": "car"
+        },
+        {
+          "place": "silver-hill-ar",
+          "mode": "car"
+        },
+        {
+          "place": "marshall-ar",
+          "mode": "car"
+        },
+        {
+          "place": "leslie-ar"
+        },
+        {
+          "place": "heber-springs-ar"
+        }
+      ]
+    },
+    {
+      "n": 117,
+      "title": "布法罗河",
+      "summary": "作者租了一天独木舟，在没有水坝的布法罗河上漂流，之后南下返回三角洲。",
+      "stops": [
+        {
+          "place": "silver-hill-ar"
+        },
+        {
+          "place": "baker-ford"
+        },
+        {
+          "place": "gilbert-ar",
+          "mode": "boat"
+        },
+        {
+          "place": "jacksonville-ar",
+          "mode": "car"
+        }
+      ]
+    },
+    {
+      "n": 118,
+      "title": "“我陷得太深，没法放弃了”",
+      "summary": "二十三岁的农夫罗杰·史密斯带作者看他租种的高粱和水稻，账算下来利润微薄，但他决心干下去。",
+      "stops": [
+        {
+          "place": "great-grove-ar"
+        },
+        {
+          "place": "moro-ar",
+          "mode": "car"
+        }
+      ]
+    },
+    {
+      "n": 119,
+      "title": "“你需要一副更强韧的外壳”",
+      "summary": "安德烈·皮尔经营着四千英亩田地，讲述黑人农民要面对的轻视和阻力。",
+      "stops": [
+        {
+          "place": "lexa-ar"
+        }
+      ]
+    },
+    {
+      "n": 120,
+      "title": "“如果你能区分白人农场和黑人农场，那你就有麻烦了。”",
+      "summary": "科克斯兄弟的家庭农场传了三代。他们讲起父亲1950年因白人地主打孩子而举家迁走，以及至今仍受的刁难。",
+      "stops": [
+        {
+          "place": "marvell-ar",
+          "mode": "car"
+        }
+      ]
+    },
+    {
+      "n": 121,
+      "title": "柏树角的煽动者",
+      "summary": "在一家坐满白人农夫的路边烧烤店，作者和两位黑人农夫受到无声的冷落。",
+      "stops": [
+        {
+          "place": "cypress-corner-bbq"
+        }
+      ]
+    },
+    {
+      "n": 122,
+      "title": "丰收",
+      "summary": "安德烈·皮尔的水稻大丰收，但贷款、机器和谷仓的开销同样惊人。",
+      "stops": [
+        {
+          "place": "lexa-ar"
+        }
+      ]
+    },
+    {
+      "n": 123,
+      "title": "山核桃树下的午餐",
+      "summary": "大豆收割时节，作者给干活的人送来午饭。年长的塞缪尔·罗斯讲起1953年全家为躲债务束缚连夜逃离密西西比的往事。",
+      "stops": [
+        {
+          "place": "marianna-ar"
+        }
+      ]
+    },
+    {
+      "n": 124,
+      "title": "“世界是一家”",
+      "summary": "福利斯特城一家汽车旅馆的印度裔老板谈自己的经历、对生意对手的不快，和他信奉的“世界是一家”。",
+      "stops": [
+        {
+          "place": "forrest-city-ar"
+        }
+      ]
+    },
+    {
+      "n": 125,
+      "title": "锁链囚队",
+      "summary": "玛丽安娜街头有一队穿橙色囚服扫街的人，让作者想起1930年代影像记录里的锁链囚队。",
+      "stops": [
+        {
+          "place": "marianna-ar"
+        }
+      ]
+    },
+    {
+      "n": 126,
+      "title": "巴勒斯坦镇上勇敢的女人",
+      "summary": "农妇德洛丽丝独自抚养三个儿子，回老家办起养殖场，让作者看到乡村缓慢而确实的变化。",
+      "stops": [
+        {
+          "place": "palestine-ar"
+        }
+      ]
+    },
+    {
+      "n": 127,
+      "title": "老人河",
+      "summary": "旅程最后几天，作者在三角洲追着密西西比河转，思考衰老、南方的困境和南方文学，在海伦娜望着河水结束全书。",
+      "stops": [
+        {
+          "place": "lexa-ar"
+        },
+        {
+          "place": "marvell-ar"
+        },
+        {
+          "place": "lula-ms",
+          "mode": "car"
+        },
+        {
+          "place": "moon-lake-ms",
+          "mode": "car"
+        },
+        {
+          "place": "helena-depot"
+        },
+        {
+          "place": "helena-ar"
+        },
+        {
+          "place": "helena-bridge-landing"
+        }
+      ]
     }
   ],
   "places": {
@@ -4190,6 +4486,10 @@ window.BOOK_DATA["deep-south"] = {
         {
           "chapter": 105,
           "text": "吃了一堆炸鲶鱼和豇豆，店员推荐裹面糊炸脆的巧克力馅饼。"
+        },
+        {
+          "chapter": 113,
+          "text": "下雨的午后，听到一位老妇人说起上小学时被人叫“肥妞”的往事；又看一位拄拐的白人和一位黑人老人互相搀扶着落座，低声回忆旧日时光。"
         }
       ]
     },
@@ -4206,6 +4506,624 @@ window.BOOK_DATA["deep-south"] = {
         {
           "chapter": 106,
           "text": "金博士排行十一个孩子中最小，九人上了大学。他说父亲从佃农做到拥有约一百英亩地，自己1980年成立机构。当地失业率是全国两倍，他说没收到过克林顿基金会的援款。作者提出想见见当地农民，金博士说正等着这句话。"
+        },
+        {
+          "chapter": 114,
+          "text": "安德烈·皮尔、欧内斯特·科克斯、罗杰·史密斯、塞缪尔·罗斯和里奇·伯恩等人因雨天没法下地而来。皮尔说银行给白人农民的贷款更宽；拉莫娜·安德森讲了棉花镇一带黑人农民土地被征作鸟类保护区的事。众人最后邀他去看农场。"
+        },
+        {
+          "chapter": 115,
+          "text": "在公司附近的菜地里，伯恩讲起自己在小石城上种族融合学校的经历，以及向农业部贷款时被要求超额担保。他给作者看了拱形温室里的草莓。"
+        }
+      ]
+    },
+    "altus-ar": {
+      "name": "阿特尔斯",
+      "name_original": "Altus, Arkansas",
+      "country": "US",
+      "lat": 35.4463,
+      "lng": -93.7629,
+      "precision": "exact",
+      "about": "阿肯色河谷里的小城，在欧扎克高原南缘。这里原本因采煤建镇，19世纪70年代开始种葡萄，后来以酿酒业为支柱，是“阿肯色葡萄酒乡村”的中心。",
+      "then_now": "城里现有几家酒庄。2010年人口普查时只有七百多人。",
+      "wiki": "https://zh.wikipedia.org/wiki/阿爾特斯_(阿肯色州)",
+      "visits": [
+        {
+          "chapter": 108,
+          "text": "在加油站，一个从孟菲斯骑摩托过来的人告诉他龙卷风要来了，自己正要去史密斯堡躲一躲。"
+        }
+      ]
+    },
+    "ozark-ar": {
+      "name": "奥扎克",
+      "name_original": "Ozark, Arkansas",
+      "country": "US",
+      "lat": 35.4888,
+      "lng": -93.8315,
+      "precision": "exact",
+      "about": "阿肯色河畔的城市，富兰克林县的两个县治之一。镇中心有一个广场，当地的火鸡加工厂是重要的收入来源。",
+      "then_now": "2020年人口普查有3542人。",
+      "wiki": "https://zh.wikipedia.org/wiki/欧扎克_(阿肯色州)",
+      "visits": [
+        {
+          "chapter": 108,
+          "text": "看了安静的镇广场和城外的火鸡厂广告，在烧烤店外听一个骑车人说待着别动就好，吃了鸡肉沙拉配炸秋葵。当地那家火鸡屠宰厂几年前曾被动物保护组织卧底曝光。"
+        }
+      ]
+    },
+    "mulberry-ar": {
+      "name": "穆尔贝里",
+      "name_original": "Mulberry, Arkansas",
+      "country": "US",
+      "lat": 35.5006,
+      "lng": -94.0516,
+      "precision": "exact",
+      "about": "克劳福德县的小城，在阿肯色河谷中，属史密斯堡都会区。",
+      "then_now": "2020年人口普查有1543人。",
+      "wiki": "https://zh.wikipedia.org/wiki/馬爾伯里_(阿肯色州)",
+      "visits": [
+        {
+          "chapter": 108,
+          "text": "镇上空旷破败，黑人和白人的男人、男孩都在废品堆里翻找还能用的东西。"
+        }
+      ]
+    },
+    "alma-ar": {
+      "name": "阿尔玛",
+      "name_original": "Alma, Arkansas",
+      "country": "US",
+      "lat": 35.4779,
+      "lng": -94.2219,
+      "precision": "exact",
+      "about": "阿肯色州西部靠近俄克拉荷马州界的城市，在欧扎克山脚下的阿肯色河谷里。当地经济原以农业为主，后来有了罐头工业，今天是两条州际公路交会的地方。",
+      "then_now": "2020年人口普查有5825人。",
+      "wiki": "https://zh.wikipedia.org/wiki/阿爾馬_(阿肯色州)",
+      "visits": [
+        {
+          "chapter": 109,
+          "text": "他打算在这个周日去听布道、看枪展，两项活动都因天气预报取消了。"
+        },
+        {
+          "chapter": 110,
+          "text": "清晨在汽车旅馆看到暴风雨警告。大雨来时他把车停在路边一个小村里等了一小时，遛狗的路人说更糟的还在后头。"
+        }
+      ]
+    },
+    "mountainburg-ar": {
+      "name": "芒廷堡",
+      "name_original": "Mountainburg, Arkansas",
+      "country": "US",
+      "lat": 35.6356,
+      "lng": -94.1674,
+      "precision": "approx",
+      "about": "71号公路边的山间小镇，1883年铁路通到这里时规划建成。作者停车问路的小屋是私人住处，在镇子附近的土路上，这里只标到镇一级。",
+      "then_now": "71号公路曾是阿肯色西北部的南北要道，新的州际公路建成后车流减少。2020年人口普查时全镇528人。",
+      "wiki": "https://zh.wikipedia.org/wiki/芒廷堡_(阿肯色州)",
+      "visits": [
+        {
+          "chapter": 109,
+          "text": "借口问路和一对三十出头的夫妇攀谈。丈夫在镇郊搬车库门，说当地工作难找、没有黑人居住，还说父亲因在家里的小棚屋制冰毒自用被判刑，下个月就要出狱。"
+        }
+      ]
+    },
+    "conway-ar": {
+      "name": "康威",
+      "name_original": "Conway, Arkansas",
+      "country": "US",
+      "lat": 35.0892,
+      "lng": -92.4398,
+      "precision": "exact",
+      "about": "福克纳县县治，在小石城北面。城里有三所高等院校，有“大学城”之称。",
+      "then_now": "2020年人口普查有64134人，比2010年的约5.9万有所增加。",
+      "wiki": "https://zh.wikipedia.org/wiki/康韦_(阿肯色州)",
+      "visits": [
+        {
+          "chapter": 110,
+          "text": "因为风暴警报，店铺多已关门，街上没人。他买个三明治在车里吃了。"
+        }
+      ]
+    },
+    "little-rock-ar": {
+      "name": "小石城",
+      "name_original": "Little Rock, Arkansas",
+      "country": "US",
+      "lat": 34.7465,
+      "lng": -92.2896,
+      "precision": "exact",
+      "about": "阿肯色州首府和最大城市，在阿肯色河南岸。1957年中央高中的种族融合危机让它举世闻名，这里也是克林顿总统图书馆所在地。",
+      "then_now": "小说家查尔斯·波蒂斯2020年2月在小石城去世。当年人口普查时，全市约20.3万人。",
+      "wiki": "https://zh.wikipedia.org/wiki/小岩城_(阿肯色州)",
+      "visits": [
+        {
+          "chapter": 110,
+          "text": "前台给了他一张龙卷风须知。他一觉睡到天亮，下楼遇到几个来自俄克拉荷马大学的学生风暴追踪者，才知道夜里刮过了八个龙卷风；随后几天从当地报纸上读到灾情。"
+        },
+        {
+          "chapter": 112,
+          "text": "见到八十岁的波蒂斯，两人到朝向花园的露台上短聊。作者称赞他的作品，看出他急着离开，便说起接下来要去欧扎克山和布法罗河，对方只道了声保重。"
+        }
+      ]
+    },
+    "cals-main-library": {
+      "name": "小石城综合图书馆",
+      "name_original": "CALS Main Library, 100 Rock Street, Little Rock",
+      "country": "US",
+      "lat": 34.747,
+      "lng": -92.2673,
+      "precision": "exact",
+      "about": "中阿肯色图书馆系统的总馆，在市中心靠近阿肯色河的地方。该系统是阿肯色文学节的主办方。",
+      "then_now": "阿肯色文学节后来改名为“六桥图书节”，仍由中阿肯色图书馆系统主办。",
+      "wiki": "https://en.wikipedia.org/wiki/Central_Arkansas_Library_System",
+      "visits": [
+        {
+          "chapter": 111,
+          "text": "到前台打听文学节的组织者，留了张纸条，才得知他想听的作家艾伦·吉尔克里斯特因暴风雨滞留费耶特维尔，讲座取消。"
+        }
+      ]
+    },
+    "mosaic-templars": {
+      "name": "摩西圣殿骑士文化中心",
+      "name_original": "Mosaic Templars Cultural Center, 501 West 9th Street, Little Rock",
+      "country": "US",
+      "lat": 34.7407,
+      "lng": -92.2771,
+      "precision": "exact",
+      "about": "阿肯色州立的非裔历史与文化博物馆，得名于当地一个黑人互助团体“摩西圣殿骑士会”。馆址在西九街，这一带曾是黑人商业区。",
+      "then_now": "博物馆经过改造后于2023年重新开放，继续举办展览和社区活动。",
+      "wiki": "https://en.wikipedia.org/wiki/Mosaic_Templars_Cultural_Center",
+      "visits": [
+        {
+          "chapter": 111,
+          "text": "路易斯向以老年黑人为主的听众讲述少年时读过的一本马丁·路德·金漫画如何影响了自己，随后签名合影。作者向台上的随行者打招呼，对方戒备冷淡，不肯卖书给他。"
+        }
+      ]
+    },
+    "bentonville-ar": {
+      "name": "本顿维尔",
+      "name_original": "Bentonville, Arkansas",
+      "country": "US",
+      "lat": 36.3729,
+      "lng": -94.2088,
+      "precision": "exact",
+      "about": "阿肯色州西北角本顿县的县治，沃尔玛的发祥地，公司总部也在这里。",
+      "then_now": "2020年人口普查有54164人，是该州增长很快的城市之一。",
+      "visits": [
+        {
+          "chapter": 116,
+          "text": "走环形线路看阿肯色西北部，先到了沃尔玛起家的地方。"
+        }
+      ]
+    },
+    "springdale-ar": {
+      "name": "斯普林代尔",
+      "name_original": "Springdale, Arkansas",
+      "country": "US",
+      "lat": 36.1867,
+      "lng": -94.1288,
+      "precision": "exact",
+      "about": "阿肯色州西北部的城市，肉类公司泰森食品的总部所在地，禽肉加工业是这里的支柱。",
+      "then_now": "人口从2010年的约7万增加到2020年的84161。",
+      "wiki": "https://zh.wikipedia.org/wiki/斯普林代爾_(阿肯色州)",
+      "visits": [
+        {
+          "chapter": 116,
+          "text": "途经泰森鸡肉的总部所在地。"
+        }
+      ]
+    },
+    "fayetteville-ar": {
+      "name": "费耶特维尔",
+      "name_original": "Fayetteville, Arkansas",
+      "country": "US",
+      "lat": 36.0626,
+      "lng": -94.1574,
+      "precision": "exact",
+      "about": "欧扎克山区西部的大学城，阿肯色大学本部所在地。",
+      "then_now": "人口从2010年的73580增加到2020年的93949。",
+      "wiki": "https://zh.wikipedia.org/wiki/费耶特维尔_(阿肯色州)",
+      "visits": [
+        {
+          "chapter": 116,
+          "text": "经过被购物广场围着的大学校园。"
+        }
+      ]
+    },
+    "old-alabam-ar": {
+      "name": "老亚拉巴姆村",
+      "name_original": "Old Alabam, Arkansas",
+      "country": "US",
+      "lat": 36.1345,
+      "lng": -93.6796,
+      "precision": "exact",
+      "about": "麦迪逊县亨茨维尔附近的一个小村落。从这一带往东，欧扎克的山地在树林和草场之间隆起。",
+      "then_now": "它是没有建制的乡村聚落，公开资料很少。",
+      "wiki": "https://zh.wikipedia.org/wiki/舊阿拉巴姆_(阿肯色州)",
+      "visits": [
+        {
+          "chapter": 116,
+          "text": "穿过这个小村，欧扎克山脉从这一带的树林草场间耸起。"
+        }
+      ]
+    },
+    "alpena-ar": {
+      "name": "阿尔皮纳",
+      "name_original": "Alpena, Arkansas",
+      "country": "US",
+      "lat": 36.2936,
+      "lng": -93.2933,
+      "precision": "exact",
+      "about": "欧扎克山区的小镇，在哈里森以西。",
+      "then_now": "2020年人口普查时只有374人。",
+      "wiki": "https://zh.wikipedia.org/wiki/阿爾皮納_(阿肯色州)",
+      "visits": [
+        {
+          "chapter": 116,
+          "text": "街上一个男人说，刚搬来时三K党头目从哈里森上门拉他入会，被他回绝了。"
+        }
+      ]
+    },
+    "harrison-ar": {
+      "name": "哈里森",
+      "name_original": "Harrison, Arkansas",
+      "country": "US",
+      "lat": 36.2298,
+      "lng": -93.1077,
+      "precision": "exact",
+      "about": "布恩县县治，欧扎克山区北部的农业和服务业中心，靠近密苏里州界。历史上是排斥黑人过夜的“日落镇”，附近一带长期有三K党分支活动。",
+      "then_now": "2013年镇上立起的反“反种族主义”广告牌招来抗议，2014年年底撤换后，别处又出现了类似的广告牌。2020年人口普查有13069人。",
+      "wiki": "https://zh.wikipedia.org/wiki/哈里森_(阿肯色州)",
+      "visits": [
+        {
+          "chapter": 116,
+          "text": "正逢阿肯色西北地区展销会。他没看到传说中的三K党广告牌，看到另一块把反种族主义说成反白人的牌子；和两位戴头巾的门诺派女子聊了几句。当晚住在城外的汽车旅馆，一个女人对他说黑人来了会遭伤害。"
+        }
+      ]
+    },
+    "silver-hill-ar": {
+      "name": "银山镇",
+      "name_original": "Silver Hill, Searcy County, Arkansas",
+      "country": "US",
+      "lat": 35.9706,
+      "lng": -92.746,
+      "precision": "exact",
+      "about": "瑟西县65号公路边的一处小聚落，靠近布法罗河，有出租独木舟、接送漂流者的户外用品店。",
+      "then_now": "这一带仍是布法罗国家河流中段漂流的常见出发地。",
+      "visits": [
+        {
+          "chapter": 116,
+          "text": "遇到从哈里森来游河的一对夫妇，丈夫是医生，说那一带三K党分子不少。"
+        },
+        {
+          "chapter": 117,
+          "text": "九月初一个温暖的早晨，在镇上的旅行用品店租了船。"
+        }
+      ]
+    },
+    "marshall-ar": {
+      "name": "马歇尔",
+      "name_original": "Marshall, Arkansas",
+      "country": "US",
+      "lat": 35.909,
+      "lng": -92.6313,
+      "precision": "exact",
+      "about": "瑟西县县治，一个有主广场的山区老镇。广场附近的旧县监狱用当地砂岩砌成，建于20世纪初。",
+      "then_now": "旧监狱一直使用到1976年，现在辟为博物馆。2020年人口普查时全镇1329人。",
+      "wiki": "https://zh.wikipedia.org/wiki/马歇尔_(阿肯色州)",
+      "visits": [
+        {
+          "chapter": 116,
+          "text": "吃午饭时女侍者说这里没有黑人，老人们不接受。他在药店看到枪弹和药品一起卖，还听路人回忆儿时给监狱囚犯代买糖果。"
+        }
+      ]
+    },
+    "leslie-ar": {
+      "name": "莱斯利",
+      "name_original": "Leslie, Arkansas",
+      "country": "US",
+      "lat": 35.8304,
+      "lng": -92.5579,
+      "precision": "exact",
+      "about": "瑟西县的小镇，早年以制造橡木桶兴盛过。",
+      "then_now": "2020年人口普查时只有375人。",
+      "wiki": "https://zh.wikipedia.org/wiki/萊斯利_(阿肯色州)",
+      "visits": [
+        {
+          "chapter": 116,
+          "text": "在一家旧货店对老人说这一带人迹罕至，对方回答但愿一直如此。"
+        }
+      ]
+    },
+    "heber-springs-ar": {
+      "name": "希伯斯普林斯",
+      "name_original": "Heber Springs, Arkansas",
+      "country": "US",
+      "lat": 35.4977,
+      "lng": -92.0325,
+      "precision": "exact",
+      "about": "克利本县县治，位于小石城以北的丘陵地带。",
+      "then_now": "2020年人口普查有6969人，比2010年略少。",
+      "wiki": "https://zh.wikipedia.org/wiki/赫伯斯普林斯",
+      "visits": [
+        {
+          "chapter": 116,
+          "text": "一个中年男人对他说自己当面用侮辱性称呼叫黑人，并辩称那个词不算种族歧视。"
+        }
+      ]
+    },
+    "baker-ford": {
+      "name": "贝克福特",
+      "name_original": "Baker Ford, Buffalo National River",
+      "country": "US",
+      "lat": 35.9807,
+      "lng": -92.8135,
+      "precision": "exact",
+      "about": "布法罗河中段的一处下水点。布法罗河自西向东穿过欧扎克山区，没有建坝，1972年被划为美国第一条国家河流，由国家公园管理局管理。",
+      "then_now": "国家公园管理局公布的贝克福特至吉尔伯特漂流路段长约9.7英里（约16公里）。",
+      "wiki": "https://en.wikipedia.org/wiki/Buffalo_National_River",
+      "visits": [
+        {
+          "chapter": 117,
+          "text": "从这里下水，看到鹿、苍鹭、鸬鹚，在河边大石上独自野餐。"
+        }
+      ]
+    },
+    "gilbert-ar": {
+      "name": "吉尔伯特",
+      "name_original": "Gilbert, Arkansas",
+      "country": "US",
+      "lat": 35.9913,
+      "lng": -92.7163,
+      "precision": "exact",
+      "about": "布法罗河边的小村，1902年修铁路时因工棚营地而形成，是漂流者常用的上岸点。",
+      "then_now": "2020年人口普查时只有26人，是阿肯色州人口最少的建制市镇。",
+      "wiki": "https://zh.wikipedia.org/wiki/吉爾伯特_(阿肯色州)",
+      "visits": [
+        {
+          "chapter": 117,
+          "text": "划了一整天到这里上岸，随后归还了船。"
+        }
+      ]
+    },
+    "jacksonville-ar": {
+      "name": "杰克逊维尔",
+      "name_original": "Jacksonville, Arkansas",
+      "country": "US",
+      "lat": 34.8662,
+      "lng": -92.1101,
+      "precision": "exact",
+      "about": "小石城东北面的城市，因铁路车站发展起来。",
+      "then_now": "2020年人口普查有29477人。",
+      "wiki": "https://zh.wikipedia.org/wiki/傑克遜維爾_(阿肯色州)",
+      "visits": [
+        {
+          "chapter": 117,
+          "text": "顺道看了一场枪展，摊位上卖新旧枪支、纳粹军品和内战文物，还有光着脚来逛的一家人。"
+        }
+      ]
+    },
+    "great-grove-ar": {
+      "name": "格雷特格罗夫",
+      "name_original": "Garrett Grove, Lee County, Arkansas",
+      "country": "US",
+      "lat": 34.8007,
+      "lng": -91.0829,
+      "precision": "approx",
+      "about": "利县西部的一处乡村聚落，有几间农舍和一座安葬黑人的圣保罗墓地。原文拼写按读音和墓地名推定为 Garrett Grove，农户住处不作精确定位。",
+      "then_now": "它没有建制，公开资料很少，没有查到可靠的现状资料。",
+      "visits": [
+        {
+          "chapter": 118,
+          "text": "拜访七十四岁的地主奥西·特莱斯，再坐罗杰的旧皮卡和他叔叔拉里·特里一起去稻田。罗杰说当年贷了二十万美元，上一年还清贷款后剩两万八。"
+        }
+      ]
+    },
+    "moro-ar": {
+      "name": "摩洛",
+      "name_original": "Moro, Arkansas",
+      "country": "US",
+      "lat": 34.795,
+      "lng": -90.991,
+      "precision": "exact",
+      "about": "利县的小镇。当地黑人农民说，这里没有一户黑人居住。",
+      "then_now": "人口从2010年的216降到2020年的177。",
+      "wiki": "https://zh.wikipedia.org/wiki/莫羅_(阿肯色州)",
+      "visits": [
+        {
+          "chapter": 118,
+          "text": "回程三人一路无言地开过这个以全是白人出名的小镇。"
+        }
+      ]
+    },
+    "lexa-ar": {
+      "name": "莱克萨",
+      "name_original": "Lexa, Arkansas",
+      "country": "US",
+      "lat": 34.5972,
+      "lng": -90.7504,
+      "precision": "approx",
+      "about": "菲利普斯县北部的小镇，周围是三角洲的玉米、小麦、大豆和水稻田。农民的住宅和田地是私人产业，这里只标到镇一级。",
+      "then_now": "2020年人口普查时全镇207人。",
+      "wiki": "https://zh.wikipedia.org/wiki/萊克薩_(阿肯色州)",
+      "visits": [
+        {
+          "chapter": 119,
+          "text": "到皮尔家里，听他讲如何买下被白人邻居擅自开成菜园的地块；随后沿着他整齐的玉米地和麦地开车察看。"
+        },
+        {
+          "chapter": 122,
+          "text": "在皮尔的稻田和新建的谷仓边，听他算账：农场贷款近五十万美元，期望一年能挣十万。里奇·伯恩那边则因暴雨几乎绝收。"
+        }
+      ]
+    },
+    "marvell-ar": {
+      "name": "马维尔",
+      "name_original": "Marvell, Arkansas",
+      "country": "US",
+      "lat": 34.5562,
+      "lng": -90.9115,
+      "precision": "approx",
+      "about": "菲利普斯县的小镇，科克斯家的农场在镇外，离密西西比河港口海伦娜不远。中译本有几处把它写成“马歇尔”，与欧扎克山区的马歇尔不是一地。",
+      "then_now": "2020年人口普查时全镇855人。",
+      "wiki": "https://zh.wikipedia.org/wiki/馬維爾_(阿肯色州)",
+      "visits": [
+        {
+          "chapter": 120,
+          "text": "安德烈开车带他来到城外的农场工棚。欧内斯特回忆九岁下地砍棉花；他哥哥小伊尔默说，就在前一年还有人对他说黑人种不了田。"
+        }
+      ]
+    },
+    "cypress-corner-bbq": {
+      "name": "柏树角烧烤店",
+      "name_original": "Cypress Corner Bar-B-Q, 8298 Highway 1 South, Marianna",
+      "country": "US",
+      "lat": 34.6571,
+      "lng": -90.7685,
+      "precision": "approx",
+      "about": "玛丽安娜城南1号公路边的乡村烧烤店，四周是农田，是附近农民吃午饭的地方。位置按公开地址所在的柏树角聚落标注。",
+      "then_now": "有的商户目录把它标为已停业，目前是否营业没有查到可靠资料。",
+      "visits": [
+        {
+          "chapter": 121,
+          "text": "和史密斯、特里两位黑人农夫进店吃午饭，满屋谈笑的客人顿时收低嗓门，不朝他们看。作者觉得自己这个外乡人被当成了煽动者。"
+        }
+      ]
+    },
+    "marianna-ar": {
+      "name": "玛丽安娜",
+      "name_original": "Marianna, Arkansas",
+      "country": "US",
+      "lat": 34.7736,
+      "lng": -90.7575,
+      "precision": "exact",
+      "about": "利县县治，阿肯色三角洲的农业小城，中心是县法院所在的广场。利县是阿肯色州以至全美文盲率很高的乡村县之一。",
+      "then_now": "人口从2010年的4115降到2020年的3575。",
+      "wiki": "https://zh.wikipedia.org/wiki/瑪麗安娜_(阿肯色州)",
+      "visits": [
+        {
+          "chapter": 123,
+          "text": "从城里买了炸鸡送到城外的地里。罗斯说他们一家七口夜里挤一辆车出走，乘渡船过河到海伦娜，投奔奥布里的亲戚。皮尔和罗斯还谈了对一个侮辱性称呼的看法。"
+        },
+        {
+          "chapter": 125,
+          "text": "把车停在法院广场，走去和看管的黑人女警官威廉斯交谈。她说这些人犯的都是轻罪、干活很好；他们并没有戴锁链。"
+        }
+      ]
+    },
+    "forrest-city-ar": {
+      "name": "福利斯特城",
+      "name_original": "Forrest City, Arkansas",
+      "country": "US",
+      "lat": 35.0081,
+      "lng": -90.7898,
+      "precision": "exact",
+      "about": "圣弗朗西斯县县治，在孟菲斯与小石城之间的40号州际公路边。这里曾有一家大型电视机厂。",
+      "then_now": "2020年人口普查有13015人。",
+      "wiki": "https://zh.wikipedia.org/wiki/福雷斯特城_(阿肯色州)",
+      "visits": [
+        {
+          "chapter": 124,
+          "text": "旅馆老板巴克提·帕特尔来自古吉拉特邦，先作为学生赴美。他高声喊出那句梵文格言，又指着马路对面同姓同乡开的新旅馆说那是主要对手。"
+        }
+      ]
+    },
+    "palestine-ar": {
+      "name": "巴勒斯坦",
+      "name_original": "Palestine, Arkansas",
+      "country": "US",
+      "lat": 34.972,
+      "lng": -90.9035,
+      "precision": "approx",
+      "about": "圣弗朗西斯县的小镇，在福利斯特城以西。作者拜访的农场在镇北几英里外，是私人产业，这里只标到镇一级。",
+      "then_now": "2020年人口普查时全镇506人。",
+      "wiki": "https://zh.wikipedia.org/wiki/巴勒斯坦_(阿肯色州)",
+      "visits": [
+        {
+          "chapter": 126,
+          "text": "在镇北她的牧场上，听她讲离婚后带三个儿子返乡，买下四十二英亩荒地，借助一个扶贫组织的项目养起牛羊，同时还在养老院做护理工作。"
+        }
+      ]
+    },
+    "lula-ms": {
+      "name": "卢拉",
+      "name_original": "Lula, Mississippi",
+      "country": "US",
+      "lat": 34.4532,
+      "lng": -90.4787,
+      "precision": "exact",
+      "about": "密西西比州科厄霍马县的小镇，隔着海伦娜大桥与阿肯色州相望，靠近月亮湖。",
+      "then_now": "人口从2010年的298降到2020年的204。",
+      "wiki": "https://zh.wikipedia.org/wiki/盧拉_(密西西比州)",
+      "visits": [
+        {
+          "chapter": 127,
+          "text": "过桥来到河对岸的密西西比州。"
+        }
+      ]
+    },
+    "moon-lake-ms": {
+      "name": "月亮湖",
+      "name_original": "Moon Lake, Mississippi",
+      "country": "US",
+      "lat": 34.4309,
+      "lng": -90.5015,
+      "precision": "exact",
+      "about": "密西西比河改道后留下的牛轭湖，在卢拉附近。田纳西·威廉斯的剧作里多次提到它。",
+      "then_now": "它仍是当地钓鱼和度假的湖泊。",
+      "wiki": "https://en.wikipedia.org/wiki/Moon_Lake_(Mississippi)",
+      "visits": [
+        {
+          "chapter": 127,
+          "text": "到河湾、长沼边的这些村镇转了转。"
+        }
+      ]
+    },
+    "helena-depot": {
+      "name": "海伦娜车站",
+      "name_original": "Helena Depot, Delta Cultural Center, 95 Missouri Street, Helena",
+      "country": "US",
+      "lat": 34.5218,
+      "lng": -90.5859,
+      "precision": "exact",
+      "about": "20世纪10年代建成的旧铁路客运站，先后归几家铁路公司使用，停用多年后在1980年代交给州政府。",
+      "then_now": "它是阿肯色州立“三角洲文化中心”博物馆的一部分，展出三角洲历史和内战时期的内容。",
+      "wiki": "https://en.wikipedia.org/wiki/Delta_Cultural_Center",
+      "visits": [
+        {
+          "chapter": 127,
+          "text": "在空荡荡的老车站逗留了一会儿。"
+        }
+      ]
+    },
+    "helena-ar": {
+      "name": "海伦娜",
+      "name_original": "Helena, Arkansas",
+      "country": "US",
+      "lat": 34.5267,
+      "lng": -90.5863,
+      "precision": "exact",
+      "about": "密西西比河西岸的老河港，19世纪末到20世纪初最繁华，周边农民的粮食在这里装驳船。马克·吐温曾在一部写密西西比河的游记里夸过这里景色优美。",
+      "then_now": "海伦娜与西海伦娜在2006年合并。合并后的城市人口从2010年的12282降到2020年的9519。",
+      "wiki": "https://zh.wikipedia.org/wiki/海倫娜-西海倫娜",
+      "visits": [
+        {
+          "chapter": 127,
+          "text": "主街上华丽的店面、剧院招牌和空壳酒店都亟待修缮，记录着当年的繁荣；大河在镇边流过，河面上没有船。"
+        }
+      ]
+    },
+    "helena-bridge-landing": {
+      "name": "瓦尔登斯码头",
+      "name_original": "Helena Bridge (Arkansas end), Helena, Arkansas",
+      "country": "US",
+      "lat": 34.4976,
+      "lng": -90.5921,
+      "precision": "approx",
+      "about": "海伦娜大桥阿肯色州一端桥下的河边停车场，旁边有向驳船装粮的传送设备和谷仓。码头名称的原文拼写没有查到，位置按大桥西端标注。",
+      "then_now": "海伦娜大桥1961年通车，49号公路经此跨过密西西比河。",
+      "visits": [
+        {
+          "chapter": 127,
+          "text": "站在停车场看卡车把安德烈·皮尔等人收的大豆倒进谷仓，望着河水缓缓南流。他不愿旅程结束，觉得走了这么远，却从未离开过家。"
         }
       ]
     }
