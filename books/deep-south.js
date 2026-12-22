@@ -707,7 +707,7 @@ window.BOOK_DATA["deep-south"] = {
     {
       "n": 52,
       "title": "脱离生活",
-      "summary": "作者从阿伦达开车穿过佐治亚返回亚拉巴马，在乡村公路上蜿蜒走了一天，回到格林斯伯勒，感觉像回了家。",
+      "summary": "作者从阿伦达开车穿过佐治亚返回亚拉巴马，在乡村公路上蜿蜒走了一天，途中在一个十字路口的鸡肉餐馆和一位刚退役的海军陆战队员攀谈，回到格林斯伯勒时感觉像回了家。",
       "stops": [
         {
           "place": "childersburg-al",
@@ -920,6 +920,22 @@ window.BOOK_DATA["deep-south"] = {
       "stops": [
         {
           "place": "tupelo-ms"
+        },
+        {
+          "place": "huntsville-al",
+          "mode": "car"
+        },
+        {
+          "place": "chattanooga-tn",
+          "mode": "car"
+        },
+        {
+          "place": "knoxville-tn",
+          "mode": "car"
+        },
+        {
+          "place": "bristol-va",
+          "mode": "car"
         }
       ]
     }
@@ -1118,6 +1134,10 @@ window.BOOK_DATA["deep-south"] = {
         {
           "chapter": 8,
           "text": "作者投宿一家廉价汽车旅馆。店主哈迪普·帕特尔来自印度苏拉特，说镇上有十五户印度人家。"
+        },
+        {
+          "chapter": 66,
+          "text": "经布里斯托尔进入弗吉尼亚后积雪已深，雨雪中能见度很低，作者沿阿巴拉契亚山区继续北行。"
         }
       ],
       "then_now": "旅行之后的2014年，乡村音乐诞生地博物馆在布里斯托尔开馆。"
@@ -1510,7 +1530,7 @@ window.BOOK_DATA["deep-south"] = {
         },
         {
           "chapter": 56,
-          "text": "作者把车停在科博家草坪上。科博视力极差，仍爱买书，是作者南方之行中唯一事先读过他作品的人。他认为如今的情况比艾吉来时好得多，并建议作者以后去见96岁上下的短篇小说家玛丽·沃德·布朗。"
+          "text": "作者把车停在科博家草坪上。科博视力极差，仍爱买书，是作者南方之行中唯一事先读过他作品的人。他批评后来回访佃农后代的那两位作者有偏见，认为现在的情况比他们当年来时好得多，并建议作者以后去见96岁上下的短篇小说家玛丽·沃德·布朗。"
         }
       ]
     },
@@ -1546,7 +1566,7 @@ window.BOOK_DATA["deep-south"] = {
         },
         {
           "chapter": 53,
-          "text": "雷夫·莱尔斯说自己1940年入读埃默里学校，学费常用庄稼和鸡蛋抵付；学校以捐地人早逝的儿子命名。他还说爷爷生于1850年，经历过奴隶制。"
+          "text": "雷夫·莱尔斯说自己1940年入读埃默里学校，学费常用庄稼和鸡蛋抵付；学校以捐地人已故儿子命名。他还说爷爷生于1850年，经历过奴隶制。"
         },
         {
           "chapter": 55,
@@ -2037,10 +2057,10 @@ window.BOOK_DATA["deep-south"] = {
       "name": "启示录事工教堂",
       "name_original": "Revelation Ministries church, Sycamore, South Carolina",
       "country": "US",
-      "lat": 33.0357,
-      "lng": -81.2221,
+      "lat": 33.015,
+      "lng": -81.2151,
       "precision": "approx",
-      "about": "雷夫·约翰逊主持的一座黑人教堂，在阿伦达县的小村镇西克莫。查不到教堂的确切位置，暂标在西克莫一带。",
+      "about": "雷夫·约翰逊主持的一座黑人教堂。位置是按书中提到的附近礼拜堂和巴克磨坊（Barker’s Mill）历史标记推定的，在西克莫以南约两公里。",
       "wiki": "https://en.wikipedia.org/wiki/Sycamore,_South_Carolina",
       "visits": [
         {
@@ -2057,11 +2077,11 @@ window.BOOK_DATA["deep-south"] = {
       "lat": 33.095,
       "lng": -81.29,
       "precision": "approx",
-      "about": "公路交叉处一间棚屋式的修枪铺，离阿伦达大约六英里。具体位置无法确定，暂标在阿伦达以北一带。",
+      "about": "公路边一间棚屋式的修枪铺。店主指路时说，去阿伦达要往南开大约六英里，到加油站左转后再继续走。具体位置无法确定，暂标在阿伦达以北一带。",
       "visits": [
         {
           "chapter": 49,
-          "text": "作者进店打听去阿伦达的路。店主吉祥拿出一把在修的点四五手枪，让他对着一堆离公路不远的旧轮胎试射。作者嫌枪太大没有买，付了子弹钱。"
+          "text": "作者进店打听去阿伦达的路。店主吉祥拿出一把在修的点四五手枪，让他对着一堆离公路不远的旧轮胎试射。作者嫌枪太大没有买，店主则要他付子弹钱。"
         }
       ],
       "then_now": "这间铺子的位置和现状都无从查证。"
@@ -2129,7 +2149,7 @@ window.BOOK_DATA["deep-south"] = {
       "visits": [
         {
           "chapter": 52,
-          "text": "作者在十字路口的典当行打听枪支，店主说不能卖给外州人，又为他没带枪在这一带开车而担心。作者还在一家鸡肉餐馆和一位刚退役的海军陆战队员攀谈。"
+          "text": "作者在十字路口的典当行打听枪支，店主说不能卖给外州人，又为他没带枪在这一带开车而担心。"
         }
       ],
       "then_now": "今天仍是谢尔比县的一座城镇，属于伯明翰周边地区。"
@@ -2155,10 +2175,10 @@ window.BOOK_DATA["deep-south"] = {
       "name": "蓝色阴影民宿",
       "name_original": "Blue Shadows bed and breakfast, Greensboro, Alabama",
       "country": "US",
-      "lat": 32.699,
-      "lng": -87.605,
-      "precision": "approx",
-      "about": "格林斯伯勒郊外树林里的一家包早餐旅馆，一栋方正的大房子。确切位置无法确定，暂标在镇郊一带。",
+      "lat": 32.7236,
+      "lng": -87.6423,
+      "precision": "exact",
+      "about": "格林斯伯勒西北郊外、亚拉巴马14号公路边树林里的一家包早餐旅馆，是一栋方正的大房子。",
       "visits": [
         {
           "chapter": 54,
@@ -2277,10 +2297,10 @@ window.BOOK_DATA["deep-south"] = {
       "name": "爱默特·提尔英勇事迹历史中心",
       "name_original": "Emmett Till Historic Intrepid Center, Glendora, Mississippi",
       "country": "US",
-      "lat": 33.8283,
-      "lng": -90.2925,
-      "precision": "approx",
-      "about": "设在格伦多拉一座旧轧棉厂里的纪念馆，陈列提尔案的相关展品，也介绍出生在当地的蓝调乐手“索尼男孩”威廉姆森。标记位置为大致位置。",
+      "lat": 33.8288,
+      "lng": -90.2916,
+      "precision": "exact",
+      "about": "设在格伦多拉一座旧轧棉厂里的纪念馆，陈列提尔案的相关展品，也介绍出生在当地的蓝调乐手“索尼男孩”威廉姆森。",
       "visits": [
         {
           "chapter": 62,
@@ -2390,10 +2410,61 @@ window.BOOK_DATA["deep-south"] = {
         },
         {
           "chapter": 66,
-          "text": "从这里启程北上。到田纳西东部天气转冷下雪，进入弗吉尼亚时积雪已深。"
+          "text": "从这里启程北上，先朝州界另一边的亨特斯维尔开去。"
         }
       ],
       "then_now": "今天猫王的出生地仍是当地吸引游客的地方。"
+    },
+    "huntsville-al": {
+      "name": "亨特斯维尔",
+      "name_original": "Huntsville, Alabama",
+      "country": "US",
+      "lat": 34.7298,
+      "lng": -86.5859,
+      "precision": "exact",
+      "about": "亚拉巴马州北部的城市。美国航天局的马歇尔航天飞行中心设在这里，火箭研制让它有“火箭城”之称。",
+      "then_now": "2020年人口普查时，它已超过伯明翰，成为亚拉巴马州人口最多的城市。",
+      "wiki": "https://en.wikipedia.org/wiki/Huntsville,_Alabama",
+      "visits": [
+        {
+          "chapter": 66,
+          "text": "从图珀洛过来没有笔直的公路，只能走曲折狭窄的乡间道路。作者反倒觉得是件好事，一路听电台里的蓝草音乐。"
+        }
+      ]
+    },
+    "chattanooga-tn": {
+      "name": "查塔努加",
+      "name_original": "Chattanooga, Tennessee",
+      "country": "US",
+      "lat": 35.0457,
+      "lng": -85.3095,
+      "precision": "exact",
+      "about": "田纳西州东南部的城市，在田纳西河边，紧靠佐治亚州界。它历来是铁路要冲，1863年南北战争中这一带打过几场重要战役。",
+      "then_now": "今天仍是田纳西东南部的中心城市，沿河地带经过改造，成了游览区。",
+      "wiki": "https://en.wikipedia.org/wiki/Chattanooga,_Tennessee",
+      "visits": [
+        {
+          "chapter": 66,
+          "text": "越过州界到达查塔努加，之后折向北。阴沉的一月天里，车里放着当地电台的闲聊、蓝草和福音歌曲。"
+        }
+      ]
+    },
+    "knoxville-tn": {
+      "name": "诺克斯维尔",
+      "name_original": "Knoxville, Tennessee",
+      "country": "US",
+      "lat": 35.9604,
+      "lng": -83.921,
+      "precision": "exact",
+      "about": "田纳西州东部的主要城市，在田纳西河上游，是田纳西大学和田纳西河流域管理局总部所在地。",
+      "then_now": "今天仍是东田纳西的经济和文化中心。",
+      "wiki": "https://en.wikipedia.org/wiki/Knoxville,_Tennessee",
+      "visits": [
+        {
+          "chapter": 66,
+          "text": "田纳西东部很冷，接着下起小雪，公路旁的山崖上挂着粗大的冰柱。"
+        }
+      ]
     }
   },
   "countries": {
