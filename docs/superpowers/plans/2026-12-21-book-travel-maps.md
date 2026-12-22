@@ -1,5 +1,7 @@
 # 读书地图 实施计划
 
+> **历史文档**：这是第一版（2026-12-21）的实施计划，已全部完成。文件里的路径和步骤反映当时的状态；现在做书请看仓库根目录的 `CLAUDE.md` 和 `docs/agents/`。
+
 > **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:subagent-driven-development (recommended) or superpowers:executing-plans to implement this plan task-by-task. Steps use checkbox (`- [ ]`) syntax for tracking.
 
 **Goal:** 做一个纯静态的“读书地图”网站，并完成《老巴塔哥尼亚快车》全书 22 章的路线数据。

@@ -1,42 +1,118 @@
-# 读书地图
+# 读书地图 · Travel with Books
 
-把游记和地理书里作者走过的路线做成交互地图。设计文档：`docs/superpowers/specs/2026-12-20-book-travel-maps-design.md`；实施计划：`docs/superpowers/plans/2026-12-21-book-travel-maps.md`。
+把游记和地理书里作者走过的路线做成交互地图：跟着阅读进度一章一章显示路线（不剧透），点地点看书中经历、地方背景和旅行当年与今天的对比，还有国家风土人情页。
 
-## 打开和测试
+- 在线：https://tianshuuu.github.io/book-travel-maps/ （GitHub Pages，从 `main` 根目录发布；仓库是公开的）
+- 仓库：https://github.com/TIANSHUUU/book-travel-maps
+- 和用户交流用中文。
 
-- 直接双击 `index.html` 即可使用。
-- 需要本地服务时（比如在内置浏览器里调试），在终端里运行 `python3 -m http.server 8765 --bind 127.0.0.1`，再打开 http://localhost:8765/ 。`.claude/launch.json` 里的 `maps` 配置用不了：macOS 不允许由 App 启动的 Python 读取“文稿”文件夹。内置浏览器直接打开 file:// 页面时也不会执行页面脚本，所以调试要走 http。
-- 底图：简洁为 Esri 街道图（CARTO 现在需要 API key），地形为 OpenTopoMap，卫星为 Esri 影像；地址都在 `assets/map-view.js` 开头的 `BASEMAPS` 里。
-- Python 测试：`python3 -m unittest discover -s tests/tools -v`
-- JS 测试：`node --test tests/js/logic.test.js`
-- 示例书 `book.html?book=demo-trip` 不在书架上，开发和测试用，不要删
+## 现状
 
-## 加一本书
+| 书 | 编号 | 内容 |
+|---|---|---|
+| 《老巴塔哥尼亚快车》保罗·索鲁，1978 | `old-patagonian-express` | 22 章、133 个地点、11 个国家，epub |
+| 《水摆夷风土记》姚荷生，1938 | `shuibaiyi-fengtuji` | 64 章、35 个地点，扫描版 PDF 经文字识别 |
+| 示例书（不在书架上，开发和测试用，不要删） | `demo-trip` | 3 章 |
 
-1. 抽原文：`python3 tools/extract_text.py <书的路径> <id>`，生成 `work/<id>/secNN.txt` 和 `toc.txt`。先看 `toc.txt`，弄清每一节对应哪一章。文章可以把正文存成 `.txt` 再抽取。
-   扫描版 PDF（`extract_text.py` 会报“no text layer”）改走文字识别，用的是 macOS 自带的 Vision，在本机运行，不上传：
+- **书架主页 `index.html`**：Riso 双色印刷风格，是咖啡追踪器 https://tianshuuu.github.io/coffee-tracker/ 的姊妹站。
+  - 每本书一张旅行车票，带路线轮廓。
+  - 菠萝旅行者做成明信片放在首屏，也用作顶栏头像和浏览器标签图标。
+  - 中英双语切换，也可以用链接 `?lang=en`。
+- **地图页 `book.html?book=<id>`**：只有中文。英文版见“待办”。
+
+## 文件
+
+```
+index.html, assets/home.css, assets/home.js   书架主页（文字字典 TEXT、头像路径 AVATAR 都在 home.js 开头）
+book.html, assets/app.js                       地图页：启动、状态、进度
+assets/map-view.js                             Leaflet 图层；底图地址在开头的 BASEMAPS
+assets/panels.js                               侧栏、章节目录、地点卡片、国家页
+assets/logic.js                                纯函数（路线、可见性、统计、路线轮廓），Node 测试覆盖
+assets/style.css                               地图页样式
+assets/pineapple-traveler.png                  菠萝旅行者原图（底稿，不直接用于网页）
+assets/pineapple-hero.jpg, pineapple-head.png, favicon-*.png, apple-touch-icon.png   由原图派生（见“网站”）
+assets/vendor/leaflet/                         Leaflet 1.9.4
+books/catalog.js                               书架清单
+books/<id>.js                                  每本书一个数据文件（JSON 外包一层 JS）
+tools/                                         抽取、文字识别、合并、检查（见下）
+tests/tools/*.py, tests/js/logic.test.js       测试
+docs/agents/                                   做书时派给子代理的说明（写作、审查）
+docs/superpowers/specs/                        设计文档；plans/ 是第一版的实施计划（历史文档）
+work/                                          原文和中间文件，只在本地，已写进 .gitignore
+```
+
+工具一览：
+
+| 工具 | 作用 |
+|---|---|
+| `tools/extract_text.py <文件> <id>` | epub、带文字层的 PDF、txt 按章节切成 `work/<id>/secNN.txt` 和 `toc.txt` |
+| `tools/ocr_pdf.py ocr <pdf> <id>` / `split <id> <sections.tsv>` | 扫描版 PDF：用 macOS 自带的 Vision 在本机识别文字（`tools/ocr_pages.js`），再按目录分章 |
+| `tools/book_data.py new` / `merge` | 新建数据文件；把一章的片段合并进去 |
+| `tools/check_book.py <book.js> [--geocode]` | 结构、坐标是否在对应国家、路段距离；`--geocode` 和 OpenStreetMap 比对坐标 |
+| `tools/copycheck.py <book.js>` | 查有没有和原文连续 12 个字以上相同（章名、地名默认不算） |
+| `tools/wikicheck.py <book.js>` | 查维基链接是否存在、是不是消歧义页（要联网） |
+| `tools/book_outline.py <book.js> [起] [止]` | 每章一行列出站点和交通方式，顺便查第一人称 |
+
+## 常用命令
+
+```bash
+python3 -m unittest discover -s tests/tools -v
+node --test tests/js/logic.test.js
+```
+
+本地预览：在终端或后台运行下面的命令，再让内置浏览器打开 http://localhost:8765/ 。
+
+```bash
+python3 -m http.server 8765 --bind 127.0.0.1
+```
+
+- `.claude/launch.json` 里的 `maps` 配置用不了：macOS 不允许由 App 启动的 Python 读取“文稿”文件夹，所以要从 Bash 后台启动。
+- 内置浏览器直接打开 file:// 页面时不会执行脚本，所以调试要走 http。用户自己双击 `index.html` 是可以用的。
+- 浏览器会缓存旧文件。改完以后，在页面里先执行 `await fetch('assets/home.css', {cache: 'reload'})`（每个改过的文件都执行一次），再刷新页面。
+
+## 加一本书（总流程）
+
+1. **抽原文**：`python3 tools/extract_text.py <书的路径> <id>`，先看 `work/<id>/toc.txt`，弄清每一节对应哪一章。书的路径由用户给出。文章可以把正文存成 `.txt` 再抽取。
+   扫描版 PDF（`extract_text.py` 会报 “no text layer”）改走文字识别：
    - `python3 tools/ocr_pdf.py ocr <书.pdf> <id>`：分 4 路渲染和识别，写出 `work/<id>/ocr/p-NNN.txt`，中断后再运行会接着做。276 页大约几分钟，放到后台跑。
-   - 从识别结果里找到目录页，算出“PDF 页码 = 印刷页码 + 偏移”，写 `work/<id>/sections.tsv`（每行“PDF 起始页<TAB>章名”），再核对每章起始页的第一行确实是章名。
-   - `python3 tools/ocr_pdf.py split <id> work/<id>/sections.tsv`：生成和上面一样的 `secNN.txt`、`toc.txt`。
-   - 识别结果有错字（“一”和“十”、破折号认成“一一”、生僻地名），读的时候要结合上下文判断，地名尤其要核对。
-2. 建数据文件：`python3 tools/book_data.py new books/<id>.js --id <id> --title <中文书名> --author <作者> --year <旅行年份> --original-title <原书名> --author-original <作者原名>`。旅行年份要从书里核实。
-3. 一章一章地做，步骤见下面的“加一章”。
-4. 前两章做完后，在 `books/catalog.js` 里加一条：`{"id": ..., "title": ..., "original_title": ..., "author": ..., "travel_year": ..., "region": "地区，用顿号隔开"}`。主页是中英双语的车票卡片，再补上英文字段：`title_en`、`author_en`、`region_en`（中文书可加拼音 `subtitle_en`），以及车票上的起止地名 `from`、`to`、`from_en`、`to_en`。章数、地点数、公里数和路线轮廓由主页从数据文件自动算出，不用手写。
-5. 全部章节做完后运行 `python3 tools/check_book.py books/<id>.js --geocode`（每个地点大约一秒，放到后台跑），逐条处理警告。
-6. 在内置浏览器里检查，提交，然后 `git push`。
+   - 从识别结果里找到目录页，算出“PDF 页码 = 印刷页码 + 偏移”，写 `work/<id>/sections.tsv`（每行“PDF 起始页<TAB>章名”），并核对每章起始页的第一行确实是章名。附录也可以单独成节，但不当作章节做数据。
+   - `python3 tools/ocr_pdf.py split <id> work/<id>/sections.tsv`
+   - 识别结果有错字（“一”和“十”、破折号认成“一一”、生僻地名），读的时候要结合上下文判断。
+2. **核实旅行年份**（看序言、注释、书中日期），然后建数据文件：`python3 tools/book_data.py new books/<id>.js --id <id> --title <中文书名> --author <作者> --year <旅行年份> --original-title <原书名> --author-original <作者原名>`。书的编号用小写字母、数字和连字符。
+3. **分组写章节**：见下面的“子代理分工”和“加一章”。用到的国家如果不在 `tools/country_bbox.json` 里，先补上。
+4. **上书架**：前两章做完后，在 `books/catalog.js` 里加一条：
+   - 必填：`id`、`title`、`original_title`（没有就写空字符串）、`author`、`travel_year`、`region`（地区，用顿号隔开）。
+   - 主页的中英双语车票还要：`title_en`、`author_en`、`region_en`；中文书可以加拼音 `subtitle_en`；车票上的起止地名 `from`、`to`、`from_en`、`to_en`，用有代表性的地名，不一定是第一站和最后一站。
+   - 章数、地点数、公里数、主要交通方式和路线轮廓由主页从数据文件自动算出，不用手写。
+5. **全书检查**：
+   - 三项检查：`check_book`、`copycheck`、`wikicheck`。
+   - 再跑 `python3 tools/check_book.py books/<id>.js --geocode`（每个地点大约一秒，放到后台跑），逐条看警告。大部分警告是查询服务找到了别处的同名地方，或者返回了省、州的中心点，只要坐标在逐章审查时核对过就不用改。
+6. **浏览器验收**，然后合并上线，见“验收与上线”。
 
-## 加一章
+## 子代理分工（做两本书时验证过的做法）
+
+- **分组**：按地理段落和篇幅分，每组大约 4–15 章，原文 6–8 万字以内。各组按顺序做，不要并行，因为大家写的是同一个数据文件。
+- **每组的流程**：
+  1. 派写作子代理，说明见 `docs/agents/book-writer.md`。主会话负责填好“本组信息”：章节范围、上一章最后一站、地理范围、上一轮审查发现的问题。
+  2. 派审查子代理，说明见 `docs/agents/book-reviewer.md`。给它写作子代理的汇报要点，并列出拿不准、需要特别核对的问题。
+  3. 把审查意见交回**同一个**写作子代理修改（用 SendMessage 继续它），然后主会话用 `tools/book_outline.py` 和三项检查快速复核。
+- 每组都要审查。两本书里每一组都查出过“必须修”的问题：顺序颠倒、漏了过夜的站、坐标放到了河对岸、日期识别错、把同车乘客的话算成作者的、维基链接是消歧义页。
+- 写作和审查用能力足够的模型（之前用的是 sonnet）。
+- 第一组还要负责建数据文件，并核实旅行年份。
+
+## 加一章（细则）
 
 1. 读完 `work/<id>/secNN.txt` 全文。
 2. 写片段 `work/<id>/fragments/chNN.json`，格式见下面。
-3. “旅行当年与今天”和国家页里会随时间变化的事实（铁路是否还在运营、人口、政体等），先用 WebSearch 查证再写。
-4. 合并：`python3 tools/book_data.py merge books/<id>.js work/<id>/fragments/chNN.json`
+3. “旅行当年与今天”和国家页里会随时间变化的事实（铁路是否还在运营、行政区划、人口等），先用 WebSearch 查证再写。
+4. 合并：`python3 tools/book_data.py merge books/<id>.js work/<id>/fragments/chNN.json`。
+   - 合并的规则：同章号的章节整章替换；已有地点只覆盖非空字段；经历按章号合并。
+   - 要删除字段或移动经历，用 `load_book` / `save_book` 写几行 Python 改，不要手改 JSON。
 5. 检查，三项都要过：
    - `python3 tools/check_book.py books/<id>.js`：0 个错误，警告逐条看过；
-   - `python3 tools/copycheck.py books/<id>.js`：0 个字段（找和原文连续 12 个字以上相同的地方，章名和地名默认不算）；
-   - `python3 tools/wikicheck.py books/<id>.js`：0 个问题（要联网；查条目是否存在、是不是消歧义页）。
-6. 每做完一组章节，最好另请一个子代理对照原文审查一遍：路线顺序、漏掉的站、坐标、措辞是否忠实、“今天”的说法是否属实。这一步在《老巴塔哥尼亚快车》里每组都查出过问题。
-7. 每做完一组章节就提交一次（`work/` 不提交）。
+   - `python3 tools/copycheck.py books/<id>.js`：0 个字段；
+   - `python3 tools/wikicheck.py books/<id>.js`：0 个问题。
+6. 每做完一组章节就提交一次（`work/` 不提交）。
 
 ## 片段格式
 
@@ -70,28 +146,72 @@
 ```
 
 - `title` 不带“第几章”字样。
-- `stops` 只列作者在本章实际到过的地方，按他沿路线实际经过的地理顺序排列，不按书里提到的先后（核对铁路或公路的真实走向）。书里写明他停靠、下车、换车或过夜的站都要收；夜里睡过去的、只是顺口提到的不收。`mode` 是从上一站（可以是上一章的最后一站）到这一站的交通方式，取值 `train`、`bus`、`car`、`boat`、`plane`、`walk`、`horse`（骑马或随马帮）。本章第一站和上一章最后一站是同一个地方，或者不知道是怎么过去的，就不写 `mode`，也就不画线。
+- `stops` 只列作者在本章实际到过的地方，按他沿路线实际经过的地理顺序排列，不按书里提到的先后（核对铁路或公路的真实走向）。书里写明他停靠、下车、换车、渡河或过夜的站都要收；夜里睡过去的、只是回忆或顺口提到的不收。
+- `mode` 是从上一站（可以是上一章的最后一站）到这一站的交通方式，取值 `train`、`bus`、`car`、`boat`、`plane`、`walk`、`horse`（骑马或随马帮）。本章第一站和上一章最后一站是同一个地方，或者书里没说是怎么过去的，就不写 `mode`，也就不画线。
 - 一个地点第一次出现的那一章必须写经历；之后再经过时，有值得记的事才写。
-- `countries` 只在某个国家第一次出现时给出；如果 `tools/country_bbox.json` 里还没有这个国家，要先补上（`[最小经度, 最小纬度, 最大经度, 最大纬度]`）。
-- 地点编号：用原文名转成小写字母、数字和连字符，比如 `la-paz`、`huancayo`；同一个地方在全书里只用一个编号。重名时加上国家或地区，比如 `san-jose-cr`。
-- 坐标保留四位小数：城市取市中心，车站或港口取它本身的位置。位置明确的城镇、车站写 `exact`；书里说得模糊、或者查不到几公里以内的位置，才写 `approx`。拿不准时用 OpenStreetMap（Nominatim）核对。
-- 译名怪的地名要多下功夫认：先推原文拼写，再查 OpenStreetMap 和网上资料（“维恰潘”是 Huichapan，“拉德莫克拉西亚”是 La Democracia）。实在认不出的不要硬猜，在提交说明里列出来。
-- `name` 用译本里的写法，一字不改；省名、人名也和译本一致。
+- 随笔性质的章节（风俗、节庆）也要至少一站：用这一章场景发生的地方，内容写在章节概要里。
+- `countries` 只在某个国家第一次出现时给出；如果 `tools/country_bbox.json` 里还没有这个国家，要先补上（`[最小经度, 最小纬度, 最大经度, 最大纬度]`）。中文书的国家页写这本书涉及的那片地区（比如云南南部、傣族），不要写成泛泛的全国概况。
+- 地点编号：用原文名或拼音转成小写字母、数字和连字符，比如 `la-paz`、`jianghong`；同一个地方在全书里只用一个编号。重名时加上国家或地区，比如 `san-jose-cr`。两个名字相近、但其实是两个地方的（比如江洪城和宣慰街），要用两个编号。
+- 坐标保留四位小数：城市取市中心，车站、港口、遗址取它本身的位置，并用书里的距离和方向核对。位置明确的写 `exact`；书里说得模糊、或者查不到几公里以内的位置，才写 `approx`。拿不准时用 OpenStreetMap（Nominatim）核对。
+- 译名怪的地名要多下功夫认：先推原文拼写，再查 OpenStreetMap 和网上资料（“维恰潘”是 Huichapan，“拉德莫克拉西亚”是 La Democracia，“普藤”是普文）。实在认不出的不要硬猜，在提交说明里列出来。
+- `name` 用书里的写法，一字不改；省名、人名也和书一致。`name_original`：外文书写当地拼写；中文书写今名加拼音，比如 `景洪 Jinghong`。
 - `wiki` 可以不写。写的话只写确认存在的条目，绝不凭记忆猜标题：很多城市名本身是消歧义页，要用带限定的标题，比如 `卡塔赫纳_(哥伦比亚)`。优先中文维基百科，没有中文条目就用英文的。写完跑 `tools/wikicheck.py`。
 
 ## 写作规则
 
-- 全部用中文；地名写中文名，原文名放在 `name_original` 里。
+- 全部用中文；地名写中文名，原文名或今名放在 `name_original` 里。
 - 概要和经历都用自己的话写，不摘抄原文；只在必要时引用很短的词组，并加引号。
 - 篇幅：章节概要两三句；经历一到三句；“这是个什么地方”两到四句；“旅行当年与今天”一到三句；国家页每个字段两到四句。
 - 只收作者实际到过的地方；只是回忆或顺口提到的地方不收。
 - 会随时间变化的事实要查证；查不到或者不确定的就写得含糊些，不要编造。
-- 数据是中性的第三人称描述：不写“我”“据我所知”；不添书里没有的细节（时间、动机、做了什么）。
-- 观点和说法记在说话人名下：同车的乘客、当地人说的，就写“一位采咖啡工人说……”，不要算成作者的看法。
-- 区分“传闻”和“已经发生”，区分“又一次坐同一条线”和“同一班车”，这类细节在审查中最常出错。
+- 数据是中性的第三人称描述：不写“我”“据我所知”；不添书里没有的细节（时间、方向、动机、做了什么）。
+- 观点和说法记在说话人名下：同车的乘客、当地人说的，就写“一位采咖啡工人说……”，不要算成作者的看法；作者的推测写成“据作者推测”。
+- 区分“传闻”和“已经发生”，区分“又一次坐同一条线”和“同一班车”，区分农历、傣历和公历。这类细节在审查中最常出错。
 
-## 注意
+## 网站
 
-- `work/` 里有书的原文，已写进 `.gitignore`，不要提交，也不要部署。
-- `books/*.js` 里赋值号右边必须是严格的 JSON。尽量用 `tools/book_data.py merge` 修改，不要手改。
-- 地点在页面上可以从两处打开：地图上的圆点，以及选中章节后出现的地点按钮。
+- **书架主页**：
+  - 设计文档：`docs/superpowers/specs/2026-12-22-homepage-redesign-design.md`。
+  - 界面文字在 `assets/home.js` 的 `TEXT` 字典里，`zh` 和 `en` 两份。中文副标题按意群写成数组，每段不跨行。
+  - 改文案时，桌面、平板、手机都要看一遍断行：不能有孤字孤行，统计行的“/”不能落在行首或行尾。
+- **菠萝旅行者**：
+  - 原图是 `assets/pineapple-traveler.png`（1122×1402，不透明的米色背景）。网页只用派生图，派生图用 macOS 自带的 `sips` 生成：
+    ```bash
+    sips -s format jpeg -s formatOptions 82 -Z 750 assets/pineapple-traveler.png --out assets/pineapple-hero.jpg
+    sips -c 760 760 --cropOffset 20 230 assets/pineapple-traveler.png --out /tmp/head.png && sips -Z 256 /tmp/head.png --out assets/pineapple-head.png
+    sips -c 600 600 --cropOffset 140 300 assets/pineapple-traveler.png --out /tmp/face.png && sips -Z 64 /tmp/face.png --out assets/favicon-64.png
+    ```
+    32px 图标和 180px 的 `apple-touch-icon.png` 用同一张脸部裁图生成。
+  - 首屏的明信片直接用图片自带的米色背景当卡片底色，所以不需要抠图。换图时保持同样的裁切思路即可。
+  - 以后要用 AI 生成配图，最好在原图基础上做“编辑”。纯文字生成很难稳定画出同一个角色。
+- **底图**：简洁为 Esri 街道图（CARTO 现在需要 API key），地形为 OpenTopoMap，卫星为 Esri 影像，地址都在 `assets/map-view.js` 的 `BASEMAPS` 里。版权声明是底图服务的使用条件，任何布局都不能挡住它：窄屏下的地点卡片会自动停在它上方。
+- **设计文档**：`docs/superpowers/specs/2026-12-20-book-travel-maps-design.md`，是整体设计和数据格式的来源。
+
+## 验收与上线
+
+1. **在分支上做**：`git checkout -b <分支>`，提交说明末尾按系统说明加 Co-Authored-By 一行。
+2. **测试**：Python 和 JS 两套测试都要过；改了数据，就跑三项检查。
+3. **浏览器验收**：用本地服务和内置浏览器，看这几项：
+   - 宽度：1280、900、375（手机预设）；
+   - 语言：中文和英文；
+   - 防剧透：拖动阅读进度时，后面章节的内容不提前出现；
+   - 卡片和国家页能正常打开；
+   - 页面不能出现横向滚动条；
+   - 控制台没有错误。
+   用 `read_page` 和 `javascript_tool` 读取数据来确认，需要看视觉效果时再截图。
+4. **上线**：
+   - 先合并并推送：`git checkout main && git merge --ff-only <分支> && git push`，然后删除本地分支。
+   - Pages 会自动构建，用下面的命令确认构建的是刚推送的提交：
+     ```bash
+     gh api repos/TIANSHUUU/book-travel-maps/pages/builds/latest --jq '.status + " " + .commit[0:7]'
+     ```
+   - 线上有大约 10 分钟缓存，构建完成后再访问线上地址确认一次。
+5. **公开仓库要注意**：不要提交本机绝对路径、个人信息、密钥，也不要提交原文。
+
+## 待办与已知问题
+
+- 地图页英文版：界面文字约 40 条，中等偏小；内容翻译约十万字，工作量大，要另外评估。数据格式需要加英文字段。
+- 窄屏下点地点按钮时，侧栏收起、地图变大，那个地点可能跑到可视范围之外。可以在收起后重新定位到这个地点。
+- `extract_text.py` 还不支持只有新式目录文件（nav）、没有 NCX 目录的 EPUB 3：目前会明确报错。
+- `tools/country_bbox.json` 没包括一些海岛（哥伦比亚的圣安德烈斯、巴西的费尔南多·迪诺罗尼亚等），用到时再补。
+- 统计行的“/”是在页面加载、字体就绪和窗口变化时由脚本处理的，以后改统计行时要保留这几处调用。
