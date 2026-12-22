@@ -12,6 +12,7 @@
 |---|---|---|
 | 《老巴塔哥尼亚快车》保罗·索鲁，1978 | `old-patagonian-express` | 22 章、133 个地点、11 个国家，epub |
 | 《水摆夷风土记》姚荷生，1938 | `shuibaiyi-fengtuji` | 64 章、35 个地点，扫描版 PDF 经文字识别 |
+| 《美国深南之旅》保罗·索鲁，2012 | `deep-south` | 127 章（按书中小节）、173 个地点，epub |
 | 示例书（不在书架上，开发和测试用，不要删） | `demo-trip` | 3 章 |
 
 - **书架主页 `index.html`**：Riso 双色印刷风格，是咖啡追踪器 https://tianshuuu.github.io/coffee-tracker/ 的姊妹站。
@@ -45,7 +46,7 @@ work/                                          原文和中间文件，只在本
 
 | 工具 | 作用 |
 |---|---|
-| `tools/extract_text.py <文件> <id>` | epub、带文字层的 PDF、txt 按章节切成 `work/<id>/secNN.txt` 和 `toc.txt` |
+| `tools/extract_text.py <文件> <id>` | epub、带文字层的 PDF、txt 按章节切成 `work/<id>/secNN.txt` 和 `toc.txt`；目录里的小节共用一个文件时加 `--by-anchor` |
 | `tools/ocr_pdf.py ocr <pdf> <id>` / `split <id> <sections.tsv>` | 扫描版 PDF：用 macOS 自带的 Vision 在本机识别文字（`tools/ocr_pages.js`），再按目录分章 |
 | `tools/book_data.py new` / `merge` | 新建数据文件；把一章的片段合并进去 |
 | `tools/check_book.py <book.js> [--geocode]` | 结构、坐标是否在对应国家、路段距离；`--geocode` 和 OpenStreetMap 比对坐标 |
@@ -73,6 +74,7 @@ python3 -m http.server 8765 --bind 127.0.0.1
 ## 加一本书（总流程）
 
 1. **抽原文**：`python3 tools/extract_text.py <书的路径> <id>`，先看 `work/<id>/toc.txt`，弄清每一节对应哪一章。书的路径由用户给出。文章可以把正文存成 `.txt` 再抽取。
+   epub 切出来的节数比目录少很多，说明多个小节共用一个文件，加 `--by-anchor` 按目录锚点再切（《美国深南之旅》默认只切出 6 节，加上以后是 133 节）。
    扫描版 PDF（`extract_text.py` 会报 “no text layer”）改走文字识别：
    - `python3 tools/ocr_pdf.py ocr <书.pdf> <id>`：分 4 路渲染和识别，写出 `work/<id>/ocr/p-NNN.txt`，中断后再运行会接着做。276 页大约几分钟，放到后台跑。
    - 从识别结果里找到目录页，算出“PDF 页码 = 印刷页码 + 偏移”，写 `work/<id>/sections.tsv`（每行“PDF 起始页<TAB>章名”），并核对每章起始页的第一行确实是章名。附录也可以单独成节，但不当作章节做数据。
@@ -214,4 +216,4 @@ python3 -m http.server 8765 --bind 127.0.0.1
 - 窄屏下点地点按钮时，侧栏收起、地图变大，那个地点可能跑到可视范围之外。可以在收起后重新定位到这个地点。
 - `extract_text.py` 还不支持只有新式目录文件（nav）、没有 NCX 目录的 EPUB 3：目前会明确报错。
 - `tools/country_bbox.json` 没包括一些海岛（哥伦比亚的圣安德烈斯、巴西的费尔南多·迪诺罗尼亚等），用到时再补。
-- 统计行的“/”是在页面加载、字体就绪和窗口变化时由脚本处理的，以后改统计行时要保留这几处调用。
+- 统计行的“/”是在页面加载、字体就绪和窗口变化时由脚本处理的，以后改统计行时要保留这几处调用。车票上的数字行不走这个脚本，它的“·”由 `assets/home.css` 的 `.ticket-nums` 处理。
