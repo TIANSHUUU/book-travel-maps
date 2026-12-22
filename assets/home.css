@@ -50,8 +50,7 @@ button { font: inherit; cursor: pointer; }
 }
 .avatar.has-image {
   border: 2px solid var(--ink); background-color: var(--paper);
-  /* zoom in on the face and crown so it reads at 44px */
-  background-size: 145%; background-position: 54% 22%;
+  background-size: cover; background-position: 50% 45%;
 }
 .wordmark { font: 800 clamp(1.15rem, 2.4vw + 0.6rem, 1.9rem)/1 var(--font-display); letter-spacing: -0.02em; white-space: nowrap; }
 .wordmark em { font-style: normal; color: var(--orange); }
@@ -62,21 +61,36 @@ button { font: inherit; cursor: pointer; }
 
 /* hero */
 .page { max-width: 1120px; margin: 0 auto; padding: 0 20px; }
-.hero { position: relative; padding: clamp(1.4rem, 3.5vw, 2.4rem) 0 2.2rem; border-bottom: 3px solid var(--ink); }
+.hero {
+  position: relative; display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  column-gap: clamp(1.5rem, 4vw, 3.5rem); align-items: center;
+  padding: clamp(1.4rem, 3.5vw, 2.4rem) 0 2.2rem; border-bottom: 3px solid var(--ink);
+}
+.hero-text { display: flex; flex-direction: column; align-items: flex-start; }
+/* the mascot as a slightly tilted postcard; its own cream margin is the card */
+.postcard {
+  position: relative;
+  width: clamp(170px, 23vw, 260px); margin: 0 10px 10px 0;
+  border: 2px solid var(--ink);
+  box-shadow: 9px 9px 0 -2px var(--paper), 9px 9px 0 0 var(--blue);
+  transform: rotate(2deg);
+}
+.postcard img { display: block; width: 100%; height: auto; }
 .stamp {
-  position: absolute; right: 4px; top: clamp(1rem, 2.6vw, 1.8rem);
-  width: 108px; height: 108px; border-radius: 50%;
+  position: absolute; left: -50px; top: 14px;
+  width: 104px; height: 104px; border-radius: 50%;
   border: 2px solid var(--blue);
   box-shadow: inset 0 0 0 5px var(--paper), inset 0 0 0 7px var(--blue);
   color: var(--blue);
   display: flex; flex-direction: column; align-items: center; justify-content: center;
-  transform: rotate(-12deg);
+  transform: rotate(-14deg);
   background: color-mix(in oklch, var(--paper) 85%, transparent);
 }
 .stamp b { font: 800 2.4rem/1 var(--font-display); }
 .stamp span { font-size: 10px; text-align: center; line-height: 1.3; margin-top: 4px; }
 .headline {
-  position: relative; display: inline-block; margin: 0; max-width: calc(100% - 130px);
+  position: relative; display: inline-block; margin: 0;
   font: 900 clamp(2.7rem, 7.2vw, 5.4rem)/1.08 var(--font-cjk);
   letter-spacing: 0.02em;
 }
@@ -92,6 +106,7 @@ button { font: inherit; cursor: pointer; }
 .lede { font-size: clamp(1.05rem, 0.6vw + 0.95rem, 1.3rem); max-width: 34em; margin: 2rem 0 1.2rem; text-wrap: balance; }
 /* Chinese: break only at punctuation, so a clause never leaves one or two characters alone on a line */
 :lang(zh) .lede { word-break: keep-all; }
+.lede .phrase { display: inline-block; }
 .stats { font-size: 13px; display: flex; flex-wrap: wrap; gap: 6px 12px; margin: 0; }
 .stats .sep { color: var(--rule); }
 .stats > span { white-space: nowrap; }
@@ -149,23 +164,31 @@ button { font: inherit; cursor: pointer; }
 .ticket-stub .stub-label { font: 700 10px var(--font-mono); letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); }
 .empty { color: var(--muted); }
 
-/* footer and mascot */
+/* footer */
 .foot {
   max-width: 1120px; margin: 0 auto; padding: 1.4rem 20px 2.4rem;
   border-top: 3px solid var(--ink); font-size: 11.5px; line-height: 1.7; color: var(--muted);
 }
 .foot p { margin: 0 0 0.4rem; max-width: 70em; }
 .foot a { color: var(--blue); }
-.mascot { position: fixed; right: -3vw; bottom: -4vh; width: min(40vw, 440px); opacity: 0.13; pointer-events: none; z-index: -1; }
 
 @media (max-width: 640px) {
-  .stamp { width: 86px; height: 86px; top: 0.9rem; }
-  .stamp b { font-size: 1.8rem; }
-  .stamp span { font-size: 8px; }
-  .hero { padding-top: 1.3rem; }
+  .hero {
+    grid-template-columns: minmax(0, 1fr) 112px;
+    grid-template-areas: "title card" "lede card" "stats stats";
+    column-gap: 14px; padding-top: 1.3rem; align-items: start;
+  }
+  /* on phones the text block dissolves so the stats line can run under the postcard */
+  .hero-text { display: contents; }
+  .hero .headline { grid-area: title; justify-self: start; }
+  .hero .lede { grid-area: lede; }
+  .hero .stats { grid-area: stats; }
+  .postcard { grid-area: card; }
+  .postcard { width: 112px; align-self: start; margin: 4px 8px 12px 0; transform: rotate(3deg); box-shadow: 6px 6px 0 -2px var(--paper), 6px 6px 0 0 var(--blue); }
+  .stamp { display: none; }
+  .headline.is-latin { font-size: 2.25rem; }
   .topbar { gap: 10px; }
   .avatar { width: 36px; height: 36px; }
-  .headline { max-width: calc(100% - 96px); }
   .ticket { grid-template-columns: minmax(0, 1fr) 92px; }
   .ticket-title { font-size: 1.45rem; }
   .ticket-title.is-latin { font-size: 1.35rem; }

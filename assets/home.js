@@ -7,16 +7,16 @@
   var ID_RE = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
   var SVG_NS = 'http://www.w3.org/2000/svg';
 
-  // Pineapple traveller images, e.g. 'assets/pineapple-traveler.png'.
-  // Leave null until the files exist, so the page never requests a missing image.
-  // For now the avatar is the coffee tracker's pineapple (sister site); swap in a travel version later.
-  var MASCOT = { avatar: 'assets/pineapple-coffee.png', full: null };
+  // Header avatar: the pineapple traveller's head, cropped from assets/pineapple-traveler.png.
+  var AVATAR = 'assets/pineapple-head.png';
 
   var TEXT = {
     zh: {
       pageTitle: 'Travel with Books · 读书地图',
       headline: '漫游不止',
-      lede: '跟着书一章一章走：读到哪，路线就画到哪。火车、马帮、渡船，一本书一张车票。',
+      postcardAlt: '戴墨镜的菠萝坐在行李箱上看地图',
+      // phrases that are never split across lines
+      lede: ['跟着书一章一章走：', '读到哪，', '路线就画到哪。', '火车、马帮、渡船，', '一本书一张车票。'],
       shelf: '书架',
       loading: '正在印车票……',
       stats: function (s) {
@@ -37,6 +37,7 @@
     en: {
       pageTitle: 'Travel with Books',
       headline: 'Keep Wandering',
+      postcardAlt: 'A pineapple in sunglasses reading a map on a suitcase',
       lede: 'Follow a book chapter by chapter — the route draws itself as you read. Trains, caravans, ferries: one ticket per journey.',
       shelf: 'On the shelf',
       loading: 'Printing tickets…',
@@ -221,7 +222,8 @@
     $('headline').textContent = t.headline;
     $('headline-shadow').textContent = t.headline;
     $('headline-box').classList.toggle('is-latin', lang === 'en');
-    $('lede').textContent = t.lede;
+    setLede(t.lede);
+    $('postcard-img').alt = t.postcardAlt;
     $('shelf-title').textContent = t.shelf;
     $('stamp-count').textContent = String(catalog.length);
     $('foot-text').textContent = t.foot;
@@ -240,15 +242,17 @@
     });
   }
 
-  function showMascot() {
-    if (MASCOT.avatar) {
-      $('avatar').style.backgroundImage = 'url("' + MASCOT.avatar + '")';
-      $('avatar').classList.add('has-image');
-    }
-    if (MASCOT.full) {
-      $('mascot').src = MASCOT.full;
-      $('mascot').hidden = false;
-    }
+  function setLede(lede) {
+    var box = $('lede');
+    box.textContent = '';
+    if (!Array.isArray(lede)) { box.textContent = lede; return; }
+    lede.forEach(function (phrase) { box.appendChild(el('span', 'phrase', phrase)); });
+  }
+
+  function showAvatar() {
+    if (!AVATAR) return;
+    $('avatar').style.backgroundImage = 'url("' + AVATAR + '")';
+    $('avatar').classList.add('has-image');
   }
 
   Array.prototype.forEach.call(document.querySelectorAll('.lang button'), function (b) {
@@ -260,7 +264,7 @@
     tidyQueued = true;
     requestAnimationFrame(function () { tidyQueued = false; tidyStats(); });
   });
-  showMascot();
+  showAvatar();
   render();
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(tidyStats);
   Promise.all(catalog.map(function (meta) {
