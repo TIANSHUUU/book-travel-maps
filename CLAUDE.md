@@ -13,7 +13,12 @@
 
 ## 加一本书
 
-1. 抽原文：`python3 tools/extract_text.py <书的路径> <id>`，生成 `work/<id>/secNN.txt` 和 `toc.txt`。先看 `toc.txt`，弄清每一节对应哪一章。扫描版 PDF 会被拒绝，需要先做文字识别。文章可以把正文存成 `.txt` 再抽取。
+1. 抽原文：`python3 tools/extract_text.py <书的路径> <id>`，生成 `work/<id>/secNN.txt` 和 `toc.txt`。先看 `toc.txt`，弄清每一节对应哪一章。文章可以把正文存成 `.txt` 再抽取。
+   扫描版 PDF（`extract_text.py` 会报“no text layer”）改走文字识别，用的是 macOS 自带的 Vision，在本机运行，不上传：
+   - `python3 tools/ocr_pdf.py ocr <书.pdf> <id>`：分 4 路渲染和识别，写出 `work/<id>/ocr/p-NNN.txt`，中断后再运行会接着做。276 页大约几分钟，放到后台跑。
+   - 从识别结果里找到目录页，算出“PDF 页码 = 印刷页码 + 偏移”，写 `work/<id>/sections.tsv`（每行“PDF 起始页<TAB>章名”），再核对每章起始页的第一行确实是章名。
+   - `python3 tools/ocr_pdf.py split <id> work/<id>/sections.tsv`：生成和上面一样的 `secNN.txt`、`toc.txt`。
+   - 识别结果有错字（“一”和“十”、破折号认成“一一”、生僻地名），读的时候要结合上下文判断，地名尤其要核对。
 2. 建数据文件：`python3 tools/book_data.py new books/<id>.js --id <id> --title <中文书名> --author <作者> --year <旅行年份> --original-title <原书名> --author-original <作者原名>`。旅行年份要从书里核实。
 3. 一章一章地做，步骤见下面的“加一章”。
 4. 前两章做完后，在 `books/catalog.js` 里加一条：`{"id": ..., "title": ..., "original_title": ..., "author": ..., "travel_year": ..., "region": "地区，用顿号隔开"}`。
