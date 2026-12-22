@@ -89,10 +89,15 @@ button { font: inherit; cursor: pointer; }
     0.025em 0.025em var(--paper), -0.025em -0.025em var(--paper), 0.025em -0.025em var(--paper), -0.025em 0.025em var(--paper);
 }
 .headline .misprint { position: absolute; left: 0.06em; top: 0.06em; width: 100%; z-index: 0; color: var(--orange); }
-.lede { font-size: clamp(1.05rem, 0.6vw + 0.95rem, 1.3rem); max-width: 34em; margin: 2rem 0 1.2rem; }
+.lede { font-size: clamp(1.05rem, 0.6vw + 0.95rem, 1.3rem); max-width: 34em; margin: 2rem 0 1.2rem; text-wrap: balance; }
+/* Chinese: break only at punctuation, so a clause never leaves one or two characters alone on a line */
+:lang(zh) .lede { word-break: keep-all; }
 .stats { font-size: 13px; display: flex; flex-wrap: wrap; gap: 6px 12px; margin: 0; }
 .stats .sep { color: var(--rule); }
+.stats > span { white-space: nowrap; }
 .stats .total { color: var(--orange); }
+.stats .total .sep { color: var(--rule); }
+.stats .line-start .sep { display: none; }
 
 /* shelf */
 .shelf { padding: 2.6rem 0 3rem; }

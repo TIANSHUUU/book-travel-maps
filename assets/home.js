@@ -192,11 +192,26 @@
       e.stats.countries.forEach(function (c) { countries[c] = true; });
     });
     var parts = t.stats({ chapters: total.chapters, places: total.places, countries: Object.keys(countries).length });
-    parts.forEach(function (text) {
-      box.appendChild(el('span', null, text));
-      box.appendChild(el('span', 'sep', '/'));
+    parts.push(t.totalKm(km(total.km)));
+    // Each separator travels with the item after it, so no line ends on a lone "/".
+    parts.forEach(function (text, i) {
+      var item = el('span', i === parts.length - 1 ? 'total' : null);
+      if (i > 0) item.appendChild(el('span', 'sep', '/ '));
+      item.appendChild(document.createTextNode(text));
+      box.appendChild(item);
     });
-    box.appendChild(el('span', 'total', t.totalKm(km(total.km))));
+    tidyStats();
+  }
+
+  // Hide the "/" of an item that wrapped to the start of a new line.
+  function tidyStats() {
+    var items = Array.prototype.slice.call($('stats').children);
+    items.forEach(function (item) { item.classList.remove('line-start'); });
+    var prevTop = null;
+    items.forEach(function (item) {
+      if (prevTop !== null && item.offsetTop > prevTop + 2) item.classList.add('line-start');
+      prevTop = item.offsetTop;
+    });
   }
 
   function render() {
@@ -239,8 +254,15 @@
   Array.prototype.forEach.call(document.querySelectorAll('.lang button'), function (b) {
     b.addEventListener('click', function () { setLang(b.getAttribute('data-lang')); });
   });
+  var tidyQueued = false;
+  window.addEventListener('resize', function () {
+    if (tidyQueued) return;
+    tidyQueued = true;
+    requestAnimationFrame(function () { tidyQueued = false; tidyStats(); });
+  });
   showMascot();
   render();
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(tidyStats);
   Promise.all(catalog.map(function (meta) {
     return loadBook(meta.id).then(function (book) {
       if (!book || !book.chapters || !book.chapters.length) return { meta: meta, book: null, stats: null, sketch: '' };
