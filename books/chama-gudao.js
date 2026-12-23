@@ -205,6 +205,511 @@ window.BOOK_DATA["chama-gudao"] = {
           "place": "lhasa"
         }
       ]
+    },
+    {
+      "n": 9,
+      "title": "走向青藏高原",
+      "summary": "茶马古道不是一条固定的线，而是随朝代伸缩变化的交通网络。唐代以经青海的唐蕃古道为主，宋以后西北通道渐废，明清时期重心移到四川、云南两路，并形成川藏、滇藏两条主线。",
+      "stops": [
+        {
+          "place": "xian"
+        },
+        {
+          "place": "xianyang",
+          "mode": "horse"
+        },
+        {
+          "place": "baoji",
+          "mode": "horse"
+        },
+        {
+          "place": "tianshui",
+          "mode": "horse"
+        },
+        {
+          "place": "longxi",
+          "mode": "horse"
+        },
+        {
+          "place": "lintao",
+          "mode": "horse"
+        },
+        {
+          "place": "linxia",
+          "mode": "horse"
+        },
+        {
+          "place": "xining",
+          "mode": "horse"
+        },
+        {
+          "place": "riyueshan",
+          "mode": "horse"
+        },
+        {
+          "place": "daotanghe",
+          "mode": "horse"
+        },
+        {
+          "place": "zhimenda",
+          "mode": "horse"
+        },
+        {
+          "place": "jiegu",
+          "mode": "horse"
+        },
+        {
+          "place": "chawula",
+          "mode": "horse"
+        },
+        {
+          "place": "anduo",
+          "mode": "horse"
+        },
+        {
+          "place": "naqu",
+          "mode": "horse"
+        },
+        {
+          "place": "dangxiong",
+          "mode": "horse"
+        },
+        {
+          "place": "reting",
+          "mode": "horse"
+        },
+        {
+          "place": "linzhou",
+          "mode": "horse"
+        },
+        {
+          "place": "lhasa",
+          "mode": "horse"
+        },
+        {
+          "place": "longxi"
+        },
+        {
+          "place": "lanzhou",
+          "mode": "horse"
+        },
+        {
+          "place": "xining",
+          "mode": "horse"
+        },
+        {
+          "place": "jiegu"
+        },
+        {
+          "place": "nangqian",
+          "mode": "horse"
+        },
+        {
+          "place": "leiwuqi",
+          "mode": "horse"
+        },
+        {
+          "place": "yaan"
+        },
+        {
+          "place": "lushan-sc",
+          "mode": "horse"
+        },
+        {
+          "place": "baoxing",
+          "mode": "horse"
+        },
+        {
+          "place": "jiajinshan",
+          "mode": "horse"
+        },
+        {
+          "place": "danba",
+          "mode": "horse"
+        },
+        {
+          "place": "kangding",
+          "mode": "horse"
+        },
+        {
+          "place": "erlangshan"
+        },
+        {
+          "place": "lanan",
+          "mode": "horse"
+        },
+        {
+          "place": "pengba",
+          "mode": "horse"
+        },
+        {
+          "place": "kangding",
+          "mode": "horse"
+        },
+        {
+          "place": "changdu"
+        },
+        {
+          "place": "batang"
+        },
+        {
+          "place": "litang"
+        },
+        {
+          "place": "lenggusi"
+        }
+      ]
+    },
+    {
+      "n": 10,
+      "title": "川藏茶马古道",
+      "summary": "川藏道是进藏的正途。茶从雅安一带出发，经大路、小路靠背夫运到康定，再分南北两线到昌都，往西经洛隆、嘉黎到拉萨，或北绕类乌齐、那曲；另有一条西路沿岷江经松潘通往甘南。",
+      "stops": [
+        {
+          "place": "yaan"
+        },
+        {
+          "place": "yingjing",
+          "mode": "walk"
+        },
+        {
+          "place": "daxiangling",
+          "mode": "walk"
+        },
+        {
+          "place": "qingxi",
+          "mode": "walk"
+        },
+        {
+          "place": "yidong",
+          "mode": "walk"
+        },
+        {
+          "place": "feiyueling",
+          "mode": "walk"
+        },
+        {
+          "place": "hualinping",
+          "mode": "walk"
+        },
+        {
+          "place": "shencun",
+          "mode": "walk"
+        },
+        {
+          "place": "lengqi",
+          "mode": "walk"
+        },
+        {
+          "place": "luding",
+          "mode": "walk"
+        },
+        {
+          "place": "wasigou",
+          "mode": "walk"
+        },
+        {
+          "place": "kangding",
+          "mode": "walk"
+        },
+        {
+          "place": "shencun"
+        },
+        {
+          "place": "moxi",
+          "mode": "walk"
+        },
+        {
+          "place": "yajiageng",
+          "mode": "walk"
+        },
+        {
+          "place": "kangding",
+          "mode": "walk"
+        },
+        {
+          "place": "yaan"
+        },
+        {
+          "place": "tianquan",
+          "mode": "walk"
+        },
+        {
+          "place": "ganxi",
+          "mode": "walk"
+        },
+        {
+          "place": "zishiguan",
+          "mode": "walk"
+        },
+        {
+          "place": "lianglukou",
+          "mode": "walk"
+        },
+        {
+          "place": "erlangshan",
+          "mode": "walk"
+        },
+        {
+          "place": "lengqi",
+          "mode": "walk"
+        },
+        {
+          "place": "kangding"
+        },
+        {
+          "place": "zheduoshan",
+          "mode": "horse"
+        },
+        {
+          "place": "xinduqiao",
+          "mode": "horse"
+        },
+        {
+          "place": "yajiang",
+          "mode": "horse"
+        },
+        {
+          "place": "litang",
+          "mode": "horse"
+        },
+        {
+          "place": "lamaya",
+          "mode": "horse"
+        },
+        {
+          "place": "lenggusi",
+          "mode": "horse"
+        },
+        {
+          "place": "sanba",
+          "mode": "horse"
+        },
+        {
+          "place": "batang",
+          "mode": "horse"
+        },
+        {
+          "place": "zhubalong",
+          "mode": "horse"
+        },
+        {
+          "place": "mangli",
+          "mode": "horse"
+        },
+        {
+          "place": "mangkang",
+          "mode": "horse"
+        },
+        {
+          "place": "chaya",
+          "mode": "horse"
+        },
+        {
+          "place": "changdu",
+          "mode": "horse"
+        },
+        {
+          "place": "xinduqiao"
+        },
+        {
+          "place": "tagong",
+          "mode": "horse"
+        },
+        {
+          "place": "daofu",
+          "mode": "horse"
+        },
+        {
+          "place": "luhuo",
+          "mode": "horse"
+        },
+        {
+          "place": "ganzi",
+          "mode": "horse"
+        },
+        {
+          "place": "dajinsi",
+          "mode": "horse"
+        },
+        {
+          "place": "maniganggo",
+          "mode": "horse"
+        },
+        {
+          "place": "queershan",
+          "mode": "horse"
+        },
+        {
+          "place": "dege",
+          "mode": "horse"
+        },
+        {
+          "place": "kasongdu",
+          "mode": "horse"
+        },
+        {
+          "place": "gangtuo",
+          "mode": "boat"
+        },
+        {
+          "place": "tongpu",
+          "mode": "horse"
+        },
+        {
+          "place": "jiangda",
+          "mode": "horse"
+        },
+        {
+          "place": "tuoba",
+          "mode": "horse"
+        },
+        {
+          "place": "damala",
+          "mode": "horse"
+        },
+        {
+          "place": "changdu",
+          "mode": "horse"
+        },
+        {
+          "place": "changdu"
+        },
+        {
+          "place": "eluo",
+          "mode": "horse"
+        },
+        {
+          "place": "enda",
+          "mode": "horse"
+        },
+        {
+          "place": "wahe",
+          "mode": "horse"
+        },
+        {
+          "place": "mali",
+          "mode": "horse"
+        },
+        {
+          "place": "jiayuqiao",
+          "mode": "horse"
+        },
+        {
+          "place": "luolong",
+          "mode": "horse"
+        },
+        {
+          "place": "shuoduo",
+          "mode": "horse"
+        },
+        {
+          "place": "bianba-lazi",
+          "mode": "horse"
+        },
+        {
+          "place": "bianba",
+          "mode": "horse"
+        },
+        {
+          "place": "danda",
+          "mode": "horse"
+        },
+        {
+          "place": "xiagongla",
+          "mode": "horse"
+        },
+        {
+          "place": "alando",
+          "mode": "horse"
+        },
+        {
+          "place": "jiagong",
+          "mode": "horse"
+        },
+        {
+          "place": "nugongla",
+          "mode": "horse"
+        },
+        {
+          "place": "jiali-laozhen",
+          "mode": "horse"
+        },
+        {
+          "place": "azhacuo",
+          "mode": "horse"
+        },
+        {
+          "place": "zhulashan",
+          "mode": "horse"
+        },
+        {
+          "place": "taizhao",
+          "mode": "horse"
+        },
+        {
+          "place": "lumaling",
+          "mode": "horse"
+        },
+        {
+          "place": "mozhugongka",
+          "mode": "horse"
+        },
+        {
+          "place": "dazi",
+          "mode": "horse"
+        },
+        {
+          "place": "lhasa",
+          "mode": "horse"
+        },
+        {
+          "place": "changdu"
+        },
+        {
+          "place": "leiwuqi",
+          "mode": "horse"
+        },
+        {
+          "place": "dingqing",
+          "mode": "horse"
+        },
+        {
+          "place": "baqing",
+          "mode": "horse"
+        },
+        {
+          "place": "suoxian",
+          "mode": "horse"
+        },
+        {
+          "place": "naqu",
+          "mode": "horse"
+        },
+        {
+          "place": "dujiangyan"
+        },
+        {
+          "place": "wenchuan",
+          "mode": "horse"
+        },
+        {
+          "place": "maoxian",
+          "mode": "horse"
+        },
+        {
+          "place": "songpan",
+          "mode": "horse"
+        },
+        {
+          "place": "langmusi",
+          "mode": "horse"
+        },
+        {
+          "place": "linxia",
+          "mode": "horse"
+        }
+      ]
     }
   ],
   "places": {
@@ -431,6 +936,14 @@ window.BOOK_DATA["chama-gudao"] = {
         {
           "chapter": 8,
           "text": "书中配有庄学本 1938 年拍摄的照片：锅庄里茶包堆积如山。作者指出四川一侧的交易点从成都、雅安一路西移，康定是其中关键一步。"
+        },
+        {
+          "chapter": 9,
+          "text": "唐代灵关道、和川道的终点叫松城，书中说在今康定以北。"
+        },
+        {
+          "chapter": 10,
+          "text": "大路、小路在此到达终点，南线和北线又由这里向西出发。民国时接待马帮客商的“锅庄”遍布城中，清代乾隆、嘉庆年间最盛，著名的有 48 家。"
         }
       ]
     },
@@ -535,6 +1048,10 @@ window.BOOK_DATA["chama-gudao"] = {
         {
           "chapter": 5,
           "text": "1038 年西夏与宋开战后，西北互市中断，宋朝转向西南买马，黎州是开市地点之一。"
+        },
+        {
+          "chapter": 10,
+          "text": "大路翻过大相岭到清溪，再经泥头上飞越岭。"
         }
       ]
     },
@@ -552,6 +1069,14 @@ window.BOOK_DATA["chama-gudao"] = {
         {
           "chapter": 5,
           "text": "洪武八年（1375），朱元璋派宦官赵成带丝织品和巴茶到河州买马，出价从厚，周边部落陆续牵马来交易。"
+        },
+        {
+          "chapter": 9,
+          "text": "唐蕃古道去西宁的一种走法经临洮、临夏。"
+        },
+        {
+          "chapter": 10,
+          "text": "西路过郎木寺到临夏，旧称河州，在这里与唐蕃古道相会，再通往青海和西藏。"
         }
       ]
     },
@@ -569,6 +1094,10 @@ window.BOOK_DATA["chama-gudao"] = {
         {
           "chapter": 5,
           "text": "《明史》记载，明初茶马通道有两条，一条出河州，一条出碉门，合计运茶五十多万斤，换回马匹一万三千八百匹。"
+        },
+        {
+          "chapter": 10,
+          "text": "背夫走的小路经天全，再往甘溪、紫石关翻二郎山。"
         }
       ]
     },
@@ -590,6 +1119,14 @@ window.BOOK_DATA["chama-gudao"] = {
         {
           "chapter": 7,
           "text": "雅安一带农民在春耕后采茶补贴家用，称茶叶为“二季粮食”。《雅州府志》记载，顺治年间四川边茶产销已近 9.7 万担。"
+        },
+        {
+          "chapter": 9,
+          "text": "唐代川西已有从雅安通向松城的两条路：经芦山、宝兴翻夹金山的“灵关道”，和经天全翻二郎山的“和川道”。"
+        },
+        {
+          "chapter": 10,
+          "text": "大路和小路都从雅安一带的产茶山区出发：大路南下荥经，小路向西过青衣江去天全。"
         }
       ]
     },
@@ -606,6 +1143,10 @@ window.BOOK_DATA["chama-gudao"] = {
         {
           "chapter": 5,
           "text": "2006 年沈边土司后人余启仁公布了一份 1617 年的合约，由土司余景冬领头、25 人参与，为解决争夺边茶交易中心而立。合约称与藏人易茶始于唐代，藏商历来只到冷碛、沈村落脚买茶。"
+        },
+        {
+          "chapter": 10,
+          "text": "泸定桥建成前，大路到沈村坐船过大渡河，再经磨西去康定。泸定一位退休教师向考察者指认过当年的渡口。"
         }
       ]
     },
@@ -644,18 +1185,22 @@ window.BOOK_DATA["chama-gudao"] = {
       ]
     },
     "jiali-laozhen": {
-      "name": "老嘉黎寺",
-      "name_original": "嘉黎县嘉黎镇拉日寺 Lhari",
+      "name": "老嘉黎",
+      "name_original": "嘉黎县嘉黎镇 Lhari",
       "country": "CN",
       "lat": 30.7435,
       "lng": 93.3485,
-      "precision": "approx",
-      "about": "藏北嘉黎镇的寺院。嘉黎镇旧称拉里，是川藏古道上的要站。坐标取镇上的拉日寺，按地名推定即老嘉黎寺。",
-      "then_now": "清代和民国时拉里是川藏官道必经之地；后来县政府迁往阿扎镇，川藏公路南北两线也都不经过这里。",
+      "precision": "exact",
+      "about": "藏北的古镇，旧称拉里、拉里古，是川藏古道上的要站。镇上有寺院扼守通往阿扎错的山口。",
+      "then_now": "清代和民国时是川藏官道必经之地；后来县城迁到阿扎镇，2025 年镇上开设了嘉黎古道历史文化陈列馆。",
       "visits": [
         {
           "chapter": 5,
-          "text": "寺里保存着昔日煮茶的大铜锅，锅上嵌有银币，佛前还供着沱茶和砖茶。"
+          "text": "当地寺院里保存着昔日煮茶的大铜锅，锅上嵌有银币，佛前还供着沱茶和砖茶。"
+        },
+        {
+          "chapter": 10,
+          "text": "翻过怒贡拉到拉里古，即老嘉黎；再向南翻山，沿阿扎错去朱拉山。"
         }
       ]
     },
@@ -924,6 +1469,10 @@ window.BOOK_DATA["chama-gudao"] = {
         {
           "chapter": 7,
           "text": "打箭炉有了茶市以后，以荥经为重要产地的南路边茶产量大增，当时人记述做这门生意能得十倍之利。"
+        },
+        {
+          "chapter": 10,
+          "text": "大路由雅安经荥经，翻大相岭往清溪。"
         }
       ]
     },
@@ -941,8 +1490,1602 @@ window.BOOK_DATA["chama-gudao"] = {
         {
           "chapter": 8,
           "text": "随着交易地点不断向西推进，拉萨最终成为茶马贸易最大的中心。"
+        },
+        {
+          "chapter": 9,
+          "text": "唐蕃古道的终点。1720 年清军驱逐占据拉萨一带的准噶尔部，从四川南路进军的部队比青海北路提前到达。"
+        },
+        {
+          "chapter": 10,
+          "text": "经达孜渡过拉萨河，川藏茶马古道的主线到达终点。"
         }
       ]
+    },
+    "xian": {
+      "name": "西安",
+      "name_original": "西安 Xi'an",
+      "country": "CN",
+      "lat": 34.261,
+      "lng": 108.9423,
+      "precision": "exact",
+      "about": "关中平原上的古都，唐代称长安，当时汉地通往吐蕃的官方往来从这里出发。",
+      "then_now": "1934 年底陇海铁路通到西安，40 年代西去的客货可以先乘一段火车；今天这里是西北最大的交通枢纽之一。",
+      "visits": [
+        {
+          "chapter": 9,
+          "text": "唐代的唐蕃古道以长安为起点，向西经陕西、甘肃、青海通往拉萨，是吐蕃王朝时期汉藏之间最主要的通道。"
+        }
+      ],
+      "wiki": "https://zh.wikipedia.org/wiki/西安市"
+    },
+    "xianyang": {
+      "name": "咸阳",
+      "name_original": "咸阳 Xianyang",
+      "country": "CN",
+      "lat": 34.3296,
+      "lng": 108.7093,
+      "precision": "exact",
+      "about": "渭河北岸的城市，与西安隔河相望，是长安西行的头一处大站。",
+      "then_now": "20 世纪 30 年代铁路已经向西穿过咸阳；1991 年咸阳机场启用，成为西安的空中门户。",
+      "visits": [
+        {
+          "chapter": 9,
+          "text": "唐蕃古道出长安向西的第一段经过咸阳。"
+        }
+      ],
+      "wiki": "https://zh.wikipedia.org/wiki/咸阳市"
+    },
+    "baoji": {
+      "name": "宝鸡",
+      "name_original": "宝鸡 Baoji",
+      "country": "CN",
+      "lat": 34.361,
+      "lng": 107.2322,
+      "precision": "exact",
+      "about": "关中西端的城市，扼守渭河峡谷入口，历来是陕甘之间的通道。",
+      "then_now": "1937 年陇海铁路通到宝鸡，抗战时期这里成为后方物资集散地；1958 年宝成铁路通车后成为铁路枢纽。",
+      "visits": [
+        {
+          "chapter": 9,
+          "text": "唐蕃古道沿渭河西行，经宝鸡进入今甘肃境内。"
+        }
+      ],
+      "wiki": "https://zh.wikipedia.org/wiki/宝鸡市"
+    },
+    "tianshui": {
+      "name": "天水",
+      "name_original": "天水 Tianshui",
+      "country": "CN",
+      "lat": 34.5819,
+      "lng": 105.7215,
+      "precision": "exact",
+      "about": "陇东南的城市，旧称秦州，东南郊的麦积山有开凿于十六国以来的佛教石窟。",
+      "then_now": "1945 年陇海铁路通到天水；2014 年麦积山石窟作为丝绸之路遗产的一部分列入世界遗产名录。",
+      "visits": [
+        {
+          "chapter": 9,
+          "text": "唐蕃古道入陇后的一站。书中说天水的麦积山石窟是茶马古道与丝绸之路相交的一处节点。"
+        }
+      ],
+      "wiki": "https://zh.wikipedia.org/wiki/天水市"
+    },
+    "longxi": {
+      "name": "襄武",
+      "name_original": "陇西县 Longxi",
+      "country": "CN",
+      "lat": 35.0081,
+      "lng": 104.639,
+      "precision": "approx",
+      "about": "襄武是汉唐时期的县名，故地在今甘肃陇西县一带；坐标取陇西县城。",
+      "then_now": "20 世纪 40 年代这里叫陇西县；1952 年天兰铁路通车，火车站成为陇中物资的转运点。",
+      "visits": [
+        {
+          "chapter": 9,
+          "text": "唐蕃古道过天水后到襄武，再分别经临洮、临夏或经兰州去西宁。"
+        }
+      ],
+      "wiki": "https://zh.wikipedia.org/wiki/陇西县"
+    },
+    "lintao": {
+      "name": "临洮",
+      "name_original": "临洮 Lintao",
+      "country": "CN",
+      "lat": 35.3757,
+      "lng": 103.8563,
+      "precision": "exact",
+      "about": "洮河边的古城，唐代为临州、洮州一带的要冲，是陇西进入河湟的门户之一。",
+      "then_now": "20 世纪 20 年代考古学者在县南马家窑发现彩陶，1988 年马家窑遗址列为全国重点文物保护单位。",
+      "visits": [
+        {
+          "chapter": 9,
+          "text": "唐蕃古道去西宁有一条走法是经临洮和临夏。"
+        }
+      ],
+      "wiki": "https://zh.wikipedia.org/wiki/临洮县"
+    },
+    "lanzhou": {
+      "name": "兰州",
+      "name_original": "兰州 Lanzhou",
+      "country": "CN",
+      "lat": 36.0526,
+      "lng": 103.8395,
+      "precision": "exact",
+      "about": "黄河穿城而过的甘肃省会，是关中通往河西和青海的渡河要地。",
+      "then_now": "20 世纪 40 年代进出货物靠公路和黄河皮筏，1952 年天兰铁路通车后成为西北铁路枢纽。",
+      "visits": [
+        {
+          "chapter": 9,
+          "text": "唐蕃古道到西宁的另一种走法是经兰州。"
+        }
+      ],
+      "wiki": "https://zh.wikipedia.org/wiki/兰州市"
+    },
+    "xining": {
+      "name": "西宁",
+      "name_original": "西宁 Xining",
+      "country": "CN",
+      "lat": 36.6173,
+      "lng": 101.7762,
+      "precision": "exact",
+      "about": "湟水河谷里的高原城市，青海省会，历来是汉藏蒙各族交易的重镇。",
+      "then_now": "20 世纪 40 年代是青海省城，毛皮等货物集中于此东运；1959 年兰青铁路通车。",
+      "visits": [
+        {
+          "chapter": 9,
+          "text": "唐蕃古道由此西行南下。书中提到 1720 年清军分路进藏，平逆将军延信一路从西宁南下走北路，行进艰难迟缓。"
+        }
+      ],
+      "wiki": "https://zh.wikipedia.org/wiki/西宁市"
+    },
+    "riyueshan": {
+      "name": "日月山",
+      "name_original": "日月山 Riyue Shan",
+      "country": "CN",
+      "lat": 36.4408,
+      "lng": 101.0895,
+      "precision": "exact",
+      "about": "湟源与共和之间的山岭，一般看作青海农区和牧区的分界。",
+      "then_now": "20 世纪 40 年代商队仍靠牲畜翻山；1954 年青藏公路通车后汽车由此经过，今天山口辟有景区。",
+      "visits": [
+        {
+          "chapter": 9,
+          "text": "唐蕃古道出西宁西行，翻越日月山进入牧区。"
+        }
+      ],
+      "wiki": "https://zh.wikipedia.org/wiki/日月山"
+    },
+    "daotanghe": {
+      "name": "倒淌河",
+      "name_original": "共和县倒淌河镇 Daotanghe",
+      "country": "CN",
+      "lat": 36.3979,
+      "lng": 100.9694,
+      "precision": "exact",
+      "about": "以一条向西流入青海湖方向的小河得名，是日月山西麓的草原小镇。",
+      "then_now": "青藏公路和通往玉树的 214 国道在这里分路，唐蕃古道的走向大体接近后者。",
+      "visits": [
+        {
+          "chapter": 9,
+          "text": "翻过日月山后，古道经倒淌河继续南下。"
+        }
+      ],
+      "wiki": "https://zh.wikipedia.org/wiki/倒淌河镇"
+    },
+    "zhimenda": {
+      "name": "通天河",
+      "name_original": "称多县直门达 Zhimenda",
+      "country": "CN",
+      "lat": 33.0104,
+      "lng": 97.2542,
+      "precision": "approx",
+      "about": "通天河是长江上游的一段，直门达渡口是从西宁方向进玉树的过河要津。",
+      "then_now": "20 世纪 40 年代过河靠牛皮筏摆渡；1963 年通天河大桥建成，世代经营渡口的人家从此不再摆渡。",
+      "visits": [
+        {
+          "chapter": 9,
+          "text": "唐蕃古道在玉树以北渡过通天河。书中只提到过河，坐标取历史上著名的直门达渡口。"
+        }
+      ],
+      "wiki": "https://zh.wikipedia.org/wiki/通天河"
+    },
+    "jiegu": {
+      "name": "结古",
+      "name_original": "玉树市结古街道 Jiegu",
+      "country": "CN",
+      "lat": 33.0069,
+      "lng": 96.9738,
+      "precision": "exact",
+      "about": "玉树州府所在地，青海、四川、西藏之间的商贸集散地。",
+      "then_now": "20 世纪 40 年代这里是川青藏之间货物转手的市镇；2010 年 4 月玉树地震后城区重建，2013 年玉树设市。",
+      "visits": [
+        {
+          "chapter": 9,
+          "text": "唐蕃古道到玉树结古后分成两路：一路西行翻唐古拉山去拉萨，一路向南经囊谦、类乌齐进藏。"
+        }
+      ],
+      "wiki": "https://zh.wikipedia.org/wiki/结古镇"
+    },
+    "chawula": {
+      "name": "查午拉山口",
+      "name_original": "聂荣县查吾拉 Chawula",
+      "country": "CN",
+      "lat": 32.612,
+      "lng": 93.2997,
+      "precision": "exact",
+      "about": "唐古拉山脉东段的山口，位于今那曲市聂荣县境内。",
+      "then_now": "后来修建的青藏公路和青藏铁路都从西面较远处翻越唐古拉山，这个山口不在今天的干线上。",
+      "visits": [
+        {
+          "chapter": 9,
+          "text": "唐蕃古道西路由这个山口翻越唐古拉山进入今西藏境内。"
+        }
+      ]
+    },
+    "anduo": {
+      "name": "安多",
+      "name_original": "安多 Amdo",
+      "country": "CN",
+      "lat": 32.2676,
+      "lng": 91.6811,
+      "precision": "exact",
+      "about": "唐古拉山南麓的高寒牧区县城，是青海入藏后最先到达的城镇之一。",
+      "then_now": "20 世纪 40 年代这里是人烟稀少的游牧地带；2006 年青藏铁路通车后设有安多站。",
+      "visits": [
+        {
+          "chapter": 9,
+          "text": "唐蕃古道越过唐古拉山便到安多。古伯察和秦神父两位法国传教士在 19 世纪中期由蒙古南来，走过藏北，见到这条西北通道已相当冷落。"
+        }
+      ],
+      "wiki": "https://zh.wikipedia.org/wiki/安多县"
+    },
+    "naqu": {
+      "name": "那曲",
+      "name_original": "那曲 Nagqu",
+      "country": "CN",
+      "lat": 31.4786,
+      "lng": 92.0498,
+      "precision": "exact",
+      "about": "怒江上游的藏北重镇，牧区的交易中心。",
+      "then_now": "20 世纪 40 年代这里是藏北牧民和过往驮队交换物资的地方；2018 年设地级那曲市。",
+      "visits": [
+        {
+          "chapter": 9,
+          "text": "唐蕃古道和昌都经三十九族地区西来的道路都汇到那曲，再南下当雄去拉萨。"
+        },
+        {
+          "chapter": 10,
+          "text": "昌都经丁青、索县来的道路到那曲，再经热振寺南下拉萨。"
+        }
+      ],
+      "wiki": "https://zh.wikipedia.org/wiki/那曲市"
+    },
+    "dangxiong": {
+      "name": "当雄",
+      "name_original": "当雄 Damxung",
+      "country": "CN",
+      "lat": 30.4777,
+      "lng": 91.1086,
+      "precision": "exact",
+      "about": "念青唐古拉山南麓的草原县城，藏北通往拉萨河谷的过渡地带。",
+      "then_now": "20 世纪 40 年代是驮队歇脚放牧的草场；今天青藏公路和青藏铁路都从这里通过。",
+      "visits": [
+        {
+          "chapter": 9,
+          "text": "从藏北南下拉萨的路经过当雄草原。"
+        }
+      ],
+      "wiki": "https://zh.wikipedia.org/wiki/当雄县"
+    },
+    "reting": {
+      "name": "热振寺",
+      "name_original": "林周县热振寺 Reting",
+      "country": "CN",
+      "lat": 30.3106,
+      "lng": 91.5135,
+      "precision": "exact",
+      "about": "拉萨河上游山坡上的古寺，创建于 11 世纪，周围是大片古柏林。",
+      "then_now": "1947 年热振活佛被拘押身亡，引发西藏地方政局震动；今天寺周的柏树林受到保护。",
+      "visits": [
+        {
+          "chapter": 9,
+          "text": "唐蕃古道和藏北南下的道路经过热振一带。书中称热振寺是噶当派的主寺。"
+        }
+      ],
+      "wiki": "https://zh.wikipedia.org/wiki/热振寺"
+    },
+    "linzhou": {
+      "name": "林周",
+      "name_original": "林周 Lhunzhub",
+      "country": "CN",
+      "lat": 29.8999,
+      "lng": 91.2535,
+      "precision": "exact",
+      "about": "拉萨以北的河谷农业县，县城在甘丹曲果镇。",
+      "then_now": "20 世纪 40 年代是贵族和寺院的庄园农区；今天这里是黑颈鹤的重要越冬地。",
+      "visits": [
+        {
+          "chapter": 9,
+          "text": "过热振后经林周南下，就进入拉萨河流域的农区。"
+        }
+      ],
+      "wiki": "https://zh.wikipedia.org/wiki/林周县"
+    },
+    "nangqian": {
+      "name": "囊谦",
+      "name_original": "囊谦 Nangqian",
+      "country": "CN",
+      "lat": 32.204,
+      "lng": 96.4785,
+      "precision": "exact",
+      "about": "青海最南部的县，南接西藏昌都，历史上是囊谦千户的领地。",
+      "then_now": "20 世纪 40 年代仍由部落头人管事；当地有多处用卤水晒盐的古盐场，有些至今还在生产。",
+      "visits": [
+        {
+          "chapter": 9,
+          "text": "唐蕃古道从玉树分出的另一路向南经囊谦，再到类乌齐。"
+        }
+      ],
+      "wiki": "https://zh.wikipedia.org/wiki/囊谦县"
+    },
+    "leiwuqi": {
+      "name": "类乌齐",
+      "name_original": "类乌齐县类乌齐镇 Riwoche",
+      "country": "CN",
+      "lat": 31.371,
+      "lng": 96.5046,
+      "precision": "approx",
+      "about": "昌都西北的古镇，以达垅噶举派的类乌齐寺闻名。坐标取老镇，今县城在南面的桑多镇。",
+      "then_now": "寺里的查杰玛大殿以红、白、黑三色外墙著称；县境内后来建立了保护马鹿的国家级自然保护区。",
+      "visits": [
+        {
+          "chapter": 9,
+          "text": "由玉树经囊谦南来的路到类乌齐后可西去拉萨；从昌都北上丁青、那曲的道路也经过这里。"
+        },
+        {
+          "chapter": 10,
+          "text": "从昌都北上的这条路经类乌齐转向西，去丁青。"
+        }
+      ],
+      "wiki": "https://zh.wikipedia.org/wiki/类乌齐县"
+    },
+    "lushan-sc": {
+      "name": "芦山",
+      "name_original": "芦山 Lushan",
+      "country": "CN",
+      "lat": 30.1593,
+      "lng": 102.9244,
+      "precision": "exact",
+      "about": "青衣江上游的县城，雅安西北的山区门户。",
+      "then_now": "20 世纪 40 年代属西康省；2013 年 4 月 20 日发生 7.0 级地震，县城经过重建。",
+      "visits": [
+        {
+          "chapter": 9,
+          "text": "唐代川西的“灵关道”从雅安沿青衣江西北行，经过芦山。"
+        }
+      ],
+      "wiki": "https://zh.wikipedia.org/wiki/芦山县"
+    },
+    "baoxing": {
+      "name": "宝兴",
+      "name_original": "宝兴县穆坪镇 Baoxing",
+      "country": "CN",
+      "lat": 30.3732,
+      "lng": 102.8131,
+      "precision": "exact",
+      "about": "夹金山南麓的峡谷县城，旧称穆坪，曾是土司辖地。",
+      "then_now": "1869 年法国传教士戴维在这里采得大熊猫标本，使它为外界所知；如今这一带是大熊猫栖息地的一部分。",
+      "visits": [
+        {
+          "chapter": 9,
+          "text": "灵关道过芦山后到宝兴，再向北翻夹金山。"
+        }
+      ],
+      "wiki": "https://zh.wikipedia.org/wiki/宝兴县"
+    },
+    "jiajinshan": {
+      "name": "夹金山",
+      "name_original": "夹金山 Jiajin Shan",
+      "country": "CN",
+      "lat": 30.8605,
+      "lng": 102.6829,
+      "precision": "exact",
+      "about": "宝兴与小金之间的高山垭口，海拔四千米以上。",
+      "then_now": "1935 年中央红军长征时翻越此山；2024 年底穿山的公路隧道贯通。",
+      "visits": [
+        {
+          "chapter": 9,
+          "text": "灵关道在这里翻越夹金山，下到丹巴方向。"
+        }
+      ]
+    },
+    "danba": {
+      "name": "丹巴",
+      "name_original": "丹巴 Danba",
+      "country": "CN",
+      "lat": 30.8793,
+      "lng": 101.8833,
+      "precision": "exact",
+      "about": "大渡河上游几条河流交汇处的峡谷县城，嘉绒藏族聚居区。",
+      "then_now": "20 世纪 40 年代属西康省；今天以甲居藏寨等石砌村寨和古碉闻名。",
+      "visits": [
+        {
+          "chapter": 9,
+          "text": "灵关道翻过夹金山后经丹巴，南下到今康定以北的松城。"
+        }
+      ],
+      "wiki": "https://zh.wikipedia.org/wiki/丹巴县"
+    },
+    "lanan": {
+      "name": "岚安",
+      "name_original": "泸定县岚安乡 Lan'an",
+      "country": "CN",
+      "lat": 30.0309,
+      "lng": 102.225,
+      "precision": "exact",
+      "about": "大渡河东岸半山台地上的乡场，是老路下山到河边前的落脚处。",
+      "then_now": "1935 年红军在这里建立过苏维埃政权，旧址 2012 年列为四川省文物保护单位。",
+      "visits": [
+        {
+          "chapter": 9,
+          "text": "唐代“和川道”由雅安经天全翻二郎山，再经岚安、烹坝渡大渡河到松城。"
+        }
+      ]
+    },
+    "pengba": {
+      "name": "烹坝",
+      "name_original": "泸定县烹坝镇 Pengba",
+      "country": "CN",
+      "lat": 30.0119,
+      "lng": 102.1856,
+      "precision": "exact",
+      "about": "泸定县城以北的大渡河边村镇，历史上是过河渡口。",
+      "then_now": "20 世纪 40 年代这里仍是河谷里的小场镇；今天过河改走公路桥梁，老渡口不再是要道。",
+      "visits": [
+        {
+          "chapter": 9,
+          "text": "和川道在烹坝一带过大渡河，前往松城。书中说松城在今康定以北，图上终点取康定。"
+        }
+      ]
+    },
+    "changdu": {
+      "name": "昌都",
+      "name_original": "昌都市卡若区 Qamdo",
+      "country": "CN",
+      "lat": 31.1435,
+      "lng": 97.1712,
+      "precision": "exact",
+      "about": "两河夹岸的藏东中心城市，清代称察木多。",
+      "then_now": "20 世纪 40 年代是西藏地方政府管理东部的驻地；1950 年 10 月昌都战役在此结束，今天有邦达机场和多条国道相通。",
+      "visits": [
+        {
+          "chapter": 9,
+          "text": "书中称昌都为藏东重镇，扎曲和昂曲在这里汇成澜沧江。川藏、滇藏多条道路在此交会。"
+        },
+        {
+          "chapter": 10,
+          "text": "南线、北线在昌都会合，之后主线往西南经洛隆去拉萨，另一路往北经类乌齐去那曲。清代南线沿途设有军台粮站。"
+        }
+      ],
+      "wiki": "https://zh.wikipedia.org/wiki/昌都市"
+    },
+    "batang": {
+      "name": "巴塘",
+      "name_original": "巴塘县夏邛镇 Batang",
+      "country": "CN",
+      "lat": 30.0066,
+      "lng": 99.1085,
+      "precision": "exact",
+      "about": "金沙江东岸的河谷县城，气候温和，是川藏南线上的大站。",
+      "then_now": "20 世纪 40 年代属西康省，是康南的商贸市镇；2006 年巴塘弦子舞列入国家级非物质文化遗产名录。",
+      "visits": [
+        {
+          "chapter": 9,
+          "text": "1720 年清军进藏，定西将军噶尔弼和岳钟琪一路经巴塘、理塘南路西进，比北路提早 21 天到达。"
+        },
+        {
+          "chapter": 10,
+          "text": "南线由喇嘛垭下到巴塘，这里是大市镇和驿站，弦子歌舞出名。清末赵尔丰改土归流从此开始，城外鹦哥嘴留有 1826 年的“竺国通衢”等石刻。"
+        }
+      ],
+      "wiki": "https://zh.wikipedia.org/wiki/巴塘县"
+    },
+    "litang": {
+      "name": "理塘",
+      "name_original": "理塘县高城镇 Litang",
+      "country": "CN",
+      "lat": 29.9956,
+      "lng": 100.2678,
+      "precision": "exact",
+      "about": "海拔约四千米的高原县城，川藏南线上的重要台站。",
+      "then_now": "20 世纪 40 年代是牧区与驮队的集市；318 国道（川藏南线）如今从城中经过。",
+      "visits": [
+        {
+          "chapter": 9,
+          "text": "书中记 1720 年清军南路经理塘、巴塘进藏，进展顺利。"
+        },
+        {
+          "chapter": 10,
+          "text": "南线过雅江后翻雪山到高寒的理塘，再沿理塘河西南行。"
+        }
+      ],
+      "wiki": "https://zh.wikipedia.org/wiki/理塘县"
+    },
+    "lenggusi": {
+      "name": "冷谷寺",
+      "name_original": "理塘冷古寺 Lenggu Si",
+      "country": "CN",
+      "lat": 29.8194,
+      "lng": 99.6439,
+      "precision": "approx",
+      "about": "格聂神山脚下的寺院。书中写作“冷谷寺”，坐标取地图上标为老冷古寺的位置。",
+      "then_now": "当地今天有老寺和新寺两处，老路边的这座寺如今多由徒步和朝山的人到访。",
+      "visits": [
+        {
+          "chapter": 9,
+          "text": "书中配图说明，理塘与巴塘之间的冷谷寺是川藏茶马古道上的咽喉要地。"
+        },
+        {
+          "chapter": 10,
+          "text": "南线翻越格聂神山一带时经过这里。"
+        }
+      ]
+    },
+    "erlangshan": {
+      "name": "二郎山",
+      "name_original": "二郎山 Erlang Shan",
+      "country": "CN",
+      "lat": 29.861,
+      "lng": 102.284,
+      "precision": "approx",
+      "about": "天全与泸定之间的高山。坐标取老公路越岭处，背夫旧道的确切位置难定。",
+      "then_now": "20 世纪 50 年代公路盘山翻越，2001 年二郎山公路隧道通车后多改走山腹。",
+      "visits": [
+        {
+          "chapter": 9,
+          "text": "唐代“和川道”由雅安经天全翻越二郎山，下到岚安。"
+        },
+        {
+          "chapter": 10,
+          "text": "天全来的小路在此翻越二郎山，下到大渡河边与大路会合。唐代“和川道”也从这座山翻过。书中说小路山高路窄，通得晚，流量也小。"
+        }
+      ]
+    },
+    "daxiangling": {
+      "name": "大相岭",
+      "name_original": "大相岭泥巴山垭口 Nibashan",
+      "country": "CN",
+      "lat": 29.6494,
+      "lng": 102.6101,
+      "precision": "exact",
+      "about": "荥经与汉源之间的分水岭，又叫丞相岭，北坡多雨雾，南坡干燥。",
+      "then_now": "背夫时代要靠双脚翻过山顶；2012 年雅西高速公路通车，汽车从泥巴山隧道穿山而过。",
+      "visits": [
+        {
+          "chapter": 10,
+          "text": "大路出荥经后翻越这道以诸葛亮官职命名的“丞相岭”，下到清溪。"
+        }
+      ],
+      "wiki": "https://zh.wikipedia.org/wiki/大相岭"
+    },
+    "yidong": {
+      "name": "泥头",
+      "name_original": "汉源县宜东镇 Yidong",
+      "country": "CN",
+      "lat": 29.6536,
+      "lng": 102.4447,
+      "precision": "exact",
+      "about": "飞越岭东麓的老场镇，旧名泥头，是上山前歇脚的地方。",
+      "then_now": "20 世纪 40 年代还是背夫过夜的场镇，后来改称宜东；川藏公路不经这里，背茶大道随之冷落。",
+      "visits": [
+        {
+          "chapter": 10,
+          "text": "大路过清溪后经泥头，往飞越岭去。"
+        }
+      ]
+    },
+    "feiyueling": {
+      "name": "飞越岭",
+      "name_original": "飞越岭垭口 Feiyue Ling",
+      "country": "CN",
+      "lat": 29.702,
+      "lng": 102.3108,
+      "precision": "exact",
+      "about": "汉源与泸定之间的山垭口，是大路上的一处险段。",
+      "then_now": "至今没有公路翻越垭口，残存的石阶路段主要供徒步者寻访。",
+      "visits": [
+        {
+          "chapter": 10,
+          "text": "大路由泥头翻过飞越岭，下到化林坪。建桥前后的两种走法都要经过这道山。"
+        }
+      ]
+    },
+    "hualinping": {
+      "name": "化林坪",
+      "name_original": "泸定县化林村 Hualin",
+      "country": "CN",
+      "lat": 29.7281,
+      "lng": 102.2972,
+      "precision": "exact",
+      "about": "飞越岭西麓半山上的村子，清代设营驻兵，守护这条大道。",
+      "then_now": "化林坪一段古道 2013 年列为全国重点文物保护单位。",
+      "visits": [
+        {
+          "chapter": 10,
+          "text": "翻下飞越岭后到化林坪，再走向大渡河边的沈村。"
+        }
+      ]
+    },
+    "lengqi": {
+      "name": "冷碛",
+      "name_original": "泸定县冷碛镇 Lengqi",
+      "country": "CN",
+      "lat": 29.789,
+      "lng": 102.226,
+      "precision": "exact",
+      "about": "大渡河东岸的老场镇，建桥前藏商买茶常到这里和沈村落脚。",
+      "then_now": "清代沈边土司的衙门一带曾很热闹；今天是泸定县南部的一个镇，沿河公路从镇上经过。",
+      "visits": [
+        {
+          "chapter": 10,
+          "text": "泸定桥建成后，大路改经冷碛北上。由天全翻二郎山来的小路，书中说在“冷街”与大路会合，按位置应在这一带。"
+        }
+      ]
+    },
+    "luding": {
+      "name": "泸定",
+      "name_original": "泸定县泸桥镇 Luding",
+      "country": "CN",
+      "lat": 29.9145,
+      "lng": 102.2302,
+      "precision": "exact",
+      "about": "大渡河上的县城，以横跨河面的清代铁索桥得名。坐标取泸定桥。",
+      "then_now": "1935 年红军在此夺桥；1961 年泸定桥列入第一批全国重点文物保护单位，今天只供行人通过。",
+      "visits": [
+        {
+          "chapter": 10,
+          "text": "大路和小路在大渡河边合为一条，从泸定桥过河。泸定桥建成于 1706 年，此后这里成为茶马古道要津。"
+        }
+      ],
+      "wiki": "https://zh.wikipedia.org/wiki/泸定桥"
+    },
+    "wasigou": {
+      "name": "瓦斯沟",
+      "name_original": "康定市瓦斯沟 Wasigou",
+      "country": "CN",
+      "lat": 30.0754,
+      "lng": 102.1493,
+      "precision": "approx",
+      "about": "从康定流下来的河在这一带注入大渡河，峡谷口是去打箭炉的必经处。坐标取沟内近河口处。",
+      "then_now": "20 世纪 40 年代背夫沿沟边小路上行；2018 年底雅康高速公路全线通车，经这一带到康定。",
+      "visits": [
+        {
+          "chapter": 10,
+          "text": "过泸定后大路沿河北上，经瓦斯沟折向西去康定。"
+        }
+      ]
+    },
+    "moxi": {
+      "name": "磨西",
+      "name_original": "泸定县磨西镇 Moxi",
+      "country": "CN",
+      "lat": 29.6425,
+      "lng": 102.1239,
+      "precision": "exact",
+      "about": "贡嘎山东麓的台地古镇，今天是进海螺沟的门户。",
+      "then_now": "1935 年红军长征经过；2022 年 9 月 5 日泸定 6.8 级地震的震中就在磨西附近。",
+      "visits": [
+        {
+          "chapter": 10,
+          "text": "1706 年建桥以前的老大路，在沈村坐船过大渡河后经磨西，再翻雅加埂去康定。"
+        }
+      ],
+      "wiki": "https://zh.wikipedia.org/wiki/磨西镇"
+    },
+    "yajiageng": {
+      "name": "雅加埂",
+      "name_original": "雅家埂垭口 Yajiageng",
+      "country": "CN",
+      "lat": 29.9027,
+      "lng": 102.0003,
+      "precision": "exact",
+      "about": "磨西与康定之间的高山垭口。",
+      "then_now": "泸定桥通行后主要商路改走河谷；今天垭口一带有公路经过，以红石滩风光为人所知。",
+      "visits": [
+        {
+          "chapter": 10,
+          "text": "老大路由磨西经木雅地面翻越雅加埂到康定，书中说这是秦汉以来就有的通道。"
+        }
+      ]
+    },
+    "ganxi": {
+      "name": "甘溪",
+      "name_original": "天全县小河镇甘溪坡 Ganxipo",
+      "country": "CN",
+      "lat": 30.0907,
+      "lng": 102.6952,
+      "precision": "exact",
+      "about": "天全县城西北山坡上的村子，是背夫出城后的头一段路。",
+      "then_now": "甘溪坡的古道和驿站遗迹 2013 年列为全国重点文物保护单位，村里保存着一段石板路。",
+      "visits": [
+        {
+          "chapter": 10,
+          "text": "小路由雅安经天全到甘溪，再往仙人桥、紫石关。书中配有甘溪一段茶马古道的照片。"
+        }
+      ]
+    },
+    "zishiguan": {
+      "name": "紫石关",
+      "name_original": "天全县紫石乡 Zishi",
+      "country": "CN",
+      "lat": 30.0485,
+      "lng": 102.6004,
+      "precision": "approx",
+      "about": "天全河谷里的关口和场镇。坐标取今紫石场。",
+      "then_now": "20 世纪 40 年代背夫沿河谷步行过关；今天雅康高速公路以紫石隧道穿过这一带。",
+      "visits": [
+        {
+          "chapter": 10,
+          "text": "小路过甘溪、仙人桥后经紫石关，向两路口去。"
+        }
+      ]
+    },
+    "lianglukou": {
+      "name": "两路口",
+      "name_original": "天全县两路口村 Lianglukou",
+      "country": "CN",
+      "lat": 29.944,
+      "lng": 102.387,
+      "precision": "exact",
+      "about": "二郎山东麓两条河谷相会处的小村。",
+      "then_now": "20 世纪 50 年代起川藏公路由此上山，附近立有筑路纪念碑；2017 年底雅康高速公路通到泸定，长约 13 公里的二郎山特长隧道随之启用。",
+      "visits": [
+        {
+          "chapter": 10,
+          "text": "小路到两路口后开始翻越二郎山。"
+        }
+      ]
+    },
+    "zheduoshan": {
+      "name": "折多山",
+      "name_original": "折多山垭口 Zheduo",
+      "country": "CN",
+      "lat": 30.0743,
+      "lng": 101.8041,
+      "precision": "exact",
+      "about": "康定以西的高山垭口，历来看作进入藏地高原的门槛。",
+      "then_now": "20 世纪 40 年代商队靠牦牛和骡马翻越；后来川藏公路由海拔约 4300 米的垭口通过。",
+      "visits": [
+        {
+          "chapter": 10,
+          "text": "出康定西行首先翻折多山，到东俄洛。"
+        }
+      ],
+      "wiki": "https://zh.wikipedia.org/wiki/折多山"
+    },
+    "xinduqiao": {
+      "name": "东俄洛",
+      "name_original": "康定市新都桥镇 Xinduqiao",
+      "country": "CN",
+      "lat": 30.0467,
+      "lng": 101.4918,
+      "precision": "exact",
+      "about": "折多山西面的河谷集镇，公路的岔路口。",
+      "then_now": "今天 318 国道和北去道孚的公路仍在这里分开，沿河风光吸引许多摄影者。",
+      "visits": [
+        {
+          "chapter": 10,
+          "text": "东俄洛即今新都桥。川藏茶马古道在这里分为南北两线：南线经雅江、理塘，北线经道孚、甘孜。"
+        }
+      ],
+      "wiki": "https://zh.wikipedia.org/wiki/新都桥镇"
+    },
+    "yajiang": {
+      "name": "雅江",
+      "name_original": "雅江县河口镇 Nyagchu",
+      "country": "CN",
+      "lat": 30.0324,
+      "lng": 101.0176,
+      "precision": "exact",
+      "about": "雅砻江峡谷中的县城，旧名河口，因渡口而兴。",
+      "then_now": "20 世纪 40 年代过江靠渡船和索桥一类设施；2021 年上游的两河口水电站开始发电。",
+      "visits": [
+        {
+          "chapter": 10,
+          "text": "南线在这里用牛皮船渡过湍急的雅砻江，再翻雪山去理塘。"
+        }
+      ],
+      "wiki": "https://zh.wikipedia.org/wiki/雅江县"
+    },
+    "lamaya": {
+      "name": "喇嘛垭",
+      "name_original": "理塘县格聂镇喇嘛垭 Lamaya",
+      "country": "CN",
+      "lat": 29.831,
+      "lng": 99.8198,
+      "precision": "exact",
+      "about": "理塘西南的牧区村落，清代设有塘铺。",
+      "then_now": "过去的乡今天称格聂镇，已成为去格聂神山的入口。",
+      "visits": [
+        {
+          "chapter": 10,
+          "text": "南线出理塘后经喇嘛垭翻山去巴塘。书中把它排在三坝和格聂山之后，图上按实际地理位置排在前面。"
+        }
+      ]
+    },
+    "sanba": {
+      "name": "三坝",
+      "name_original": "理塘县惹迪村 Redi",
+      "country": "CN",
+      "lat": 29.7575,
+      "lng": 99.5292,
+      "precision": "approx",
+      "about": "清代驿站名，有考证认为就是今格聂山下的惹迪村，坐标据此。",
+      "then_now": "清代在这里设塘汛，是理塘、巴塘分界处；后来的公路走北面，这里远离干线。",
+      "visits": [
+        {
+          "chapter": 10,
+          "text": "南线沿途经三坝驿，穿过格聂山下的大片原始森林。"
+        }
+      ]
+    },
+    "zhubalong": {
+      "name": "竹巴笼",
+      "name_original": "巴塘县竹巴龙乡 Zhubalong",
+      "country": "CN",
+      "lat": 29.7765,
+      "lng": 99.0126,
+      "precision": "exact",
+      "about": "金沙江边的渡口村镇，江对岸是芒康县的朱巴龙乡。",
+      "then_now": "20 世纪 40 年代靠牛皮船摆渡；2018 年金沙江白格堰塞湖泄洪冲毁了这里的公路大桥，后来重建。",
+      "visits": [
+        {
+          "chapter": 10,
+          "text": "茶马古道从巴塘沿金沙江南下，在竹巴笼过江进入今西藏。书中称它是川藏线上的重要渡口。"
+        }
+      ]
+    },
+    "mangli": {
+      "name": "莽里",
+      "name_original": "芒康县莽岭乡 Mangling",
+      "country": "CN",
+      "lat": 29.4661,
+      "lng": 98.9105,
+      "precision": "approx",
+      "about": "清代川藏大道上的台站，按地名推定在今芒康县莽岭乡。",
+      "then_now": "当年是军台粮站之一；今天的国道不从这里经过。",
+      "visits": [
+        {
+          "chapter": 10,
+          "text": "过竹巴笼后南线经莽里、南墩到江卡。"
+        }
+      ]
+    },
+    "mangkang": {
+      "name": "江卡",
+      "name_original": "芒康县嘎托镇 Markam",
+      "country": "CN",
+      "lat": 29.6819,
+      "lng": 98.5944,
+      "precision": "exact",
+      "about": "即今芒康县城，川滇藏之间的要冲。",
+      "then_now": "20 世纪 40 年代称江卡或宁静；今天 318 国道和 214 国道在这里会合。",
+      "visits": [
+        {
+          "chapter": 10,
+          "text": "南线到江卡后转向北，经察雅去昌都。这条路清代以后也是官员赴任和军队调动的线路。"
+        }
+      ],
+      "wiki": "https://zh.wikipedia.org/wiki/芒康县"
+    },
+    "chaya": {
+      "name": "察雅",
+      "name_original": "察雅县香堆镇 Xiangdui",
+      "country": "CN",
+      "lat": 30.5731,
+      "lng": 97.974,
+      "precision": "approx",
+      "about": "清代川藏大道经过的察雅在今香堆镇一带，现在的县城在北面的烟多镇。",
+      "then_now": "香堆寺以供奉强巴佛闻名；县城迁到烟多以后，这里成为乡镇。",
+      "visits": [
+        {
+          "chapter": 10,
+          "text": "南线由江卡经察雅到昌都。"
+        }
+      ],
+      "wiki": "https://zh.wikipedia.org/wiki/察雅县"
+    },
+    "tagong": {
+      "name": "塔公",
+      "name_original": "康定市塔公镇 Lhagang",
+      "country": "CN",
+      "lat": 30.3193,
+      "lng": 101.523,
+      "precision": "exact",
+      "about": "康定北部草原上的寺庙集镇，以塔公寺闻名。",
+      "then_now": "20 世纪 40 年代是驮队过境的牧场和寺镇；今天草原和寺院吸引大批游客。",
+      "visits": [
+        {
+          "chapter": 10,
+          "text": "北线由新都桥北上，先到塔公。书中称这条路较平缓，商队多愿意走，又叫“商道”。"
+        }
+      ],
+      "wiki": "https://zh.wikipedia.org/wiki/塔公乡"
+    },
+    "daofu": {
+      "name": "道孚",
+      "name_original": "道孚 Tawu",
+      "country": "CN",
+      "lat": 30.9791,
+      "lng": 101.1236,
+      "precision": "exact",
+      "about": "鲜水河谷里的县城，藏式木构民居很有名。",
+      "then_now": "1954 年通车的川藏公路经过这里；1981 年道孚发生强烈地震。",
+      "visits": [
+        {
+          "chapter": 10,
+          "text": "北线经道孚后沿河向西北去炉霍。汉人喇嘛邢肃芝 1937 年首次进藏求法走的就是北线。"
+        }
+      ],
+      "wiki": "https://zh.wikipedia.org/wiki/道孚县"
+    },
+    "luhuo": {
+      "name": "炉霍",
+      "name_original": "炉霍 Draggo",
+      "country": "CN",
+      "lat": 31.3995,
+      "lng": 100.6748,
+      "precision": "exact",
+      "about": "鲜水河上游的县城。",
+      "then_now": "20 世纪 40 年代属西康省；1973 年 2 月的 7.6 级地震使县城几乎全毁，后来重建。",
+      "visits": [
+        {
+          "chapter": 10,
+          "text": "北线由道孚到炉霍，再向西北往雅砻江上游的甘孜。"
+        }
+      ],
+      "wiki": "https://zh.wikipedia.org/wiki/炉霍县"
+    },
+    "ganzi": {
+      "name": "甘孜",
+      "name_original": "甘孜 Garze",
+      "country": "CN",
+      "lat": 31.6244,
+      "lng": 99.9909,
+      "precision": "exact",
+      "about": "雅砻江河谷中的开阔坝子，康北的商贸中心。",
+      "then_now": "20 世纪 40 年代汉藏商号云集；2019 年甘孜格萨尔机场通航。",
+      "visits": [
+        {
+          "chapter": 10,
+          "text": "北线到达雅砻江上游的甘孜，再经大金寺西行。"
+        }
+      ],
+      "wiki": "https://zh.wikipedia.org/wiki/甘孜县"
+    },
+    "dajinsi": {
+      "name": "大金寺",
+      "name_original": "甘孜大金寺 Dargye Gompa",
+      "country": "CN",
+      "lat": 31.6638,
+      "lng": 99.7375,
+      "precision": "exact",
+      "about": "甘孜县城以西的格鲁派大寺，过去经商实力雄厚。",
+      "then_now": "1930 年大金寺与邻近寺庙的纠纷引发康藏之间的战事；寺院今天仍在原地。",
+      "visits": [
+        {
+          "chapter": 10,
+          "text": "北线经过著名的大金寺，继续往马尼干戈。"
+        }
+      ]
+    },
+    "maniganggo": {
+      "name": "马尼干戈",
+      "name_original": "德格县马尼干戈镇 Manigango",
+      "country": "CN",
+      "lat": 31.9277,
+      "lng": 99.2025,
+      "precision": "exact",
+      "about": "雀儿山东麓的路口小镇。",
+      "then_now": "附近的新路海是著名高原湖泊；去德格和去石渠的公路在这里分路。",
+      "visits": [
+        {
+          "chapter": 10,
+          "text": "北线由甘孜到马尼干戈，准备翻越雀儿山。"
+        }
+      ]
+    },
+    "queershan": {
+      "name": "雀儿山",
+      "name_original": "雀儿山垭口 Tro La",
+      "country": "CN",
+      "lat": 31.9401,
+      "lng": 98.9243,
+      "precision": "exact",
+      "about": "沙鲁里山北段的高峻山口，垭口海拔约五千米。",
+      "then_now": "1954 年川藏公路由此翻山，长期是险段；2017 年雀儿山公路隧道通车。",
+      "visits": [
+        {
+          "chapter": 10,
+          "text": "北线翻过雀儿山后下到德格。"
+        }
+      ],
+      "wiki": "https://zh.wikipedia.org/wiki/雀儿山"
+    },
+    "dege": {
+      "name": "德格",
+      "name_original": "德格县更庆镇 Derge",
+      "country": "CN",
+      "lat": 31.8176,
+      "lng": 98.5811,
+      "precision": "exact",
+      "about": "金沙江支流河谷里的县城，过去是德格土司的治所。",
+      "then_now": "德格印经院 1996 年列为全国重点文物保护单位，至今仍用雕版手工印经。",
+      "visits": [
+        {
+          "chapter": 10,
+          "text": "北线到德格后南下渡金沙江。书中说德格印经院是藏地规模最大、体系最完备的印经院。"
+        }
+      ],
+      "wiki": "https://zh.wikipedia.org/wiki/德格印经院"
+    },
+    "kasongdu": {
+      "name": "卡松渡",
+      "name_original": "卡松渡口 Kasong",
+      "country": "CN",
+      "lat": 31.63,
+      "lng": 98.598,
+      "precision": "approx",
+      "about": "书中的金沙江渡口。确切位置未能查到，按“过江即到岗托”放在岗托对岸；德格以北另有同名的卡松渡乡。",
+      "then_now": "20 世纪 40 年代靠渡船过江；1974 年岗托金沙江大桥建成后，往来改走桥上。",
+      "visits": [
+        {
+          "chapter": 10,
+          "text": "北线在卡松过金沙江，到对岸的岗托。"
+        }
+      ]
+    },
+    "gangtuo": {
+      "name": "岗托",
+      "name_original": "江达县岗托镇 Gamtog",
+      "country": "CN",
+      "lat": 31.6315,
+      "lng": 98.5854,
+      "precision": "exact",
+      "about": "金沙江西岸的村镇，是川藏北线进入今西藏的第一站。",
+      "then_now": "1950 年解放军从这一带渡江；今天村里保留着当年的营房旧址和纪念馆。",
+      "visits": [
+        {
+          "chapter": 10,
+          "text": "过江到岗托。书中记，民国政府与西藏地方政府的“岗托协议”在这里签署。"
+        }
+      ]
+    },
+    "tongpu": {
+      "name": "同普",
+      "name_original": "江达县同普乡 Tongpu",
+      "country": "CN",
+      "lat": 31.5929,
+      "lng": 98.3873,
+      "precision": "exact",
+      "about": "岗托与江达之间河谷里的乡。",
+      "then_now": "清末川边改制时曾以同普为县名；今天是 317 国道沿线的一个乡。",
+      "visits": [
+        {
+          "chapter": 10,
+          "text": "北线过岗托后经纳夺、同普到江达。"
+        }
+      ]
+    },
+    "jiangda": {
+      "name": "江达",
+      "name_original": "江达县江达镇 Jomda",
+      "country": "CN",
+      "lat": 31.4964,
+      "lng": 98.2102,
+      "precision": "exact",
+      "about": "藏东的县城，扼守川藏北线。",
+      "then_now": "20 世纪 40 年代只是驿路上的村寨；今天是江达县城，317 国道穿过。",
+      "visits": [
+        {
+          "chapter": 10,
+          "text": "北线经同普到江达，再往妥坝。"
+        }
+      ],
+      "wiki": "https://zh.wikipedia.org/wiki/江达县"
+    },
+    "tuoba": {
+      "name": "妥坝",
+      "name_original": "昌都市卡若区妥坝乡 Toba",
+      "country": "CN",
+      "lat": 31.2872,
+      "lng": 97.5254,
+      "precision": "exact",
+      "about": "达玛拉山东麓的乡场。",
+      "then_now": "20 世纪后期一度在这里设过妥坝县，撤县后现为卡若区的一个乡。",
+      "visits": [
+        {
+          "chapter": 10,
+          "text": "北线经妥坝，之后翻越达玛拉山。"
+        }
+      ]
+    },
+    "damala": {
+      "name": "达玛拉山",
+      "name_original": "达玛拉山口 Damala",
+      "country": "CN",
+      "lat": 31.1519,
+      "lng": 97.2748,
+      "precision": "exact",
+      "about": "昌都以东的高山垭口。",
+      "then_now": "当年驮队要在雨雪中翻山；今天川藏公路北线仍从这一带越岭。",
+      "visits": [
+        {
+          "chapter": 10,
+          "text": "北线在此翻过常年雨雪的达玛拉山，下到昌都，与南线会合。"
+        }
+      ]
+    },
+    "eluo": {
+      "name": "俄洛",
+      "name_original": "昌都市卡若区俄洛镇 Ngolok",
+      "country": "CN",
+      "lat": 31.1845,
+      "lng": 97.0845,
+      "precision": "exact",
+      "about": "昌都城西北昂曲河畔的镇子。",
+      "then_now": "当年是出城后的头一程；如今昌都的几所中学建在这一带。",
+      "visits": [
+        {
+          "chapter": 10,
+          "text": "南北两线在昌都汇合后，主线经俄洛往西南去恩达。"
+        }
+      ]
+    },
+    "enda": {
+      "name": "恩达",
+      "name_original": "类乌齐县桑多镇恩达村 Ngenda",
+      "country": "CN",
+      "lat": 31.1235,
+      "lng": 96.6724,
+      "precision": "exact",
+      "about": "昌都通往洛隆和类乌齐两个方向的岔口，历来是兵家要地。",
+      "then_now": "清代设有驿站，称恩达寨；书中写作者看到时已很冷清，老路尚可通行，寨旁修了能走卡车的大路。",
+      "visits": [
+        {
+          "chapter": 10,
+          "text": "书中说恩达意为“五条山沟汇聚处”，寨子在山梁路口上，有 70 多户人家。民国时期的康藏之争就发生在这里。"
+        }
+      ]
+    },
+    "wahe": {
+      "name": "瓦合寨",
+      "name_original": "洛隆县瓦河村 Wahe",
+      "country": "CN",
+      "lat": 30.9411,
+      "lng": 96.4211,
+      "precision": "approx",
+      "about": "瓦合大山西南的驿站村寨。坐标取音近的今瓦河村。",
+      "then_now": "瓦河村有明代的查根寺，已列为西藏自治区文物保护单位。",
+      "visits": [
+        {
+          "chapter": 10,
+          "text": "主线由恩达翻过苍茫的瓦合大山到瓦合寨，再往马利。"
+        }
+      ]
+    },
+    "mali": {
+      "name": "马利",
+      "name_original": "洛隆县马利镇马利村 Mari",
+      "country": "CN",
+      "lat": 30.9004,
+      "lng": 96.3069,
+      "precision": "approx",
+      "about": "怒江北岸的村寨。清代称麻利，坐标取今马利村。",
+      "then_now": "清代是台站之一；今天这里属马利镇，镇政府设在江边。",
+      "visits": [
+        {
+          "chapter": 10,
+          "text": "由瓦合下来经马利，到怒江边的嘉裕桥。从邦达草原过来的滇藏古道也经马利，两路在江边会合。"
+        }
+      ]
+    },
+    "jiayuqiao": {
+      "name": "嘉裕桥",
+      "name_original": "怒江嘉玉桥 Jiayu",
+      "country": "CN",
+      "lat": 30.87,
+      "lng": 96.265,
+      "precision": "approx",
+      "about": "茶马古道上跨怒江的要津。有研究认为桥址在今马利镇一带的夏叶村，图上位置为估计。",
+      "then_now": "当年是这一线最宽的木桥；今天跨怒江走的是现代公路桥。",
+      "visits": [
+        {
+          "chapter": 10,
+          "text": "这座木桥有两三个桥墩，用原木搭成井字框、内填石块，桥面宽约七八米，是古道上最宽的桥，藏语名“吓布野桑巴”，又称“三霸桥”。洪水大时可能冲垮它。过江爬坡，一天到洛隆。"
+        }
+      ]
+    },
+    "luolong": {
+      "name": "洛隆",
+      "name_original": "洛隆县康沙镇 Lhorong",
+      "country": "CN",
+      "lat": 30.7544,
+      "lng": 96.1103,
+      "precision": "approx",
+      "about": "清代设洛隆宗，治所在今康沙镇一带，坐标取此。",
+      "then_now": "洛隆县 1959 年设立后县城迁到西面的孜托镇，康沙成为普通乡镇。",
+      "visits": [
+        {
+          "chapter": 10,
+          "text": "主线过怒江到洛隆。清人杜昌丁送一位被贬官员沿滇藏道走到这里便折返，写下《藏行纪程》。"
+        }
+      ],
+      "wiki": "https://zh.wikipedia.org/wiki/洛隆县"
+    },
+    "shuoduo": {
+      "name": "硕班多",
+      "name_original": "洛隆县硕督镇 Shodo",
+      "country": "CN",
+      "lat": 30.8101,
+      "lng": 95.6496,
+      "precision": "exact",
+      "about": "洛隆西部的古镇，清代汉藏驻军和商人往来的站口。",
+      "then_now": "清末以后曾设硕督县，1959 年并入洛隆县，现为硕督镇。",
+      "visits": [
+        {
+          "chapter": 10,
+          "text": "过洛隆不远的硕班多有一座宁玛派寺院和村寨，清代设过兵站，据说居民祖先来自陕西。"
+        }
+      ],
+      "wiki": "https://zh.wikipedia.org/wiki/硕督镇"
+    },
+    "bianba-lazi": {
+      "name": "拉孜",
+      "name_original": "边坝县拉孜乡 Lhaze",
+      "country": "CN",
+      "lat": 30.7911,
+      "lng": 95.0088,
+      "precision": "exact",
+      "about": "边坝县东部的乡，清代台站之一。与日喀则的拉孜县不是一处。",
+      "then_now": "当年要涉水走栈道；今天这里是边坝县的一个乡，公路沿河谷通过。",
+      "visits": [
+        {
+          "chapter": 10,
+          "text": "从硕班多到拉孜、边坝，路上多处被水漫过：深处架木桥，浅处涉水，山槽里则翻石崖或走栈道。"
+        }
+      ]
+    },
+    "bianba": {
+      "name": "边坝",
+      "name_original": "边坝县边坝镇 Banbar",
+      "country": "CN",
+      "lat": 30.8292,
+      "lng": 94.8466,
+      "precision": "approx",
+      "about": "怒江支流上游的古镇，清代设边坝宗。坐标取边坝镇，今县城在草卡镇。",
+      "then_now": "县政府后来设在草卡镇；县境内的三色湖今天是旅游景点。",
+      "visits": [
+        {
+          "chapter": 10,
+          "text": "主线经拉孜到边坝，再向西面对吓贡拉和怒贡拉两座大雪山。书中说，边坝人 2000 年设法修通了翻吓贡拉接嘉黎的公路，一年只有七到十月能通车。"
+        }
+      ],
+      "wiki": "https://zh.wikipedia.org/wiki/边坝县"
+    },
+    "danda": {
+      "name": "丹达",
+      "name_original": "边坝县丹达村 Danda",
+      "country": "CN",
+      "lat": 30.8543,
+      "lng": 94.6208,
+      "precision": "exact",
+      "about": "翻大雪山前的最后一个台站。",
+      "then_now": "清代在山下建有丹达山神庙，庙里存有汉文碑刻。",
+      "visits": [
+        {
+          "chapter": 10,
+          "text": "吓贡拉东麓的丹达流传着丹达山神的故事。"
+        }
+      ]
+    },
+    "xiagongla": {
+      "name": "吓贡拉",
+      "name_original": "夏贡拉山口 Shar Gang La",
+      "country": "CN",
+      "lat": 30.8575,
+      "lng": 94.5311,
+      "precision": "exact",
+      "about": "念青唐古拉山脉主脊上的雪山垭口，又称丹达山，藏语意为东雪山。",
+      "then_now": "书中配图时隧道还在修建，长约 4 公里的夏贡拉山隧道 2022 年底贯通。",
+      "visits": [
+        {
+          "chapter": 10,
+          "text": "书中说吓贡拉和怒贡拉是全线最艰险的路段。作者 2019 年驾车走完洛隆到工布江达一段，补上了公路修通以后少有学者走过的空白。"
+        }
+      ]
+    },
+    "alando": {
+      "name": "阿兰多",
+      "name_original": "边坝县金岭乡 Jinling",
+      "country": "CN",
+      "lat": 30.7249,
+      "lng": 94.3695,
+      "precision": "approx",
+      "about": "清代台站名，有研究认为在今金岭乡阿拉多村，坐标取金岭乡。",
+      "then_now": "两座雪山长期把这里和外界隔开；夏贡拉隧道贯通后，东去的道路大为改善。",
+      "visits": [
+        {
+          "chapter": 10,
+          "text": "阿兰多地势险峻临渊。吓贡拉与怒贡拉之间是今金岭乡和加贡乡，书中说已有简易公路通往嘉黎的尼屋乡。书中把阿兰多排在吓贡拉之前，图上按地理顺序放在两山之间。"
+        }
+      ]
+    },
+    "jiagong": {
+      "name": "加贡",
+      "name_original": "边坝县加贡乡 Gyagong",
+      "country": "CN",
+      "lat": 30.6917,
+      "lng": 93.9554,
+      "precision": "exact",
+      "about": "怒贡拉东麓的乡，清代称甲贡。",
+      "then_now": "当年是翻山前的宿站；今天属边坝县最西部，有简易公路出入。",
+      "visits": [
+        {
+          "chapter": 10,
+          "text": "主线过金岭到加贡，前面就是怒贡拉。"
+        }
+      ]
+    },
+    "nugongla": {
+      "name": "怒贡拉",
+      "name_original": "鲁贡拉山口 Nub Gang La",
+      "country": "CN",
+      "lat": 30.79,
+      "lng": 93.693,
+      "precision": "approx",
+      "about": "边坝与嘉黎分界处的雪山垭口，也写作鲁贡拉，藏语意为西雪山。坐标按县界和山间小路推定。",
+      "then_now": "至今翻越它的老路不通汽车，只能步行或骑马。",
+      "visits": [
+        {
+          "chapter": 10,
+          "text": "翻过怒贡拉，约三天可到拉里古。从老嘉黎北面的高处能远望这座雪山。"
+        }
+      ]
+    },
+    "azhacuo": {
+      "name": "阿扎错",
+      "name_original": "嘉黎县阿扎错 Arza Co",
+      "country": "CN",
+      "lat": 30.6216,
+      "lng": 93.1811,
+      "precision": "exact",
+      "about": "嘉黎县中部的狭长高山湖泊，湖北岸有阿扎寺。",
+      "then_now": "当年人畜涉水沿湖而行；嘉黎县城后来迁到湖边的阿扎镇。",
+      "visits": [
+        {
+          "chapter": 10,
+          "text": "由老嘉黎向南翻山到阿扎错，路一直贴着湖边的水里走。老嘉黎寺正扼着通往湖区的山口。"
+        }
+      ],
+      "wiki": "https://zh.wikipedia.org/wiki/阿扎错"
+    },
+    "zhulashan": {
+      "name": "朱拉山",
+      "name_original": "嘉黎县楚拉 Chu La",
+      "country": "CN",
+      "lat": 30.4375,
+      "lng": 93.1165,
+      "precision": "approx",
+      "about": "嘉黎与工布江达之间的高山垭口。坐标取地图上音近的楚拉。",
+      "then_now": "今天从阿扎镇有路翻山通往工布江达。",
+      "visits": [
+        {
+          "chapter": 10,
+          "text": "过阿扎错向南翻海拔 5000 多米的朱拉山，约一星期可到太昭。"
+        }
+      ]
+    },
+    "taizhao": {
+      "name": "太昭",
+      "name_original": "工布江达县太昭村 Taizhao",
+      "country": "CN",
+      "lat": 30.001,
+      "lng": 93.078,
+      "precision": "exact",
+      "about": "尼洋河上游的古城，原名江达，是川藏官道上的大站。",
+      "then_now": "清末民初改名太昭，一度用作县名；川藏公路修通后冷落下来，今天保存着古城遗迹。",
+      "visits": [
+        {
+          "chapter": 10,
+          "text": "翻过朱拉山到太昭，然后在河谷里逆尼洋曲走几天。"
+        }
+      ]
+    },
+    "lumaling": {
+      "name": "鹿马岭",
+      "name_original": "工布江达县罗玛林 Lumaling",
+      "country": "CN",
+      "lat": 29.8753,
+      "lng": 92.6244,
+      "precision": "approx",
+      "about": "清代台站名。坐标取山岭东面音近的罗玛林村，垭口本身在更西面。",
+      "then_now": "当年翻山后下到墨竹工卡农区；今天公路走南面的米拉山一线。",
+      "visits": [
+        {
+          "chapter": 10,
+          "text": "沿尼洋曲上行后翻工布布拉，又叫鹿马岭；书中说越岭处是米拉山口以北的曲罗克拉。"
+        }
+      ]
+    },
+    "mozhugongka": {
+      "name": "墨竹工卡",
+      "name_original": "墨竹工卡 Maizhokunggar",
+      "country": "CN",
+      "lat": 29.837,
+      "lng": 91.7299,
+      "precision": "exact",
+      "about": "拉萨河上游的县城。",
+      "then_now": "当地塔巴村的陶器手艺流传很久；今天拉萨到林芝的高等级公路从这里经过。",
+      "visits": [
+        {
+          "chapter": 10,
+          "text": "下山到墨竹工卡，已经是典型的农业区，路进入拉萨河谷。"
+        }
+      ],
+      "wiki": "https://zh.wikipedia.org/wiki/墨竹工卡县"
+    },
+    "dazi": {
+      "name": "达孜",
+      "name_original": "拉萨市达孜区 Dagze",
+      "country": "CN",
+      "lat": 29.6722,
+      "lng": 91.3483,
+      "precision": "exact",
+      "about": "拉萨城东的河谷地区，山上有格鲁派祖寺甘丹寺。",
+      "then_now": "20 世纪 40 年代过河靠牛皮筏；2017 年撤县改为拉萨市达孜区。",
+      "visits": [
+        {
+          "chapter": 10,
+          "text": "进入达孜一带，山上是甘丹寺；乘牛皮筏过了拉萨河，拉萨就在眼前。"
+        }
+      ],
+      "wiki": "https://zh.wikipedia.org/wiki/达孜区"
+    },
+    "dingqing": {
+      "name": "丁青",
+      "name_original": "丁青 Dengqen",
+      "country": "CN",
+      "lat": 31.4141,
+      "lng": 95.5958,
+      "precision": "exact",
+      "about": "昌都西北部的县城。",
+      "then_now": "20 世纪 40 年代是部落头人分管的牧区；县内的孜珠寺是著名的苯教寺院。",
+      "visits": [
+        {
+          "chapter": 10,
+          "text": "昌都经类乌齐西去那曲的道路经过丁青，这一带古称三十九族地区，即今 317 国道一线。"
+        }
+      ],
+      "wiki": "https://zh.wikipedia.org/wiki/丁青县"
+    },
+    "baqing": {
+      "name": "巴青",
+      "name_original": "巴青县拉西镇 Baqen",
+      "country": "CN",
+      "lat": 31.9209,
+      "lng": 94.0521,
+      "precision": "exact",
+      "about": "藏北东部的牧业县。",
+      "then_now": "历史上属霍尔三十九族地区；今天 317 国道连通东西。",
+      "visits": [
+        {
+          "chapter": 10,
+          "text": "道路过丁青后经巴青往索县、那曲。"
+        }
+      ],
+      "wiki": "https://zh.wikipedia.org/wiki/巴青县"
+    },
+    "suoxian": {
+      "name": "索县",
+      "name_original": "索县亚拉镇 Sog",
+      "country": "CN",
+      "lat": 31.8902,
+      "lng": 93.7839,
+      "precision": "exact",
+      "about": "怒江支流索曲河畔的县城。",
+      "then_now": "山丘上的赞丹寺是当地标志性的古寺，至今仍在。",
+      "visits": [
+        {
+          "chapter": 10,
+          "text": "道路经索县西行到怒江源头的那曲。"
+        }
+      ],
+      "wiki": "https://zh.wikipedia.org/wiki/索县"
+    },
+    "dujiangyan": {
+      "name": "灌县",
+      "name_original": "都江堰市 Dujiangyan",
+      "country": "CN",
+      "lat": 30.9965,
+      "lng": 103.6143,
+      "precision": "exact",
+      "about": "成都平原西北的出山口，因都江堰水利工程闻名。",
+      "then_now": "1988 年撤灌县设都江堰市；2000 年都江堰与青城山列入世界遗产名录。",
+      "visits": [
+        {
+          "chapter": 10,
+          "text": "西路边茶出自成都西面和西北面的一批州县，灌县是其中之一，茶包由此逆岷江运往松潘。"
+        }
+      ],
+      "wiki": "https://zh.wikipedia.org/wiki/都江堰市"
+    },
+    "wenchuan": {
+      "name": "汶川",
+      "name_original": "汶川县威州镇 Wenchuan",
+      "country": "CN",
+      "lat": 31.4801,
+      "lng": 103.5824,
+      "precision": "exact",
+      "about": "岷江上游的峡谷县，羌族聚居区。",
+      "then_now": "20 世纪 40 年代靠江边驿道通行；2008 年 5 月 12 日汶川地震后城乡重建。",
+      "visits": [
+        {
+          "chapter": 10,
+          "text": "西路沿岷江上行经过汶川。这一带也是费孝通所说藏彝走廊的一部分。"
+        }
+      ],
+      "wiki": "https://zh.wikipedia.org/wiki/汶川县"
+    },
+    "maoxian": {
+      "name": "茂县",
+      "name_original": "茂县凤仪镇 Mao Xian",
+      "country": "CN",
+      "lat": 31.6835,
+      "lng": 103.8507,
+      "precision": "exact",
+      "about": "岷江河谷里的古城，古称茂州。",
+      "then_now": "1958 年起一度与汶川等地合并为茂汶羌族自治县，后来恢复茂县之名。",
+      "visits": [
+        {
+          "chapter": 10,
+          "text": "西路经茂县继续北上松潘。"
+        }
+      ],
+      "wiki": "https://zh.wikipedia.org/wiki/茂县"
+    },
+    "songpan": {
+      "name": "松潘",
+      "name_original": "松潘县进安镇 Songpan",
+      "country": "CN",
+      "lat": 32.6579,
+      "lng": 103.6022,
+      "precision": "exact",
+      "about": "岷江上游的高原古城，古称松州。",
+      "then_now": "古城墙和城门保存至今；2024 年川青铁路通车到松潘一带。",
+      "visits": [
+        {
+          "chapter": 10,
+          "text": "西路的茶包运到松潘集散，再分销川西北的阿坝与甘肃南部。清末民初销量最旺，民国时光是阿坝一地，一年就要七八千担。"
+        }
+      ],
+      "wiki": "https://zh.wikipedia.org/wiki/松潘县"
+    },
+    "langmusi": {
+      "name": "郎木寺",
+      "name_original": "碌曲县郎木寺镇 Langmusi",
+      "country": "CN",
+      "lat": 34.0923,
+      "lng": 102.6369,
+      "precision": "exact",
+      "about": "甘肃与四川交界的山中寺镇，白龙江从镇中流过。",
+      "then_now": "20 世纪 40 年代是牧区寺院和小市集；今天是甘南与川北之间的旅游地。",
+      "visits": [
+        {
+          "chapter": 10,
+          "text": "西路往北经郎木寺，书中说这里曾连接青海藏地和丝绸之路。"
+        }
+      ],
+      "wiki": "https://zh.wikipedia.org/wiki/郎木寺镇"
     }
   },
   "countries": {
