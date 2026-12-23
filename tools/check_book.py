@@ -96,6 +96,9 @@ def check_book(book, bboxes):
         err("book: travel_year must be a whole number")
     if "then_year" in book and not _is_int(book["then_year"]):
         err("book: then_year must be a whole number (leave it out if it is travel_year)")
+    for key in ("travel_label", "then_label"):
+        if key in book and not _text(book[key]):
+            err("book: %s must be text (leave it out if there is none)" % key)
     chapters, places, countries = book.get("chapters"), book.get("places"), book.get("countries")
     if not isinstance(chapters, list) or not isinstance(places, dict) or not isinstance(countries, dict):
         err("book: chapters must be a list; places and countries must be objects")

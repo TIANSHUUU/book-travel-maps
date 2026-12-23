@@ -225,6 +225,15 @@ test('thenYear is the year the then-and-now texts look back to', () => {
   assert.equal(BL.thenYear({ travel_year: 2018, then_year: 1938 }), 1938);
 });
 
+test('a book about a period can name it instead of giving years', () => {
+  const b = { travel_year: 1990, travel_label: '1986—2019 年考察', then_label: '20 世纪 40 年代' };
+  assert.equal(BL.yearLabel(BL.thenYear(b), 'then_now'), '20 世纪 40 年代与今天');
+  assert.equal(BL.yearLabel(BL.thenYear(b), 'at_the_time'), '20 世纪 40 年代前后的时局');
+  assert.equal(BL.travelLabel(b), '1986—2019 年考察');
+  assert.equal(BL.travelLabel({ travel_year: 1978 }), '1978 年旅行');
+  assert.equal(BL.travelLabel({}), '');
+});
+
 const labelBook = {
   chapters: [
     { n: 1, stops: [{ place: 'village' }, { place: 'square' }, { place: 'city' }] },

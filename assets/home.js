@@ -139,7 +139,7 @@
 
     var main = el('div', 'ticket-main');
     var head = ['No.' + String(index + 1).padStart(3, '0')];
-    if (m.travel_year) head.push(String(m.travel_year));
+    if (m.travel_label || m.travel_year) head.push(String(m.travel_label || m.travel_year));
     if (s && s.topMode) head.push(t.modes[s.topMode] || s.topMode);
     main.appendChild(el('div', 'ticket-no', head.join(' · ')));
 

@@ -58,7 +58,7 @@
     document.title = book.title + ' · 读书地图';
     $('book-title').textContent = book.title;
     $('book-orig').textContent = [book.original_title, book.author_original].filter(Boolean).join(' · ');
-    $('book-meta').textContent = book.author + (book.travel_year ? ' · ' + book.travel_year + ' 年旅行' : '');
+    $('book-meta').textContent = [book.author, BL.travelLabel(book)].filter(Boolean).join(' · ');
     $('drawer-toggle').addEventListener('click', toggleDrawer);
     syncDrawerState();
     window.addEventListener('resize', keepAttributionVisible);

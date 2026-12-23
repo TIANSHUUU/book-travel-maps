@@ -195,11 +195,15 @@
   // The year the "then and now" texts look back to: the trip itself, unless the
   // book retraces an older journey and names that journey's year.
   function thenYear(book) {
-    return book.then_year || book.travel_year;
+    return book.then_label || book.then_year || book.travel_year;
+  }
+
+  function travelLabel(book) {
+    return book.travel_label || (book.travel_year ? book.travel_year + ' 年旅行' : '');
   }
 
   function yearLabel(year, kind) {
-    var when = year ? year + ' 年' : '当年';
+    var when = typeof year === 'string' ? year : (year ? year + ' 年' : '当年');
     return kind === 'at_the_time' ? when + '前后的时局' : when + '与今天';
   }
 
@@ -327,6 +331,7 @@
     arcPoints: arcPoints,
     thenYear: thenYear,
     yearLabel: yearLabel,
+    travelLabel: travelLabel,
     googleMapsUrl: googleMapsUrl,
     wikiUrl: wikiUrl,
     paragraphs: paragraphs,
