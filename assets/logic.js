@@ -96,6 +96,38 @@
     return unique(ids);
   }
 
+  // A book may be split into parts (its own sections, such as seasons), each
+  // given by its first chapter. The subtitle of an unread part stays hidden.
+  function bookParts(book, progress) {
+    var parts = book.parts || [];
+    return parts.map(function (part, i) {
+      var unread = !(part.from <= progress);
+      return {
+        title: part.title,
+        subtitle: unread ? '' : part.subtitle || '',
+        from: part.from,
+        to: i + 1 < parts.length ? parts[i + 1].from - 1 : book.chapters.length,
+        unread: unread
+      };
+    });
+  }
+
+  function partIndex(book, n) {
+    var index = -1;
+    (book.parts || []).forEach(function (part, i) {
+      if (n !== null && part.from <= n) index = i;
+    });
+    return index;
+  }
+
+  // Which parts the chapter list shows open once progress moves from `before`
+  // to `after`: only the new one when the reader changes part.
+  function openPartsAfter(book, open, before, after) {
+    var index = partIndex(book, after);
+    if (index === partIndex(book, before)) return open;
+    return index < 0 ? [] : [index];
+  }
+
   function legStyle(mode) {
     return Object.prototype.hasOwnProperty.call(LEG_STYLES, mode) ? LEG_STYLES[mode] : LEG_STYLES.train;
   }
@@ -136,6 +168,11 @@
     return String(text || '').split(/\n+/)
       .map(function (s) { return s.trim(); })
       .filter(Boolean);
+  }
+
+  // Pieces of a title that should each stay on one line when it wraps.
+  function titleChunks(title) {
+    return title.match(/.+?(?:(?:：|，|——)(?!”)|$)/g) || [];
   }
 
   function haversineKm(a, b) {
@@ -233,12 +270,16 @@
     visibleVisits: visibleVisits,
     visibleCountryCodes: visibleCountryCodes,
     chapterPlaceIds: chapterPlaceIds,
+    bookParts: bookParts,
+    partIndex: partIndex,
+    openPartsAfter: openPartsAfter,
     legStyle: legStyle,
     arcPoints: arcPoints,
     yearLabel: yearLabel,
     googleMapsUrl: googleMapsUrl,
     wikiUrl: wikiUrl,
     paragraphs: paragraphs,
+    titleChunks: titleChunks,
     haversineKm: haversineKm,
     bookStats: bookStats,
     routeSketch: routeSketch

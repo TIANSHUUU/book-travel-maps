@@ -6,8 +6,8 @@ Usage: python3 tools/copycheck.py books/<id>.js [--min 12] [--source DIR] [--all
 Compares every text field of the book data with the extracted chapters
 (work/<id>/sec*.txt by default) and lists the fields that share a run of at
 least --min non-space characters with the book. It prints field paths and run
-lengths, never the book's text. Chapter titles and place or country names may
-legitimately match the book, so they are skipped unless --all is given.
+lengths, never the book's text. Chapter and part titles and place or country
+names may legitimately match the book, so they are skipped unless --all is given.
 Exit status: 0 nothing found, 1 copies found, 2 no source text.
 """
 import argparse
@@ -21,7 +21,7 @@ sys.path.insert(0, HERE)
 
 from book_data import load_book  # noqa: E402
 
-NAME_FIELD_RE = re.compile(r"^chapters\[\d+\]\.title$|\.name(_original)?$")
+NAME_FIELD_RE = re.compile(r"^chapters\[\d+\]\.title$|^parts\[\d+\]\.(sub)?title$|\.name(_original)?$")
 
 
 def _squash(text):
@@ -76,7 +76,7 @@ def main(argv=None):
     parser.add_argument("path")
     parser.add_argument("--min", type=int, default=12, help="shortest run to report (default 12)")
     parser.add_argument("--source", help="folder with secNN.txt (default work/<id>)")
-    parser.add_argument("--all", action="store_true", help="also check chapter titles and names")
+    parser.add_argument("--all", action="store_true", help="also check chapter and part titles and names")
     args = parser.parse_args(argv)
 
     book = load_book(args.path)

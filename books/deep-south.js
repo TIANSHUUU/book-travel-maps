@@ -6,6 +6,28 @@ window.BOOK_DATA["deep-south"] = {
   "author": "保罗·索鲁",
   "author_original": "Paul Theroux",
   "travel_year": 2012,
+  "parts": [
+    {
+      "title": "秋天",
+      "subtitle": "“不去都不知道有这么些地方”",
+      "from": 1
+    },
+    {
+      "title": "冬天",
+      "subtitle": "“而今之人不知过往”",
+      "from": 44
+    },
+    {
+      "title": "春天",
+      "subtitle": "绽放的紫荆花",
+      "from": 67
+    },
+    {
+      "title": "夏天",
+      "subtitle": "阳光大道的芳香",
+      "from": 84
+    }
+  ],
   "chapters": [
     {
       "n": 1,

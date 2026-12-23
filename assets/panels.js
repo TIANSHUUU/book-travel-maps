@@ -23,7 +23,7 @@
     BL.paragraphs(text).forEach(function (t) { parent.appendChild(el('p', null, t)); });
   }
 
-  // h: { onFirstRun(n), onProgress(n), onChapter(n), onPlace(id), onCloseCountry() }
+  // h: { onFirstRun(n), onProgress(n), onChapter(n), onPart(i), onPlace(id), onCloseCountry() }
   function sidebar(root, state, h) {
     if (state.country) {
       renderCountry(root, state, h);
@@ -42,14 +42,14 @@
       root.appendChild(el('ol', 'chapter-list'));
     }
     updateProgress(progress, state);
+    // Rebuilding the list drops focus, so put it back on the same row.
+    var list = root.querySelector('.chapter-list');
     var active = document.activeElement;
-    var focusN = active && active.dataset && active.dataset.n && root.contains(active) &&
-      active.closest('.chapter-list') ? active.dataset.n : null;
-    renderChapterList(root.querySelector('.chapter-list'), state, h);
-    if (focusN) {
-      var again = root.querySelector('.chapter-list button[data-n="' + focusN + '"]');
-      if (again) again.focus();
-    }
+    var key = list.contains(active) && ['n', 'part'].filter(function (k) { return active.dataset[k]; })[0];
+    var selector = key && 'button[data-' + key + '="' + active.dataset[key] + '"]';
+    renderChapterList(list, state, h);
+    var again = selector && list.querySelector(selector);
+    if (again) again.focus({ preventScroll: true });
   }
 
   function renderFirstRun(root, state, h) {
@@ -88,36 +88,81 @@
 
   function renderChapterList(list, state, h) {
     list.textContent = '';
+    var parts = BL.bookParts(state.book, state.progress);
+    if (!parts.length) {
+      state.book.chapters.forEach(function (ch) { list.appendChild(chapterItem(ch, state, h)); });
+      return;
+    }
+    parts.forEach(function (part, i) { list.appendChild(partItem(part, i, state, h)); });
+  }
+
+  // A part of the book: a heading that folds its chapters away. Chapters not
+  // read yet share one line, and a part not reached yet is only a heading.
+  function partItem(part, i, state, h) {
+    var li = el('li', 'part');
+    var open = !part.unread && state.openParts.indexOf(i) >= 0;
+    var head = part.unread ? el('div', 'part-head unread') :
+      button('part-head', null, function () { h.onPart(i); });
+    head.appendChild(el('span', 'part-title serif', part.title));
+    head.appendChild(el('span', 'part-range',
+      chapterRange(part.from, part.to) + ' 章' + (part.unread ? ' · 未读' : '')));
+    if (part.subtitle) head.appendChild(el('span', 'part-subtitle', part.subtitle));
+    li.appendChild(head);
+    if (part.unread) return li;
+    head.dataset.part = String(i);
+    head.setAttribute('aria-expanded', String(open));
+    if (!open) return li;
+
+    var chapters = el('ol', 'part-chapters');
+    var last = Math.min(part.to, state.progress);
     state.book.chapters.forEach(function (ch) {
-      var li = el('li');
-      if (ch.n > state.progress) {
-        var locked = el('div', 'locked');
-        locked.appendChild(el('span', 'num', String(ch.n)));
-        locked.appendChild(el('span', null, '未读'));
-        li.appendChild(locked);
-      } else {
-        var b = button(null, null, function () { h.onChapter(ch.n); });
-        b.appendChild(el('span', 'num', String(ch.n)));
-        b.appendChild(el('span', null, ch.title));
-        b.dataset.n = String(ch.n);
-        b.setAttribute('aria-expanded', String(state.chapter === ch.n));
-        li.appendChild(b);
-        if (state.chapter === ch.n) {
-          li.className = 'selected';
-          BL.paragraphs(ch.summary).forEach(function (t) {
-            li.appendChild(el('p', 'chapter-summary', t));
-          });
-          var places = el('ul', 'chapter-places');
-          BL.chapterPlaceIds(state.book, ch.n).forEach(function (id) {
-            var item = el('li');
-            item.appendChild(button(null, state.book.places[id].name, function () { h.onPlace(id); }));
-            places.appendChild(item);
-          });
-          li.appendChild(places);
-        }
-      }
-      list.appendChild(li);
+      if (ch.n >= part.from && ch.n <= last) chapters.appendChild(chapterItem(ch, state, h));
     });
+    if (last < part.to) {
+      var rest = el('li', 'chapter');
+      rest.appendChild(el('div', 'locked', '第 ' + chapterRange(last + 1, part.to) + ' 章未读'));
+      chapters.appendChild(rest);
+    }
+    li.appendChild(chapters);
+    return li;
+  }
+
+  function chapterRange(from, to) {
+    return from === to ? String(from) : from + '–' + to;
+  }
+
+  function chapterItem(ch, state, h) {
+    var li = el('li', 'chapter');
+    if (ch.n > state.progress) {
+      var locked = el('div', 'locked');
+      locked.appendChild(el('span', 'num', String(ch.n)));
+      locked.appendChild(el('span', null, '未读'));
+      li.appendChild(locked);
+      return li;
+    }
+    var selected = state.chapter === ch.n;
+    var b = button(null, null, function () { h.onChapter(ch.n); });
+    b.appendChild(el('span', 'num', String(ch.n)));
+    var title = el('span', 'chapter-title');
+    BL.titleChunks(ch.title).forEach(function (t) { title.appendChild(el('span', null, t)); });
+    b.appendChild(title);
+    b.dataset.n = String(ch.n);
+    b.setAttribute('aria-expanded', String(selected));
+    li.appendChild(b);
+    if (!selected) return li;
+
+    li.classList.add('selected');
+    BL.paragraphs(ch.summary).forEach(function (t) {
+      li.appendChild(el('p', 'chapter-summary', t));
+    });
+    var places = el('ul', 'chapter-places');
+    BL.chapterPlaceIds(state.book, ch.n).forEach(function (id) {
+      var item = el('li');
+      item.appendChild(button(null, state.book.places[id].name, function () { h.onPlace(id); }));
+      places.appendChild(item);
+    });
+    li.appendChild(places);
+    return li;
   }
 
   function renderCountry(root, state, h) {
@@ -205,5 +250,11 @@
     lastPlace = state.place;
   }
 
-  window.Panels = { sidebar: sidebar, card: card };
+  // Folding a part from its stuck heading can leave that heading above the view.
+  function showPart(root, i) {
+    var head = root.querySelector('.part-head[data-part="' + i + '"]');
+    if (head) head.scrollIntoView({ block: 'nearest' });
+  }
+
+  window.Panels = { sidebar: sidebar, showPart: showPart, card: card };
 })();

@@ -52,6 +52,32 @@ def _valid_coords(value):
     return isinstance(value, list) and len(value) == 2 and all(_num(v) for v in value)
 
 
+def part_errors(parts, chapter_count):
+    """Errors in the optional "parts" list: each part names its first chapter."""
+    if not isinstance(parts, list) or not parts:
+        return ["book: parts must be a non-empty list (leave it out if the book has none)"]
+    out, previous = [], 0
+    for i, part in enumerate(parts, 1):
+        where = "part %d" % i
+        if not isinstance(part, dict):
+            out.append("%s: must be an object" % where)
+            continue
+        if not _text(part.get("title")):
+            out.append("%s: missing title" % where)
+        if "subtitle" in part and not _text(part["subtitle"]):
+            out.append("%s: subtitle must be text (leave it out if there is none)" % where)
+        start = part.get("from")
+        if not _is_int(start):
+            out.append("%s: from must be a whole number" % where)
+            continue
+        if i == 1 and start != 1:
+            out.append("%s: the first part must start at chapter 1" % where)
+        elif not previous < start <= chapter_count:
+            out.append("%s: from must be after the part before it and within the book" % where)
+        previous = start
+    return out
+
+
 def check_book(book, bboxes):
     """Return (errors, warnings), both lists of strings."""
     errors, warnings = [], []
@@ -72,6 +98,9 @@ def check_book(book, bboxes):
     if not isinstance(chapters, list) or not isinstance(places, dict) or not isinstance(countries, dict):
         err("book: chapters must be a list; places and countries must be objects")
         return errors, warnings
+
+    if "parts" in book:
+        errors.extend(part_errors(book["parts"], len(chapters)))
 
     stops_by_chapter = {}
     for expected, ch in enumerate(chapters, 1):

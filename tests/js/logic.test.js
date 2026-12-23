@@ -170,3 +170,49 @@ test('routeSketch breaks the line where no travel is drawn', () => {
   assert.equal((d.match(/M/g) || []).length, 2);
   assert.equal((d.match(/L/g) || []).length, 2);
 });
+
+const partsBook = Object.assign({}, book, {
+  parts: [
+    { title: '上', subtitle: '去程', from: 1 },
+    { title: '下', from: 3 }
+  ]
+});
+
+test('bookParts gives each part its chapter range and hides unread subtitles', () => {
+  assert.deepEqual(BL.bookParts(partsBook, 2), [
+    { title: '上', subtitle: '去程', from: 1, to: 2, unread: false },
+    { title: '下', subtitle: '', from: 3, to: 3, unread: true }
+  ]);
+  const spoiler = Object.assign({}, book, {
+    parts: [{ title: '上', from: 1 }, { title: '下', subtitle: '结局', from: 2 }]
+  });
+  assert.equal(BL.bookParts(spoiler, 1)[1].subtitle, '');
+  assert.equal(BL.bookParts(spoiler, 2)[1].subtitle, '结局');
+});
+
+test('bookParts is empty for a book without parts', () => {
+  assert.deepEqual(BL.bookParts(book, 2), []);
+});
+
+test('partIndex finds the part a chapter belongs to', () => {
+  assert.equal(BL.partIndex(partsBook, 1), 0);
+  assert.equal(BL.partIndex(partsBook, 2), 0);
+  assert.equal(BL.partIndex(partsBook, 3), 1);
+  assert.equal(BL.partIndex(partsBook, null), -1);
+  assert.equal(BL.partIndex(book, 2), -1);
+});
+
+test('openPartsAfter follows the reader into a new part and otherwise keeps the choice', () => {
+  assert.deepEqual(BL.openPartsAfter(partsBook, [], null, 1), [0]);
+  assert.deepEqual(BL.openPartsAfter(partsBook, [], 1, 2), []);
+  assert.deepEqual(BL.openPartsAfter(partsBook, [0], 2, 3), [1]);
+  assert.deepEqual(BL.openPartsAfter(partsBook, [0, 1], 3, 1), [0]);
+  assert.deepEqual(BL.openPartsAfter(book, [], null, 2), []);
+});
+
+test('titleChunks splits a title after a colon, comma or dash', () => {
+  assert.deepEqual(BL.titleChunks('科博：“我的翅膀，都被剪断了”'), ['科博：', '“我的翅膀，', '都被剪断了”']);
+  assert.deepEqual(BL.titleChunks('布鲁克黑文——居家者的天堂'), ['布鲁克黑文——', '居家者的天堂']);
+  assert.deepEqual(BL.titleChunks('墨江'), ['墨江']);
+  assert.deepEqual(BL.titleChunks('“你好，”他说——'), ['“你好，”他说——']);
+});

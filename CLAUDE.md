@@ -50,7 +50,7 @@ work/                                          原文和中间文件，只在本
 | `tools/ocr_pdf.py ocr <pdf> <id>` / `split <id> <sections.tsv>` | 扫描版 PDF：用 macOS 自带的 Vision 在本机识别文字（`tools/ocr_pages.js`），再按目录分章 |
 | `tools/book_data.py new` / `merge` | 新建数据文件；把一章的片段合并进去 |
 | `tools/check_book.py <book.js> [--geocode]` | 结构、坐标是否在对应国家、路段距离；`--geocode` 和 OpenStreetMap 比对坐标 |
-| `tools/copycheck.py <book.js>` | 查有没有和原文连续 12 个字以上相同（章名、地名默认不算） |
+| `tools/copycheck.py <book.js>` | 查有没有和原文连续 12 个字以上相同（章名、分部标题、地名默认不算） |
 | `tools/wikicheck.py <book.js>` | 查维基链接是否存在、是不是消歧义页（要联网） |
 | `tools/book_outline.py <book.js> [起] [止]` | 每章一行列出站点和交通方式，顺便查第一人称 |
 
@@ -82,6 +82,14 @@ python3 -m http.server 8765 --bind 127.0.0.1
    - 识别结果有错字（“一”和“十”、破折号认成“一一”、生僻地名），读的时候要结合上下文判断。
 2. **核实旅行年份**（看序言、注释、书中日期），然后建数据文件：`python3 tools/book_data.py new books/<id>.js --id <id> --title <中文书名> --author <作者> --year <旅行年份> --original-title <原书名> --author-original <作者原名>`。书的编号用小写字母、数字和连字符。
 3. **分组写章节**：见下面的“子代理分工”和“加一章”。用到的国家如果不在 `tools/country_bbox.json` 里，先补上。
+   书本身分成几部（按季节、按地区），就在数据文件里加可选的 `parts`，目录会按部折叠；没有就不写：
+   ```json
+   "parts": [
+     {"title": "秋天", "subtitle": "“不去都不知道有这么些地方”", "from": 1},
+     {"title": "冬天", "subtitle": "“而今之人不知过往”", "from": 44}
+   ]
+   ```
+   `from` 是这一部的第一章，第一部必须从 1 开始；`subtitle` 可以不写。用 `load_book` / `save_book` 加，`check_book` 会检查。
 4. **上书架**：前两章做完后，在 `books/catalog.js` 里加一条：
    - 必填：`id`、`title`、`original_title`（没有就写空字符串）、`author`、`travel_year`、`region`（地区，用顿号隔开）。
    - 主页的中英双语车票还要：`title_en`、`author_en`、`region_en`；中文书可以加拼音 `subtitle_en`；车票上的起止地名 `from`、`to`、`from_en`、`to_en`，用有代表性的地名，不一定是第一站和最后一站。
@@ -186,6 +194,9 @@ python3 -m http.server 8765 --bind 127.0.0.1
     32px 图标和 180px 的 `apple-touch-icon.png` 用同一张脸部裁图生成。
   - 首屏的明信片直接用图片自带的米色背景当卡片底色，所以不需要抠图。换图时保持同样的裁切思路即可。
   - 以后要用 AI 生成配图，最好在原图基础上做“编辑”。纯文字生成很难稳定画出同一个角色。
+- **地图页的目录**：
+  - 书有 `parts` 时按部折叠：默认只展开正在读的那一部，读进下一部时自动换；没读到的部只显示标题和章号，副标题读到了才出现（防剧透）。没有 `parts` 的书照旧一章一行。
+  - 长章名在“：”“，”“——”后面断行（`assets/logic.js` 的 `titleChunks`），改章名或侧栏宽度后要看一遍断行。
 - **底图**：简洁为 Esri 街道图（CARTO 现在需要 API key），地形为 OpenTopoMap，卫星为 Esri 影像，地址都在 `assets/map-view.js` 的 `BASEMAPS` 里。版权声明是底图服务的使用条件，任何布局都不能挡住它：窄屏下的地点卡片会自动停在它上方。
 - **设计文档**：`docs/superpowers/specs/2026-12-20-book-travel-maps-design.md`，是整体设计和数据格式的来源。
 

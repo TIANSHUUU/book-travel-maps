@@ -40,6 +40,13 @@ class CopiedRunsTest(unittest.TestCase):
         self.assertEqual(sorted(copycheck.copied_runs(book, SOURCE, 12, include_names=True)),
                          [("chapters[0].title", 14), ("places.a.name", 13)])
 
+    def test_part_titles_and_subtitles_are_skipped_unless_asked(self):
+        book = book_with("自己的话。")
+        book["parts"] = [{"title": SOURCE[0:13], "subtitle": SOURCE[0:14], "from": 1}]
+        self.assertEqual(copycheck.copied_runs(book, SOURCE, 12), [])
+        self.assertEqual(sorted(copycheck.copied_runs(book, SOURCE, 12, include_names=True)),
+                         [("parts[0].subtitle", 14), ("parts[0].title", 13)])
+
 
 class MainTest(unittest.TestCase):
     def run_main(self, about):

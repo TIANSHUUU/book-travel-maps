@@ -66,6 +66,30 @@ class CheckTest(unittest.TestCase):
         book["chapters"][0]["stops"].append({"place": "nowhere", "mode": "bus"})
         self.assertError(book, "'nowhere' is not in places")
 
+    def test_parts_are_optional_and_may_have_a_subtitle(self):
+        book = valid_book()
+        book["parts"] = [{"title": "上", "subtitle": "去程", "from": 1}, {"title": "下", "from": 2}]
+        self.assertEqual(self.errors_of(book), [])
+
+    def test_parts_must_start_at_chapter_one_and_go_up(self):
+        for starts in ([2], [1, 1], [1, 3], [1, "2"], [1, True]):
+            book = valid_book()
+            book["parts"] = [{"title": "部", "from": n} for n in starts]
+            self.assertError(book, "part")
+
+    def test_parts_need_a_title_and_text_subtitle(self):
+        book = valid_book()
+        book["parts"] = [{"title": " ", "from": 1}]
+        self.assertError(book, "part 1: missing title")
+        book["parts"] = [{"title": "上", "subtitle": 3, "from": 1}]
+        self.assertError(book, "part 1: subtitle")
+
+    def test_parts_must_be_a_list_of_objects(self):
+        for bad in ({}, [], ["上"]):
+            book = valid_book()
+            book["parts"] = bad
+            self.assertError(book, "part")
+
     def test_horse_is_a_known_mode(self):
         book = valid_book()
         book["chapters"][0]["stops"][1]["mode"] = "horse"

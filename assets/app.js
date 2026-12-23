@@ -3,7 +3,7 @@
 (function () {
   'use strict';
   var BL = window.BookLogic;
-  var state = { book: null, progress: null, chapter: null, place: null, country: null };
+  var state = { book: null, progress: null, openParts: [], chapter: null, place: null, country: null };
   var mapView = null;
 
   function $(id) { return document.getElementById(id); }
@@ -77,6 +77,7 @@
       }
     });
     state.progress = BL.clampProgress(loadProgress(book.id), book.chapters.length);
+    state.openParts = BL.openPartsAfter(book, [], null, state.progress);
     render();
     fitAll();
   }
@@ -86,6 +87,7 @@
   }
 
   function setProgress(n) {
+    state.openParts = BL.openPartsAfter(state.book, state.openParts, state.progress, n);
     state.progress = n;
     saveProgress(state.book.id, n);
     if (state.chapter && state.chapter > n) state.chapter = null;
@@ -113,6 +115,14 @@
     if (state.chapter) mapView.fitPlaces(state.book, BL.chapterPlaceIds(state.book, n));
   }
 
+  function togglePart(i) {
+    var open = state.openParts.indexOf(i) >= 0;
+    state.openParts = open ? state.openParts.filter(function (x) { return x !== i; }) :
+      state.openParts.concat(i);
+    renderSidebar();
+    window.Panels.showPart($('sidebar-body'), i);
+  }
+
   function selectPlace(id) {
     state.place = id;
     collapseDrawerIfNarrow();
@@ -130,6 +140,7 @@
       onFirstRun: function (n) { setProgress(n); fitAll(); },
       onProgress: setProgress,
       onChapter: selectChapter,
+      onPart: togglePart,
       onPlace: selectPlace,
       onCloseCountry: function () { state.country = null; renderSidebar(); }
     });
