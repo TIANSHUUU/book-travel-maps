@@ -3162,7 +3162,7 @@ window.BOOK_DATA["chongzou"] = {
     },
     "hongguo": {
       "name": "红果",
-      "name_original": "盘州市红果 Hongguo",
+      "name_original": "盘州市红果 Panzhou Hongguo",
       "country": "CN",
       "lat": 25.7128,
       "lng": 104.4694,
@@ -3187,7 +3187,7 @@ window.BOOK_DATA["chongzou"] = {
     },
     "panxian-chengguan": {
       "name": "盘县老城",
-      "name_original": "盘州市双凤镇 Shuangfeng, Panzhou",
+      "name_original": "盘州市双凤镇 Panzhou Shuangfeng",
       "country": "CN",
       "lat": 25.7884,
       "lng": 104.6527,
@@ -3232,11 +3232,11 @@ window.BOOK_DATA["chongzou"] = {
         }
       ],
       "about": "老城西边小山上的书院。1936年起是贵州省立盘县师范学校的校址，学生下山赶走盐务缉私队、抗战时抄收电台消息等事都与它有关。",
-      "then_now": "1952年盘师迁往兴义，此后这里长期用来开大会，因而没有遭到拆毁。2016年起修缮，2018年时还搭着脚手架。"
+      "then_now": "1952年盘师迁往兴义，此后到1950年代末这里常用来开各种大会，因而没有遭到拆毁。2018年时书院正在修复，还搭着脚手架。"
     },
     "wanshougong-nvxiao": {
       "name": "万寿宫女子小学旧址",
-      "name_original": "万寿宫女子小学旧址 Wanshou Gong",
+      "name_original": "万寿宫女子小学旧址 Wanshou Gong Nüzi Xiaoxue Jiuzhi",
       "country": "CN",
       "lat": 25.7862,
       "lng": 104.6515,
@@ -3248,11 +3248,11 @@ window.BOOK_DATA["chongzou"] = {
         }
       ],
       "about": "原是明代始建的万寿宫，1919年盘县第一所女子小学在此开办，首开当地女子教育。",
-      "then_now": "1938年这里书声尚在；后来门楼倒塌重砌，改作公安局宿舍，县城迁走后院子无人照料。"
+      "then_now": "1938年这里还是小学；后来门楼倒塌重砌，改作公安局宿舍，县城迁走后院子无人照料。"
     },
     "biyundong": {
       "name": "碧云洞",
-      "name_original": "碧云洞（水洞） Biyun Dong",
+      "name_original": "碧云洞 Biyun Dong",
       "country": "CN",
       "lat": 25.7757,
       "lng": 104.6385,
@@ -3260,7 +3260,7 @@ window.BOOK_DATA["chongzou"] = {
       "visits": [
         {
           "chapter": 35,
-          "text": "作者仿照当年学生的路线出城，沿小河走到洞口时已近天黑，只见河水跌进大溶洞、蝙蝠进出。1938年杨式德、王玉哲涉水进洞，李霖灿等人稍后来游时直呼可怕。"
+          "text": "作者仿照当年学生的路线出城，沿小河走到洞口时已近天黑，只见河水跌进大溶洞、蝙蝠进出。1938年杨式德、王玉哲涉水进洞，比旅行团晚约十个月到盘县的李霖灿等人来游，也觉得洞里可怕。"
         }
       ],
       "about": "老城西南约一公里的喀斯特大溶洞，又称水洞，一条小河流进洞中。徐霞客1638年曾来考察。",
@@ -3268,10 +3268,10 @@ window.BOOK_DATA["chongzou"] = {
     },
     "yizikong": {
       "name": "亦资孔",
-      "name_original": "盘州市亦资街道 Yizi, Panzhou",
+      "name_original": "盘州市亦资孔 Panzhou Yizikong",
       "country": "CN",
-      "lat": 25.6999,
-      "lng": 104.4594,
+      "lat": 25.6728,
+      "lng": 104.436,
       "precision": "approx",
       "visits": [
         {
@@ -3284,7 +3284,7 @@ window.BOOK_DATA["chongzou"] = {
     },
     "pingguan": {
       "name": "平关",
-      "name_original": "盘州市平关 Pingguan",
+      "name_original": "盘州市平关 Panzhou Pingguan",
       "country": "CN",
       "lat": 25.6462,
       "lng": 104.3531,
@@ -3296,11 +3296,11 @@ window.BOOK_DATA["chongzou"] = {
         }
       ],
       "about": "贵州最西端靠近省界的集镇，当地人说到这里就讲云南话了。附近山坡上开着刺梨花。",
-      "then_now": "这一带是产煤区的运输通道。2018年公路上煤灰很重，古驿道从平关通向胜境关的一段立有文物保护碑。"
+      "then_now": "这一带是产煤区的运输通道。2018年由此西行两三公里就到黔滇界碑，公路上拉煤车不断，煤灰很重。"
     },
     "shengjing-fang": {
       "name": "滇南胜境坊",
-      "name_original": "胜境关滇南胜境坊 Shengjing Archway",
+      "name_original": "滇南胜境坊 Diannan Shengjing Fang",
       "country": "CN",
       "lat": 25.647,
       "lng": 104.3084,
@@ -3316,7 +3316,7 @@ window.BOOK_DATA["chongzou"] = {
     },
     "shengjing-guan": {
       "name": "胜境关",
-      "name_original": "胜境关 Shengjing Pass",
+      "name_original": "胜境关 Shengjing Guan",
       "country": "CN",
       "lat": 25.6482,
       "lng": 104.3133,
@@ -3349,7 +3349,7 @@ window.BOOK_DATA["chongzou"] = {
     },
     "qujing-bowuguan": {
       "name": "曲靖市博物馆",
-      "name_original": "曲靖市博物馆 Qujing Museum",
+      "name_original": "曲靖市博物馆 Qujing Bowuguan",
       "country": "CN",
       "lat": 25.5431,
       "lng": 103.8145,
@@ -3357,15 +3357,15 @@ window.BOOK_DATA["chongzou"] = {
       "visits": [
         {
           "chapter": 37,
-          "text": "作者读了大理国会盟碑的译文；六个展馆里与近现代史有关的都没开放，开放的古代展厅里以徐霞客最受重视。"
+          "text": "作者在馆里读了大理国一通会盟碑的译文；与近现代史有关的展馆都没开放，开放的古代展厅里以徐霞客最受重视。"
         }
       ],
-      "about": "位于曲靖市中心与沾益之间的大型博物馆。当地有名的爨宝子碑和记载大理国与各部盟誓的石碑，1938年旅行团曾在省立曲靖师范看过。",
-      "then_now": "徐霞客1638年在曲靖一带考察五个月寻找珠江源。两通古碑至今保存完好。"
+      "about": "位于曲靖市中心与沾益之间的大型博物馆，六个展馆中2018年只开放了两个古代展厅。",
+      "then_now": "会盟碑和晋代爨宝子碑的原碑保存在曲靖一中（旧省立曲靖师范），1938年旅行团曾到那里参观。徐霞客1638年在曲靖一带考察寻找珠江源。"
     },
     "baishijiang": {
       "name": "白石江公园",
-      "name_original": "白石江 Baishi River",
+      "name_original": "白石江公园 Baishijiang Gongyuan",
       "country": "CN",
       "lat": 25.5215,
       "lng": 103.7967,
@@ -3381,7 +3381,7 @@ window.BOOK_DATA["chongzou"] = {
     },
     "qujing": {
       "name": "曲靖",
-      "name_original": "曲靖老城 Qujing",
+      "name_original": "曲靖 Qujing",
       "country": "CN",
       "lat": 25.4904,
       "lng": 103.7932,
@@ -3398,7 +3398,7 @@ window.BOOK_DATA["chongzou"] = {
     },
     "xishan-hongjunbei": {
       "name": "红军战斗遗址碑",
-      "name_original": "红军战斗遗址 Red Army battle site",
+      "name_original": "红军战斗遗址 Hongjun Zhandou Yizhi",
       "country": "CN",
       "lat": 25.488,
       "lng": 103.7,
@@ -3414,7 +3414,7 @@ window.BOOK_DATA["chongzou"] = {
     },
     "xiangshui-daqiao": {
       "name": "响水街大桥",
-      "name_original": "响水街大桥 Xiangshuijie Bridge",
+      "name_original": "响水街大桥 Xiangshuijie Daqiao",
       "country": "CN",
       "lat": 25.4874,
       "lng": 103.683,
@@ -3430,7 +3430,7 @@ window.BOOK_DATA["chongzou"] = {
     },
     "dahaishao": {
       "name": "大海哨",
-      "name_original": "大海哨村 Dahaishao",
+      "name_original": "大海哨村 Dahaishao Cun",
       "country": "CN",
       "lat": 25.4802,
       "lng": 103.647,
@@ -3446,7 +3446,7 @@ window.BOOK_DATA["chongzou"] = {
     },
     "malong": {
       "name": "马龙",
-      "name_original": "曲靖市马龙区 Malong",
+      "name_original": "曲靖市马龙区 Qujing Malong",
       "country": "CN",
       "lat": 25.4324,
       "lng": 103.5783,
@@ -3467,7 +3467,7 @@ window.BOOK_DATA["chongzou"] = {
     },
     "chenggang": {
       "name": "呈钢厂区",
-      "name_original": "曲靖呈钢钢铁厂区 Chenggang steelworks",
+      "name_original": "呈钢厂区 Chenggang Changqu",
       "country": "CN",
       "lat": 25.4554,
       "lng": 103.5469,
@@ -3479,11 +3479,11 @@ window.BOOK_DATA["chongzou"] = {
         }
       ],
       "about": "马龙城西的钢铁厂。工人说它以前是国企，更早是三线建设时期生产鱼雷的军工企业。",
-      "then_now": "1938年旅行团走过时这一带还没有工厂；三线建设留下的厂子后来改为股份制钢铁企业。"
+      "then_now": "三线建设留下的厂子后来改为股份制钢铁企业。"
     },
     "maguohe": {
       "name": "马过河",
-      "name_original": "马过河镇 Maguohe",
+      "name_original": "马过河镇 Maguohe Zhen",
       "country": "CN",
       "lat": 25.4558,
       "lng": 103.3898,
@@ -3500,10 +3500,10 @@ window.BOOK_DATA["chongzou"] = {
     },
     "xukun-tieluqiao": {
       "name": "叙昆铁路桥",
-      "name_original": "叙昆铁路马过河桥 Xukun Railway bridge",
+      "name_original": "叙昆铁路马过河桥 Xu-Kun Tielu Maguohe Qiao",
       "country": "CN",
-      "lat": 25.4741,
-      "lng": 103.3725,
+      "lat": 25.4724,
+      "lng": 103.3719,
       "precision": "exact",
       "visits": [
         {
@@ -3511,13 +3511,13 @@ window.BOOK_DATA["chongzou"] = {
           "text": "作者住进河对面新开的度假酒店，走上只剩煤渣桥面的铁路桥，又下到河滩看人钓鱼，查到距云南师范大学里的联大旧址正好100公里。酒店门前是清代的虎渡桥。"
         }
       ],
-      "about": "1941年建的三孔拱桥，属于抗战时期修筑的叙昆铁路。桥处在弯道和坡道上，1944年有一趟军民合编的列车因车速过快在桥头翻覆，125人死伤。",
+      "about": "1941年建的三孔拱桥，属于抗战时期修筑的叙昆铁路。桥处在弯道和坡道上，1944年有一趟军人与货物混合编组的列车因车速过快在桥头翻覆，125人死伤。",
       "then_now": "叙昆铁路1938年底开工，原计划连通昆明与四川宜宾；2018年桥上铁轨已经拆去，架起木栈道供游人行走。",
       "wiki": "https://zh.wikipedia.org/wiki/叙昆铁路"
     },
     "zhaofupu": {
       "name": "照福铺站",
-      "name_original": "照福铺站 Zhaofupu station",
+      "name_original": "照福铺站 Zhaofupu Zhan",
       "country": "CN",
       "lat": 25.4151,
       "lng": 103.366,
@@ -3533,7 +3533,7 @@ window.BOOK_DATA["chongzou"] = {
     },
     "yanglin": {
       "name": "杨林",
-      "name_original": "嵩明县杨林镇 Yanglin",
+      "name_original": "嵩明县杨林镇 Songming Yanglin",
       "country": "CN",
       "lat": 25.226,
       "lng": 103.0646,
@@ -3541,7 +3541,7 @@ window.BOOK_DATA["chongzou"] = {
       "visits": [
         {
           "chapter": 38,
-          "text": "作者在万寿街向老街坊打听旅行团住过的小学，听一位1933年出生的老人讲观音寺里的课堂和大铜佛被卖掉。1938年旅行团在校内住宿，不少人记下了当地的肥酒。"
+          "text": "作者在万寿街向老街坊打听旅行团住过的小学，听一位八十多岁的老人讲观音寺里的课堂和大铜佛被卖掉。1938年旅行团在校内住宿，不少人记下了当地的肥酒。"
         }
       ],
       "about": "嵩明县的大镇，旧时临着大湖杨林海。特产杨林肥酒是清末商人创制的绿色养生酒。",
@@ -3549,27 +3549,27 @@ window.BOOK_DATA["chongzou"] = {
     },
     "dabanqiao": {
       "name": "大板桥",
-      "name_original": "昆明官渡区大板桥 Dabanqiao",
+      "name_original": "昆明官渡区大板桥 Kunming Dabanqiao",
       "country": "CN",
-      "lat": 25.061,
-      "lng": 102.966,
-      "precision": "approx",
+      "lat": 25.0473,
+      "lng": 102.8745,
+      "precision": "exact",
       "visits": [
         {
           "chapter": 38,
-          "text": "作者坐中巴经长水机场到这里，第二天上午找到明应寺，与年轻住持喝茶谈人生。1938年旅行团住在寺内小学，黄钰生从昆明赶来慰问；同行的清华生物系学生姚荷生，就是《水摆夷风土记》的作者。"
+          "text": "作者坐中巴经长水机场到这里，第二天上午找到明应寺，与年轻住持喝茶谈人生。1938年旅行团住在寺内小学，黄钰生从昆明赶来慰问；清华生物系学生姚荷生随旅行团走到昆明，同年冬天又南下车里，后来写成《水摆夷风土记》。"
         },
         {
           "chapter": 39,
           "text": "当年教授夫人们接应旅行团的贤园，作者未能寻到遗迹，便动身进城。1938年4月28日旅行团从大板桥走向昆明，在城外4公里的贤园洗脸吃点心。"
         }
       ],
-      "about": "昆明东面的老驿站板桥驿，过去由昆明去内地的人头一晚多在此投宿。明应寺前有一棵两百多年的柏树。",
+      "about": "昆明东面的老驿站板桥驿，过去由昆明去内地的人头一晚多在此投宿。明应寺大殿前有一棵两百多年的柏树。",
       "then_now": "1938年是四周有土墙的实验镇，一条石板长街；2018年窄街上挤满旅社和饭馆招牌，寺门外是算命理发的摊子。"
     },
     "deshengqiao": {
       "name": "得胜桥",
-      "name_original": "得胜桥 Desheng Bridge",
+      "name_original": "得胜桥 Desheng Qiao",
       "country": "CN",
       "lat": 25.0364,
       "lng": 102.7157,
@@ -3580,15 +3580,15 @@ window.BOOK_DATA["chongzou"] = {
           "text": "下雨前作者在桥头转悠，向一位铁路子弟出身的白发老人打听旧火车站。1938年4月28日旅行团由此桥向西进城。"
         }
       ],
-      "about": "跨盘龙江的短桥，元代始建，原名云津桥，清道光年间重修后改称得胜桥。",
+      "about": "跨盘龙江的短桥，元代始建，明洪武年间重建后称云津桥，清道光年间改称得胜桥。",
       "then_now": "1937年滇军出征抗战也从桥上东去；如今它只是一座平常的城市小桥。"
     },
     "yunnanfu-zhan": {
       "name": "云南府站旧址",
-      "name_original": "滇越铁路云南府站旧址 Yunnanfu station",
+      "name_original": "云南府站旧址 Yunnanfu Zhan Jiuzhi",
       "country": "CN",
-      "lat": 25.0345,
-      "lng": 102.7185,
+      "lat": 25.0332,
+      "lng": 102.7155,
       "precision": "approx",
       "visits": [
         {
@@ -3602,7 +3602,7 @@ window.BOOK_DATA["chongzou"] = {
     },
     "yixi-huiguan": {
       "name": "迤西会馆旧址",
-      "name_original": "迤西会馆旧址（拓东第一小学） Yixi Guild Hall",
+      "name_original": "迤西会馆旧址 Yixi Huiguan Jiuzhi",
       "country": "CN",
       "lat": 25.0372,
       "lng": 102.7222,
@@ -3618,10 +3618,10 @@ window.BOOK_DATA["chongzou"] = {
     },
     "jinma-bijifang": {
       "name": "金马碧鸡坊",
-      "name_original": "金马碧鸡坊 Jinma Biji Archway",
+      "name_original": "金马碧鸡坊 Jinma Biji Fang",
       "country": "CN",
-      "lat": 25.0356,
-      "lng": 102.7089,
+      "lat": 25.0363,
+      "lng": 102.7086,
       "precision": "exact",
       "visits": [
         {
@@ -3629,13 +3629,13 @@ window.BOOK_DATA["chongzou"] = {
           "text": "5月17日下午4点45分作者走到坊下，从长沙出发的行程到此抵达昆明，买了支冰激凌犒劳自己，再沿正义路向北。"
         }
       ],
-      "about": "金马、碧鸡两座牌坊是昆明的标志，始建于明代，光绪年间重修。",
+      "about": "金马、碧鸡两座牌坊是昆明的标志，始建于明代，光绪年间重修。两坊1966年前后被拆毁，1990年代末在原址重建。",
       "then_now": "1938年旅行团经槐荫满街的金碧路从坊前走过，杨式德觉得它很像北平的东西；2018年蓝花楹正开。",
       "wiki": "https://zh.wikipedia.org/wiki/金马碧鸡坊"
     },
     "yongli-bei": {
       "name": "明永历帝殉国处碑",
-      "name_original": "明永历帝殉国处 Yongli Emperor memorial",
+      "name_original": "明永历帝殉国处 Ming Yongli Di Xunguo Chu",
       "country": "CN",
       "lat": 25.0493,
       "lng": 102.7058,
@@ -3651,7 +3651,7 @@ window.BOOK_DATA["chongzou"] = {
     },
     "yuantong-gongyuan": {
       "name": "圆通公园",
-      "name_original": "昆明圆通山（昆明动物园） Yuantong Hill",
+      "name_original": "昆明圆通山 Kunming Yuantong Shan",
       "country": "CN",
       "lat": 25.0568,
       "lng": 102.709,
@@ -3663,20 +3663,20 @@ window.BOOK_DATA["chongzou"] = {
         }
       ],
       "about": "昆明城北圆通山上的公园，山下是圆通寺。它是旅行团68天行程的终点。",
-      "then_now": "1938年的圆通公园现在是昆明动物园。",
+      "then_now": "1938年师生在园内接引殿前的茶铺吃茶点叙旧；2018年公园已是昆明动物园，当年吃茶点的那块空地仍可大致认出，从那里能俯瞰昆明一角。",
       "wiki": "https://zh.wikipedia.org/wiki/圆通山"
     },
     "lianda-jiuzhi": {
       "name": "西南联大旧址",
-      "name_original": "云南师范大学内西南联大旧址 National Southwest Associated University site",
+      "name_original": "西南联大旧址 Xinan Lianda Jiuzhi",
       "country": "CN",
-      "lat": 25.0589,
-      "lng": 102.695,
+      "lat": 25.0592,
+      "lng": 102.6957,
       "precision": "exact",
       "visits": [
         {
           "chapter": 40,
-          "text": "5月18日上午作者来到校园里的联大旧址。旅行团成员后来各走各路：黄师岳1959年在南宁去世，黄钰生1952年调往天津图书馆、1990年去世，刘兆吉成为心理学家、2001年去世；赵新那与团员黄培云1946年回国，吴大昌1950年回国。袁复礼1987年去世。校内西南联大博物馆挂着《西南采风录》三篇序言手稿的复印件。"
+          "text": "5月18日上午作者来到校园里的联大旧址。旅行团团长黄师岳1955年10月在南宁病逝；黄钰生1952年调往天津市图书馆，1990年去世；吴大昌1950年回国；赵新那和团员黄培云夫妇1946年回国。"
         }
       ],
       "about": "抗战时期北大、清华、南开合组的西南联合大学在昆明的校园。旅行团抵达后几天学校正式上课。",
