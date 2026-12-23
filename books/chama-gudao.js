@@ -718,6 +718,477 @@ window.BOOK_DATA["chama-gudao"] = {
           "mode": "horse"
         }
       ]
+    },
+    {
+      "n": 11,
+      "title": "滇藏茶马古道",
+      "summary": "从易武茶山经普洱、大理、丽江到德钦，再翻梅里雪山入藏，在怒江边与川藏道会合。另有经缅甸、印度绕回西藏的海陆路线。",
+      "stops": [
+        {
+          "place": "yiwu"
+        },
+        {
+          "place": "mahei",
+          "mode": "horse"
+        },
+        {
+          "place": "mansa",
+          "mode": "horse"
+        },
+        {
+          "place": "mansong",
+          "mode": "horse"
+        },
+        {
+          "place": "yibang",
+          "mode": "horse"
+        },
+        {
+          "place": "xiaoheijiang",
+          "mode": "horse"
+        },
+        {
+          "place": "mengwang",
+          "mode": "horse"
+        },
+        {
+          "place": "puwen",
+          "mode": "horse"
+        },
+        {
+          "place": "simao",
+          "mode": "horse"
+        },
+        {
+          "place": "nakeli",
+          "mode": "horse"
+        },
+        {
+          "place": "ninger",
+          "mode": "horse"
+        },
+        {
+          "place": "jinggu",
+          "mode": "horse"
+        },
+        {
+          "place": "jingdong",
+          "mode": "horse"
+        },
+        {
+          "place": "nanjian",
+          "mode": "horse"
+        },
+        {
+          "place": "weishan",
+          "mode": "horse"
+        },
+        {
+          "place": "xiaguan",
+          "mode": "horse"
+        },
+        {
+          "place": "dali",
+          "mode": "horse"
+        },
+        {
+          "place": "xizhou",
+          "mode": "horse"
+        },
+        {
+          "place": "jianchuan",
+          "mode": "horse"
+        },
+        {
+          "place": "heqing",
+          "mode": "horse"
+        },
+        {
+          "place": "lijiang",
+          "mode": "horse"
+        },
+        {
+          "place": "longpan",
+          "mode": "horse"
+        },
+        {
+          "place": "qiaotou",
+          "mode": "boat"
+        },
+        {
+          "place": "luosiwan",
+          "mode": "horse"
+        },
+        {
+          "place": "shierlangan",
+          "mode": "horse"
+        },
+        {
+          "place": "tuguancun",
+          "mode": "horse"
+        },
+        {
+          "place": "zhongdian",
+          "mode": "horse"
+        },
+        {
+          "place": "benzilan",
+          "mode": "horse"
+        },
+        {
+          "place": "shusong",
+          "mode": "horse"
+        },
+        {
+          "place": "baimaxueshan",
+          "mode": "horse"
+        },
+        {
+          "place": "deqin",
+          "mode": "horse"
+        },
+        {
+          "place": "jianchuan"
+        },
+        {
+          "place": "shigu",
+          "mode": "horse"
+        },
+        {
+          "place": "judian",
+          "mode": "horse"
+        },
+        {
+          "place": "weixi",
+          "mode": "horse"
+        },
+        {
+          "place": "kangpu",
+          "mode": "horse"
+        },
+        {
+          "place": "yezhi",
+          "mode": "horse"
+        },
+        {
+          "place": "badi",
+          "mode": "horse"
+        },
+        {
+          "place": "yanmen",
+          "mode": "horse"
+        },
+        {
+          "place": "deqin",
+          "mode": "horse"
+        },
+        {
+          "place": "liutongjiang",
+          "mode": "horse"
+        },
+        {
+          "place": "meilishi",
+          "mode": "horse"
+        },
+        {
+          "place": "shuola",
+          "mode": "horse"
+        },
+        {
+          "place": "jialang",
+          "mode": "horse"
+        },
+        {
+          "place": "bitu",
+          "mode": "horse"
+        },
+        {
+          "place": "juema",
+          "mode": "horse"
+        },
+        {
+          "place": "zhayu",
+          "mode": "horse"
+        },
+        {
+          "place": "zuogong",
+          "mode": "horse"
+        },
+        {
+          "place": "tiantuo",
+          "mode": "horse"
+        },
+        {
+          "place": "bangda",
+          "mode": "horse"
+        },
+        {
+          "place": "guoqing",
+          "mode": "horse"
+        },
+        {
+          "place": "mobola",
+          "mode": "horse"
+        },
+        {
+          "place": "mali",
+          "mode": "horse"
+        },
+        {
+          "place": "bangda"
+        },
+        {
+          "place": "changdu",
+          "mode": "horse"
+        },
+        {
+          "place": "bangda"
+        },
+        {
+          "place": "basu",
+          "mode": "horse"
+        },
+        {
+          "place": "ranwu",
+          "mode": "horse"
+        },
+        {
+          "place": "chayu",
+          "mode": "horse"
+        },
+        {
+          "place": "yigong"
+        },
+        {
+          "place": "menghai"
+        },
+        {
+          "place": "daluo",
+          "mode": "horse"
+        },
+        {
+          "place": "kengtung",
+          "mode": "horse"
+        },
+        {
+          "place": "taunggyi",
+          "mode": "car"
+        },
+        {
+          "place": "yangon",
+          "mode": "train"
+        },
+        {
+          "place": "kolkata",
+          "mode": "boat"
+        },
+        {
+          "place": "kalimpong"
+        },
+        {
+          "place": "yadong",
+          "mode": "horse"
+        },
+        {
+          "place": "pali",
+          "mode": "horse"
+        }
+      ]
+    },
+    {
+      "n": 12,
+      "title": "翻越喜马拉雅的道路",
+      "summary": "茶叶到拉萨后继续翻越喜马拉雅：经江孜、帕里、亚东去印度，经日喀则去尼泊尔，经山南去错那，经阿里去普兰。",
+      "stops": [
+        {
+          "place": "lhasa"
+        },
+        {
+          "place": "qushui",
+          "mode": "horse"
+        },
+        {
+          "place": "gambala",
+          "mode": "horse"
+        },
+        {
+          "place": "langkazi",
+          "mode": "horse"
+        },
+        {
+          "place": "karuola",
+          "mode": "horse"
+        },
+        {
+          "place": "jiangzi",
+          "mode": "horse"
+        },
+        {
+          "place": "shaogang",
+          "mode": "horse"
+        },
+        {
+          "place": "kangma",
+          "mode": "horse"
+        },
+        {
+          "place": "samada",
+          "mode": "horse"
+        },
+        {
+          "place": "gala",
+          "mode": "horse"
+        },
+        {
+          "place": "duoqingcuo",
+          "mode": "horse"
+        },
+        {
+          "place": "duina",
+          "mode": "horse"
+        },
+        {
+          "place": "pali",
+          "mode": "horse"
+        },
+        {
+          "place": "gouwu",
+          "mode": "horse"
+        },
+        {
+          "place": "yadong",
+          "mode": "horse"
+        },
+        {
+          "place": "chunpei",
+          "mode": "horse"
+        },
+        {
+          "place": "nathula",
+          "mode": "horse"
+        },
+        {
+          "place": "changgu",
+          "mode": "horse"
+        },
+        {
+          "place": "gangtok",
+          "mode": "horse"
+        },
+        {
+          "place": "kalimpong",
+          "mode": "horse"
+        },
+        {
+          "place": "chunpei"
+        },
+        {
+          "place": "zelila",
+          "mode": "horse"
+        },
+        {
+          "place": "qushui"
+        },
+        {
+          "place": "gonggar",
+          "mode": "horse"
+        },
+        {
+          "place": "zhanang",
+          "mode": "horse"
+        },
+        {
+          "place": "zedang",
+          "mode": "horse"
+        },
+        {
+          "place": "qiongjie",
+          "mode": "horse"
+        },
+        {
+          "place": "ridang",
+          "mode": "horse"
+        },
+        {
+          "place": "cuona",
+          "mode": "horse"
+        },
+        {
+          "place": "jiangzi"
+        },
+        {
+          "place": "bailang",
+          "mode": "horse"
+        },
+        {
+          "place": "rikaze",
+          "mode": "horse"
+        },
+        {
+          "place": "lazi",
+          "mode": "horse"
+        },
+        {
+          "place": "dingri",
+          "mode": "horse"
+        },
+        {
+          "place": "gangga",
+          "mode": "horse"
+        },
+        {
+          "place": "yaruxiongla",
+          "mode": "horse"
+        },
+        {
+          "place": "nielamu",
+          "mode": "horse"
+        },
+        {
+          "place": "zhangmu",
+          "mode": "horse"
+        },
+        {
+          "place": "kathmandu",
+          "mode": "horse"
+        },
+        {
+          "place": "gangga"
+        },
+        {
+          "place": "jilong",
+          "mode": "horse"
+        },
+        {
+          "place": "gangga"
+        },
+        {
+          "place": "saga",
+          "mode": "horse"
+        },
+        {
+          "place": "zhongba",
+          "mode": "horse"
+        },
+        {
+          "place": "mayoumula",
+          "mode": "horse"
+        },
+        {
+          "place": "baga",
+          "mode": "horse"
+        },
+        {
+          "place": "pulan",
+          "mode": "horse"
+        },
+        {
+          "place": "nanyigou"
+        },
+        {
+          "place": "chentang"
+        }
+      ]
     }
   ],
   "places": {
@@ -735,6 +1206,10 @@ window.BOOK_DATA["chama-gudao"] = {
         {
           "chapter": 1,
           "text": "1990 年 7 月，作者和另外五名同伴带着一条狼犬在这里集结，经费由中甸县志办公室出资 6000 元，再加各人的一点积蓄。"
+        },
+        {
+          "chapter": 11,
+          "text": "书中说中甸旧称建塘。由丽江来的马帮到这里，再往北去德钦。"
         }
       ]
     },
@@ -752,6 +1227,10 @@ window.BOOK_DATA["chama-gudao"] = {
         {
           "chapter": 1,
           "text": "作者一行在这里雇马帮进山：骡子一共七头，赶骡的马锅头叫都吉，帐篷、锅具都让牲口驮着。队伍沿马道在三省区交界处绕行了整整一百天。"
+        },
+        {
+          "chapter": 11,
+          "text": "两路马帮都要经过德钦，在此调整货物、补充给养。书中称它是滇藏道在云南的最后一站。"
         }
       ]
     },
@@ -886,6 +1365,10 @@ window.BOOK_DATA["chama-gudao"] = {
         {
           "chapter": 3,
           "text": "南诏、大理国以大理为中心修路设驿，北连吐蕃，内接巴蜀，外通南亚和东南亚。唐代吐蕃势力在 678 年进到洱海以北，两边往来密切，作者认为茶马交易应是其中重要内容。"
+        },
+        {
+          "chapter": 11,
+          "text": "路线经大理沿洱海往北。"
         }
       ]
     },
@@ -973,6 +1456,10 @@ window.BOOK_DATA["chama-gudao"] = {
         {
           "chapter": 6,
           "text": "从清代中期前后直到 1930 年代之前，本地兼营商业的地主常按村子结成马帮，南下茶山采办，这叫“走茶山”；茶运回来改包后再发往西康、西藏。后来货源被大商帮把持，他们便改为就地进货、专做进藏这一程。"
+        },
+        {
+          "chapter": 11,
+          "text": "第二段在这里接上进藏的路。往中甸去，要先翻铁架山下到金沙江边。"
         }
       ]
     },
@@ -1259,6 +1746,10 @@ window.BOOK_DATA["chama-gudao"] = {
         {
           "chapter": 6,
           "text": "唐人樊绰记载银生城一带的山里产茶，“蒙舍蛮”加花椒、姜和桂皮煮饮。作者认为白族三道茶与此一脉相承。"
+        },
+        {
+          "chapter": 11,
+          "text": "北上大理的驿道经过景东。"
         }
       ]
     },
@@ -1276,6 +1767,10 @@ window.BOOK_DATA["chama-gudao"] = {
         {
           "chapter": 6,
           "text": "书中说宋代这一带已有茶马交易市场。清政府 1729 年设普洱府，开茶局发放茶引，府里还要督办每年的贡茶。"
+        },
+        {
+          "chapter": 11,
+          "text": "滇南第一段到这里结束，往北接第二段。"
         }
       ]
     },
@@ -1293,6 +1788,10 @@ window.BOOK_DATA["chama-gudao"] = {
         {
           "chapter": 6,
           "text": "清政府在 1736 年把原设在攸乐的同知衙门迁来，此后茶叶多经这里从西双版纳转往普洱。有记载称道光到光绪初年，每年来此的藏商有一千多人。"
+        },
+        {
+          "chapter": 11,
+          "text": "易武来的茶驮经普文到达思茅。"
         }
       ]
     },
@@ -1310,6 +1809,10 @@ window.BOOK_DATA["chama-gudao"] = {
         {
           "chapter": 6,
           "text": "1983 年这里发现一株人工栽培的古茶树，高近 12 米，初步鉴定树龄千年以上。"
+        },
+        {
+          "chapter": 11,
+          "text": "滇藏道的南端起点。书中说易武到宁洱这一段约 240 公里，1840 年起由当地茶号出钱、民众出工铺石修桥，花了五年；茶季里每天过路的驮马有八九百匹。"
         }
       ]
     },
@@ -1326,6 +1829,10 @@ window.BOOK_DATA["chama-gudao"] = {
         {
           "chapter": 6,
           "text": "书中提到倚邦老街上旧茶庄留下的石柱础，是六大茶山昔日兴盛的遗物。"
+        },
+        {
+          "chapter": 11,
+          "text": "茶路由这里离开六大茶山，往北下到小黑江。"
         }
       ]
     },
@@ -1376,6 +1883,10 @@ window.BOOK_DATA["chama-gudao"] = {
         {
           "chapter": 6,
           "text": "民国初年起，一些商人在佛海设号加工紧茶，经缅甸景栋、仰光海运到加尔各答，再经噶伦堡翻越喜马拉雅运进西藏。李拂一 1931 年撰文说，藏人认的仍是这种云南茶，而非印度茶。"
+        },
+        {
+          "chapter": 11,
+          "text": "书中说 1920 至 1940 年代，滇西几地商号与西双版纳茶商合作绕道运茶，勐海一带的茶有 85% 走这条路进藏。"
         }
       ]
     },
@@ -1393,6 +1904,10 @@ window.BOOK_DATA["chama-gudao"] = {
         {
           "chapter": 6,
           "text": "佛海制好的藏销茶从打洛出境进入缅甸，开始绕道入藏的长路。"
+        },
+        {
+          "chapter": 11,
+          "text": "茶叶用马驮出打洛口岸，进入缅甸。"
         }
       ]
     },
@@ -1410,6 +1925,10 @@ window.BOOK_DATA["chama-gudao"] = {
         {
           "chapter": 6,
           "text": "20 世纪 20 年代以后下关成为沱茶制造中心。用茶梗和碎末做的“藏庄茶”味浓耐煮，专销藏区。"
+        },
+        {
+          "chapter": 11,
+          "text": "南来的茶驮到下关，与滇西的几条大路相会。"
         }
       ]
     },
@@ -1427,6 +1946,10 @@ window.BOOK_DATA["chama-gudao"] = {
         {
           "chapter": 6,
           "text": "喜洲商帮在 20 世纪兴起，主营生丝和茶叶，其中“永昌祥”在凤庆、勐库开辟茶场制茶。永昌祥后人杨克成在 1960 年代记述，藏族偏爱云南沱茶。"
+        },
+        {
+          "chapter": 11,
+          "text": "沿洱海西岸北上，经过喜洲。"
         }
       ]
     },
@@ -1506,6 +2029,10 @@ window.BOOK_DATA["chama-gudao"] = {
         {
           "chapter": 10,
           "text": "经达孜渡过拉萨河，川藏茶马古道的主线到达终点。"
+        },
+        {
+          "chapter": 12,
+          "text": "茶叶到拉萨还要继续往南、往西，翻喜马拉雅山运出去。书中举出几条主要道路，都以这一带为起点。"
         }
       ]
     },
@@ -1972,6 +2499,10 @@ window.BOOK_DATA["chama-gudao"] = {
         {
           "chapter": 10,
           "text": "南线、北线在昌都会合，之后主线往西南经洛隆去拉萨，另一路往北经类乌齐去那曲。清代南线沿途设有军台粮站。"
+        },
+        {
+          "chapter": 11,
+          "text": "邦达分出的北路通到昌都，接上川藏道。"
         }
       ],
       "wiki": "https://zh.wikipedia.org/wiki/昌都市"
@@ -2694,6 +3225,10 @@ window.BOOK_DATA["chama-gudao"] = {
         {
           "chapter": 10,
           "text": "由瓦合下来经马利，到怒江边的嘉裕桥。从邦达草原过来的滇藏古道也经马利，两路在江边会合。"
+        },
+        {
+          "chapter": 11,
+          "text": "滇藏道在马利下到怒江边，过嘉裕桥同昌都来的川藏道合成一路，往洛隆、拉萨去。"
         }
       ]
     },
@@ -3094,6 +3629,1503 @@ window.BOOK_DATA["chama-gudao"] = {
         }
       ],
       "wiki": "https://zh.wikipedia.org/wiki/郎木寺镇"
+    },
+    "mahei": {
+      "name": "麻黑",
+      "name_original": "勐腊县易武镇麻黑村 Mahei",
+      "country": "CN",
+      "lat": 22.0176,
+      "lng": 101.49,
+      "precision": "exact",
+      "about": "易武镇北面山上的村寨，也是有名的产茶寨子。",
+      "then_now": "马帮时代这里在驮茶下山的山路边；今天麻黑以出普洱茶知名，通公路。",
+      "visits": [
+        {
+          "chapter": 11,
+          "text": "由易武北上进茶山，马帮要从麻黑经过。"
+        }
+      ]
+    },
+    "mansa": {
+      "name": "曼撒",
+      "name_original": "勐腊县易武镇漫撒老街旧址 Mansa",
+      "country": "CN",
+      "lat": 22.058,
+      "lng": 101.4846,
+      "precision": "approx",
+      "about": "也写作漫撒，是古六大茶山一带的老集镇。坐标取漫撒旧家一段古道文保碑的位置，老街确切范围为估计。",
+      "then_now": "清代茶山兴盛时的集镇后来衰落了；今天漫撒旧家一带的石铺古道立有全国重点文物保护单位的标志碑。",
+      "visits": [
+        {
+          "chapter": 11,
+          "text": "古道北行经过曼撒茶山。"
+        }
+      ]
+    },
+    "mansong": {
+      "name": "曼松",
+      "name_original": "勐腊县象明乡曼松 Mansong",
+      "country": "CN",
+      "lat": 22.17,
+      "lng": 101.33,
+      "precision": "approx",
+      "about": "倚邦茶山的一个寨子，曼松茶清代以进贡出名。位置按它在倚邦以南估计。",
+      "then_now": "马帮年代贡茶已成旧事；今天曼松茶在普洱茶市场上很受追捧。",
+      "visits": [
+        {
+          "chapter": 11,
+          "text": "过了曼撒，驿道经曼松去倚邦。"
+        }
+      ]
+    },
+    "xiaoheijiang": {
+      "name": "小黑江",
+      "name_original": "罗梭江上游小黑江 Xiaoheijiang",
+      "country": "CN",
+      "lat": 22.333,
+      "lng": 101.308,
+      "precision": "approx",
+      "about": "横在倚邦和勐旺之间的深谷河流，下游称罗梭江。过江地点按倚邦到勐旺的直线与河道交会处估计。",
+      "then_now": "马帮时代过了这条江才算离开茶山北上；今天两岸仍是西双版纳的山地，下游的河段通称罗梭江。",
+      "visits": [
+        {
+          "chapter": 11,
+          "text": "驮队在这里过小黑江。书中把这条河同罗梭江并提。"
+        }
+      ]
+    },
+    "mengwang": {
+      "name": "勐旺",
+      "name_original": "景洪市勐旺乡 Mengwang",
+      "country": "CN",
+      "lat": 22.4879,
+      "lng": 101.291,
+      "precision": "exact",
+      "about": "小黑江以北的山间坝子。",
+      "then_now": "马帮年代它是茶山到思茅途中的一处落脚地；今天是景洪市下辖的勐旺乡。",
+      "visits": [
+        {
+          "chapter": 11,
+          "text": "渡过小黑江后经勐旺往西北走。"
+        }
+      ]
+    },
+    "puwen": {
+      "name": "普文",
+      "name_original": "景洪市普文镇 Puwen",
+      "country": "CN",
+      "lat": 22.5121,
+      "lng": 101.0606,
+      "precision": "exact",
+      "about": "西双版纳北部的坝子集镇，在去思茅的路上。",
+      "then_now": "马帮时代是进思茅前的一站；今天 213 国道和昆明通磨憨的高速公路都经过普文。",
+      "visits": [
+        {
+          "chapter": 11,
+          "text": "从勐旺到普文，再北上就进思茅地界。"
+        }
+      ],
+      "wiki": "https://zh.wikipedia.org/wiki/普文镇"
+    },
+    "nakeli": {
+      "name": "那柯里",
+      "name_original": "宁洱县那柯里村 Nakeli",
+      "country": "CN",
+      "lat": 22.9128,
+      "lng": 101.0381,
+      "precision": "exact",
+      "about": "思茅与宁洱之间的小村，以马店和风雨桥闻名。",
+      "then_now": "马帮时代村里开着马店招待过往驮队；2007 年宁洱地震后按原貌修复，今天是茶马古道主题的旅游村。",
+      "visits": [
+        {
+          "chapter": 11,
+          "text": "思茅到宁洱途中的驿站。书中配图里，这里的古道和公路、高速路挤在同一条山谷。"
+        }
+      ]
+    },
+    "jinggu": {
+      "name": "景谷",
+      "name_original": "景谷县威远镇 Jinggu",
+      "country": "CN",
+      "lat": 23.4985,
+      "lng": 100.704,
+      "precision": "exact",
+      "about": "无量山西南、威远江流域的县城。",
+      "then_now": "清代这里设威远厅，1914 年起叫景谷县，马帮年代用的就是这个名字；1985 年改设傣族彝族自治县。",
+      "visits": [
+        {
+          "chapter": 11,
+          "text": "第二段由普洱北上，景谷是途中一地。"
+        }
+      ],
+      "wiki": "https://zh.wikipedia.org/wiki/景谷傣族彝族自治县"
+    },
+    "nanjian": {
+      "name": "南涧",
+      "name_original": "南涧县南涧镇 Nanjian",
+      "country": "CN",
+      "lat": 25.0432,
+      "lng": 100.5146,
+      "precision": "exact",
+      "about": "无量山北端的县城，滇南去大理的路从这里出山。",
+      "then_now": "马帮时代这条南北驿道靠骡马翻山往来；今天 214 国道和大理至临沧的高速公路经过南涧。",
+      "visits": [
+        {
+          "chapter": 11,
+          "text": "由景东继续北行到南涧。"
+        }
+      ],
+      "wiki": "https://zh.wikipedia.org/wiki/南涧彝族自治县"
+    },
+    "weishan": {
+      "name": "巍山",
+      "name_original": "巍山县南诏镇 Weishan",
+      "country": "CN",
+      "lat": 25.2326,
+      "lng": 100.3065,
+      "precision": "exact",
+      "about": "南诏的发祥地，保存着明清格局的古城。",
+      "then_now": "1994 年巍山列为国家历史文化名城；大理至临沧铁路 2020 年底通车，在此设站。",
+      "visits": [
+        {
+          "chapter": 11,
+          "text": "过南涧到巍山，离下关只剩一程。"
+        }
+      ],
+      "wiki": "https://zh.wikipedia.org/wiki/巍山彝族回族自治县"
+    },
+    "jianchuan": {
+      "name": "剑川",
+      "name_original": "剑川县金华镇 Jianchuan",
+      "country": "CN",
+      "lat": 26.5401,
+      "lng": 99.9046,
+      "precision": "exact",
+      "about": "大理州北部的白族县城，扼滇西北的路口。",
+      "then_now": "县城至今保留明代格局；县境内的沙溪寺登街是马帮时代的古集市，2001 年列入世界濒危建筑遗产名录后得到修复。",
+      "visits": [
+        {
+          "chapter": 11,
+          "text": "大理北上的驿道到剑川分路：一路经鹤庆去丽江，一路经石鼓进维西。"
+        }
+      ],
+      "wiki": "https://zh.wikipedia.org/wiki/剑川县"
+    },
+    "heqing": {
+      "name": "鹤庆",
+      "name_original": "鹤庆县云鹤镇 Heqing",
+      "country": "CN",
+      "lat": 26.5636,
+      "lng": 100.1752,
+      "precision": "exact",
+      "about": "丽江南面的坝子县城。",
+      "then_now": "马帮时代是大理到丽江间的重要一站；今天大理至丽江的铁路在这里设站。",
+      "visits": [
+        {
+          "chapter": 11,
+          "text": "由剑川经鹤庆北上，与丽江下来的路会合。"
+        }
+      ],
+      "wiki": "https://zh.wikipedia.org/wiki/鹤庆县"
+    },
+    "longpan": {
+      "name": "龙蟠",
+      "name_original": "玉龙县龙蟠乡 Longpan",
+      "country": "CN",
+      "lat": 27.0956,
+      "lng": 100.0698,
+      "precision": "exact",
+      "about": "金沙江边的乡镇，丽江去中甸的重要渡口所在。坐标取龙蟠乡驻地。",
+      "then_now": "当年人马靠平底木船过江；今天渡口早已不是必经之路，丽江到香格里拉走公路和铁路。",
+      "visits": [
+        {
+          "chapter": 11,
+          "text": "马帮翻过铁架山来到龙蟠渡口。"
+        }
+      ]
+    },
+    "qiaotou": {
+      "name": "桥头",
+      "name_original": "香格里拉市虎跳峡镇 Qiaotou",
+      "country": "CN",
+      "lat": 27.1866,
+      "lng": 100.0505,
+      "precision": "exact",
+      "about": "虎跳峡上峡口的集镇，今称虎跳峡镇。",
+      "then_now": "马帮年代是过江后上山的起点；今天是进虎跳峡的门户，2023 年通车的丽江至香格里拉铁路也经过这一带。",
+      "visits": [
+        {
+          "chapter": 11,
+          "text": "马帮在龙蟠登上平底船渡过金沙江，在虎跳峡口的桥头靠岸。"
+        }
+      ],
+      "wiki": "https://zh.wikipedia.org/wiki/虎跳峡镇"
+    },
+    "luosiwan": {
+      "name": "螺丝湾",
+      "name_original": "虎跳峡镇螺丝湾 Luosiwan",
+      "country": "CN",
+      "lat": 27.2897,
+      "lng": 100.0242,
+      "precision": "approx",
+      "about": "桥头以北山谷里的小地名。坐标取今天同名铁路车站一带。",
+      "then_now": "马帮时代是上山前经过的小地方；今天丽江通香格里拉的高速路和铁路从这条山谷穿过。",
+      "visits": [
+        {
+          "chapter": 11,
+          "text": "离开桥头，经螺丝湾往上走。"
+        }
+      ]
+    },
+    "shierlangan": {
+      "name": "十二栏杆",
+      "name_original": "虎跳峡镇十二栏杆 Shier Langan",
+      "country": "CN",
+      "lat": 27.33,
+      "lng": 99.99,
+      "precision": "approx",
+      "about": "桥头通中甸路上的一段陡坡险路。查不到确切位置，按螺丝湾与土官村之间估计。",
+      "then_now": "马帮时代人畜都视为畏途；今天公路和铁路另循桥隧上高原。",
+      "visits": [
+        {
+          "chapter": 11,
+          "text": "这是上高原途中出名的险段，马帮由此盘山而上。"
+        }
+      ]
+    },
+    "tuguancun": {
+      "name": "土官村",
+      "name_original": "虎跳峡镇土官村 Tuguan",
+      "country": "CN",
+      "lat": 27.3777,
+      "lng": 99.9572,
+      "precision": "approx",
+      "about": "金沙江河谷通向中甸高原途中的村子。坐标取今土官村隧道附近。",
+      "then_now": "马帮时代是登上高原途中的村落；今天丽江至香格里拉高速公路从村旁穿隧道而过。",
+      "visits": [
+        {
+          "chapter": 11,
+          "text": "爬过十二栏杆，经土官村去中甸。"
+        }
+      ]
+    },
+    "benzilan": {
+      "name": "奔子栏",
+      "name_original": "德钦县奔子栏镇 Benzilan",
+      "country": "CN",
+      "lat": 28.2435,
+      "lng": 99.302,
+      "precision": "exact",
+      "about": "金沙江西岸的河谷集镇，对岸是四川得荣。",
+      "then_now": "马帮时代是客商聚集的要站；今天 214 国道穿镇而过，有跨江大桥通往对岸。",
+      "visits": [
+        {
+          "chapter": 11,
+          "text": "中甸北上的马帮在奔子栏走过金沙江河谷，再折向西北上山。"
+        }
+      ],
+      "wiki": "https://zh.wikipedia.org/wiki/奔子栏镇"
+    },
+    "shusong": {
+      "name": "书松",
+      "name_original": "德钦县奔子栏镇书松村 Shusong",
+      "country": "CN",
+      "lat": 28.2728,
+      "lng": 99.1891,
+      "precision": "exact",
+      "about": "奔子栏通白马雪山路上的藏族村子。",
+      "then_now": "马帮时代是翻雪山前歇脚的村子；今天 214 国道经过，村边还有一段被称作白马雪山老路的旧公路。",
+      "visits": [
+        {
+          "chapter": 11,
+          "text": "离开奔子栏，经书松上白马雪山。"
+        }
+      ]
+    },
+    "baimaxueshan": {
+      "name": "白马雪山",
+      "name_original": "白马雪山垭口 Baima Xueshan",
+      "country": "CN",
+      "lat": 28.3833,
+      "lng": 99.0055,
+      "precision": "exact",
+      "about": "金沙江与澜沧江之间的大雪山。图上取公路垭口。",
+      "then_now": "马帮时代翻山全靠步行，冬季积雪难行；今天公路升级后以隧道群穿过雪山。",
+      "visits": [
+        {
+          "chapter": 11,
+          "text": "翻过白马雪山，就到德钦。"
+        }
+      ]
+    },
+    "shigu": {
+      "name": "石鼓",
+      "name_original": "玉龙县石鼓镇 Shigu",
+      "country": "CN",
+      "lat": 26.8676,
+      "lng": 99.9543,
+      "precision": "exact",
+      "about": "金沙江在此急转向东北，形成长江第一湾。",
+      "then_now": "马帮时代是沿江北上的起点；1936 年红二、六军团从石鼓一带渡过金沙江，今天镇上有纪念碑。",
+      "visits": [
+        {
+          "chapter": 11,
+          "text": "走维西的一路从剑川到长江第一湾的石鼓。"
+        }
+      ]
+    },
+    "judian": {
+      "name": "巨甸",
+      "name_original": "玉龙县巨甸镇 Judian",
+      "country": "CN",
+      "lat": 27.3005,
+      "lng": 99.6499,
+      "precision": "exact",
+      "about": "金沙江西岸的河谷大镇。",
+      "then_now": "马帮时代是离江进山的岔路口；今天通维西的 353 国道从这里经过。",
+      "visits": [
+        {
+          "chapter": 11,
+          "text": "沿金沙江北行到巨甸，从这里去维西；另有一条翻山去小中甸的路。"
+        }
+      ],
+      "wiki": "https://zh.wikipedia.org/wiki/巨甸镇"
+    },
+    "weixi": {
+      "name": "维西",
+      "name_original": "维西县保和镇 Weixi",
+      "country": "CN",
+      "lat": 27.1845,
+      "lng": 99.2853,
+      "precision": "exact",
+      "about": "澜沧江支流河谷里的县城。",
+      "then_now": "20 世纪 40 年代是马帮沿澜沧江进藏的必经县城；1985 年改设维西傈僳族自治县。",
+      "visits": [
+        {
+          "chapter": 11,
+          "text": "翻山到维西，转入澜沧江河谷。"
+        }
+      ],
+      "wiki": "https://zh.wikipedia.org/wiki/维西傈僳族自治县"
+    },
+    "kangpu": {
+      "name": "康普",
+      "name_original": "维西县康普乡 Kangpu",
+      "country": "CN",
+      "lat": 27.6009,
+      "lng": 99.0175,
+      "precision": "exact",
+      "about": "澜沧江边的乡镇，有清代创建的寿国寺。",
+      "then_now": "马帮时代是沿江驿路上的一站；清代雍正年间建起的寿国寺至今仍在附近。",
+      "visits": [
+        {
+          "chapter": 11,
+          "text": "溯澜沧江北上，经康普。"
+        }
+      ]
+    },
+    "yezhi": {
+      "name": "叶枝",
+      "name_original": "维西县叶枝镇 Yezhi",
+      "country": "CN",
+      "lat": 27.702,
+      "lng": 99.0463,
+      "precision": "exact",
+      "about": "澜沧江河谷里的集镇，旧时为王氏土司驻地。",
+      "then_now": "20 世纪 40 年代这一带由王氏土司管事；今天还能看到土司衙署的遗存。",
+      "visits": [
+        {
+          "chapter": 11,
+          "text": "继续沿江到叶枝。"
+        }
+      ],
+      "wiki": "https://zh.wikipedia.org/wiki/叶枝镇"
+    },
+    "badi": {
+      "name": "巴迪",
+      "name_original": "德钦县巴迪乡 Badi",
+      "country": "CN",
+      "lat": 27.8724,
+      "lng": 99.0051,
+      "precision": "exact",
+      "about": "澜沧江沿岸的乡。",
+      "then_now": "马帮时代沿澜沧江的驿道是往德钦的通道；今天德钦通维西的省道沿江经过这里。",
+      "visits": [
+        {
+          "chapter": 11,
+          "text": "过叶枝后经巴迪进入德钦地界。"
+        }
+      ]
+    },
+    "yanmen": {
+      "name": "燕门",
+      "name_original": "德钦县燕门乡 Yanmen",
+      "country": "CN",
+      "lat": 28.0314,
+      "lng": 98.9061,
+      "precision": "exact",
+      "about": "德钦县南部澜沧江边的乡。乡境内的茨中村有 1867 年始建的天主教堂。",
+      "then_now": "马帮时代是进德钦前的江边一站；今天沿江公路通过，茨中教堂是游人常去的地方。",
+      "visits": [
+        {
+          "chapter": 11,
+          "text": "经燕门直达德钦。"
+        }
+      ]
+    },
+    "liutongjiang": {
+      "name": "溜筒江",
+      "name_original": "德钦县溜筒江村 Liutongjiang",
+      "country": "CN",
+      "lat": 28.5556,
+      "lng": 98.7849,
+      "precision": "exact",
+      "about": "澜沧江峡谷里的渡口村子，名字来自过江用的溜索。",
+      "then_now": "赖耀彩建桥以前，人货都挂在溜索上过江；吊桥建起后马帮可以直接过江。",
+      "visits": [
+        {
+          "chapter": 11,
+          "text": "出德钦经奔尖塘下到澜沧江边，在这里过溜索渡江。书中说 1940 年代丽江商人赖耀彩主持在此建起铁索吊桥。"
+        }
+      ]
+    },
+    "meilishi": {
+      "name": "梅里石",
+      "name_original": "德钦县佛山乡梅里石 Meilishi",
+      "country": "CN",
+      "lat": 28.6436,
+      "lng": 98.7212,
+      "precision": "exact",
+      "about": "澜沧江西侧的小村，是上山的起点。",
+      "then_now": "马帮时代在此离开江边爬山；今天这一带仍属德钦县佛山乡，再往西的山路通向西藏。",
+      "visits": [
+        {
+          "chapter": 11,
+          "text": "过江后到梅里石，从这里翻梅里雪山入藏。"
+        }
+      ]
+    },
+    "shuola": {
+      "name": "硕拉",
+      "name_original": "说拉垭口 Shola",
+      "country": "CN",
+      "lat": 28.6367,
+      "lng": 98.6133,
+      "precision": "exact",
+      "about": "梅里雪山山脊上的垭口，俗称雪垭垭，地图上写作说拉。书中记海拔 5000 米以上，通行资料一般记作 4800 多米。",
+      "then_now": "马帮时代是进藏的一道天堑，冰雪封山时难以通行；今天它是梅里雪山外转经的徒步路线上的垭口。",
+      "visits": [
+        {
+          "chapter": 11,
+          "text": "第一天爬到半山歇宿，第二天翻过硕拉垭口，半日急下到山的另一面。书中说沿途要踩着雪水溪石走，这道关比白马雪山难得多。"
+        }
+      ]
+    },
+    "jialang": {
+      "name": "加朗",
+      "name_original": "左贡县碧土乡甲朗村 Jialang",
+      "country": "CN",
+      "lat": 28.7018,
+      "lng": 98.5077,
+      "precision": "exact",
+      "about": "玉曲河谷里的藏族村庄，今写作甲朗。",
+      "then_now": "马帮时代是翻过雪山后的第一个村子；今天是碧土乡的一个村。",
+      "visits": [
+        {
+          "chapter": 11,
+          "text": "下山出峡谷口，到怒江支流玉曲边的加朗村。"
+        }
+      ]
+    },
+    "bitu": {
+      "name": "碧土",
+      "name_original": "左贡县碧土乡 Bitu",
+      "country": "CN",
+      "lat": 28.8285,
+      "lng": 98.4652,
+      "precision": "exact",
+      "about": "玉曲边的乡镇。",
+      "then_now": "马帮时代是个岔路口；今天丙中洛经察瓦龙到左贡的公路从这一带经过。",
+      "visits": [
+        {
+          "chapter": 11,
+          "text": "加朗的下一站。有小路通察瓦弄和怒江峡谷，大路则沿玉曲上行。"
+        }
+      ]
+    },
+    "juema": {
+      "name": "觉玛",
+      "name_original": "左贡县扎玉镇觉马 Juema",
+      "country": "CN",
+      "lat": 29.108,
+      "lng": 98.2309,
+      "precision": "exact",
+      "about": "玉曲河谷的小村，今写作觉马。",
+      "then_now": "马帮时代只有沿玉曲的驮道；今天有省道沿河谷经过。",
+      "visits": [
+        {
+          "chapter": 11,
+          "text": "沿玉曲向上游走，经过觉玛。"
+        }
+      ]
+    },
+    "zhayu": {
+      "name": "扎玉",
+      "name_original": "左贡县扎玉镇 Zhayu",
+      "country": "CN",
+      "lat": 29.2153,
+      "lng": 98.1016,
+      "precision": "exact",
+      "about": "玉曲河谷里的镇，旧时是四条路的交会处。",
+      "then_now": "当年是藏地的边防和收税重地；今天是左贡县的一个镇，丙察左公路经过。",
+      "visits": [
+        {
+          "chapter": 11,
+          "text": "村子在玉曲边的台地上，要过一座悬臂木桥才能进村，村里有大寺院。书中说当年有二十多名藏兵驻守，过路马帮在此纳税。"
+        }
+      ]
+    },
+    "zuogong": {
+      "name": "左贡",
+      "name_original": "左贡县旺达镇 Zogang",
+      "country": "CN",
+      "lat": 29.7049,
+      "lng": 97.7997,
+      "precision": "exact",
+      "about": "左贡县城，书中称旧名乌雅。",
+      "then_now": "20 世纪 40 年代这里属西藏地方政府的左贡宗；1959 年改宗为县，今天有两条国道经过。",
+      "visits": [
+        {
+          "chapter": 11,
+          "text": "由扎玉继续溯玉曲，到乌雅，也就是今天的左贡。"
+        }
+      ],
+      "wiki": "https://zh.wikipedia.org/wiki/左贡县"
+    },
+    "tiantuo": {
+      "name": "田妥",
+      "name_original": "左贡县田妥镇 Tiantuo",
+      "country": "CN",
+      "lat": 29.8979,
+      "lng": 97.6308,
+      "precision": "exact",
+      "about": "玉曲上游的河谷集镇。",
+      "then_now": "马帮时代是上邦达草原前的一站；今天是左贡县的田妥镇，318 国道经过。",
+      "visits": [
+        {
+          "chapter": 11,
+          "text": "从左贡沿河上行，经马科到田妥。"
+        }
+      ],
+      "wiki": "https://zh.wikipedia.org/wiki/田妥镇"
+    },
+    "bangda": {
+      "name": "邦达",
+      "name_original": "八宿县邦达镇 Bamda",
+      "country": "CN",
+      "lat": 30.2104,
+      "lng": 97.2925,
+      "precision": "exact",
+      "about": "高原大草场上的路口，马帮叫这片草场“长草坝”。",
+      "then_now": "马帮时代是牲口吃草歇脚、分路的地方；邦达机场 1990 年代中期在附近草原通航。",
+      "visits": [
+        {
+          "chapter": 11,
+          "text": "滇藏道到邦达分三路：北去昌都，南下怒江往八宿，西过草原往洛隆。"
+        }
+      ],
+      "wiki": "https://zh.wikipedia.org/wiki/邦达镇"
+    },
+    "guoqing": {
+      "name": "郭庆",
+      "name_original": "八宿县郭庆乡 Guoqing",
+      "country": "CN",
+      "lat": 30.736,
+      "lng": 96.8413,
+      "precision": "exact",
+      "about": "邦达草原西北端的乡。",
+      "then_now": "马帮时代要赶着牲口走过长长的草场才到这里；今天 349 国道经过郭庆。",
+      "visits": [
+        {
+          "chapter": 11,
+          "text": "西路是滇藏道的正路：穿过长长的邦达草原，到郭庆。"
+        }
+      ]
+    },
+    "mobola": {
+      "name": "莫波拉山口",
+      "name_original": "莫波拉 Mobo La",
+      "country": "CN",
+      "lat": 30.83,
+      "lng": 96.45,
+      "precision": "approx",
+      "about": "书中记海拔 4800 米。查不到这个山口的坐标，按郭庆与马利之间的山脊估计。",
+      "then_now": "马帮时代是由草原下怒江的最后一座大山；今天的主要公路不从这里走。",
+      "visits": [
+        {
+          "chapter": 11,
+          "text": "草原尽头翻莫波拉山口，下陡坡就是马利。"
+        }
+      ]
+    },
+    "basu": {
+      "name": "白马",
+      "name_original": "八宿县白玛镇 Baxoi",
+      "country": "CN",
+      "lat": 30.0578,
+      "lng": 96.9229,
+      "precision": "exact",
+      "about": "八宿县城所在的河谷集镇。",
+      "then_now": "20 世纪 40 年代属八宿宗，1953 年改设八宿县；今天 318 国道经过县城。",
+      "visits": [
+        {
+          "chapter": 11,
+          "text": "南路从邦达下怒江，到白马，即今天的八宿。"
+        }
+      ],
+      "wiki": "https://zh.wikipedia.org/wiki/八宿县"
+    },
+    "ranwu": {
+      "name": "然乌",
+      "name_original": "八宿县然乌镇 Ranwu",
+      "country": "CN",
+      "lat": 29.5056,
+      "lng": 96.7509,
+      "precision": "exact",
+      "about": "然乌湖边的集镇。",
+      "then_now": "当年向西的林区很少有商队进去；今天然乌是 318 国道和去察隅公路的岔口。",
+      "visits": [
+        {
+          "chapter": 11,
+          "text": "由白马翻山到然乌。这里向南去察隅，向西顺帕隆藏布可到波密、林芝。"
+        }
+      ],
+      "wiki": "https://zh.wikipedia.org/wiki/然乌镇"
+    },
+    "chayu": {
+      "name": "察隅",
+      "name_original": "察隅县竹瓦根镇 Zayu",
+      "country": "CN",
+      "lat": 28.661,
+      "lng": 97.4593,
+      "precision": "exact",
+      "about": "藏东南的河谷县城，气候温湿。",
+      "then_now": "马帮时代进出要翻山步行；1959 年然乌至察隅的公路建成，接上了川藏公路。",
+      "visits": [
+        {
+          "chapter": 11,
+          "text": "由然乌南行到察隅，再往南的路可通境外。"
+        }
+      ],
+      "wiki": "https://zh.wikipedia.org/wiki/察隅县"
+    },
+    "yigong": {
+      "name": "易贡茶场",
+      "name_original": "波密县易贡乡易贡茶场 Yigong",
+      "country": "CN",
+      "lat": 30.1368,
+      "lng": 95.0178,
+      "precision": "exact",
+      "about": "波密县易贡湖一带的茶场。茶马古道并不经过这片林区。",
+      "then_now": "马帮年代这里由波密土王一带势力控制，少有商队进入；今天是西藏的产茶地。",
+      "visits": [
+        {
+          "chapter": 11,
+          "text": "书中顺带讲到：1963 年张国华率部在这里开荒种茶，辟出西藏第一块茶地，后来茶园扩到两千多亩。"
+        }
+      ]
+    },
+    "kengtung": {
+      "name": "景栋",
+      "name_original": "Kengtung（缅甸掸邦东部）",
+      "country": "MM",
+      "lat": 21.2918,
+      "lng": 99.6029,
+      "precision": "exact",
+      "about": "掸邦东部的中心城市，靠近中缅边境和泰国。",
+      "then_now": "20 世纪 40 年代是滇缅边地的货运城镇，二战期间一度被泰国军队占领；今天是缅甸掸邦东部的主要城市。",
+      "visits": [
+        {
+          "chapter": 11,
+          "text": "马帮把茶驮到景栋，在这里换装汽车。"
+        }
+      ],
+      "wiki": "https://zh.wikipedia.org/wiki/景棟"
+    },
+    "taunggyi": {
+      "name": "东枝",
+      "name_original": "Taunggyi（掸邦首府）",
+      "country": "MM",
+      "lat": 20.787,
+      "lng": 97.0387,
+      "precision": "exact",
+      "about": "缅甸掸邦高原上的城市。",
+      "then_now": "当年铁路通到东枝西面山下的瑞娘（Shwenyaung），1920 年代已通车；铁轨延伸到东枝城是 1990 年代的事。",
+      "visits": [
+        {
+          "chapter": 11,
+          "text": "汽车把茶从景栋运到掸邦首府东枝，再转火车。"
+        }
+      ],
+      "wiki": "https://zh.wikipedia.org/wiki/東枝"
+    },
+    "yangon": {
+      "name": "仰光",
+      "name_original": "Yangon",
+      "country": "MM",
+      "lat": 16.7967,
+      "lng": 96.161,
+      "precision": "exact",
+      "about": "伊洛瓦底江三角洲东侧的港口城市。",
+      "then_now": "20 世纪 40 年代是缅甸最大的港口，1948 年起为首都；2005 至 2006 年首都迁往内比都，仰光仍是最大城市。",
+      "visits": [
+        {
+          "chapter": 11,
+          "text": "火车到仰光，茶货在此装海轮。"
+        }
+      ],
+      "wiki": "https://zh.wikipedia.org/wiki/仰光"
+    },
+    "kolkata": {
+      "name": "加尔各答",
+      "name_original": "Kolkata（旧称 Calcutta）",
+      "country": "IN",
+      "lat": 22.5726,
+      "lng": 88.3639,
+      "precision": "exact",
+      "about": "胡格利河畔的大港口，当时是进藏转口货物在印度的登陆点。",
+      "then_now": "20 世纪 40 年代英文名为 Calcutta；2001 年官方改称 Kolkata。",
+      "visits": [
+        {
+          "chapter": 11,
+          "text": "茶叶经印度洋运到加尔各答，再转往喜马拉雅山脚。"
+        }
+      ],
+      "wiki": "https://zh.wikipedia.org/wiki/加尔各答"
+    },
+    "kalimpong": {
+      "name": "噶伦堡",
+      "name_original": "Kalimpong",
+      "country": "IN",
+      "lat": 27.0703,
+      "lng": 88.4724,
+      "precision": "exact",
+      "about": "喜马拉雅南麓的山城，藏印贸易的集散地。",
+      "then_now": "20 世纪 40 年代这里是西藏羊毛和进藏货物的大货栈；1962 年中印战争后通藏商路中断，商业随之冷落。",
+      "visits": [
+        {
+          "chapter": 11,
+          "text": "从加尔各答辗转到噶伦堡，改由马帮驮运。"
+        },
+        {
+          "chapter": 12,
+          "text": "甘托克到噶伦堡 58 公里。再走 80 公里到西里古里接上英印铁路，向南可达加尔各答。"
+        }
+      ],
+      "wiki": "https://zh.wikipedia.org/wiki/卡林邦"
+    },
+    "yadong": {
+      "name": "亚东",
+      "name_original": "亚东县下司马镇 Yadong",
+      "country": "CN",
+      "lat": 27.488,
+      "lng": 88.9057,
+      "precision": "exact",
+      "about": "春丕河谷里的边境县城，旧时通商关口所在。",
+      "then_now": "根据 1890 年代的中英条约开关通商；1962 年后通道中断，2006 年乃堆拉边贸通道重开。",
+      "visits": [
+        {
+          "chapter": 11,
+          "text": "马帮经锡金进入亚东。"
+        },
+        {
+          "chapter": 12,
+          "text": "由帕里下山，先见灌木溪流，再进森林，到亚东下司马。城里有过英国人设的商务代办处。"
+        }
+      ],
+      "wiki": "https://zh.wikipedia.org/wiki/亚东县"
+    },
+    "pali": {
+      "name": "帕里",
+      "name_original": "亚东县帕里镇 Phari",
+      "country": "CN",
+      "lat": 27.7217,
+      "lng": 89.1527,
+      "precision": "exact",
+      "about": "海拔 4300 多米的高原集镇。",
+      "then_now": "20 世纪 40 年代各家商号在这里聚集；1960 年代亚东口岸关闭后贸易衰落。",
+      "visits": [
+        {
+          "chapter": 11,
+          "text": "出亚东上高原到帕里，再运往拉萨。"
+        },
+        {
+          "chapter": 12,
+          "text": "帕里是当年各家商号聚集、同不丹和印度做买卖的中心，房屋用石头砌成。"
+        }
+      ],
+      "wiki": "https://zh.wikipedia.org/wiki/帕里镇"
+    },
+    "qushui": {
+      "name": "曲水",
+      "name_original": "曲水县 Quxu",
+      "country": "CN",
+      "lat": 29.3561,
+      "lng": 90.7424,
+      "precision": "exact",
+      "about": "拉萨河汇入雅鲁藏布江处的县城。",
+      "then_now": "马帮时代过江靠渡船；1966 年曲水雅鲁藏布江大桥通车。",
+      "visits": [
+        {
+          "chapter": 12,
+          "text": "从拉萨南行，先到曲水，在这里过雅鲁藏布江；去山南的路也从这里分出。"
+        }
+      ],
+      "wiki": "https://zh.wikipedia.org/wiki/曲水县"
+    },
+    "gambala": {
+      "name": "岗巴拉",
+      "name_original": "甘巴拉山口 Gampa La",
+      "country": "CN",
+      "lat": 29.1947,
+      "lng": 90.6164,
+      "precision": "exact",
+      "about": "曲水与羊卓雍湖之间的山口，也写作甘巴拉，通行资料记海拔约 4790 米。",
+      "then_now": "马帮时代要盘山步行翻越；今天盘山公路直达山口，是看羊卓雍湖的地方。",
+      "visits": [
+        {
+          "chapter": 12,
+          "text": "过了江便要上一道大山口，即岗巴拉，书中记其高度超过 4900 米。"
+        }
+      ]
+    },
+    "langkazi": {
+      "name": "浪卡子",
+      "name_original": "浪卡子县 Nagarze",
+      "country": "CN",
+      "lat": 28.9727,
+      "lng": 90.3996,
+      "precision": "exact",
+      "about": "羊卓雍湖畔的县城。",
+      "then_now": "20 世纪初西藏地方政府的驿站在此设点；今天是浪卡子县城，公路沿湖通过。",
+      "visits": [
+        {
+          "chapter": 12,
+          "text": "下山沿羊卓雍湖边走到浪卡子。"
+        }
+      ],
+      "wiki": "https://zh.wikipedia.org/wiki/浪卡子县"
+    },
+    "karuola": {
+      "name": "卡若拉",
+      "name_original": "卡若拉山口 Karo La",
+      "country": "CN",
+      "lat": 28.8934,
+      "lng": 90.1738,
+      "precision": "exact",
+      "about": "浪卡子与江孜之间的高山口，旁有冰川。",
+      "then_now": "马帮时代是这条路上最高最冷的关口之一；今天公路翻越山口，路边就能望见冰川。",
+      "visits": [
+        {
+          "chapter": 12,
+          "text": "翻过 5000 米上下的卡若拉山口进江孜地界。"
+        }
+      ]
+    },
+    "jiangzi": {
+      "name": "江孜",
+      "name_original": "江孜县 Gyantse",
+      "country": "CN",
+      "lat": 28.915,
+      "lng": 89.6037,
+      "precision": "exact",
+      "about": "年楚河谷的古城，藏印道路和后藏道路的交会点。",
+      "then_now": "1904 年藏军民在宗山抗击入侵英军，遗址列为全国重点文物保护单位；20 世纪 40 年代这里仍是羊毛和印度货的重要市场。",
+      "visits": [
+        {
+          "chapter": 12,
+          "text": "到江孜，这里有白居寺和十万佛塔、宗山炮台，以贸易和羊毛制品知名。由此向南去帕里、亚东，向西去日喀则。"
+        }
+      ],
+      "wiki": "https://zh.wikipedia.org/wiki/江孜县"
+    },
+    "shaogang": {
+      "name": "少康",
+      "name_original": "康马县少岗乡 Shaogang",
+      "country": "CN",
+      "lat": 28.6989,
+      "lng": 89.6384,
+      "precision": "approx",
+      "about": "江孜南面的村落，今写作少岗。坐标取少岗乡驻地，驿站原址不详。",
+      "then_now": "当年设有英人管理的驿站；今天是康马县的少岗乡。",
+      "visits": [
+        {
+          "chapter": 12,
+          "text": "书中列出的英印驿站之一。1906 年后英国人沿线设 12 处驿站，1955 年 4 月由中国政府收回，并付给印度 30 多万卢比。"
+        }
+      ]
+    },
+    "kangma": {
+      "name": "康马",
+      "name_original": "康马县 Kangmar",
+      "country": "CN",
+      "lat": 28.5592,
+      "lng": 89.6797,
+      "precision": "exact",
+      "about": "年楚河上游的县城。",
+      "then_now": "马帮时代是两套驿站并存的一站；今天是日喀则市的康马县城。",
+      "visits": [
+        {
+          "chapter": 12,
+          "text": "由江孜南行经过康马。英印驿站和西藏地方政府的驿站都在此设过点。"
+        }
+      ],
+      "wiki": "https://zh.wikipedia.org/wiki/康马县"
+    },
+    "samada": {
+      "name": "萨马达",
+      "name_original": "康马县萨玛达乡 Samada",
+      "country": "CN",
+      "lat": 28.4054,
+      "lng": 89.5555,
+      "precision": "approx",
+      "about": "通往帕里路上的村镇，今写作萨玛达。驿站原址不详，取乡驻地。",
+      "then_now": "当年是英国人经营的 12 处驿站之一，1955 年收回；今天 219 国道经过这里。",
+      "visits": [
+        {
+          "chapter": 12,
+          "text": "英印驿站之一，在康马以南。"
+        }
+      ]
+    },
+    "gala": {
+      "name": "嘎拉",
+      "name_original": "康马县嘎拉乡 Gala",
+      "country": "CN",
+      "lat": 28.2685,
+      "lng": 89.3917,
+      "precision": "approx",
+      "about": "多庆错北面的高原村落。驿站原址不详，取今嘎拉一带村落。",
+      "then_now": "当年有英印驿站，1955 年收回；今天是康马县嘎拉乡。",
+      "visits": [
+        {
+          "chapter": 12,
+          "text": "英印驿站之一，靠近多庆错。"
+        }
+      ]
+    },
+    "duoqingcuo": {
+      "name": "多庆错",
+      "name_original": "多庆错 Duoqing Co",
+      "country": "CN",
+      "lat": 28.13,
+      "lng": 89.36,
+      "precision": "approx",
+      "about": "卓木拉日峰下的高原湖泊，一带也设过驿站。图上取湖边一点。",
+      "then_now": "马帮时代沿湖边草滩赶路；今天公路绕湖而行，湖面随季节涨落。",
+      "visits": [
+        {
+          "chapter": 12,
+          "text": "道路沿着卓木拉日雪峰脚下走，经过宽阔的多庆错湖滨。"
+        }
+      ]
+    },
+    "duina": {
+      "name": "堆纳",
+      "name_original": "亚东县堆纳乡 Tuna",
+      "country": "CN",
+      "lat": 27.9792,
+      "lng": 89.2327,
+      "precision": "exact",
+      "about": "海拔 4200 多米的高原村镇。",
+      "then_now": "1904 年的战事以后英印在此设驿站，1955 年收回；今天是亚东县堆纳乡。",
+      "visits": [
+        {
+          "chapter": 12,
+          "text": "走完湖滨到堆纳。20 世纪初藏军民曾在这里同入侵英军激战。"
+        }
+      ]
+    },
+    "gouwu": {
+      "name": "沟乌",
+      "name_original": "亚东县沟乌驿站旧址 Gaowu",
+      "country": "CN",
+      "lat": 27.62,
+      "lng": 89.1,
+      "precision": "approx",
+      "about": "帕里到亚东下山途中的旧驿站。位置按书中离帕里的里程估计。",
+      "then_now": "英印时期是 12 处驿站之一；后来房舍改作养路道班。",
+      "visits": [
+        {
+          "chapter": 12,
+          "text": "离帕里十几公里下行处的驿站，往来的商客、僧人和官员都在此停歇。"
+        }
+      ]
+    },
+    "chunpei": {
+      "name": "春丕",
+      "name_original": "亚东县下司马镇春丕村 Chumbi",
+      "country": "CN",
+      "lat": 27.4675,
+      "lng": 88.911,
+      "precision": "exact",
+      "about": "春丕河谷里气候温润的村子，整条河谷也以它得名。",
+      "then_now": "当年过路的外国人多称赞这里春意盎然，英印在此设有驿站；今天是下司马镇的一个村。",
+      "visits": [
+        {
+          "chapter": 12,
+          "text": "下司马往下一公里多就是春丕，马帮爱在这里歇脚。再走一天可到则利拉山口。"
+        }
+      ]
+    },
+    "nathula": {
+      "name": "乃堆拉",
+      "name_original": "乃堆拉山口 Nathu La",
+      "country": "CN",
+      "lat": 27.3868,
+      "lng": 88.8309,
+      "precision": "exact",
+      "about": "中国与印度锡金邦之间的山口。",
+      "then_now": "西藏地方政府的驿路曾通到这里；1962 年后封闭，2006 年 7 月重开边贸通道。",
+      "visits": [
+        {
+          "chapter": 12,
+          "text": "书中按今天的里程说，下司马到乃堆拉 31 公里，过山口经从古可到甘托克。"
+        }
+      ],
+      "wiki": "https://zh.wikipedia.org/wiki/乃堆拉山口"
+    },
+    "changgu": {
+      "name": "从古",
+      "name_original": "Changgu（锡金邦）",
+      "country": "IN",
+      "lat": 27.3779,
+      "lng": 88.7709,
+      "precision": "exact",
+      "about": "乃堆拉下山途中的村子，旁有高山湖泊。",
+      "then_now": "当年是山口下的歇脚点；2006 年边贸重开时，印度一侧的边贸市场就设在这里。",
+      "visits": [
+        {
+          "chapter": 12,
+          "text": "过山口 18 公里到锡金的从古村。"
+        }
+      ]
+    },
+    "gangtok": {
+      "name": "甘托克",
+      "name_original": "Gangtok",
+      "country": "IN",
+      "lat": 27.329,
+      "lng": 88.6123,
+      "precision": "exact",
+      "about": "喜马拉雅南坡的山城。",
+      "then_now": "20 世纪 40 年代是锡金王国的都城；1975 年锡金并入印度后为锡金邦首府。",
+      "visits": [
+        {
+          "chapter": 12,
+          "text": "从古再走 48 公里到锡金首府甘托克。"
+        }
+      ],
+      "wiki": "https://zh.wikipedia.org/wiki/甘托克"
+    },
+    "zelila": {
+      "name": "则利拉",
+      "name_original": "则里拉山口 Jelep La",
+      "country": "CN",
+      "lat": 27.367,
+      "lng": 88.8657,
+      "precision": "exact",
+      "about": "乃堆拉东南侧的另一处山口，地势较平缓，旧时通噶伦堡的商队多走它。",
+      "then_now": "20 世纪 40 年代是藏印贸易最忙的山口之一；1960 年代封闭至今。",
+      "visits": [
+        {
+          "chapter": 12,
+          "text": "书中说从春丕走一天到则利拉山口，翻过去就是锡金。"
+        }
+      ],
+      "wiki": "https://zh.wikipedia.org/wiki/则里拉山口"
+    },
+    "gonggar": {
+      "name": "贡嘎",
+      "name_original": "贡嘎县吉雄镇 Gonggar",
+      "country": "CN",
+      "lat": 29.2919,
+      "lng": 90.9772,
+      "precision": "exact",
+      "about": "雅鲁藏布江南岸的县城，拉萨的机场在其境内。",
+      "then_now": "马帮时代沿江走驿路；2021 年拉萨至林芝铁路通车，在贡嘎设站。",
+      "visits": [
+        {
+          "chapter": 12,
+          "text": "去山南的路由曲水顺雅鲁藏布江东行到贡嘎。"
+        }
+      ],
+      "wiki": "https://zh.wikipedia.org/wiki/贡嘎县"
+    },
+    "zhanang": {
+      "name": "扎囊",
+      "name_original": "扎囊县扎塘镇 Chanang",
+      "country": "CN",
+      "lat": 29.2479,
+      "lng": 91.336,
+      "precision": "exact",
+      "about": "雅鲁藏布江南岸的河谷县城。",
+      "then_now": "马帮时代是沿江驿路上的一站；2021 年起拉林铁路在此设站。",
+      "visits": [
+        {
+          "chapter": 12,
+          "text": "沿江继续向东经扎囊。"
+        }
+      ],
+      "wiki": "https://zh.wikipedia.org/wiki/扎囊县"
+    },
+    "zedang": {
+      "name": "泽当",
+      "name_original": "山南市乃东区泽当 Zetang",
+      "country": "CN",
+      "lat": 29.2441,
+      "lng": 91.7672,
+      "precision": "exact",
+      "about": "雅鲁藏布江中游的重镇，山南的中心。",
+      "then_now": "20 世纪 40 年代是噶厦政府管理山南的驻地；今天是山南市政府所在的城区，拉林铁路设山南站。",
+      "visits": [
+        {
+          "chapter": 12,
+          "text": "经扎囊到山南的泽当，由此折向南。"
+        }
+      ],
+      "wiki": "https://zh.wikipedia.org/wiki/泽当街道"
+    },
+    "qiongjie": {
+      "name": "穷结",
+      "name_original": "琼结县 Qonggyai",
+      "country": "CN",
+      "lat": 29.0278,
+      "lng": 91.68,
+      "precision": "exact",
+      "about": "雅砻河支流上的古县城，藏王墓所在。",
+      "then_now": "马帮时代是由泽当去错那的途经地；今天写作琼结，藏王墓是全国重点文物保护单位。",
+      "visits": [
+        {
+          "chapter": 12,
+          "text": "从泽当南下经穷结。"
+        }
+      ],
+      "wiki": "https://zh.wikipedia.org/wiki/琼结县"
+    },
+    "ridang": {
+      "name": "日当",
+      "name_original": "隆子县日当镇 Ridang",
+      "country": "CN",
+      "lat": 28.4412,
+      "lng": 92.2819,
+      "precision": "exact",
+      "about": "山南南部的镇。",
+      "then_now": "马帮时代是穷结和错那之间的歇脚处；今天 219 国道经过日当。",
+      "visits": [
+        {
+          "chapter": 12,
+          "text": "翻山南行到日当。"
+        }
+      ]
+    },
+    "cuona": {
+      "name": "错那",
+      "name_original": "错那市错那镇 Cona",
+      "country": "CN",
+      "lat": 27.9936,
+      "lng": 91.9618,
+      "precision": "exact",
+      "about": "喜马拉雅北麓的边境城镇。",
+      "then_now": "20 世纪 40 年代为错那宗，1959 年设县；2023 年撤县设市。",
+      "visits": [
+        {
+          "chapter": 12,
+          "text": "这条路经日当到错那，再往南可通境外。十三世达赖的侍从土登贡培和僧人更敦群培都走过它往返印度。"
+        }
+      ],
+      "wiki": "https://zh.wikipedia.org/wiki/错那市"
+    },
+    "bailang": {
+      "name": "白朗",
+      "name_original": "白朗县洛江镇 Bainang",
+      "country": "CN",
+      "lat": 29.109,
+      "lng": 89.26,
+      "precision": "exact",
+      "about": "年楚河中游的县城。",
+      "then_now": "马帮时代在年楚河谷的驿路上；今天拉萨至日喀则铁路在县境设有车站。",
+      "visits": [
+        {
+          "chapter": 12,
+          "text": "由江孜经白朗去日喀则。"
+        }
+      ],
+      "wiki": "https://zh.wikipedia.org/wiki/白朗县"
+    },
+    "rikaze": {
+      "name": "日喀则",
+      "name_original": "日喀则市 Shigatse",
+      "country": "CN",
+      "lat": 29.2714,
+      "lng": 88.8807,
+      "precision": "exact",
+      "about": "后藏最大的城市，扎什伦布寺所在。",
+      "then_now": "20 世纪 40 年代是后藏的商贸中心；2014 年拉萨至日喀则铁路通车。",
+      "visits": [
+        {
+          "chapter": 12,
+          "text": "到后藏中心日喀则，再往西去。"
+        }
+      ],
+      "wiki": "https://zh.wikipedia.org/wiki/日喀则市"
+    },
+    "lazi": {
+      "name": "拉孜",
+      "name_original": "拉孜县曲下镇 Lhatse",
+      "country": "CN",
+      "lat": 29.0919,
+      "lng": 87.6352,
+      "precision": "exact",
+      "about": "雅鲁藏布江畔的县城。",
+      "then_now": "县城原在今拉孜镇一带，1968 年迁到现址曲下；今天 318 国道经过。",
+      "visits": [
+        {
+          "chapter": 12,
+          "text": "西行经拉孜。这里和定日、定结一带还有向南进尼泊尔的山路。"
+        }
+      ],
+      "wiki": "https://zh.wikipedia.org/wiki/拉孜县"
+    },
+    "dingri": {
+      "name": "定日",
+      "name_original": "定日县协格尔镇 Shelkar",
+      "country": "CN",
+      "lat": 28.6627,
+      "lng": 87.1233,
+      "precision": "exact",
+      "about": "定日县城协格尔，南望珠穆朗玛峰一带。与书中称“老定日”的岗嘎不是一处。",
+      "then_now": "20 世纪 40 年代协格尔有宗政府的堡寨，遗迹还在山上；今天是定日县城。",
+      "visits": [
+        {
+          "chapter": 12,
+          "text": "由拉孜到定日。"
+        }
+      ],
+      "wiki": "https://zh.wikipedia.org/wiki/定日县"
+    },
+    "gangga": {
+      "name": "岗嘎",
+      "name_original": "定日县岗嘎镇 Gangkar（老定日）",
+      "country": "CN",
+      "lat": 28.5843,
+      "lng": 86.6097,
+      "precision": "exact",
+      "about": "定日盆地西部的老镇。",
+      "then_now": "马帮时代是后藏西路的大岔口；今天仍叫老定日，公路由此分向珠峰和边境。",
+      "visits": [
+        {
+          "chapter": 12,
+          "text": "到岗嘎（老定日），路在这里分开：南下聂拉木、吉隆，西去阿里。"
+        }
+      ]
+    },
+    "yaruxiongla": {
+      "name": "亚汝雄拉山口",
+      "name_original": "通拉山口 Tong La",
+      "country": "CN",
+      "lat": 28.5176,
+      "lng": 86.1677,
+      "precision": "exact",
+      "about": "今常称通拉山口，海拔 5100 米上下。",
+      "then_now": "马帮时代人畜步行翻越；今天中尼公路经过这里。",
+      "visits": [
+        {
+          "chapter": 12,
+          "text": "去尼泊尔的一路翻过亚汝雄拉山口。"
+        }
+      ]
+    },
+    "nielamu": {
+      "name": "聂拉木",
+      "name_original": "聂拉木县 Nyalam",
+      "country": "CN",
+      "lat": 28.1589,
+      "lng": 85.98,
+      "precision": "exact",
+      "about": "通往尼泊尔的峡谷口上的县城。",
+      "then_now": "马帮时代是出境前的大站；1967 年中尼公路建成通车后改走汽车。",
+      "visits": [
+        {
+          "chapter": 12,
+          "text": "过山口下到聂拉木。"
+        }
+      ],
+      "wiki": "https://zh.wikipedia.org/wiki/聂拉木县"
+    },
+    "zhangmu": {
+      "name": "樟木",
+      "name_original": "聂拉木县樟木镇 Zhangmu",
+      "country": "CN",
+      "lat": 27.9919,
+      "lng": 85.9825,
+      "precision": "exact",
+      "about": "中尼边境陡坡上的口岸镇。",
+      "then_now": "1967 年起中尼公路由此出境；2015 年尼泊尔大地震后口岸关闭，2019 年恢复货运。",
+      "visits": [
+        {
+          "chapter": 12,
+          "text": "由樟木口岸出境，再走 100 多公里到加德满都。"
+        }
+      ]
+    },
+    "kathmandu": {
+      "name": "加德满都",
+      "name_original": "Kathmandu",
+      "country": "NP",
+      "lat": 27.7083,
+      "lng": 85.3206,
+      "precision": "exact",
+      "about": "喜马拉雅南麓谷地里的城市，和西藏有长久的商贸往来。",
+      "then_now": "20 世纪 40 年代尼泊尔商人往来拉萨很活跃；1967 年中尼公路通车后，两地有公路相连。",
+      "visits": [
+        {
+          "chapter": 12,
+          "text": "这条路的境外终点是尼泊尔首都加德满都。"
+        }
+      ],
+      "wiki": "https://zh.wikipedia.org/wiki/加德满都"
+    },
+    "jilong": {
+      "name": "吉隆",
+      "name_original": "吉隆县吉隆镇 Gyirong",
+      "country": "CN",
+      "lat": 28.3961,
+      "lng": 85.3276,
+      "precision": "exact",
+      "about": "喜马拉雅南坡的河谷镇，历来是藏尼通道。",
+      "then_now": "马帮时代靠山路往来；2014 年底吉隆口岸扩大开放，2025 年口岸桥梁被洪水冲毁后，2026 年初靠便桥恢复通关。",
+      "visits": [
+        {
+          "chapter": 12,
+          "text": "另一路从岗嘎走吉隆沟去尼泊尔。书中说 2015 年大地震后，出境交通改走这里。"
+        }
+      ]
+    },
+    "saga": {
+      "name": "萨嘎",
+      "name_original": "萨嘎县加加镇 Saga",
+      "country": "CN",
+      "lat": 29.333,
+      "lng": 85.2311,
+      "precision": "exact",
+      "about": "雅鲁藏布江上游的县城。",
+      "then_now": "县政府 1974 年迁到今天的加加镇；219 国道经过。",
+      "visits": [
+        {
+          "chapter": 12,
+          "text": "西去阿里的路经萨嘎。"
+        }
+      ],
+      "wiki": "https://zh.wikipedia.org/wiki/萨嘎县"
+    },
+    "zhongba": {
+      "name": "仲巴",
+      "name_original": "仲巴县 Zhongba",
+      "country": "CN",
+      "lat": 29.7727,
+      "lng": 84.0292,
+      "precision": "approx",
+      "about": "马泉河畔的高原县。图上取现县城，旧时经过的地点可能不同。",
+      "then_now": "县城因风沙等原因几度搬迁，1990 年代中期迁到现址。",
+      "visits": [
+        {
+          "chapter": 12,
+          "text": "再向西经仲巴。"
+        }
+      ],
+      "wiki": "https://zh.wikipedia.org/wiki/仲巴县"
+    },
+    "mayoumula": {
+      "name": "马攸木拉",
+      "name_original": "马攸木拉山口 Mayum La",
+      "country": "CN",
+      "lat": 30.6059,
+      "lng": 82.4374,
+      "precision": "exact",
+      "about": "日喀则与阿里之间的分界山口。",
+      "then_now": "马帮和朝圣者步行翻越；今天 219 国道经过山口。",
+      "visits": [
+        {
+          "chapter": 12,
+          "text": "翻马攸木拉山口进阿里。"
+        }
+      ]
+    },
+    "baga": {
+      "name": "巴噶",
+      "name_original": "普兰县巴嘎镇 Barga",
+      "country": "CN",
+      "lat": 30.9779,
+      "lng": 81.2857,
+      "precision": "exact",
+      "about": "神山冈仁波齐与圣湖之间的交通点，今写作巴嘎。",
+      "then_now": "马帮时代是朝圣者和商队的歇脚地；今天设镇，辖朝圣者集中的塔尔钦。",
+      "visits": [
+        {
+          "chapter": 12,
+          "text": "过山口到巴噶，从玛旁雍错和拉昂错之间穿过南下。"
+        }
+      ]
+    },
+    "pulan": {
+      "name": "普兰",
+      "name_original": "普兰县普兰镇 Burang",
+      "country": "CN",
+      "lat": 30.2962,
+      "lng": 81.1748,
+      "precision": "exact",
+      "about": "中、印、尼交界一带的河谷县城。",
+      "then_now": "历来是边民和香客的集市；1954 年中印协定把普兰列为通商市场之一。",
+      "visits": [
+        {
+          "chapter": 12,
+          "text": "由普兰出境，可到尼泊尔和印度。"
+        }
+      ],
+      "wiki": "https://zh.wikipedia.org/wiki/普兰县"
+    },
+    "nanyigou": {
+      "name": "南伊沟",
+      "name_original": "米林市南伊珞巴民族乡南伊村 Nanyi",
+      "country": "CN",
+      "lat": 29.172,
+      "lng": 94.201,
+      "precision": "approx",
+      "about": "米林珞巴族聚居的山沟。图上取南伊村。",
+      "then_now": "旧时是山民往来的小路；今天南伊沟是米林的景区。",
+      "visits": [
+        {
+          "chapter": 12,
+          "text": "书中说察隅与错那之间还有一条小路：从林芝过雅鲁藏布江南下，经米林的南伊、南英出山。"
+        }
+      ]
+    },
+    "chentang": {
+      "name": "陈塘",
+      "name_original": "定结县陈塘镇 Chentang",
+      "country": "CN",
+      "lat": 27.8677,
+      "lng": 87.4144,
+      "precision": "exact",
+      "about": "喜马拉雅南坡深谷里的边境小镇。",
+      "then_now": "马帮年代只有陡峭山路可通；今天是定结县的陈塘镇。",
+      "visits": [
+        {
+          "chapter": 12,
+          "text": "书中说由拉孜、定日、定结向南，经陈塘过惹嘎拉山口可进尼泊尔东部。"
+        }
+      ]
     }
   },
   "countries": {
@@ -3104,6 +5136,30 @@ window.BOOK_DATA["chama-gudao"] = {
       "peoples": "沿线生活着藏、纳西、白、彝、汉、回等许多民族，滇南茶山有傣、哈尼、布朗、基诺等族。书中强调这里自古是民族迁徙交流的走廊。",
       "music": "藏区有《格萨尔王传》的说唱和与运茶有关的民歌，马帮途中伴着骡铃和赶马调。",
       "at_the_time": "20 世纪 40 年代前后正值抗战，1942 年滇缅公路被切断，经西藏通往印度的驮运商路一度成为重要的对外陆上通道，丽江、康定商号云集。1939 年西康建省；50 年代川藏公路等陆续通车，长途马帮和背夫运输逐渐结束。"
+    },
+    "MM": {
+      "name": "缅甸",
+      "overview": "与云南相接的邻国。20 世纪前半叶，一部分普洱藏销茶从打洛出境，经掸邦转到仰光出海。",
+      "food": "掸邦出产稻米和茶叶，当地有腌茶叶拌菜的吃法。",
+      "peoples": "商路经过的掸邦以掸族为主，掸族和云南的傣族语言相近。",
+      "music": "掸族节庆常用长鼓和铓锣伴舞。",
+      "at_the_time": "20 世纪 40 年代前后缅甸先为英国属地，1942 年起被日军占领，战事打乱了过境运输；1948 年独立。"
+    },
+    "IN": {
+      "name": "印度",
+      "overview": "绕行茶路的后半段在印度：海轮到加尔各答登岸，北运至噶伦堡，再用马帮翻山进藏。西藏的羊毛也顺着这条通道外运。",
+      "food": "噶伦堡一带藏人、尼泊尔人、孟加拉人杂居，面食、米饭和酥油茶并见。",
+      "peoples": "噶伦堡聚集着尼泊尔裔、绒巴（雷布查）、不丹和藏族等居民与商人。",
+      "music": "山城里尼泊尔族群的民歌和藏传佛教寺院的法乐都能听到。",
+      "at_the_time": "20 世纪 40 年代印度处于英国统治末期，1947 年独立；滇缅公路中断后，经噶伦堡进藏的转运一度十分繁忙。"
+    },
+    "NP": {
+      "name": "尼泊尔",
+      "overview": "喜马拉雅南侧的邻国。由聂拉木、吉隆等地的山口和河谷，藏地的货物和行旅可通加德满都。",
+      "food": "米饭配豆汤是常见家常饭，山区和藏地一样吃糌粑、喝酥油茶。",
+      "peoples": "加德满都的尼瓦尔商人长期在拉萨经商，北部山区的夏尔巴人以善于负重贩运知名。",
+      "music": "尼瓦尔人节庆有鼓钹合奏，山地民歌多配手鼓。",
+      "at_the_time": "20 世纪 40 年代尼泊尔由拉纳家族掌权，拉萨有不少尼泊尔商号；1951 年拉纳统治结束。"
     }
   }
 };
