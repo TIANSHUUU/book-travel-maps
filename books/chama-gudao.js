@@ -522,7 +522,7 @@ window.BOOK_DATA["chama-gudao"] = {
       ]
     },
     "qingxi": {
-      "name": "黎州",
+      "name": "清溪",
       "name_original": "汉源县清溪镇 Qingxi",
       "country": "CN",
       "lat": 29.5802,
@@ -539,7 +539,7 @@ window.BOOK_DATA["chama-gudao"] = {
       ]
     },
     "linxia": {
-      "name": "河州",
+      "name": "临夏",
       "name_original": "临夏 Linxia",
       "country": "CN",
       "lat": 35.5959,
@@ -556,19 +556,19 @@ window.BOOK_DATA["chama-gudao"] = {
       ]
     },
     "tianquan": {
-      "name": "碉门",
+      "name": "天全",
       "name_original": "天全 Tianquan",
       "country": "CN",
       "lat": 30.066,
       "lng": 102.76,
       "precision": "exact",
-      "about": "天全的旧称之一，二郎山东麓的关口，明代川茶西出换马的通道起点之一。",
+      "about": "二郎山东麓的县城，旧称碉门，是明代川茶西出换马的通道起点之一。",
       "then_now": "20 世纪 40 年代背夫仍从天全翻二郎山去泸定、康定；后来公路取代了背运，2013 年甘溪坡古道驿站遗址列为全国重点文物保护单位。",
       "wiki": "https://zh.wikipedia.org/wiki/天全县",
       "visits": [
         {
           "chapter": 5,
-          "text": "《明史》记载茶马通道有两条，一条出河州，一条出碉门，合计运茶五十多万斤，换回马匹一万三千八百匹。"
+          "text": "《明史》记载，明初茶马通道有两条，一条出河州，一条出碉门，合计运茶五十多万斤，换回马匹一万三千八百匹。"
         }
       ]
     },
@@ -601,16 +601,16 @@ window.BOOK_DATA["chama-gudao"] = {
       "lng": 102.2232,
       "precision": "exact",
       "about": "大渡河边的村子，和附近的冷碛一样，曾是藏商买茶落脚的地方，由沈边土司管辖。",
-      "then_now": "清代茶叶交易中心移到打箭炉，这里的地位随之下降；2018 年雅康高速公路通到泸定，进出大渡河谷方便了许多。",
+      "then_now": "清代茶叶交易中心移到打箭炉，这里的地位随之下降；2017 年底雅康高速公路通到泸定，进出大渡河谷方便了许多。",
       "visits": [
         {
           "chapter": 5,
-          "text": "2006 年沈边土司后人余启仁公布了一份 1617 年的合约，由土司余景冬领头、25 人参与，为解决争夺边茶交易中心而立。合约称藏商历来只到冷碛、沈村买茶，始自唐代。"
+          "text": "2006 年沈边土司后人余启仁公布了一份 1617 年的合约，由土司余景冬领头、25 人参与，为解决争夺边茶交易中心而立。合约称与藏人易茶始于唐代，藏商历来只到冷碛、沈村落脚买茶。"
         }
       ]
     },
     "yongsheng": {
-      "name": "北胜州",
+      "name": "永胜",
       "name_original": "永胜 Yongsheng",
       "country": "CN",
       "lat": 26.692,
@@ -634,7 +634,7 @@ window.BOOK_DATA["chama-gudao"] = {
       "lng": 100.2752,
       "precision": "exact",
       "about": "理塘县城北坡的格鲁派大寺，始建于 1580 年，是康区南部规模最大的寺院之一。",
-      "then_now": "20 世纪 40 年代僧众众多，也是茶叶消费大户；寺院在 1956 年的战事中受损，后来陆续修复。",
+      "then_now": "20 世纪 40 年代僧众众多，也是茶叶消费大户；寺院大部毁于 1956 年的战事，1982 年起重建。",
       "wiki": "https://zh.wikipedia.org/wiki/理塘寺",
       "visits": [
         {
@@ -693,7 +693,7 @@ window.BOOK_DATA["chama-gudao"] = {
       ]
     },
     "jingdong": {
-      "name": "银生城",
+      "name": "景东",
       "name_original": "景东 Jingdong",
       "country": "CN",
       "lat": 24.4528,
@@ -705,12 +705,12 @@ window.BOOK_DATA["chama-gudao"] = {
       "visits": [
         {
           "chapter": 6,
-          "text": "唐人樊绰记载银生城一带的山里产茶，当地人加花椒、姜和桂皮煮饮。作者认为白族三道茶与此一脉相承。"
+          "text": "唐人樊绰记载银生城一带的山里产茶，“蒙舍蛮”加花椒、姜和桂皮煮饮。作者认为白族三道茶与此一脉相承。"
         }
       ]
     },
     "ninger": {
-      "name": "普洱府",
+      "name": "宁洱",
       "name_original": "宁洱 Ninger",
       "country": "CN",
       "lat": 23.062,
@@ -780,10 +780,10 @@ window.BOOK_DATA["chama-gudao"] = {
       "name": "基诺山亚诺寨",
       "name_original": "景洪市基诺山乡亚诺寨 Jinuo Shan",
       "country": "CN",
-      "lat": 22.02,
-      "lng": 101.01,
-      "precision": "approx",
-      "about": "旧称攸乐山，古六大茶山之一，是基诺族世代居住的热带山地。坐标为基诺山亚诺寨一带的估计位置。",
+      "lat": 21.9893,
+      "lng": 101.0887,
+      "precision": "exact",
+      "about": "旧称攸乐山，古六大茶山之一，是基诺族世代居住的热带山地。坐标取亚诺村。",
       "then_now": "20 世纪 40 年代基诺人仍以刀耕火种和采茶为生；1979 年基诺族被确认为单一民族，古茶园如今是重要收入来源。",
       "wiki": "https://zh.wikipedia.org/wiki/基诺族",
       "visits": [
@@ -810,7 +810,7 @@ window.BOOK_DATA["chama-gudao"] = {
       ]
     },
     "menghai": {
-      "name": "佛海",
+      "name": "勐海",
       "name_original": "勐海 Menghai",
       "country": "CN",
       "lat": 21.96,
@@ -900,8 +900,8 @@ window.BOOK_DATA["chama-gudao"] = {
       "country": "CN",
       "lat": 30.1432,
       "lng": 103.1884,
-      "precision": "exact",
-      "about": "蒙山东麓公路边的红砂石四合院，纪念宋代管理以茶换马的官署，现存建筑为清道光年间重修。",
+      "precision": "approx",
+      "about": "蒙山东麓公路边的红砂石四合院，纪念宋代管理以茶换马的官署，现存建筑为清道光年间重修。坐标取新店镇中心，不是建筑本身的位置。",
       "then_now": "2000 年当地修缮立碑，2008 年汶川地震使屋顶和匾额受损，作者写作时这里无人管理。",
       "visits": [
         {
