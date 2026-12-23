@@ -55,7 +55,7 @@ window.BOOK_CATALOG = [
     "author_en": "Yang Xiao",
     "travel_year": 2018,
     "region": "湖南、贵州、云南",
-    "region_en": "Hunan, Guizhou and Yunnan",
+    "region_en": "Hunan to Yunnan",
     "from": "长沙",
     "to": "昆明",
     "from_en": "Changsha",

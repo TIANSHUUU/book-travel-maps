@@ -178,7 +178,7 @@
 
   // Pieces of a title that should each stay on one line when it wraps.
   function titleChunks(title) {
-    return title.match(/.+?(?:(?:：|，|——)(?!”)|$)/g) || [];
+    return title.match(/.+?(?:(?:：|，|——|！|？)(?!”)|$)/g) || [];
   }
 
   function haversineKm(a, b) {

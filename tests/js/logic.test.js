@@ -210,10 +210,13 @@ test('openPartsAfter follows the reader into a new part and otherwise keeps the 
   assert.deepEqual(BL.openPartsAfter(book, [], null, 2), []);
 });
 
-test('titleChunks splits a title after a colon, comma or dash', () => {
+test('titleChunks splits a title after a colon, comma, dash or mid-title ！ and ？', () => {
   assert.deepEqual(BL.titleChunks('科博：“我的翅膀，都被剪断了”'), ['科博：', '“我的翅膀，', '都被剪断了”']);
   assert.deepEqual(BL.titleChunks('布鲁克黑文——居家者的天堂'), ['布鲁克黑文——', '居家者的天堂']);
   assert.deepEqual(BL.titleChunks('墨江'), ['墨江']);
+  assert.deepEqual(BL.titleChunks('富源：到云南了！云南富庶呵！'), ['富源：', '到云南了！', '云南富庶呵！']);
+  assert.deepEqual(BL.titleChunks('民主乎？专制乎？'), ['民主乎？', '专制乎？']);
+  assert.deepEqual(BL.titleChunks('“走吧！”他说'), ['“走吧！”他说']);
   assert.deepEqual(BL.titleChunks('“你好，”他说——'), ['“你好，”他说——']);
 });
 
