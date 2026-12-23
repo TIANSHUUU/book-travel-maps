@@ -1208,6 +1208,191 @@ window.BOOK_DATA["chama-gudao"] = {
           "place": "chentang"
         }
       ]
+    },
+    {
+      "n": 13,
+      "title": "背夫",
+      "summary": "川藏路上的茶主要靠人背，甘溪坡的老背夫李攀祥和丽江商人黄钟杰讲述了背夫的营生与苦处。丽江、奔子栏和中甸另有马帮路通向康区和打箭炉。",
+      "stops": [
+        {
+          "place": "yaan"
+        },
+        {
+          "place": "ganxi"
+        },
+        {
+          "place": "erlangshan"
+        },
+        {
+          "place": "daxiangling"
+        },
+        {
+          "place": "yidong"
+        },
+        {
+          "place": "hualinping"
+        },
+        {
+          "place": "kangding"
+        },
+        {
+          "place": "lijiang"
+        },
+        {
+          "place": "sandaowan",
+          "mode": "horse"
+        },
+        {
+          "place": "mingyin",
+          "mode": "horse"
+        },
+        {
+          "place": "tuoliangzi",
+          "mode": "horse"
+        },
+        {
+          "place": "cuiyu",
+          "mode": "horse"
+        },
+        {
+          "place": "yongning",
+          "mode": "horse"
+        },
+        {
+          "place": "muli",
+          "mode": "horse"
+        },
+        {
+          "place": "maidilong",
+          "mode": "horse"
+        },
+        {
+          "place": "jiulong",
+          "mode": "horse"
+        },
+        {
+          "place": "kangding",
+          "mode": "horse"
+        },
+        {
+          "place": "benzilan"
+        },
+        {
+          "place": "derong",
+          "mode": "horse"
+        },
+        {
+          "place": "batang",
+          "mode": "horse"
+        },
+        {
+          "place": "zhongdian"
+        },
+        {
+          "place": "dongwang",
+          "mode": "horse"
+        },
+        {
+          "place": "xiangcheng",
+          "mode": "horse"
+        },
+        {
+          "place": "sangdui",
+          "mode": "horse"
+        },
+        {
+          "place": "litang",
+          "mode": "horse"
+        },
+        {
+          "place": "deqin"
+        },
+        {
+          "place": "lhasa"
+        }
+      ]
+    },
+    {
+      "n": 14,
+      "title": "山间铃响马帮来",
+      "summary": "马帮是茶马古道的主要运输力量。这一章讲它的几种结帮方式、马锅头与赶马人的分工、头骡二骡，以及露营时的规矩和忌讳。",
+      "stops": [
+        {
+          "place": "kunming"
+        },
+        {
+          "place": "jizushan"
+        },
+        {
+          "place": "deqin"
+        }
+      ]
+    },
+    {
+      "n": 15,
+      "title": "高原之舟——牦牛帮",
+      "summary": "牦牛耐寒耐高，常在雪山路段为马帮分运货物，叫“放短脚”。这一章还讲到藏北驮盐和西藏的“乌拉”差役。",
+      "stops": [
+        {
+          "place": "luhuo"
+        }
+      ]
+    },
+    {
+      "n": 16,
+      "title": "云南丽江束河人的选择",
+      "summary": "纳西村落束河的人从做皮匠起家，再赶马经商，沿茶马古道走向藏地；1950 年代商路沉寂后，多数人家回到农耕。",
+      "stops": [
+        {
+          "place": "zhongdian"
+        },
+        {
+          "place": "yingguanzhai"
+        },
+        {
+          "place": "tagong"
+        },
+        {
+          "place": "shuhe"
+        },
+        {
+          "place": "weixi"
+        },
+        {
+          "place": "lhasa"
+        }
+      ]
+    },
+    {
+      "n": 17,
+      "title": "一妻多夫和多妻一夫",
+      "summary": "作者讨论藏地一些地区一妻多夫、多妻一夫的家庭形式，认为它与高原农牧生产、差役负担、不分家产和长途经商有关；后半章谈茶马古道带来的人口流动与城镇兴起。",
+      "stops": [
+        {
+          "place": "dongba"
+        },
+        {
+          "place": "lugu"
+        },
+        {
+          "place": "dingri"
+        },
+        {
+          "place": "bitu"
+        },
+        {
+          "place": "lhasa"
+        },
+        {
+          "place": "changdu"
+        },
+        {
+          "place": "kangding"
+        },
+        {
+          "place": "heqing"
+        }
+      ]
     }
   ],
   "places": {
@@ -1229,6 +1414,10 @@ window.BOOK_DATA["chama-gudao"] = {
         {
           "chapter": 11,
           "text": "书中说中甸旧称建塘。由丽江来的马帮到这里，再往北去德钦。"
+        },
+        {
+          "chapter": 16,
+          "text": "《道光云南志钞》记中甸到前藏要走四十七站，丽江、鹤庆、剑川的商人二月出发，次年六月才回。束河皮匠也在这里聚居成村，一位出生于独克宗的老皮匠后来赶马进过四趟西藏。"
         }
       ]
     },
@@ -1250,6 +1439,14 @@ window.BOOK_DATA["chama-gudao"] = {
         {
           "chapter": 11,
           "text": "两路马帮都要经过德钦，在此调整货物、补充给养。书中称它是滇藏道在云南的最后一站。"
+        },
+        {
+          "chapter": 13,
+          "text": "有些云南马帮在德钦买进从康定运来的四川大茶，再驮到拉萨去卖，仍有利润。"
+        },
+        {
+          "chapter": 14,
+          "text": "作者回顾 1990 年跟着德钦马锅头都吉的马帮走了一百天，说这一趟才让自己真正体会到路途的险恶，以及马帮敢冒险、重合作和诚信的作风。"
         }
       ]
     },
@@ -1267,6 +1464,10 @@ window.BOOK_DATA["chama-gudao"] = {
         {
           "chapter": 1,
           "text": "这年 10 月，考察队返回昆明。队员们把见闻整理成合著，1992 年初在当地的大学出版社印行，“茶马古道”的叫法从此传开。"
+        },
+        {
+          "chapter": 14,
+          "text": "书中引汪曾祺的回忆：抗战时他在西南联大，大西门外有一条古驿道，常见驮着盐巴、碗糖的马帮走过，马锅头套着白羊皮背心。"
         }
       ]
     },
@@ -1454,6 +1655,14 @@ window.BOOK_DATA["chama-gudao"] = {
         {
           "chapter": 10,
           "text": "大路、小路在此到达终点，南线和北线又由这里向西出发。民国时接待马帮客商的“锅庄”遍布城中，清代乾隆、嘉庆年间最盛，著名的有 48 家。"
+        },
+        {
+          "chapter": 13,
+          "text": "背夫清早进城，由茶号的人领去验货领钱；经营过边茶的高济昌回忆，城外大风湾有座收埋倒毙者的“白骨塔”，里面多是背茶人。丽江人黄钟杰 1939 至 1944 年在商号仁和昌的康定分号做事，把茶叶等货物发往昌都。书中还记，1944 年西康要建水电站，从美国买来的设备走了一年半才到康定，运费远超设备本身。"
+        },
+        {
+          "chapter": 17,
+          "text": "书中说，到抗战初期，汉族已占康定居民的 47%，在泸定更高达 95%。"
         }
       ]
     },
@@ -1479,6 +1688,10 @@ window.BOOK_DATA["chama-gudao"] = {
         {
           "chapter": 11,
           "text": "第二段在这里接上进藏的路。往中甸去，要先翻铁架山下到金沙江边。"
+        },
+        {
+          "chapter": 13,
+          "text": "丽江人黄钟杰当年沿马帮路去康定经商，1998 年接受作者访问；他父亲曾是丽江大商号仁和昌的总经理。书中说这条路约十七八站，运去鸦片、布匹、纸烟和火腿，运回黄金、皮毛和丝织品。"
         }
       ]
     },
@@ -1529,6 +1742,10 @@ window.BOOK_DATA["chama-gudao"] = {
         {
           "chapter": 4,
           "text": "鸡足山是藏族香客从丽江南下大理时朝拜的佛教圣地。"
+        },
+        {
+          "chapter": 14,
+          "text": "民国时范义田记载，藏族大商人常以四五百匹马结帮，农历九月到内地买布、盐、茶，叫“赶茶山”；回程顺路到鸡足山礼佛，叫“朝鸡山”。"
         }
       ]
     },
@@ -1641,6 +1858,10 @@ window.BOOK_DATA["chama-gudao"] = {
         {
           "chapter": 10,
           "text": "大路和小路都从雅安一带的产茶山区出发：大路南下荥经，小路向西过青衣江去天全。"
+        },
+        {
+          "chapter": 13,
+          "text": "书中说人力比畜力便宜，川藏路上的茶便靠人背。白俄人顾彼得 1939 年由雅安步行到打箭炉，雇背夫同行，他记下背夫年复一年往返两地，有人倒在路边也无人过问。"
         }
       ]
     },
@@ -2052,6 +2273,18 @@ window.BOOK_DATA["chama-gudao"] = {
         {
           "chapter": 12,
           "text": "茶叶到拉萨还要继续往南、往西，翻喜马拉雅山运出去。书中举出几条主要道路，都以这一带为起点。"
+        },
+        {
+          "chapter": 13,
+          "text": "黄钟杰 1944 年离开康定回丽江，过了一年随马帮进藏，在仁和昌设于拉萨的分号做事两年，1947 年回乡。"
+        },
+        {
+          "chapter": 16,
+          "text": "一位束河老人回忆，自己当年给本村大商人王润家做小伙计，走了 102 天到拉萨，一住三年，学会了拉萨话。"
+        },
+        {
+          "chapter": 17,
+          "text": "汉人喇嘛邢肃芝 1930、1940 年代在这里学经，1945 年取得藏传佛教最高学位拉让巴格西；内地来的商人怎样在拉萨过活、做买卖，他有详细记述。"
         }
       ]
     },
@@ -2522,6 +2755,10 @@ window.BOOK_DATA["chama-gudao"] = {
         {
           "chapter": 11,
           "text": "邦达分出的北路通到昌都，接上川藏道。"
+        },
+        {
+          "chapter": 17,
+          "text": "书中说，清末民初昌都已有三百多家汉人后裔，按职业结成“三省会”等行帮组织。"
         }
       ],
       "wiki": "https://zh.wikipedia.org/wiki/昌都市"
@@ -2543,6 +2780,10 @@ window.BOOK_DATA["chama-gudao"] = {
         {
           "chapter": 10,
           "text": "南线由喇嘛垭下到巴塘，这里是大市镇和驿站，弦子歌舞出名。清末赵尔丰改土归流从此开始，城外鹦哥嘴留有 1826 年的“竺国通衢”等石刻。"
+        },
+        {
+          "chapter": 13,
+          "text": "西康主政者刘文辉抓办学极严：书中说他有令，哪个县衙的房子盖得胜过学校，那个县长要掉脑袋。巴安（巴塘）县立小学那时请县长义务授课，有美国博士教英文，孩子们还打棒球。"
         }
       ],
       "wiki": "https://zh.wikipedia.org/wiki/巴塘县"
@@ -2605,6 +2846,10 @@ window.BOOK_DATA["chama-gudao"] = {
         {
           "chapter": 10,
           "text": "天全来的小路在此翻越二郎山，下到大渡河边与大路会合。唐代“和川道”也从这座山翻过。书中说小路山高路窄，通得晚，流量也小。"
+        },
+        {
+          "chapter": 13,
+          "text": "李攀祥说，背夫最怕涨水断路、土匪和抓丁、路上生病，还有雪凌：脚上不套铁制或竹制的“雪抓子”，就过不了二郎山。"
         }
       ]
     },
@@ -2621,6 +2866,10 @@ window.BOOK_DATA["chama-gudao"] = {
         {
           "chapter": 10,
           "text": "大路出荥经后翻越这道以诸葛亮官职命名的“丞相岭”，下到清溪。"
+        },
+        {
+          "chapter": 13,
+          "text": "书中配有孙明经 1939 年拍摄的照片：背茶的妇女正在翻越大相岭。"
         }
       ],
       "wiki": "https://zh.wikipedia.org/wiki/大相岭"
@@ -2638,6 +2887,10 @@ window.BOOK_DATA["chama-gudao"] = {
         {
           "chapter": 10,
           "text": "大路过清溪后经泥头，往飞越岭去。"
+        },
+        {
+          "chapter": 13,
+          "text": "大路背夫传唱的顺口溜从泥头起头，沿途的坡、店、关口和吃食一处处数过去，直到进打箭炉东关。"
         }
       ]
     },
@@ -2670,6 +2923,10 @@ window.BOOK_DATA["chama-gudao"] = {
         {
           "chapter": 10,
           "text": "翻下飞越岭后到化林坪，再走向大渡河边的沈村。"
+        },
+        {
+          "chapter": 13,
+          "text": "在背夫的顺口溜里，化林坪是吃早饭、喝口茶的地方。"
         }
       ]
     },
@@ -2768,6 +3025,10 @@ window.BOOK_DATA["chama-gudao"] = {
         {
           "chapter": 10,
           "text": "小路由雅安经天全到甘溪，再往仙人桥、紫石关。书中配有甘溪一段茶马古道的照片。"
+        },
+        {
+          "chapter": 13,
+          "text": "甘溪坡老背夫李攀祥说，他十四五岁起背茶，起步就是七包，最多十一二包，一趟往返二十几天，一直背到 1950 年代。出发时茶商只预付不到一半工钱，到康定交货盖印，回来才能领余款。"
         }
       ]
     },
@@ -2965,6 +3226,10 @@ window.BOOK_DATA["chama-gudao"] = {
         {
           "chapter": 10,
           "text": "北线由新都桥北上，先到塔公。书中称这条路较平缓，商队多愿意走，又叫“商道”。"
+        },
+        {
+          "chapter": 16,
+          "text": "据甘孜文史资料，塔公牧区过去用一包半茶叶（24 斤）就能换到 100 斤羊毛，茶叶运进藏地的利润可达数倍到十数倍以上。"
         }
       ],
       "wiki": "https://zh.wikipedia.org/wiki/塔公乡"
@@ -2999,6 +3264,10 @@ window.BOOK_DATA["chama-gudao"] = {
         {
           "chapter": 10,
           "text": "北线由道孚到炉霍，再向西北往雅砻江上游的甘孜。"
+        },
+        {
+          "chapter": 15,
+          "text": "清末带兵进藏的陈渠珍记下在霍尔章谷换乌拉的情形：夜里藏族百姓赶来数千头牛马，第二天早晨约一个时辰，两千多驮粮弹就装载完毕。"
         }
       ],
       "wiki": "https://zh.wikipedia.org/wiki/炉霍县"
@@ -3843,6 +4112,10 @@ window.BOOK_DATA["chama-gudao"] = {
         {
           "chapter": 11,
           "text": "由剑川经鹤庆北上，与丽江下来的路会合。"
+        },
+        {
+          "chapter": 17,
+          "text": "走藏地的“藏客”里有鹤庆白族商人，以张家的商号“恒盛公”最著名；1950 年代进藏公路修通后，这门生意随之结束。"
         }
       ],
       "wiki": "https://zh.wikipedia.org/wiki/鹤庆县"
@@ -4023,6 +4296,10 @@ window.BOOK_DATA["chama-gudao"] = {
         {
           "chapter": 11,
           "text": "翻山到维西，转入澜沧江河谷。"
+        },
+        {
+          "chapter": 16,
+          "text": "一位束河老皮匠说，祖父那一辈就到维西县城附近的洛鲁开铺子，做皮鞋、藏靴和马帮用具卖给“藏客”；1950 年代古道生意停了，一家迁回束河。"
         }
       ],
       "wiki": "https://zh.wikipedia.org/wiki/维西傈僳族自治县"
@@ -4169,6 +4446,10 @@ window.BOOK_DATA["chama-gudao"] = {
         {
           "chapter": 11,
           "text": "加朗的下一站。有小路通察瓦弄和怒江峡谷，大路则沿玉曲上行。"
+        },
+        {
+          "chapter": 17,
+          "text": "1990 年作者钻进一座半塌的大殿，发现里面竟是汉、白、纳西风格的四合院格局，雕花门扇上刻着双“喜”字。"
         }
       ]
     },
@@ -4933,6 +5214,10 @@ window.BOOK_DATA["chama-gudao"] = {
         {
           "chapter": 12,
           "text": "由拉孜到定日。"
+        },
+        {
+          "chapter": 17,
+          "text": "美国人类学者阿吉兹在定日统计了 430 起婚姻，其中共妻或共夫的有 122 起，几乎都出在村里最富裕的人家；当地人认为合住则兴旺，分家就受穷。"
         }
       ],
       "wiki": "https://zh.wikipedia.org/wiki/定日县"
@@ -5181,6 +5466,272 @@ window.BOOK_DATA["chama-gudao"] = {
       ],
       "about": "中甸坝子南面的高原草场和村镇。",
       "then_now": "2023 年通车的丽江至香格里拉铁路在这里设站。"
+    },
+    "sandaowan": {
+      "name": "三道湾",
+      "name_original": "三道湾 Sandaowan",
+      "country": "CN",
+      "lat": 27.188,
+      "lng": 100.265,
+      "precision": "approx",
+      "visits": [
+        {
+          "chapter": 13,
+          "text": "丽江马帮去康定的路上，书中列出的第一个地名。"
+        }
+      ],
+      "about": "玉龙雪山东侧大具乡境内的小地名。坐标取今同名村落，按它正在丽江往鸣音的方向上认定。",
+      "then_now": "这个小地名至今仍在用，关于当年马帮歇脚情形的记载很难查到。"
+    },
+    "mingyin": {
+      "name": "米易",
+      "name_original": "玉龙县鸣音镇 Mingyin",
+      "country": "CN",
+      "lat": 27.281,
+      "lng": 100.3744,
+      "precision": "approx",
+      "visits": [
+        {
+          "chapter": 13,
+          "text": "丽江往康定的马帮过了三道湾到米易，再去渡金沙江。"
+        }
+      ],
+      "about": "按前后站推断，多半就是今玉龙县东北的鸣音一带，和四川的米易县不是一回事。",
+      "then_now": "2012 年鸣音撤乡设镇。",
+      "wiki": "https://zh.wikipedia.org/wiki/鸣音镇"
+    },
+    "tuoliangzi": {
+      "name": "拖梁子",
+      "name_original": "金沙江拖梁子渡口 Tuoliangzi",
+      "country": "CN",
+      "lat": 27.3492,
+      "lng": 100.5062,
+      "precision": "approx",
+      "visits": [
+        {
+          "chapter": 13,
+          "text": "丽江往康定的马帮在这里渡过金沙江。"
+        }
+      ],
+      "about": "书中指明是金沙江上的渡口。确切位置未能查实，坐标按今天鸣音往翠玉公路的过江处估定。",
+      "then_now": "这处渡口的旧事在公开资料里几乎查不到，今天鸣音往翠玉的公路在这一带架桥过江。"
+    },
+    "cuiyu": {
+      "name": "翠依",
+      "name_original": "宁蒗县翠玉乡 Cuiyu",
+      "country": "CN",
+      "lat": 27.4511,
+      "lng": 100.667,
+      "precision": "approx",
+      "visits": [
+        {
+          "chapter": 13,
+          "text": "过了金沙江渡口，马帮经翠依往永宁去。"
+        }
+      ],
+      "about": "按读音和走向推断，多半是今宁蒗县西部的翠玉一带。",
+      "then_now": "翠玉现为傈僳族普米族乡，与玉龙县的鸣音、宝山隔金沙江相望。",
+      "wiki": "https://zh.wikipedia.org/wiki/翠玉傈僳族普米族乡"
+    },
+    "yongning": {
+      "name": "永宁",
+      "name_original": "宁蒗县永宁镇 Yongning",
+      "country": "CN",
+      "lat": 27.7604,
+      "lng": 100.66,
+      "precision": "exact",
+      "visits": [
+        {
+          "chapter": 13,
+          "text": "丽江往康定的马帮经永宁，再向东北进木里。"
+        }
+      ],
+      "about": "泸沽湖西北的高原坝子，摩梭人和普米族聚居，历史上由土司治理。",
+      "then_now": "当地的扎美寺在 1960 年代被毁，1986 年重修大殿。",
+      "wiki": "https://zh.wikipedia.org/wiki/永宁镇_(宁蒗县)"
+    },
+    "muli": {
+      "name": "木里",
+      "name_original": "木里大寺 Muli Dasi",
+      "country": "CN",
+      "lat": 28.1664,
+      "lng": 100.8474,
+      "precision": "approx",
+      "visits": [
+        {
+          "chapter": 13,
+          "text": "丽江往康定的马帮由永宁进入木里地界。"
+        }
+      ],
+      "about": "旧日由喇嘛首领统治的地区，洛克在 1920 年代多次到访。书里没说马帮经过哪一处，坐标取旧时的中心木里大寺。",
+      "then_now": "木里大寺始建于 1656 年，1967 年毁损，1982 年重建；木里在 1953 年改设自治县，县城另在他处。",
+      "wiki": "https://zh.wikipedia.org/wiki/木里藏族自治县"
+    },
+    "maidilong": {
+      "name": "麦地楼",
+      "name_original": "木里县麦地龙 Maidilong",
+      "country": "CN",
+      "lat": 28.5926,
+      "lng": 101.2242,
+      "precision": "approx",
+      "visits": [
+        {
+          "chapter": 13,
+          "text": "马帮过木里后经麦地楼，再到九龙。"
+        }
+      ],
+      "about": "多半是木里县北部雅砻江一带的麦地龙，坐标取旧麦地龙乡驻地。",
+      "then_now": "麦地龙原是一个乡，后来并入雅砻江镇。"
+    },
+    "jiulong": {
+      "name": "九龙",
+      "name_original": "九龙 Jiulong",
+      "country": "CN",
+      "lat": 29.0004,
+      "lng": 101.5072,
+      "precision": "exact",
+      "visits": [
+        {
+          "chapter": 13,
+          "text": "丽江往康定马帮路上的一站，过此向北去康定。"
+        }
+      ],
+      "about": "贡嘎山西南的山地县城，南接木里。",
+      "then_now": "1926 年设九龙县，1939 年起属西康省，1955 年西康撤销后归四川。",
+      "wiki": "https://zh.wikipedia.org/wiki/九龙县"
+    },
+    "derong": {
+      "name": "得荣",
+      "name_original": "得荣 Derong",
+      "country": "CN",
+      "lat": 28.7143,
+      "lng": 99.2861,
+      "precision": "exact",
+      "visits": [
+        {
+          "chapter": 13,
+          "text": "德钦奔子栏有马帮路经得荣通往巴塘。"
+        }
+      ],
+      "about": "金沙江支流峡谷里的县城，旧属巴塘土司地。",
+      "then_now": "1913 年设县。2026 年 9 月，得荣与德钦之间的瓦卡金沙江大桥建成。",
+      "wiki": "https://zh.wikipedia.org/wiki/得荣县"
+    },
+    "dongwang": {
+      "name": "东旺",
+      "name_original": "香格里拉市东旺乡 Dongwang",
+      "country": "CN",
+      "lat": 28.5771,
+      "lng": 99.6861,
+      "precision": "exact",
+      "visits": [
+        {
+          "chapter": 13,
+          "text": "另一条马帮路从中甸的东旺翻大小雪山去乡城。书中说这一带土匪多，只有人多枪好的大帮敢走。"
+        }
+      ],
+      "about": "中甸北部靠近川滇交界的山谷。",
+      "then_now": "这条翻越大小雪山去乡城的旧道，公开资料里记载很少。"
+    },
+    "xiangcheng": {
+      "name": "乡城",
+      "name_original": "乡城 Xiangcheng",
+      "country": "CN",
+      "lat": 28.9334,
+      "lng": 99.8012,
+      "precision": "exact",
+      "visits": [
+        {
+          "chapter": 13,
+          "text": "东旺过来的马帮翻山到乡城，再往桑堆、理塘。"
+        }
+      ],
+      "about": "川西南部的河谷县城，清末设县时叫定乡。",
+      "then_now": "当地的桑披寺 1906 年毁于清军攻打，后来重建又再毁，现寺 1995 年重建，2013 年列为全国重点文物保护单位。",
+      "wiki": "https://zh.wikipedia.org/wiki/乡城县"
+    },
+    "sangdui": {
+      "name": "桑堆",
+      "name_original": "稻城县桑堆镇 Sangdui",
+      "country": "CN",
+      "lat": 29.1939,
+      "lng": 100.1074,
+      "precision": "exact",
+      "visits": [
+        {
+          "chapter": 13,
+          "text": "乡城往理塘的马帮经过桑堆。"
+        }
+      ],
+      "about": "稻城县北部的藏族村寨聚落。",
+      "then_now": "2013 年通航的稻城亚丁机场就建在桑堆境内，是海拔很高的民用机场。"
+    },
+    "yingguanzhai": {
+      "name": "营官寨",
+      "name_original": "康定市营官寨村 Yingguanzhai",
+      "country": "CN",
+      "lat": 30.0355,
+      "lng": 101.5121,
+      "precision": "approx",
+      "visits": [
+        {
+          "chapter": 16,
+          "text": "甘孜的文史资料记载，营官寨旧时以物易物：拿两面小圆镜能换到一斤酥油，一顶呢帽能换走一头牦牛。"
+        }
+      ],
+      "about": "康定以西、新都桥一带的村子，在西去的茶马古道沿线。坐标取今营官寨村范围内的一点。",
+      "then_now": "营官寨这个村名沿用至今，当年以物易物的旧市面在公开资料里少有记载。"
+    },
+    "shuhe": {
+      "name": "束河",
+      "name_original": "丽江束河古镇 Shuhe",
+      "country": "CN",
+      "lat": 26.9235,
+      "lng": 100.2036,
+      "precision": "exact",
+      "visits": [
+        {
+          "chapter": 16,
+          "text": "熟悉本地掌故的杨沛诚说，明清以来束河男人外出做手艺和生意，女人在家务农，皮匠积了本钱又赶马经商。到 1950 年代初还有三四百户做皮革；土改前后，一百多户在外的“藏客”人家陆续返乡。"
+        }
+      ],
+      "about": "丽江坝子西缘的纳西村落，又叫龙泉村，明代起皮匠聚居，有“皮匠村”之名。村里有万历年间建的青龙桥。",
+      "then_now": "1950 年代皮革业和长途贸易衰落；1997 年束河作为丽江古城的一部分列入世界遗产名录。",
+      "wiki": "https://zh.wikipedia.org/wiki/束河古镇"
+    },
+    "dongba": {
+      "name": "东坝",
+      "name_original": "左贡县东坝乡 Dongba",
+      "country": "CN",
+      "lat": 29.858,
+      "lng": 97.4275,
+      "precision": "exact",
+      "visits": [
+        {
+          "chapter": 17,
+          "text": "作者到过这里：耕地少而贫瘠，房屋却很宽大，收入主要来自外出经商运输。当地一妻多夫家庭占绝大多数，作者认为这种家庭使人手得以外出跑生意。"
+        }
+      ],
+      "about": "怒江峡谷冲积台地上的乡，属西藏左贡县。坐标取乡内的军拥村。",
+      "then_now": "军拥村 2012 年列入首批中国传统村落，当地高大的民居为人所知。",
+      "wiki": "https://zh.wikipedia.org/wiki/东坝乡_(左贡县)"
+    },
+    "lugu": {
+      "name": "泸沽湖",
+      "name_original": "泸沽湖 Lugu Hu",
+      "country": "CN",
+      "lat": 27.7063,
+      "lng": 100.7896,
+      "precision": "exact",
+      "visits": [
+        {
+          "chapter": 17,
+          "text": "作者考察时注意到，茶马古道兴盛时，湖区摩梭男子多有赶马进藏的经历。作者提出疑问：当地的“走婚”除了可能承自古代“东女国”的传统，是否也和长年在外赶马有关。"
+        }
+      ],
+      "about": "川滇交界的高原湖泊，沿岸住着摩梭人和普米族。",
+      "then_now": "1940 年代湖区仍由土司治理；1988 年列入国家重点风景名胜区，2012 年宁蒗通往湖区的二级公路通车。",
+      "wiki": "https://zh.wikipedia.org/wiki/泸沽湖"
     }
   },
   "countries": {
