@@ -935,6 +935,21 @@ window.BOOK_DATA["chama-gudao"] = {
           "mode": "horse"
         },
         {
+          "place": "judian"
+        },
+        {
+          "place": "shangjiang",
+          "mode": "horse"
+        },
+        {
+          "place": "xiaozhongdian",
+          "mode": "horse"
+        },
+        {
+          "place": "zhongdian",
+          "mode": "horse"
+        },
+        {
           "place": "bangda"
         },
         {
@@ -984,6 +999,10 @@ window.BOOK_DATA["chama-gudao"] = {
         },
         {
           "place": "kalimpong"
+        },
+        {
+          "place": "zelila",
+          "mode": "horse"
         },
         {
           "place": "yadong",
@@ -1812,7 +1831,7 @@ window.BOOK_DATA["chama-gudao"] = {
         },
         {
           "chapter": 11,
-          "text": "滇藏道的南端起点。书中说易武到宁洱这一段约 240 公里，1840 年起由当地茶号出钱、民众出工铺石修桥，花了五年；茶季里每天过路的驮马有八九百匹。"
+          "text": "滇藏道的南端起点。书中说易武到宁洱这一段约 240 公里，1840 年起有许多路段由当地茶号出钱、民众出工铺石修桥，花了五年；茶季里每天过路的驮马有八九百匹。"
         }
       ]
     },
@@ -3638,7 +3657,7 @@ window.BOOK_DATA["chama-gudao"] = {
       "lng": 101.49,
       "precision": "exact",
       "about": "易武镇北面山上的村寨，也是有名的产茶寨子。",
-      "then_now": "马帮时代这里在驮茶下山的山路边；今天麻黑以出普洱茶知名，通公路。",
+      "then_now": "今天麻黑以出普洱茶知名。",
       "visits": [
         {
           "chapter": 11,
@@ -3686,7 +3705,7 @@ window.BOOK_DATA["chama-gudao"] = {
       "lng": 101.308,
       "precision": "approx",
       "about": "横在倚邦和勐旺之间的深谷河流，下游称罗梭江。过江地点按倚邦到勐旺的直线与河道交会处估计。",
-      "then_now": "马帮时代过了这条江才算离开茶山北上；今天两岸仍是西双版纳的山地，下游的河段通称罗梭江。",
+      "then_now": "书里没有写明过江的地点，也没查到老渡口的位置；这条河的下游今天通称罗梭江。",
       "visits": [
         {
           "chapter": 11,
@@ -3702,7 +3721,7 @@ window.BOOK_DATA["chama-gudao"] = {
       "lng": 101.291,
       "precision": "exact",
       "about": "小黑江以北的山间坝子。",
-      "then_now": "马帮年代它是茶山到思茅途中的一处落脚地；今天是景洪市下辖的勐旺乡。",
+      "then_now": "今天是景洪市下辖的勐旺乡。",
       "visits": [
         {
           "chapter": 11,
@@ -3718,7 +3737,7 @@ window.BOOK_DATA["chama-gudao"] = {
       "lng": 101.0606,
       "precision": "exact",
       "about": "西双版纳北部的坝子集镇，在去思茅的路上。",
-      "then_now": "马帮时代是进思茅前的一站；今天 213 国道和昆明通磨憨的高速公路都经过普文。",
+      "then_now": "今天 213 国道和昆明通磨憨的高速公路都经过普文。",
       "visits": [
         {
           "chapter": 11,
@@ -3739,7 +3758,7 @@ window.BOOK_DATA["chama-gudao"] = {
       "visits": [
         {
           "chapter": 11,
-          "text": "思茅到宁洱途中的驿站。书中配图里，这里的古道和公路、高速路挤在同一条山谷。"
+          "text": "思茅到宁洱途中的驿站，书中配图是这里的古道与现代公路、高速路。"
         }
       ]
     },
@@ -3768,7 +3787,7 @@ window.BOOK_DATA["chama-gudao"] = {
       "lng": 100.5146,
       "precision": "exact",
       "about": "无量山北端的县城，滇南去大理的路从这里出山。",
-      "then_now": "马帮时代这条南北驿道靠骡马翻山往来；今天 214 国道和大理至临沧的高速公路经过南涧。",
+      "then_now": "今天 214 国道和大理至临沧的高速公路经过南涧。",
       "visits": [
         {
           "chapter": 11,
@@ -3819,7 +3838,7 @@ window.BOOK_DATA["chama-gudao"] = {
       "lng": 100.1752,
       "precision": "exact",
       "about": "丽江南面的坝子县城。",
-      "then_now": "马帮时代是大理到丽江间的重要一站；今天大理至丽江的铁路在这里设站。",
+      "then_now": "今天大理至丽江的铁路在这里设站。",
       "visits": [
         {
           "chapter": 11,
@@ -3852,7 +3871,7 @@ window.BOOK_DATA["chama-gudao"] = {
       "lng": 100.0505,
       "precision": "exact",
       "about": "虎跳峡上峡口的集镇，今称虎跳峡镇。",
-      "then_now": "马帮年代是过江后上山的起点；今天是进虎跳峡的门户，2023 年通车的丽江至香格里拉铁路也经过这一带。",
+      "then_now": "今天是进虎跳峡的门户，2023 年通车的丽江至香格里拉铁路也经过这一带。",
       "visits": [
         {
           "chapter": 11,
@@ -3865,11 +3884,11 @@ window.BOOK_DATA["chama-gudao"] = {
       "name": "螺丝湾",
       "name_original": "虎跳峡镇螺丝湾 Luosiwan",
       "country": "CN",
-      "lat": 27.2897,
-      "lng": 100.0242,
+      "lat": 27.3213,
+      "lng": 99.9908,
       "precision": "approx",
-      "about": "桥头以北山谷里的小地名。坐标取今天同名铁路车站一带。",
-      "then_now": "马帮时代是上山前经过的小地方；今天丽江通香格里拉的高速路和铁路从这条山谷穿过。",
+      "about": "桥头以北冲江河谷里的小村，今分东、西螺丝湾。坐标取东螺丝湾。",
+      "then_now": "丽江至香格里拉铁路 2023 年 11 月 26 日通车，设有螺丝湾站（不办客运）。",
       "visits": [
         {
           "chapter": 11,
@@ -3881,11 +3900,11 @@ window.BOOK_DATA["chama-gudao"] = {
       "name": "十二栏杆",
       "name_original": "虎跳峡镇十二栏杆 Shier Langan",
       "country": "CN",
-      "lat": 27.33,
-      "lng": 99.99,
+      "lat": 27.3882,
+      "lng": 99.9334,
       "precision": "approx",
-      "about": "桥头通中甸路上的一段陡坡险路。查不到确切位置，按螺丝湾与土官村之间估计。",
-      "then_now": "马帮时代人畜都视为畏途；今天公路和铁路另循桥隧上高原。",
+      "about": "桥头通中甸路上的一段陡坡险路。坐标取茶马古道十二栏杆段文物保护碑的位置，只代表这段路上的一处。",
+      "then_now": "今天公路和铁路另循桥隧上高原。",
       "visits": [
         {
           "chapter": 11,
@@ -3901,7 +3920,7 @@ window.BOOK_DATA["chama-gudao"] = {
       "lng": 99.9572,
       "precision": "approx",
       "about": "金沙江河谷通向中甸高原途中的村子。坐标取今土官村隧道附近。",
-      "then_now": "马帮时代是登上高原途中的村落；今天丽江至香格里拉高速公路从村旁穿隧道而过。",
+      "then_now": "今天丽江至香格里拉高速公路在村旁穿隧道而过。",
       "visits": [
         {
           "chapter": 11,
@@ -3934,7 +3953,7 @@ window.BOOK_DATA["chama-gudao"] = {
       "lng": 99.1891,
       "precision": "exact",
       "about": "奔子栏通白马雪山路上的藏族村子。",
-      "then_now": "马帮时代是翻雪山前歇脚的村子；今天 214 国道经过，村边还有一段被称作白马雪山老路的旧公路。",
+      "then_now": "今天 214 国道经过，村边还有一段被称作白马雪山老路的旧公路。",
       "visits": [
         {
           "chapter": 11,
@@ -3966,7 +3985,7 @@ window.BOOK_DATA["chama-gudao"] = {
       "lng": 99.9543,
       "precision": "exact",
       "about": "金沙江在此急转向东北，形成长江第一湾。",
-      "then_now": "马帮时代是沿江北上的起点；1936 年红二、六军团从石鼓一带渡过金沙江，今天镇上有纪念碑。",
+      "then_now": "1936 年红二、六军团从石鼓一带渡过金沙江，今天镇上有纪念碑。",
       "visits": [
         {
           "chapter": 11,
@@ -3982,7 +4001,7 @@ window.BOOK_DATA["chama-gudao"] = {
       "lng": 99.6499,
       "precision": "exact",
       "about": "金沙江西岸的河谷大镇。",
-      "then_now": "马帮时代是离江进山的岔路口；今天通维西的 353 国道从这里经过。",
+      "then_now": "今天通维西的 353 国道从这里经过。",
       "visits": [
         {
           "chapter": 11,
@@ -4016,7 +4035,7 @@ window.BOOK_DATA["chama-gudao"] = {
       "lng": 99.0175,
       "precision": "exact",
       "about": "澜沧江边的乡镇，有清代创建的寿国寺。",
-      "then_now": "马帮时代是沿江驿路上的一站；清代雍正年间建起的寿国寺至今仍在附近。",
+      "then_now": "清乾隆年间到过维西的余庆远在《维西见闻纪》里记载，康普位于澜沧江边，地势低、气候较暖。",
       "visits": [
         {
           "chapter": 11,
@@ -4049,7 +4068,7 @@ window.BOOK_DATA["chama-gudao"] = {
       "lng": 99.0051,
       "precision": "exact",
       "about": "澜沧江沿岸的乡。",
-      "then_now": "马帮时代沿澜沧江的驿道是往德钦的通道；今天德钦通维西的省道沿江经过这里。",
+      "then_now": "今天德钦通维西的省道沿江经过这里。",
       "visits": [
         {
           "chapter": 11,
@@ -4064,8 +4083,8 @@ window.BOOK_DATA["chama-gudao"] = {
       "lat": 28.0314,
       "lng": 98.9061,
       "precision": "exact",
-      "about": "德钦县南部澜沧江边的乡。乡境内的茨中村有 1867 年始建的天主教堂。",
-      "then_now": "马帮时代是进德钦前的江边一站；今天沿江公路通过，茨中教堂是游人常去的地方。",
+      "about": "德钦县南部澜沧江边的乡。乡境内的茨中村有一座天主教堂，是 1905 年维西教案后从茨菇迁来另建的；1867 年是茨菇老教堂的建堂年份。",
+      "then_now": "今天沿江公路经过，茨中教堂是游人常去的地方。",
       "visits": [
         {
           "chapter": 11,
@@ -4081,7 +4100,7 @@ window.BOOK_DATA["chama-gudao"] = {
       "lng": 98.7849,
       "precision": "exact",
       "about": "澜沧江峡谷里的渡口村子，名字来自过江用的溜索。",
-      "then_now": "赖耀彩建桥以前，人货都挂在溜索上过江；吊桥建起后马帮可以直接过江。",
+      "then_now": "从前人货过江全靠溜索。丽江商人赖耀彩 1946 年发起修建铁索桥，1948 年建成，名普渡桥；1966 年旁边又建了新桥。",
       "visits": [
         {
           "chapter": 11,
@@ -4097,7 +4116,7 @@ window.BOOK_DATA["chama-gudao"] = {
       "lng": 98.7212,
       "precision": "exact",
       "about": "澜沧江西侧的小村，是上山的起点。",
-      "then_now": "马帮时代在此离开江边爬山；今天这一带仍属德钦县佛山乡，再往西的山路通向西藏。",
+      "then_now": "今天仍属德钦县佛山乡。",
       "visits": [
         {
           "chapter": 11,
@@ -4113,7 +4132,7 @@ window.BOOK_DATA["chama-gudao"] = {
       "lng": 98.6133,
       "precision": "exact",
       "about": "梅里雪山山脊上的垭口，俗称雪垭垭，地图上写作说拉。书中记海拔 5000 米以上，通行资料一般记作 4800 多米。",
-      "then_now": "马帮时代是进藏的一道天堑，冰雪封山时难以通行；今天它是梅里雪山外转经的徒步路线上的垭口。",
+      "then_now": "今天这里是梅里雪山外转经路线上的垭口，来往的多是转经人和徒步者。",
       "visits": [
         {
           "chapter": 11,
@@ -4129,7 +4148,7 @@ window.BOOK_DATA["chama-gudao"] = {
       "lng": 98.5077,
       "precision": "exact",
       "about": "玉曲河谷里的藏族村庄，今写作甲朗。",
-      "then_now": "马帮时代是翻过雪山后的第一个村子；今天是碧土乡的一个村。",
+      "then_now": "今天是左贡县碧土乡的一个村。",
       "visits": [
         {
           "chapter": 11,
@@ -4145,7 +4164,7 @@ window.BOOK_DATA["chama-gudao"] = {
       "lng": 98.4652,
       "precision": "exact",
       "about": "玉曲边的乡镇。",
-      "then_now": "马帮时代是个岔路口；今天丙中洛经察瓦龙到左贡的公路从这一带经过。",
+      "then_now": "今天丙中洛经察瓦龙到左贡的公路从这一带经过。",
       "visits": [
         {
           "chapter": 11,
@@ -4161,7 +4180,7 @@ window.BOOK_DATA["chama-gudao"] = {
       "lng": 98.2309,
       "precision": "exact",
       "about": "玉曲河谷的小村，今写作觉马。",
-      "then_now": "马帮时代只有沿玉曲的驮道；今天有省道沿河谷经过。",
+      "then_now": "今天有省道沿河谷经过。",
       "visits": [
         {
           "chapter": 11,
@@ -4177,7 +4196,7 @@ window.BOOK_DATA["chama-gudao"] = {
       "lng": 98.1016,
       "precision": "exact",
       "about": "玉曲河谷里的镇，旧时是四条路的交会处。",
-      "then_now": "当年是藏地的边防和收税重地；今天是左贡县的一个镇，丙察左公路经过。",
+      "then_now": "今天是左贡县的一个镇，丙察左公路经过。",
       "visits": [
         {
           "chapter": 11,
@@ -4210,7 +4229,7 @@ window.BOOK_DATA["chama-gudao"] = {
       "lng": 97.6308,
       "precision": "exact",
       "about": "玉曲上游的河谷集镇。",
-      "then_now": "马帮时代是上邦达草原前的一站；今天是左贡县的田妥镇，318 国道经过。",
+      "then_now": "今天是左贡县的田妥镇，318 国道经过。",
       "visits": [
         {
           "chapter": 11,
@@ -4227,7 +4246,7 @@ window.BOOK_DATA["chama-gudao"] = {
       "lng": 97.2925,
       "precision": "exact",
       "about": "高原大草场上的路口，马帮叫这片草场“长草坝”。",
-      "then_now": "马帮时代是牲口吃草歇脚、分路的地方；邦达机场 1990 年代中期在附近草原通航。",
+      "then_now": "邦达机场 1990 年代中期在附近草原通航。",
       "visits": [
         {
           "chapter": 11,
@@ -4244,7 +4263,7 @@ window.BOOK_DATA["chama-gudao"] = {
       "lng": 96.8413,
       "precision": "exact",
       "about": "邦达草原西北端的乡。",
-      "then_now": "马帮时代要赶着牲口走过长长的草场才到这里；今天 349 国道经过郭庆。",
+      "then_now": "今天 349 国道经过郭庆。",
       "visits": [
         {
           "chapter": 11,
@@ -4260,7 +4279,7 @@ window.BOOK_DATA["chama-gudao"] = {
       "lng": 96.45,
       "precision": "approx",
       "about": "书中记海拔 4800 米。查不到这个山口的坐标，按郭庆与马利之间的山脊估计。",
-      "then_now": "马帮时代是由草原下怒江的最后一座大山；今天的主要公路不从这里走。",
+      "then_now": "今天的主要公路不从这里走。",
       "visits": [
         {
           "chapter": 11,
@@ -4310,7 +4329,7 @@ window.BOOK_DATA["chama-gudao"] = {
       "lng": 97.4593,
       "precision": "exact",
       "about": "藏东南的河谷县城，气候温湿。",
-      "then_now": "马帮时代进出要翻山步行；1959 年然乌至察隅的公路建成，接上了川藏公路。",
+      "then_now": "20 世纪 50 年代修了然乌到察隅的公路。",
       "visits": [
         {
           "chapter": 11,
@@ -4327,7 +4346,7 @@ window.BOOK_DATA["chama-gudao"] = {
       "lng": 95.0178,
       "precision": "exact",
       "about": "波密县易贡湖一带的茶场。茶马古道并不经过这片林区。",
-      "then_now": "马帮年代这里由波密土王一带势力控制，少有商队进入；今天是西藏的产茶地。",
+      "then_now": "马帮年代这里由波密土王一带势力控制，少有商队进入。茶场 1960 年建场，1963 年从四川蒙顶山引种的茶树试种成功。",
       "visits": [
         {
           "chapter": 11,
@@ -4377,7 +4396,7 @@ window.BOOK_DATA["chama-gudao"] = {
       "lng": 96.161,
       "precision": "exact",
       "about": "伊洛瓦底江三角洲东侧的港口城市。",
-      "then_now": "20 世纪 40 年代是缅甸最大的港口，1948 年起为首都；2005 至 2006 年首都迁往内比都，仰光仍是最大城市。",
+      "then_now": "20 世纪 40 年代是缅甸最大的港口，1948 年起为首都；1989 年英文名由 Rangoon 改为 Yangon，2005 至 2006 年首都迁往内比都。",
       "visits": [
         {
           "chapter": 11,
@@ -4491,7 +4510,7 @@ window.BOOK_DATA["chama-gudao"] = {
       "lng": 90.6164,
       "precision": "exact",
       "about": "曲水与羊卓雍湖之间的山口，也写作甘巴拉，通行资料记海拔约 4790 米。",
-      "then_now": "马帮时代要盘山步行翻越；今天盘山公路直达山口，是看羊卓雍湖的地方。",
+      "then_now": "今天盘山公路直达山口，是看羊卓雍湖的地方。",
       "visits": [
         {
           "chapter": 12,
@@ -4524,7 +4543,7 @@ window.BOOK_DATA["chama-gudao"] = {
       "lng": 90.1738,
       "precision": "exact",
       "about": "浪卡子与江孜之间的高山口，旁有冰川。",
-      "then_now": "马帮时代是这条路上最高最冷的关口之一；今天公路翻越山口，路边就能望见冰川。",
+      "then_now": "今天公路翻越山口，路边就能望见冰川。",
       "visits": [
         {
           "chapter": 12,
@@ -4622,7 +4641,7 @@ window.BOOK_DATA["chama-gudao"] = {
       "lng": 89.36,
       "precision": "approx",
       "about": "卓木拉日峰下的高原湖泊，一带也设过驿站。图上取湖边一点。",
-      "then_now": "马帮时代沿湖边草滩赶路；今天公路绕湖而行，湖面随季节涨落。",
+      "then_now": "今天公路绕湖而行，湖面随季节涨落。",
       "visits": [
         {
           "chapter": 12,
@@ -4703,7 +4722,7 @@ window.BOOK_DATA["chama-gudao"] = {
       "lng": 88.7709,
       "precision": "exact",
       "about": "乃堆拉下山途中的村子，旁有高山湖泊。",
-      "then_now": "当年是山口下的歇脚点；2006 年边贸重开时，印度一侧的边贸市场就设在这里。",
+      "then_now": "2006 年边贸重开时，印度一侧的边贸市场以从古命名，实际设在更靠近山口的舍拉唐。",
       "visits": [
         {
           "chapter": 12,
@@ -4719,7 +4738,7 @@ window.BOOK_DATA["chama-gudao"] = {
       "lng": 88.6123,
       "precision": "exact",
       "about": "喜马拉雅南坡的山城。",
-      "then_now": "20 世纪 40 年代是锡金王国的都城；1975 年锡金并入印度后为锡金邦首府。",
+      "then_now": "20 世纪 40 年代是锡金王国的都城；1975 年起为印度锡金邦首府。",
       "visits": [
         {
           "chapter": 12,
@@ -4736,8 +4755,12 @@ window.BOOK_DATA["chama-gudao"] = {
       "lng": 88.8657,
       "precision": "exact",
       "about": "乃堆拉东南侧的另一处山口，地势较平缓，旧时通噶伦堡的商队多走它。",
-      "then_now": "20 世纪 40 年代是藏印贸易最忙的山口之一；1960 年代封闭至今。",
+      "then_now": "20 世纪 40 年代是藏印贸易的主要山口之一；1960 年代封闭至今。",
       "visits": [
+        {
+          "chapter": 11,
+          "text": "马帮从噶伦堡出发，经过锡金进藏。书里没有写明走哪个山口，图上按旧时商道多走的则利拉画。"
+        },
         {
           "chapter": 12,
           "text": "书中说从春丕走一天到则利拉山口，翻过去就是锡金。"
@@ -4753,7 +4776,7 @@ window.BOOK_DATA["chama-gudao"] = {
       "lng": 90.9772,
       "precision": "exact",
       "about": "雅鲁藏布江南岸的县城，拉萨的机场在其境内。",
-      "then_now": "马帮时代沿江走驿路；2021 年拉萨至林芝铁路通车，在贡嘎设站。",
+      "then_now": "2021 年拉萨至林芝铁路通车，在贡嘎设站。",
       "visits": [
         {
           "chapter": 12,
@@ -4770,7 +4793,7 @@ window.BOOK_DATA["chama-gudao"] = {
       "lng": 91.336,
       "precision": "exact",
       "about": "雅鲁藏布江南岸的河谷县城。",
-      "then_now": "马帮时代是沿江驿路上的一站；2021 年起拉林铁路在此设站。",
+      "then_now": "2021 年通车的拉萨至林芝铁路在扎囊设站。",
       "visits": [
         {
           "chapter": 12,
@@ -4804,7 +4827,7 @@ window.BOOK_DATA["chama-gudao"] = {
       "lng": 91.68,
       "precision": "exact",
       "about": "雅砻河支流上的古县城，藏王墓所在。",
-      "then_now": "马帮时代是由泽当去错那的途经地；今天写作琼结，藏王墓是全国重点文物保护单位。",
+      "then_now": "今天写作琼结，藏王墓是全国重点文物保护单位。",
       "visits": [
         {
           "chapter": 12,
@@ -4821,7 +4844,7 @@ window.BOOK_DATA["chama-gudao"] = {
       "lng": 92.2819,
       "precision": "exact",
       "about": "山南南部的镇。",
-      "then_now": "马帮时代是穷结和错那之间的歇脚处；今天 219 国道经过日当。",
+      "then_now": "今天 219 国道经过日当。",
       "visits": [
         {
           "chapter": 12,
@@ -4854,7 +4877,7 @@ window.BOOK_DATA["chama-gudao"] = {
       "lng": 89.26,
       "precision": "exact",
       "about": "年楚河中游的县城。",
-      "then_now": "马帮时代在年楚河谷的驿路上；今天拉萨至日喀则铁路在县境设有车站。",
+      "then_now": "今天 349 国道经过白朗。",
       "visits": [
         {
           "chapter": 12,
@@ -4922,7 +4945,7 @@ window.BOOK_DATA["chama-gudao"] = {
       "lng": 86.6097,
       "precision": "exact",
       "about": "定日盆地西部的老镇。",
-      "then_now": "马帮时代是后藏西路的大岔口；今天仍叫老定日，公路由此分向珠峰和边境。",
+      "then_now": "今天仍叫老定日，公路由此分向珠峰和边境。",
       "visits": [
         {
           "chapter": 12,
@@ -4938,7 +4961,7 @@ window.BOOK_DATA["chama-gudao"] = {
       "lng": 86.1677,
       "precision": "exact",
       "about": "今常称通拉山口，海拔 5100 米上下。",
-      "then_now": "马帮时代人畜步行翻越；今天中尼公路经过这里。",
+      "then_now": "今天中尼公路经过这里。",
       "visits": [
         {
           "chapter": 12,
@@ -4954,7 +4977,7 @@ window.BOOK_DATA["chama-gudao"] = {
       "lng": 85.98,
       "precision": "exact",
       "about": "通往尼泊尔的峡谷口上的县城。",
-      "then_now": "马帮时代是出境前的大站；1967 年中尼公路建成通车后改走汽车。",
+      "then_now": "1967 年中尼公路建成通车后改走汽车。",
       "visits": [
         {
           "chapter": 12,
@@ -5004,7 +5027,7 @@ window.BOOK_DATA["chama-gudao"] = {
       "lng": 85.3276,
       "precision": "exact",
       "about": "喜马拉雅南坡的河谷镇，历来是藏尼通道。",
-      "then_now": "马帮时代靠山路往来；2014 年底吉隆口岸扩大开放，2025 年口岸桥梁被洪水冲毁后，2026 年初靠便桥恢复通关。",
+      "then_now": "2014 年底吉隆口岸扩大开放；2025 年 7 月口岸桥梁被洪水冲毁，2026 年 1 月靠临时便桥恢复通关，同年 8 月又遭特大泥石流，口岸严重损毁。",
       "visits": [
         {
           "chapter": 12,
@@ -5054,7 +5077,7 @@ window.BOOK_DATA["chama-gudao"] = {
       "lng": 82.4374,
       "precision": "exact",
       "about": "日喀则与阿里之间的分界山口。",
-      "then_now": "马帮和朝圣者步行翻越；今天 219 国道经过山口。",
+      "then_now": "今天 219 国道经过山口。",
       "visits": [
         {
           "chapter": 12,
@@ -5070,7 +5093,7 @@ window.BOOK_DATA["chama-gudao"] = {
       "lng": 81.2857,
       "precision": "exact",
       "about": "神山冈仁波齐与圣湖之间的交通点，今写作巴嘎。",
-      "then_now": "马帮时代是朝圣者和商队的歇脚地；今天设镇，辖朝圣者集中的塔尔钦。",
+      "then_now": "今天设镇，辖朝圣者集中的塔尔钦。",
       "visits": [
         {
           "chapter": 12,
@@ -5126,6 +5149,38 @@ window.BOOK_DATA["chama-gudao"] = {
           "text": "书中说由拉孜、定日、定结向南，经陈塘过惹嘎拉山口可进尼泊尔东部。"
         }
       ]
+    },
+    "shangjiang": {
+      "name": "上江",
+      "name_original": "香格里拉市上江乡 Shangjiang",
+      "country": "CN",
+      "lat": 27.3753,
+      "lng": 99.6524,
+      "precision": "exact",
+      "visits": [
+        {
+          "chapter": 11,
+          "text": "从巨甸去中甸的一条路经上江翻山，这样走就不进维西。"
+        }
+      ],
+      "about": "金沙江东岸的河谷乡镇，与巨甸一带隔江相望。",
+      "then_now": "今天是香格里拉市的上江乡，仍以河谷农业为主。"
+    },
+    "xiaozhongdian": {
+      "name": "小中甸",
+      "name_original": "香格里拉市小中甸镇 Xiaozhongdian",
+      "country": "CN",
+      "lat": 27.5576,
+      "lng": 99.8123,
+      "precision": "exact",
+      "visits": [
+        {
+          "chapter": 11,
+          "text": "由上江翻山上到小中甸，再往北到中甸，与丽江来的路会合。"
+        }
+      ],
+      "about": "中甸坝子南面的高原草场和村镇。",
+      "then_now": "2023 年通车的丽江至香格里拉铁路在这里设站。"
     }
   },
   "countries": {
@@ -5143,20 +5198,20 @@ window.BOOK_DATA["chama-gudao"] = {
       "food": "掸邦出产稻米和茶叶，当地有腌茶叶拌菜的吃法。",
       "peoples": "商路经过的掸邦以掸族为主，掸族和云南的傣族语言相近。",
       "music": "掸族节庆常用长鼓和铓锣伴舞。",
-      "at_the_time": "20 世纪 40 年代前后缅甸先为英国属地，1942 年起被日军占领，战事打乱了过境运输；1948 年独立。"
+      "at_the_time": "20 世纪 40 年代前后缅甸先为英国属地，1942 年起被日军占领，1945 年盟军收复；战事打乱了过境运输。1948 年独立。"
     },
     "IN": {
       "name": "印度",
       "overview": "绕行茶路的后半段在印度：海轮到加尔各答登岸，北运至噶伦堡，再用马帮翻山进藏。西藏的羊毛也顺着这条通道外运。",
-      "food": "噶伦堡一带藏人、尼泊尔人、孟加拉人杂居，面食、米饭和酥油茶并见。",
+      "food": "噶伦堡一带藏人和尼泊尔人多，常见藏式的馍馍（包子）、面片和酥油茶，也有尼泊尔式的米饭配豆汤。",
       "peoples": "噶伦堡聚集着尼泊尔裔、绒巴（雷布查）、不丹和藏族等居民与商人。",
-      "music": "山城里尼泊尔族群的民歌和藏传佛教寺院的法乐都能听到。",
+      "music": "尼泊尔裔居民节庆时常用一种叫马达尔的手鼓伴唱民歌，藏传佛教寺院做法事时用长号和鼓钹。",
       "at_the_time": "20 世纪 40 年代印度处于英国统治末期，1947 年独立；滇缅公路中断后，经噶伦堡进藏的转运一度十分繁忙。"
     },
     "NP": {
       "name": "尼泊尔",
       "overview": "喜马拉雅南侧的邻国。由聂拉木、吉隆等地的山口和河谷，藏地的货物和行旅可通加德满都。",
-      "food": "米饭配豆汤是常见家常饭，山区和藏地一样吃糌粑、喝酥油茶。",
+      "food": "米饭配豆汤是常见家常饭，北部高山地区和藏地一样吃糌粑、喝酥油茶。",
       "peoples": "加德满都的尼瓦尔商人长期在拉萨经商，北部山区的夏尔巴人以善于负重贩运知名。",
       "music": "尼瓦尔人节庆有鼓钹合奏，山地民歌多配手鼓。",
       "at_the_time": "20 世纪 40 年代尼泊尔由拉纳家族掌权，拉萨有不少尼泊尔商号；1951 年拉纳统治结束。"
