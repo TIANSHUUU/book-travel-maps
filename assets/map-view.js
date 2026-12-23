@@ -33,6 +33,9 @@
   ];
   var COLORS = { route: '#d9480f', highlight: '#c2255c', muted: '#c9b8ae' };
   var LABEL_MIN_ZOOM = 6;
+  var LABEL_GAP = 1;
+  var LABEL_OFFSET = 6;
+  var LABEL_DISTANCE = LABEL_OFFSET + 6; // from dot to name: Leaflet adds a 6px margin
 
   function create(container, handlers) {
     var map = L.map(container, { worldCopyJump: true, zoomSnap: 0.5 }).setView([0, -70], 3);
@@ -55,8 +58,33 @@
     var routeLayer = L.layerGroup().addTo(map);
     var placeLayer = L.layerGroup().addTo(map);
 
+    var labels = []; // [{id, tooltip, inChapter}], most important first
+
+    // Shows the names that fit at this zoom; the others appear on zooming in.
+    // Names go to the right of their dot; the open chapter's may also go left.
     function updateLabels() {
-      container.classList.toggle('show-labels', map.getZoom() >= LABEL_MIN_ZOOM);
+      var show = map.getZoom() >= LABEL_MIN_ZOOM;
+      container.classList.toggle('show-labels', show);
+      if (!show) return;
+      var spots = BL.pickLabels(labels.map(function (l) {
+        var el = l.tooltip.getElement();
+        var w = el.offsetWidth;
+        var h = el.offsetHeight;
+        var at = map.latLngToLayerPoint(l.tooltip.getLatLng());
+        var boxes = [at.x + LABEL_DISTANCE, at.x - LABEL_DISTANCE - w].map(function (left) {
+          return { left: left, right: left + w, top: at.y, bottom: at.y + h };
+        });
+        return { id: l.id, boxes: l.inChapter ? boxes : boxes.slice(0, 1) };
+      }), LABEL_GAP);
+      labels.forEach(function (l) {
+        var direction = spots[l.id] === 1 ? 'left' : 'right';
+        if (l.tooltip.options.direction !== direction) {
+          l.tooltip.options.direction = direction;
+          l.tooltip.options.offset = [direction === 'left' ? -LABEL_OFFSET : LABEL_OFFSET, 0];
+          l.tooltip.update();
+        }
+        l.tooltip.getElement().classList.toggle('no-room', !(l.id in spots));
+      });
     }
     map.on('zoomend', updateLabels);
     updateLabels();
@@ -69,6 +97,7 @@
     function draw(book, progress, chapter) {
       routeLayer.clearLayers();
       placeLayer.clearLayers();
+      labels = [];
       if (!progress) return;
 
       BL.buildLegs(book, progress).forEach(function (leg) {
@@ -85,6 +114,7 @@
         }).addTo(routeLayer);
       });
 
+      var tooltips = {};
       var inChapter = chapter ? BL.chapterPlaceIds(book, chapter) : null;
       BL.visiblePlaceIds(book, progress).forEach(function (id) {
         var p = book.places[id];
@@ -92,16 +122,17 @@
           : (inChapter.indexOf(id) >= 0 ? COLORS.highlight : COLORS.muted);
         var label = document.createElement('span');
         label.textContent = p.name;
-        L.circleMarker([p.lat, p.lng], {
+        var marker = L.circleMarker([p.lat, p.lng], {
           radius: 5,
           color: color,
           weight: 2,
           fillColor: p.precision === 'approx' ? '#ffffff' : color,
           fillOpacity: 1
         })
-          .bindTooltip(label, { permanent: true, direction: 'right', offset: [6, 0], className: 'place-label' })
+          .bindTooltip(label, { permanent: true, direction: 'right', offset: [LABEL_OFFSET, 0], className: 'place-label' })
           .on('click', function () { handlers.onPlaceClick(id); })
           .addTo(placeLayer);
+        tooltips[id] = marker.getTooltip();
         // Larger invisible target so markers are easy to tap.
         L.circleMarker([p.lat, p.lng], {
           radius: 12,
@@ -112,6 +143,10 @@
           .on('click', function () { handlers.onPlaceClick(id); })
           .addTo(placeLayer);
       });
+      labels = BL.labelOrder(book, progress, chapter).map(function (id) {
+        return { id: id, tooltip: tooltips[id], inChapter: !!inChapter && inChapter.indexOf(id) >= 0 };
+      });
+      updateLabels();
     }
 
     function fitPlaces(book, ids) {

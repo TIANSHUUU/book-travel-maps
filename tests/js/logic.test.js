@@ -224,3 +224,40 @@ test('thenYear is the year the then-and-now texts look back to', () => {
   assert.equal(BL.thenYear({ travel_year: 1978 }), 1978);
   assert.equal(BL.thenYear({ travel_year: 2018, then_year: 1938 }), 1938);
 });
+
+const labelBook = {
+  chapters: [
+    { n: 1, stops: [{ place: 'village' }, { place: 'square' }, { place: 'city' }] },
+    { n: 2, stops: [{ place: 'station' }, { place: 'square' }] },
+    { n: 3, stops: [{ place: 'station' }, { place: 'later' }] }
+  ],
+  places: { village: {}, square: {}, city: { major: true }, station: {}, later: { major: true } }
+};
+
+test('labelOrder puts big cities first, then places visited in more chapters, then reading order', () => {
+  assert.deepEqual(BL.labelOrder(labelBook, 2, null), ['city', 'square', 'village', 'station']);
+});
+
+test('labelOrder puts the open chapter ahead of the rest, but not ahead of big cities', () => {
+  assert.deepEqual(BL.labelOrder(labelBook, 2, 2), ['city', 'square', 'station', 'village']);
+});
+
+test('labelOrder leaves out unread places and does not count unread visits', () => {
+  assert.deepEqual(BL.labelOrder(labelBook, 1, null), ['city', 'village', 'square']);
+});
+
+const labelBox = (left, top) => ({ left: left, top: top, right: left + 40, bottom: top + 16 });
+
+test('pickLabels keeps earlier labels and drops later ones that would cover them', () => {
+  const pick = (...spots) => BL.pickLabels(spots.map((s, i) => ({ id: 'abc'[i], boxes: [labelBox(...s)] })), 2);
+  assert.deepEqual(pick([0, 0], [30, 5], [60, 5]), { a: 0, c: 0 });
+  assert.deepEqual(pick([0, 0], [0, 17]), { a: 0 });
+  assert.deepEqual(pick([0, 0], [0, 18]), { a: 0, b: 0 });
+  assert.deepEqual(pick(), {});
+});
+
+test('pickLabels tries a label\'s other spots before dropping it', () => {
+  const taken = { id: 'a', boxes: [labelBox(0, 0)] };
+  assert.deepEqual(BL.pickLabels([taken, { id: 'b', boxes: [labelBox(10, 0), labelBox(-60, 0)] }], 2), { a: 0, b: 1 });
+  assert.deepEqual(BL.pickLabels([taken, { id: 'b', boxes: [labelBox(10, 0), labelBox(-20, 0)] }], 2), { a: 0 });
+});

@@ -776,6 +776,7 @@ window.BOOK_DATA["old-patagonian-express"] = {
       "lat": 42.3523,
       "lng": -71.0552,
       "precision": "exact",
+      "major": true,
       "visits": [
         {
           "chapter": 1,
@@ -827,6 +828,7 @@ window.BOOK_DATA["old-patagonian-express"] = {
       "lat": 41.4993,
       "lng": -81.6944,
       "precision": "exact",
+      "major": true,
       "visits": [
         {
           "chapter": 1,
@@ -860,6 +862,7 @@ window.BOOK_DATA["old-patagonian-express"] = {
       "lat": 41.8789,
       "lng": -87.6403,
       "precision": "exact",
+      "major": true,
       "visits": [
         {
           "chapter": 1,
@@ -997,6 +1000,7 @@ window.BOOK_DATA["old-patagonian-express"] = {
       "lat": 35.4676,
       "lng": -97.5164,
       "precision": "exact",
+      "major": true,
       "visits": [
         {
           "chapter": 2,
@@ -1063,6 +1067,7 @@ window.BOOK_DATA["old-patagonian-express"] = {
       "lat": 32.7555,
       "lng": -97.3308,
       "precision": "exact",
+      "major": true,
       "visits": [
         {
           "chapter": 2,
@@ -1130,6 +1135,7 @@ window.BOOK_DATA["old-patagonian-express"] = {
       "lat": 22.1565,
       "lng": -100.9855,
       "precision": "exact",
+      "major": true,
       "visits": [
         {
           "chapter": 3,
@@ -1147,6 +1153,7 @@ window.BOOK_DATA["old-patagonian-express"] = {
       "lat": 20.5888,
       "lng": -100.3899,
       "precision": "exact",
+      "major": true,
       "visits": [
         {
           "chapter": 3,
@@ -1181,6 +1188,7 @@ window.BOOK_DATA["old-patagonian-express"] = {
       "lat": 19.4326,
       "lng": -99.1332,
       "precision": "exact",
+      "major": true,
       "visits": [
         {
           "chapter": 3,
@@ -1202,6 +1210,7 @@ window.BOOK_DATA["old-patagonian-express"] = {
       "lat": 19.1738,
       "lng": -96.1342,
       "precision": "exact",
+      "major": true,
       "visits": [
         {
           "chapter": 4,
@@ -1429,6 +1438,7 @@ window.BOOK_DATA["old-patagonian-express"] = {
       "lat": 14.6349,
       "lng": -90.5069,
       "precision": "exact",
+      "major": true,
       "visits": [
         {
           "chapter": 6,
@@ -1614,6 +1624,7 @@ window.BOOK_DATA["old-patagonian-express"] = {
       "lat": 13.6989,
       "lng": -89.1914,
       "precision": "exact",
+      "major": true,
       "visits": [
         {
           "chapter": 8,
@@ -1683,6 +1694,7 @@ window.BOOK_DATA["old-patagonian-express"] = {
       "lat": 9.9341,
       "lng": -84.0877,
       "precision": "exact",
+      "major": true,
       "visits": [
         {
           "chapter": 10,
@@ -1867,6 +1879,7 @@ window.BOOK_DATA["old-patagonian-express"] = {
       "lat": 8.9824,
       "lng": -79.5199,
       "precision": "exact",
+      "major": true,
       "visits": [
         {
           "chapter": 12,
@@ -1996,6 +2009,7 @@ window.BOOK_DATA["old-patagonian-express"] = {
       "lat": 9.3592,
       "lng": -79.9014,
       "precision": "exact",
+      "major": true,
       "visits": [
         {
           "chapter": 12,
@@ -2013,6 +2027,7 @@ window.BOOK_DATA["old-patagonian-express"] = {
       "lat": 10.9639,
       "lng": -74.7964,
       "precision": "exact",
+      "major": true,
       "visits": [
         {
           "chapter": 13,
@@ -2030,6 +2045,7 @@ window.BOOK_DATA["old-patagonian-express"] = {
       "lat": 10.4236,
       "lng": -75.5513,
       "precision": "exact",
+      "major": true,
       "visits": [
         {
           "chapter": 13,
@@ -2047,6 +2063,7 @@ window.BOOK_DATA["old-patagonian-express"] = {
       "lat": 11.2408,
       "lng": -74.199,
       "precision": "exact",
+      "major": true,
       "visits": [
         {
           "chapter": 13,
@@ -2113,6 +2130,7 @@ window.BOOK_DATA["old-patagonian-express"] = {
       "lat": 4.6097,
       "lng": -74.0817,
       "precision": "exact",
+      "major": true,
       "visits": [
         {
           "chapter": 13,
@@ -2265,6 +2283,7 @@ window.BOOK_DATA["old-patagonian-express"] = {
       "lat": 3.4516,
       "lng": -76.532,
       "precision": "exact",
+      "major": true,
       "visits": [
         {
           "chapter": 14,
@@ -2282,6 +2301,7 @@ window.BOOK_DATA["old-patagonian-express"] = {
       "lat": -0.1807,
       "lng": -78.4678,
       "precision": "exact",
+      "major": true,
       "visits": [
         {
           "chapter": 15,
@@ -2299,6 +2319,7 @@ window.BOOK_DATA["old-patagonian-express"] = {
       "lat": -2.1709,
       "lng": -79.9224,
       "precision": "exact",
+      "major": true,
       "visits": [
         {
           "chapter": 15,
@@ -2316,6 +2337,7 @@ window.BOOK_DATA["old-patagonian-express"] = {
       "lat": -12.0453,
       "lng": -77.0311,
       "precision": "exact",
+      "major": true,
       "visits": [
         {
           "chapter": 16,
@@ -2383,6 +2405,7 @@ window.BOOK_DATA["old-patagonian-express"] = {
       "lat": -13.5167,
       "lng": -71.9786,
       "precision": "exact",
+      "major": true,
       "visits": [
         {
           "chapter": 17,
@@ -2488,6 +2511,7 @@ window.BOOK_DATA["old-patagonian-express"] = {
       "lat": -16.4955,
       "lng": -68.1336,
       "precision": "exact",
+      "major": true,
       "visits": [
         {
           "chapter": 18,
@@ -2656,6 +2680,7 @@ window.BOOK_DATA["old-patagonian-express"] = {
       "lat": -24.1852,
       "lng": -65.2995,
       "precision": "exact",
+      "major": true,
       "visits": [
         {
           "chapter": 18,
@@ -2689,6 +2714,7 @@ window.BOOK_DATA["old-patagonian-express"] = {
       "lat": -26.8303,
       "lng": -65.2038,
       "precision": "exact",
+      "major": true,
       "visits": [
         {
           "chapter": 18,
@@ -2723,6 +2749,7 @@ window.BOOK_DATA["old-patagonian-express"] = {
       "lat": -32.9468,
       "lng": -60.6393,
       "precision": "exact",
+      "major": true,
       "visits": [
         {
           "chapter": 19,
@@ -2772,6 +2799,7 @@ window.BOOK_DATA["old-patagonian-express"] = {
       "lat": -34.6037,
       "lng": -58.3816,
       "precision": "exact",
+      "major": true,
       "visits": [
         {
           "chapter": 19,

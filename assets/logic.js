@@ -96,6 +96,48 @@
     return unique(ids);
   }
 
+  // Which place names win when there is no room for all of them: big cities
+  // ("major" places), then the open chapter's places, then places visited in
+  // more of the chapters read so far, then reading order.
+  function labelOrder(book, progress, chapter) {
+    var inChapter = chapter ? chapterPlaceIds(book, chapter) : [];
+    return visiblePlaceIds(book, progress).map(function (id, i) {
+      return {
+        id: id,
+        major: book.places[id].major ? 1 : 0,
+        inChapter: inChapter.indexOf(id) >= 0 ? 1 : 0,
+        visits: chaptersOfPlace(book, id, progress).length,
+        i: i
+      };
+    }).sort(function (a, b) {
+      return b.major - a.major || b.inChapter - a.inChapter || b.visits - a.visits || a.i - b.i;
+    }).map(function (p) { return p.id; });
+  }
+
+  // labels: [{id, boxes}], most important first; boxes are the spots where the
+  // name may go, best first. Returns {id: index of its box} for the names that
+  // fit without covering an earlier one, at least gap pixels apart.
+  function pickLabels(labels, gap) {
+    var taken = [];
+    var spots = {};
+    function free(b) {
+      return !taken.some(function (t) {
+        return b.left < t.right + gap && b.right > t.left - gap &&
+          b.top < t.bottom + gap && b.bottom > t.top - gap;
+      });
+    }
+    labels.forEach(function (label) {
+      for (var i = 0; i < label.boxes.length; i++) {
+        if (free(label.boxes[i])) {
+          taken.push(label.boxes[i]);
+          spots[label.id] = i;
+          return;
+        }
+      }
+    });
+    return spots;
+  }
+
   // A book may be split into parts (its own sections, such as seasons), each
   // given by its first chapter. The subtitle of an unread part stays hidden.
   function bookParts(book, progress) {
@@ -276,6 +318,8 @@
     visibleVisits: visibleVisits,
     visibleCountryCodes: visibleCountryCodes,
     chapterPlaceIds: chapterPlaceIds,
+    labelOrder: labelOrder,
+    pickLabels: pickLabels,
     bookParts: bookParts,
     partIndex: partIndex,
     openPartsAfter: openPartsAfter,

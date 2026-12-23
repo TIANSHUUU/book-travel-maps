@@ -75,6 +75,7 @@ button:focus-visible, a:focus-visible, input:focus-visible { outline: 2px solid 
 .leaflet-tooltip.place-label { display: none; padding: 0 0 0 2px; border: 0; background: transparent; box-shadow: none; color: var(--ink); font-size: 12px; font-weight: 600; text-shadow: 0 0 3px #fff, 0 0 3px #fff, 0 0 3px #fff; }
 .leaflet-tooltip.place-label::before { display: none; }
 .show-labels .leaflet-tooltip.place-label { display: block; }
+.leaflet-tooltip.place-label.no-room { visibility: hidden; }
 
 @media (max-width: 760px) {
   .layout { flex-direction: column; height: 100vh; height: 100dvh; }

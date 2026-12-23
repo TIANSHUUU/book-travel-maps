@@ -787,6 +787,7 @@ window.BOOK_DATA["shuibaiyi-fengtuji"] = {
       "lat": 25.0389,
       "lng": 102.7183,
       "precision": "exact",
+      "major": true,
       "visits": [
         {
           "chapter": 1,
@@ -1058,6 +1059,7 @@ window.BOOK_DATA["shuibaiyi-fengtuji"] = {
       "lat": 22.7896,
       "lng": 100.9758,
       "precision": "exact",
+      "major": true,
       "visits": [
         {
           "chapter": 15,
@@ -1096,6 +1098,7 @@ window.BOOK_DATA["shuibaiyi-fengtuji"] = {
       "lat": 22.0077,
       "lng": 100.8021,
       "precision": "approx",
+      "major": true,
       "visits": [
         {
           "chapter": 18,

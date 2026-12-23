@@ -1033,6 +1033,7 @@ window.BOOK_DATA["chongzou"] = {
       "lat": 28.1987,
       "lng": 112.9708,
       "precision": "exact",
+      "major": true,
       "visits": [
         {
           "chapter": 2,
@@ -1305,6 +1306,7 @@ window.BOOK_DATA["chongzou"] = {
       "lat": 28.5938,
       "lng": 112.344,
       "precision": "approx",
+      "major": true,
       "visits": [
         {
           "chapter": 8,
@@ -1391,6 +1393,7 @@ window.BOOK_DATA["chongzou"] = {
       "lat": 29.0317,
       "lng": 111.6987,
       "precision": "exact",
+      "major": true,
       "visits": [
         {
           "chapter": 10,
@@ -1952,6 +1955,7 @@ window.BOOK_DATA["chongzou"] = {
       "lat": 27.5607,
       "lng": 109.9633,
       "precision": "approx",
+      "major": true,
       "visits": [
         {
           "chapter": 19,
@@ -2622,6 +2626,7 @@ window.BOOK_DATA["chongzou"] = {
       "lat": 26.571,
       "lng": 107.977,
       "precision": "exact",
+      "major": true,
       "about": "黔东南苗族侗族自治州的首府，清水江上游一带的中心城市。",
       "then_now": "1938年湘黔公路走西北面的炉山，不经过今天的凯里市区；后来修建的湘黔铁路（今沪昆铁路的一段）经过这里。",
       "wiki": "https://zh.wikipedia.org/wiki/凯里市",
@@ -2708,6 +2713,7 @@ window.BOOK_DATA["chongzou"] = {
       "lat": 26.5794,
       "lng": 106.7078,
       "precision": "exact",
+      "major": true,
       "visits": [
         {
           "chapter": 28,
@@ -2790,6 +2796,7 @@ window.BOOK_DATA["chongzou"] = {
       "lat": 26.2536,
       "lng": 105.94,
       "precision": "exact",
+      "major": true,
       "visits": [
         {
           "chapter": 29,
@@ -3386,6 +3393,7 @@ window.BOOK_DATA["chongzou"] = {
       "lat": 25.4904,
       "lng": 103.7932,
       "precision": "exact",
+      "major": true,
       "visits": [
         {
           "chapter": 37,
@@ -3673,6 +3681,7 @@ window.BOOK_DATA["chongzou"] = {
       "lat": 25.0592,
       "lng": 102.6957,
       "precision": "exact",
+      "major": true,
       "visits": [
         {
           "chapter": 40,

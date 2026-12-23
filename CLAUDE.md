@@ -92,6 +92,7 @@ python3 -m http.server 8765 --bind 127.0.0.1
    ```
    `from` 是这一部的第一章，第一部必须从 1 开始；`subtitle` 可以不写。用 `load_book` / `save_book` 加，`check_book` 会检查。
    旅行年份和“今昔”要回看的年份不同（比如《重走》2018 年重走 1938 年的路线），加可选的 `"then_year": 1938`：地点卡片和国家页会显示“1938 年与今天”“1938 年前后的时局”。没有就用 `travel_year`。
+   大城市加可选的 `"major": true`（写作时先不管，全书写完后统一标，每本十来处到二十几处）：地图上放不下所有地名时，优先显示它们。书里没有城市本身这个点时，标城里最有代表性的一处（《重走》的昆明标在西南联大旧址）。
 4. **上书架**：前两章做完后，在 `books/catalog.js` 里加一条：
    - 必填：`id`、`title`、`original_title`（没有就写空字符串）、`author`、`travel_year`、`region`（地区，用顿号隔开）。
    - 主页的中英双语车票还要：`title_en`、`author_en`、`region_en`；中文书可以加拼音 `subtitle_en`；车票上的起止地名 `from`、`to`、`from_en`、`to_en`，用有代表性的地名，不一定是第一站和最后一站。
@@ -201,6 +202,10 @@ python3 -m http.server 8765 --bind 127.0.0.1
 - **地图页的目录**：
   - 书有 `parts` 时按部折叠：默认只展开正在读的那一部，读进下一部时自动换；没读到的部只显示标题和章号，副标题读到了才出现（防剧透）。没有 `parts` 的书照旧一章一行。
   - 长章名在“：”“，”“——”和句中的“！”“？”后面断行（`assets/logic.js` 的 `titleChunks`），改章名或侧栏宽度后要看一遍断行。
+- **地图上的地名**：
+  - 放大到 6 级以上才显示，而且只显示互不遮挡的；其余的放大后出现，圆点始终都在、都能点。
+  - 先后顺序在 `assets/logic.js` 的 `labelOrder`：大城市（`major`），正在看的章节的地点，去过的章数多的，书中先出现的。
+  - 名字默认放在圆点右边；正在看的章节的地点，右边放不下时可以放左边（`assets/map-view.js` 的 `updateLabels`）。没有左边这一条，会有章节一个本章地名都不剩。
 - **底图**：简洁为 Esri 街道图（CARTO 现在需要 API key），地形为 OpenTopoMap，卫星为 Esri 影像，地址都在 `assets/map-view.js` 的 `BASEMAPS` 里。版权声明是底图服务的使用条件，任何布局都不能挡住它：窄屏下的地点卡片会自动停在它上方。
 - **设计文档**：`docs/superpowers/specs/2026-12-20-book-travel-maps-design.md`，是整体设计和数据格式的来源。
 

@@ -74,6 +74,15 @@ class CheckTest(unittest.TestCase):
             book["then_year"] = bad
             self.assertError(book, "then_year must be a whole number")
 
+    def test_major_is_optional_and_must_be_true(self):
+        book = valid_book()
+        place = next(iter(book["places"].values()))
+        place["major"] = True
+        self.assertEqual(self.errors_of(book), [])
+        for bad in (False, 1, "yes", None):
+            place["major"] = bad
+            self.assertError(book, "major must be true")
+
     def test_parts_are_optional_and_may_have_a_subtitle(self):
         book = valid_book()
         book["parts"] = [{"title": "上", "subtitle": "去程", "from": 1}, {"title": "下", "from": 2}]

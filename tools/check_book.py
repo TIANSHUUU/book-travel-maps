@@ -157,6 +157,8 @@ def check_book(book, bboxes):
             err("%s: precision must be exact or approx" % where)
         if "wiki" in p and not (isinstance(p["wiki"], str) and p["wiki"].startswith("https://")):
             err("%s: wiki must be an https:// link" % where)
+        if "major" in p and p["major"] is not True:
+            err("%s: major must be true (leave it out otherwise)" % where)
         if not appears:
             err("%s: not used in any chapter's stops" % where)
         visits = p.get("visits")
