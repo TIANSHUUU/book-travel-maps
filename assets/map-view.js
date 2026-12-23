@@ -38,7 +38,8 @@
   var LABEL_DISTANCE = LABEL_OFFSET + 6; // from dot to name: Leaflet adds a 6px margin
 
   function create(container, handlers) {
-    var map = L.map(container, { worldCopyJump: true, zoomSnap: 0.5 }).setView([0, -70], 3);
+    // No view yet: the first fitPlaces sets it, so call that before draw.
+    var map = L.map(container, { worldCopyJump: true, zoomSnap: 0.5 });
     var baseLayers = {};
     var tileErrorReported = false;
     BASEMAPS.forEach(function (b, i) {
@@ -151,6 +152,7 @@
 
     function fitPlaces(book, ids) {
       if (!ids.length) return;
+      map.invalidateSize({ pan: false }); // the sidebar may have changed the map's height
       var pts = ids.map(function (id) { return latlng(book, id); });
       if (pts.length === 1) {
         map.setView(pts[0], 8);

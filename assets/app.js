@@ -78,12 +78,17 @@
     });
     state.progress = BL.clampProgress(loadProgress(book.id), book.chapters.length);
     state.openParts = BL.openPartsAfter(book, [], null, state.progress);
-    render();
+    // On narrow screens the sidebar decides the map's height, so it goes first.
+    renderSidebar();
     fitAll();
+    render();
   }
 
+  // Before a progress is chosen nothing is drawn; the map only frames the
+  // region the whole book covers.
   function fitAll() {
-    if (state.progress) mapView.fitPlaces(state.book, BL.visiblePlaceIds(state.book, state.progress));
+    var n = state.progress || state.book.chapters.length;
+    mapView.fitPlaces(state.book, BL.visiblePlaceIds(state.book, n));
   }
 
   function setProgress(n) {
