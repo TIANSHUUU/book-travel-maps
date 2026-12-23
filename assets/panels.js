@@ -105,7 +105,7 @@
       button('part-head', null, function () { h.onPart(i); });
     head.appendChild(el('span', 'part-title serif', part.title));
     head.appendChild(el('span', 'part-range',
-      chapterRange(part.from, part.to) + ' 章' + (part.unread ? ' · 未读' : '')));
+      chapterRange(part.from, part.to) + ' 章' + (part.unread ? '未读' : '')));
     if (part.subtitle) head.appendChild(el('span', 'part-subtitle', part.subtitle));
     li.appendChild(head);
     if (part.unread) return li;

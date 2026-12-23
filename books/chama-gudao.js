@@ -1831,7 +1831,8 @@ window.BOOK_DATA["chama-gudao"] = {
           "chapter": 31,
           "text": "曾主动请缨、1929 年经康区进藏的刘曼卿，后来还想从云南去拉萨。其《康藏轺征续记》写道，离开丽江往西，爬过陡峻山路走了三天，面前豁然现出大片草场、成群牛羊和四处支起的帐篷，中甸县城宛如世外桃源。书中还说，20 世纪 40 年代初一架迷路的美军运输机在中甸迫降，机身折断，两名飞行员由藏族群众和喇嘛救出，辗转抵达昆明。"
         }
-      ]
+      ],
+      "major": true
     },
     "deqin": {
       "name": "德钦",
@@ -1868,7 +1869,8 @@ window.BOOK_DATA["chama-gudao"] = {
           "chapter": 27,
           "text": "书中说德钦人受往来香客影响，宗教气氛较浓；当地藏族农忙后常举家转山，回来带一根五节或七节的青竹杖，捆在家中柱子上记功德。"
         }
-      ]
+      ],
+      "major": true
     },
     "kunming": {
       "name": "昆明",
@@ -1889,7 +1891,8 @@ window.BOOK_DATA["chama-gudao"] = {
           "chapter": 14,
           "text": "书中引汪曾祺的回忆：抗战时他在西南联大，大西门外有一条古驿道，常见驮着盐巴、碗糖的马帮走过，马锅头套着白羊皮背心。"
         }
-      ]
+      ],
+      "major": true
     },
     "kanuo": {
       "name": "卡若遗址",
@@ -2014,7 +2017,8 @@ window.BOOK_DATA["chama-gudao"] = {
           "chapter": 25,
           "text": "南诏、大理国时密教盛行。书中举 898 年的《南诏史画卷》和 1180 年张胜温所画长卷为证，并引学者看法，认为这里的密教来自吐蕃。"
         }
-      ]
+      ],
+      "major": true
     },
     "baoshan": {
       "name": "保山",
@@ -2092,7 +2096,8 @@ window.BOOK_DATA["chama-gudao"] = {
           "chapter": 20,
           "text": "作者 1990 年第一次到康定就喜欢上这里，后来多次再访。书中说 1693 年康定已销茶 986 万斤，最多的年份达 1230 万斤；1930 年康定还设厂铸造“四川藏洋”。藏商买下茶叶后，由缝茶工改用生牛皮重新包装，再由藏族妇女背到城门口交给驮队。"
         }
-      ]
+      ],
+      "major": true
     },
     "lijiang": {
       "name": "丽江",
@@ -2137,7 +2142,8 @@ window.BOOK_DATA["chama-gudao"] = {
           "chapter": 26,
           "text": "书中说清康熙至道光的约 180 年里，丽江境内先后建起噶举派十三大寺，福国、文峰、指云、普济、玉峰五寺的建筑兼有汉、纳西、白族风格。"
         }
-      ]
+      ],
+      "major": true
     },
     "wenfengsi": {
       "name": "文峰寺",
@@ -2323,7 +2329,8 @@ window.BOOK_DATA["chama-gudao"] = {
           "chapter": 13,
           "text": "书中说人力比畜力便宜，川藏路上的茶便靠人背。白俄人顾彼得 1939 年由雅安步行到打箭炉，雇背夫同行，他记下背夫年复一年往返两地，有人倒在路边也无人过问。"
         }
-      ]
+      ],
+      "major": true
     },
     "shencun": {
       "name": "沈村",
@@ -2501,7 +2508,8 @@ window.BOOK_DATA["chama-gudao"] = {
           "chapter": 11,
           "text": "易武来的茶驮经普文到达思茅。"
         }
-      ]
+      ],
+      "major": true
     },
     "yiwu": {
       "name": "易武",
@@ -2526,7 +2534,8 @@ window.BOOK_DATA["chama-gudao"] = {
           "chapter": 18,
           "text": "作者 1992 年和 2004 年两次到易武，找老镇长张毅讲茶事；张毅说，光绪时这片茶山有 78 寨、6.3 万人。书中记民国初年六大茶山共 38 家茶号，易武占了 21 家；抗战断了销路，茶业长期不振，1990 年代中期私人茶坊重新出现，据不完全统计，2018 年底镇上本土的茶企、茶庄和作坊注册了 63 家。"
         }
-      ]
+      ],
+      "major": true
     },
     "yibang": {
       "name": "倚邦",
@@ -2766,7 +2775,8 @@ window.BOOK_DATA["chama-gudao"] = {
           "chapter": 32,
           "text": "1954 年 12 月 25 日，青藏公路和川藏公路同时通车到拉萨，此后新的交通线陆续修通，马帮古道渐渐失去用处。书中配图说明记，作者 1993 年独自骑自行车进藏考察，在两路纪念碑前留影。"
         }
-      ]
+      ],
+      "major": true
     },
     "xian": {
       "name": "西安",
@@ -2783,7 +2793,8 @@ window.BOOK_DATA["chama-gudao"] = {
           "text": "唐代的唐蕃古道以长安为起点，向西经陕西、甘肃、青海通往拉萨，是吐蕃王朝时期汉藏之间最主要的通道。"
         }
       ],
-      "wiki": "https://zh.wikipedia.org/wiki/西安市"
+      "wiki": "https://zh.wikipedia.org/wiki/西安市",
+      "major": true
     },
     "xianyang": {
       "name": "咸阳",
@@ -2885,7 +2896,8 @@ window.BOOK_DATA["chama-gudao"] = {
           "text": "唐蕃古道到西宁的另一种走法是经兰州。"
         }
       ],
-      "wiki": "https://zh.wikipedia.org/wiki/兰州市"
+      "wiki": "https://zh.wikipedia.org/wiki/兰州市",
+      "major": true
     },
     "xining": {
       "name": "西宁",
@@ -2902,7 +2914,8 @@ window.BOOK_DATA["chama-gudao"] = {
           "text": "唐蕃古道由此西行南下。书中提到 1720 年清军分路进藏，平逆将军延信一路从西宁南下走北路，行进艰难迟缓。"
         }
       ],
-      "wiki": "https://zh.wikipedia.org/wiki/西宁市"
+      "wiki": "https://zh.wikipedia.org/wiki/西宁市",
+      "major": true
     },
     "riyueshan": {
       "name": "日月山",
@@ -2970,7 +2983,8 @@ window.BOOK_DATA["chama-gudao"] = {
           "text": "唐蕃古道到玉树结古后分成两路：一路西行翻唐古拉山去拉萨，一路向南经囊谦、类乌齐进藏。书中说后一方向也可经今属四川的石渠、德格等地南下昌都。"
         }
       ],
-      "wiki": "https://zh.wikipedia.org/wiki/结古镇"
+      "wiki": "https://zh.wikipedia.org/wiki/结古镇",
+      "major": true
     },
     "chawula": {
       "name": "查午拉山口",
@@ -3024,7 +3038,8 @@ window.BOOK_DATA["chama-gudao"] = {
           "text": "昌都经丁青、索县来的道路到那曲，再经热振寺南下拉萨。"
         }
       ],
-      "wiki": "https://zh.wikipedia.org/wiki/那曲市"
+      "wiki": "https://zh.wikipedia.org/wiki/那曲市",
+      "major": true
     },
     "dangxiong": {
       "name": "当雄",
@@ -3241,7 +3256,8 @@ window.BOOK_DATA["chama-gudao"] = {
           "text": "书中说，清末民初昌都已有三百多家汉人后裔，按职业结成“三省会”等行帮组织。"
         }
       ],
-      "wiki": "https://zh.wikipedia.org/wiki/昌都市"
+      "wiki": "https://zh.wikipedia.org/wiki/昌都市",
+      "major": true
     },
     "batang": {
       "name": "巴塘",
@@ -3270,7 +3286,8 @@ window.BOOK_DATA["chama-gudao"] = {
           "text": "书中说木氏移民在金沙江流域开渠造田、种植红米，让巴塘有了“塞外江南”之称。"
         }
       ],
-      "wiki": "https://zh.wikipedia.org/wiki/巴塘县"
+      "wiki": "https://zh.wikipedia.org/wiki/巴塘县",
+      "major": true
     },
     "litang": {
       "name": "理塘",
@@ -3291,7 +3308,8 @@ window.BOOK_DATA["chama-gudao"] = {
           "text": "南线过雅江后翻雪山到高寒的理塘，再沿理塘河西南行。"
         }
       ],
-      "wiki": "https://zh.wikipedia.org/wiki/理塘县"
+      "wiki": "https://zh.wikipedia.org/wiki/理塘县",
+      "major": true
     },
     "lenggusi": {
       "name": "冷谷寺",
@@ -3779,7 +3797,8 @@ window.BOOK_DATA["chama-gudao"] = {
           "text": "北线到达雅砻江上游的甘孜，再经大金寺西行。"
         }
       ],
-      "wiki": "https://zh.wikipedia.org/wiki/甘孜县"
+      "wiki": "https://zh.wikipedia.org/wiki/甘孜县",
+      "major": true
     },
     "dajinsi": {
       "name": "大金寺",
@@ -5220,7 +5239,8 @@ window.BOOK_DATA["chama-gudao"] = {
           "text": "火车到仰光，茶货在此装海轮。"
         }
       ],
-      "wiki": "https://zh.wikipedia.org/wiki/仰光"
+      "wiki": "https://zh.wikipedia.org/wiki/仰光",
+      "major": true
     },
     "kolkata": {
       "name": "加尔各答",
@@ -5237,7 +5257,8 @@ window.BOOK_DATA["chama-gudao"] = {
           "text": "茶叶经印度洋运到加尔各答，再转往喜马拉雅山脚。"
         }
       ],
-      "wiki": "https://zh.wikipedia.org/wiki/加尔各答"
+      "wiki": "https://zh.wikipedia.org/wiki/加尔各答",
+      "major": true
     },
     "kalimpong": {
       "name": "噶伦堡",
@@ -5262,7 +5283,8 @@ window.BOOK_DATA["chama-gudao"] = {
           "text": "马丽华记述，北京商号办的货走水路：天津装船，绕经香港到加尔各答，转到噶伦堡后换牲口，再走近二十天进拉萨，前后约需三个月。"
         }
       ],
-      "wiki": "https://zh.wikipedia.org/wiki/卡林邦"
+      "wiki": "https://zh.wikipedia.org/wiki/卡林邦",
+      "major": true
     },
     "yadong": {
       "name": "亚东",
@@ -5387,7 +5409,8 @@ window.BOOK_DATA["chama-gudao"] = {
           "text": "到江孜，这里有白居寺和十万佛塔、宗山炮台，以贸易和羊毛制品知名。由此向南去帕里、亚东，向西去日喀则。"
         }
       ],
-      "wiki": "https://zh.wikipedia.org/wiki/江孜县"
+      "wiki": "https://zh.wikipedia.org/wiki/江孜县",
+      "major": true
     },
     "shaogang": {
       "name": "少康",
@@ -5722,7 +5745,8 @@ window.BOOK_DATA["chama-gudao"] = {
           "text": "到后藏中心日喀则，再往西去。"
         }
       ],
-      "wiki": "https://zh.wikipedia.org/wiki/日喀则市"
+      "wiki": "https://zh.wikipedia.org/wiki/日喀则市",
+      "major": true
     },
     "lazi": {
       "name": "拉孜",
@@ -5842,7 +5866,8 @@ window.BOOK_DATA["chama-gudao"] = {
           "text": "这条路的境外终点是尼泊尔首都加德满都。"
         }
       ],
-      "wiki": "https://zh.wikipedia.org/wiki/加德满都"
+      "wiki": "https://zh.wikipedia.org/wiki/加德满都",
+      "major": true
     },
     "jilong": {
       "name": "吉隆",
@@ -7138,5 +7163,43 @@ window.BOOK_DATA["chama-gudao"] = {
       "music": "尼瓦尔人节庆有鼓钹合奏，山地民歌多配手鼓。",
       "at_the_time": "20 世纪 40 年代尼泊尔由拉纳家族掌权，拉萨有不少尼泊尔商号；1951 年拉纳统治结束。"
     }
-  }
+  },
+  "parts": [
+    {
+      "title": "来自远古的回声",
+      "from": 1
+    },
+    {
+      "title": "茶叶千年入西藏",
+      "from": 5
+    },
+    {
+      "title": "茶马古道上青藏",
+      "from": 9
+    },
+    {
+      "title": "鲜活流动的血脉",
+      "from": 13
+    },
+    {
+      "title": "行走茶马古道的人们",
+      "from": 16
+    },
+    {
+      "title": "茶马古道的城镇",
+      "from": 18
+    },
+    {
+      "title": "民族文化走廊",
+      "from": 22
+    },
+    {
+      "title": "通往圣地的天梯",
+      "from": 25
+    },
+    {
+      "title": "茶马古道与香格里拉",
+      "from": 28
+    }
+  ]
 };

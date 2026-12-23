@@ -60,5 +60,22 @@ window.BOOK_CATALOG = [
     "to": "昆明",
     "from_en": "Changsha",
     "to_en": "Kunming"
+  },
+  {
+    "id": "chama-gudao",
+    "title": "茶马古道",
+    "original_title": "",
+    "title_en": "The Tea Horse Road",
+    "subtitle_en": "Chama Gudao",
+    "author": "李旭",
+    "author_en": "Li Xu",
+    "travel_year": 1990,
+    "travel_label": "1986–2019",
+    "region": "云南、四川、西藏",
+    "region_en": "Yunnan, Sichuan and Tibet",
+    "from": "易武",
+    "to": "拉萨",
+    "from_en": "Yiwu",
+    "to_en": "Lhasa"
   }
 ];
