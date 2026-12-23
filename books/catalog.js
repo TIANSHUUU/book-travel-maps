@@ -44,5 +44,21 @@ window.BOOK_CATALOG = [
     "to": "海伦娜",
     "from_en": "Cape Cod",
     "to_en": "Helena"
+  },
+  {
+    "id": "chongzou",
+    "title": "重走",
+    "original_title": "",
+    "title_en": "To the Finest School I Know",
+    "subtitle_en": "Chongzou",
+    "author": "杨潇",
+    "author_en": "Yang Xiao",
+    "travel_year": 2018,
+    "region": "湖南、贵州、云南",
+    "region_en": "Hunan, Guizhou and Yunnan",
+    "from": "长沙",
+    "to": "昆明",
+    "from_en": "Changsha",
+    "to_en": "Kunming"
   }
 ];
