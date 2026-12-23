@@ -180,7 +180,7 @@
       ['food', '饮食'],
       ['peoples', '民族与语言'],
       ['music', '音乐与节庆'],
-      ['at_the_time', BL.yearLabel(state.book.travel_year, 'at_the_time')]
+      ['at_the_time', BL.yearLabel(BL.thenYear(state.book), 'at_the_time')]
     ].forEach(function (field) {
       if (!c[field[0]]) return;
       panel.appendChild(el('h3', null, field[1]));
@@ -238,7 +238,7 @@
     });
     box.appendChild(el('h3', null, '这是个什么地方'));
     addParagraphs(box, p.about);
-    box.appendChild(el('h3', null, BL.yearLabel(state.book.travel_year, 'then_now')));
+    box.appendChild(el('h3', null, BL.yearLabel(BL.thenYear(state.book), 'then_now')));
     addParagraphs(box, p.then_now);
 
     var links = el('div', 'links');

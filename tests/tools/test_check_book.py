@@ -66,6 +66,14 @@ class CheckTest(unittest.TestCase):
         book["chapters"][0]["stops"].append({"place": "nowhere", "mode": "bus"})
         self.assertError(book, "'nowhere' is not in places")
 
+    def test_then_year_is_optional_and_must_be_a_whole_number(self):
+        book = valid_book()
+        book["then_year"] = 1938
+        self.assertEqual(self.errors_of(book), [])
+        for bad in ("1938", True, None):
+            book["then_year"] = bad
+            self.assertError(book, "then_year must be a whole number")
+
     def test_parts_are_optional_and_may_have_a_subtitle(self):
         book = valid_book()
         book["parts"] = [{"title": "上", "subtitle": "去程", "from": 1}, {"title": "下", "from": 2}]

@@ -216,3 +216,8 @@ test('titleChunks splits a title after a colon, comma or dash', () => {
   assert.deepEqual(BL.titleChunks('墨江'), ['墨江']);
   assert.deepEqual(BL.titleChunks('“你好，”他说——'), ['“你好，”他说——']);
 });
+
+test('thenYear is the year the then-and-now texts look back to', () => {
+  assert.equal(BL.thenYear({ travel_year: 1978 }), 1978);
+  assert.equal(BL.thenYear({ travel_year: 2018, then_year: 1938 }), 1938);
+});
