@@ -234,6 +234,11 @@ test('a book about a period can name it instead of giving years', () => {
   assert.equal(BL.travelLabel({}), '');
 });
 
+test('chapterUnit names what the book is divided into, 章 unless it says otherwise', () => {
+  assert.equal(BL.chapterUnit({}), '章');
+  assert.equal(BL.chapterUnit({ chapter_unit: '节' }), '节');
+});
+
 const labelBook = {
   chapters: [
     { n: 1, stops: [{ place: 'village' }, { place: 'square' }, { place: 'city' }] },

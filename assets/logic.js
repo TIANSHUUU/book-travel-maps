@@ -202,6 +202,12 @@
     return book.travel_label || (book.travel_year ? book.travel_year + ' 年旅行' : '');
   }
 
+  // What the numbered entries are called: 章, or 节 for a book whose own
+  // chapters are its parts.
+  function chapterUnit(book) {
+    return book.chapter_unit || '章';
+  }
+
   function yearLabel(year, kind) {
     var when = typeof year === 'string' ? year : (year ? year + ' 年' : '当年');
     return kind === 'at_the_time' ? when + '前后的时局' : when + '与今天';
@@ -332,6 +338,7 @@
     thenYear: thenYear,
     yearLabel: yearLabel,
     travelLabel: travelLabel,
+    chapterUnit: chapterUnit,
     googleMapsUrl: googleMapsUrl,
     wikiUrl: wikiUrl,
     paragraphs: paragraphs,

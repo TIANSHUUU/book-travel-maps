@@ -81,9 +81,10 @@
 
   function updateProgress(wrap, state) {
     var input = wrap.querySelector('input');
+    var unit = BL.chapterUnit(state.book);
     if (input.value !== String(state.progress)) input.value = String(state.progress);
     wrap.querySelector('label').textContent =
-      '读到第 ' + state.progress + ' 章（共 ' + state.book.chapters.length + ' 章）';
+      '读到第 ' + state.progress + ' ' + unit + '（共 ' + state.book.chapters.length + ' ' + unit + '）';
   }
 
   function renderChapterList(list, state, h) {
@@ -100,12 +101,13 @@
   // read yet share one line, and a part not reached yet is only a heading.
   function partItem(part, i, state, h) {
     var li = el('li', 'part');
+    var unit = BL.chapterUnit(state.book);
     var open = !part.unread && state.openParts.indexOf(i) >= 0;
     var head = part.unread ? el('div', 'part-head unread') :
       button('part-head', null, function () { h.onPart(i); });
     head.appendChild(el('span', 'part-title serif', part.title));
     head.appendChild(el('span', 'part-range',
-      chapterRange(part.from, part.to) + ' 章' + (part.unread ? '未读' : '')));
+      chapterRange(part.from, part.to) + ' ' + unit + (part.unread ? '未读' : '')));
     if (part.subtitle) head.appendChild(el('span', 'part-subtitle', part.subtitle));
     li.appendChild(head);
     if (part.unread) return li;
@@ -120,7 +122,7 @@
     });
     if (last < part.to) {
       var rest = el('li', 'chapter');
-      rest.appendChild(el('div', 'locked', '第 ' + chapterRange(last + 1, part.to) + ' 章未读'));
+      rest.appendChild(el('div', 'locked', '第 ' + chapterRange(last + 1, part.to) + ' ' + unit + '未读'));
       chapters.appendChild(rest);
     }
     li.appendChild(chapters);
@@ -224,15 +226,16 @@
     } else {
       meta.appendChild(document.createTextNode(p.country));
     }
+    var unit = BL.chapterUnit(state.book);
     var chapters = BL.chaptersOfPlace(state.book, state.place, state.progress);
     meta.appendChild(document.createTextNode(
-      ' · 第 ' + chapters.join('、') + ' 章' + (p.precision === 'approx' ? ' · 位置为大致估计' : '')));
+      ' · 第 ' + chapters.join('、') + ' ' + unit + (p.precision === 'approx' ? ' · 位置为大致估计' : '')));
     box.appendChild(meta);
 
     box.appendChild(el('h3', null, '书中经历'));
     BL.visibleVisits(p, state.progress).forEach(function (v) {
       var para = el('p');
-      para.appendChild(el('span', 'visit-ch', '第 ' + v.chapter + ' 章'));
+      para.appendChild(el('span', 'visit-ch', '第 ' + v.chapter + ' ' + unit));
       para.appendChild(document.createTextNode(v.text));
       box.appendChild(para);
     });

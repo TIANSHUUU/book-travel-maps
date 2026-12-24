@@ -75,7 +75,7 @@ class CheckTest(unittest.TestCase):
             self.assertError(book, "then_year must be a whole number")
 
     def test_period_labels_are_optional_text(self):
-        for key in ("travel_label", "then_label"):
+        for key in ("travel_label", "then_label", "chapter_unit"):
             book = valid_book()
             book[key] = "20 世纪 40 年代"
             self.assertEqual(self.errors_of(book), [])
