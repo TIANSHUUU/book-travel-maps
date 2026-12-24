@@ -148,7 +148,9 @@
     var sub = en
       ? [m.subtitle_en || (m.title_en ? m.title : ''), m.author_en || m.author]
       : [m.original_title, m.author];
-    main.appendChild(el('p', 'ticket-sub', sub.filter(Boolean).join(' · ')));
+    var subline = main.appendChild(el('p', 'ticket-sub'));
+    if (sub[0]) subline.appendChild(document.createTextNode(sub[0] + ' · '));
+    subline.appendChild(el('span', 'ticket-author', sub[1])); // a name never splits across lines
 
     var from = en ? (m.from_en || placeName(entry, s && s.firstPlace)) : (m.from || placeName(entry, s && s.firstPlace));
     var to = en ? (m.to_en || placeName(entry, s && s.lastPlace)) : (m.to || placeName(entry, s && s.lastPlace));

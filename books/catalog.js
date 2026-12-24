@@ -77,5 +77,20 @@ window.BOOK_CATALOG = [
     "to": "拉萨",
     "from_en": "Yiwu",
     "to_en": "Lhasa"
+  },
+  {
+    "id": "in-xanadu",
+    "title": "仙那度",
+    "original_title": "In Xanadu: A Quest",
+    "title_en": "In Xanadu",
+    "author": "威廉·达尔林普尔",
+    "author_en": "William Dalrymple",
+    "travel_year": 1986,
+    "region": "西亚、巴基斯坦、中国",
+    "region_en": "Jerusalem to Inner Mongolia",
+    "from": "耶路撒冷",
+    "to": "元上都",
+    "from_en": "Jerusalem",
+    "to_en": "Xanadu"
   }
 ];
