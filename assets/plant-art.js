@@ -69,6 +69,60 @@
     return [shape('M12 118L20 105L42 106L48 118Z', '#d9dade'), shape('M46 118L54 107L72 108L76 118Z', '#c9cbd2'), shape('M74 118L82 105L104 107L110 118Z', '#d9dade')];
   }
 
+  // A rhododendron truss over a collar of leaves. o: fill, petals, wide, blotch,
+  // spots, leaf [length, width, colour], heads [[x, y, turn, size]].
+  function rhodo(o) {
+    var L = o.leaf, out = [line('M60 118L60 82', 3.200)];
+    [-106, 106, -138, 138, -78, 78, -50, 50].forEach(function (a, i) {
+      var c = i === 2 || i === 3 ? L[2] || LEAF : i % 4 < 2 ? LEAF2 : LEAF;
+      out = out.concat(at(60, 80, a, 1, [shape(L[1] < 6 ? lance(L[0], L[1]) : petal(L[0], L[1], .02), c), line('M0 -4L0 ' + -L[0] * .84, .9)]));
+    });
+    o.heads.forEach(function (h) {
+      var p = openFlower(o.petals || 5, 17, o.wide || 16, o.fill, .86);
+      if (o.blotch) p.push(shape('M-4.500 -1Q0 -9 4.500 -1Q0 3 -4.500 -1Z', o.blotch, '', .8));
+      if (o.spots) p.push(dots([[-3, -9], [0, -11], [3, -9], [-1.500, -6.500], [2, -6.500]], o.spots, .9));
+      p.push(line('M0 -1L-6 5M0 -1L0 7M0 -1L6 5', .7), dots([[-6, 5], [0, 7], [6, 5]], '#8a5a3c', 1.2));
+      out = out.concat(at(h[0], h[1], h[2], h[3], p));
+    });
+    return out;
+  }
+  // A spurred corydalis flower, mouth to the right.
+  function spurred(x, y, r, s, c, c2) {
+    return at(x, y, r, s, [line('M-4 2Q-6 10 -4 16', 1), shape('M-2 -3C-10 -9 -20 -10 -22 -3C-23 4 -12 6 -2 3Z', c), shape('M-4 -3C2 -8 8 -14 17 -13C18 -7 13 -4 9 0C13 3 18 6 15 12C8 13 2 7 -4 3Z', c2), line('M-2 0L10 0M4 -5Q9 -7 13 -9M4 4Q8 7 12 8', .8)]);
+  }
+  // A mountain ash: feathered leaves with a flat cluster of flowers or berries.
+  function ash(berries) {
+    function lf(x, y, r, s, c) {
+      var p = [line('M0 0L0 -58', 1.4)], i;
+      for (i = 1; i < 7; i++) p.push(shape(lance(17, 4.500), c, 'translate(0 ' + -i * 8.500 + ') rotate(-62)', 1.1), shape(lance(17, 4.500), c, 'translate(0 ' + -i * 8.500 + ') rotate(62)', 1.1));
+      p.push(shape(lance(15, 4.500), c, 'translate(0 -56)', 1.1));
+      return at(x, y, r, s, p);
+    }
+    var out = [], pts = [[36, 78], [48, 70], [60, 67], [72, 70], [84, 78], [42, 89], [54, 82], [66, 82], [78, 89], [60, 95], [48, 100], [72, 100]];
+    pts.forEach(function (p) { out.push(line('M60 52L' + p[0] + ' ' + p[1], 1)); });
+    pts.forEach(function (p) {
+      out = out.concat(berries ? at(p[0], p[1], 0, 1, [shape('M0 -6C7 -6 7 6 0 6C-7 6 -7 -6 0 -6Z', '#fffdf6'), line('M-2 4l2-1.500l2 1.500', .8)]) :
+        at(p[0], p[1], p[0], 1, flat(openFlower(5, 8, 6.500, '#fffdf6', .9), dots([[0, 0]], '#e8d36a', 1.7))));
+    });
+    return flat([line('M60 6L60 54', 2.6)], lf(60, 26, -76, .76, LEAF), lf(60, 26, 76, .76, LEAF2), lf(60, 40, -118, .72, LEAF2), lf(60, 40, 118, .72, LEAF), out);
+  }
+  // An upright corydalis: a spike of spurred flowers over finely cut leaves.
+  function poppywort(c, c2) {
+    function lf(x, y, r, s, k) { return at(x, y, r, s, [line('M0 0L0 -26', 1.2)].concat([[-10, -58], [-10, 58], [-18, -50], [-18, 50], [-26, 0]].map(function (q) { return shape('M0 0C-6 -4 -9 -10 -6 -14Q-3 -13 -2 -10Q-3 -17 0 -18Q3 -17 2 -10Q3 -13 6 -14C9 -10 6 -4 0 0Z', k, 'translate(0 ' + q[0] + ') rotate(' + q[1] + ')', 1.1); }))); }
+    return flat(lf(56, 116, -58, 1.05, LEAF), lf(64, 116, 58, 1.05, LEAF2), lf(58, 114, -24, .9, LEAF2), lf(63, 114, 24, .9, LEAF), [line('M60 117C61 88 59 50 60 14', 2.2)],
+      spurred(44, 70, 12, .9, c, c2), spurred(80, 66, -8, .9, c, c2), spurred(44, 48, 6, .88, c, c2), spurred(79, 44, -10, .88, c, c2), spurred(47, 28, 0, .8, c, c2), spurred(74, 24, -16, .76, c, c2));
+  }
+  // Yellow five-petalled flowers with notched petals; the snake berry adds its fruit.
+  function cinquefoil(berry) {
+    var Y = '#f4cf3e', N = 'M0 0C7 -3 11 -12 8 -17Q4 -19 0 -15Q-4 -19 -8 -17C-11 -12 -7 -3 0 0Z';
+    function f(x, y, r, s) { return at(x, y, r, s, flat([0, 72, 144, 216, 288].map(function (a) { return shape(N, Y, 'scale(1 .86) rotate(' + a + ')'); }), dots(ring(9, 5), '#e8a52c', 1.4), dots([[0, 0]], '#cfdca6', 2.600))); }
+    function l3(x, y, r, s, k) { return at(x, y, r, s, [line('M0 12L0 0', 1.3)].concat([-76, 76, 0].map(function (a) { return shape('M0 0L-6 -5L-8 -10L-11 -13L-9 -18L-10 -22L-5 -25L0 -29L5 -25L10 -22L9 -18L11 -13L8 -10L6 -5Z', k, 'rotate(' + a + ')', 1.2); }), [line('M0 0L0 -22M0 0L-20 -5M0 0L20 -5', .8)])); }
+    function ln(x, y, r, s, k) { var p = [line('M0 0L0 -40', 1.3)], i; for (i = 1; i < 6; i++) p.push(shape('M0 0L-4 -4L-4 -9L-1.500 -15L1.500 -15L4 -9L4 -4Z', k, 'translate(0 ' + -i * 7.500 + ') rotate(-66)', 1), shape('M0 0L-4 -4L-4 -9L-1.500 -15L1.500 -15L4 -9L4 -4Z', k, 'translate(0 ' + -i * 7.500 + ') rotate(66)', 1)); p.push(shape('M0 0L-4 -4L-4 -9L0 -16L4 -9L4 -4Z', k, 'translate(0 -40)', 1)); return at(x, y, r, s, p); }
+    if (!berry) return flat(ln(56, 116, -66, 1, LEAF), ln(64, 116, 66, 1, LEAF2), ln(58, 115, -30, .95, LEAF2), ln(62, 115, 30, .95, LEAF), [line('M58 116C54 92 44 74 36 58M60 116C62 86 62 60 64 36M62 116C70 98 82 88 92 78', 1.8)], f(34, 52, -10, 1.12), f(93, 72, 12, 1), f(64, 30, 4, 1.24));
+    return flat([line('M4 108Q34 98 60 106Q88 114 116 102', 1.8)], l3(34, 84, -8, 1.1, LEAF), l3(88, 88, 10, 1.1, LEAF2), [line('M34 97L36 102M88 101L86 108M60 106Q58 74 54 50M62 106Q72 86 82 58', 1.6)], f(52, 38, -6, 1.3),
+      at(84, 44, 8, 1, [shape('M0 -13L-7 -15L-5 -9L-12 -8L-6 -4L6 -4L12 -8L5 -9L7 -15Z', LEAF, '', 1.1), shape('M0 -8C11 -9 14 4 7 12Q0 18 -7 12C-14 4 -11 -9 0 -8Z', '#dd4b3e')]), dots([[80, 42], [88, 42], [84, 47], [78, 50], [90, 50], [84, 54]], '#f6b0a0', 1));
+  }
+
   var ART = {
     '美丽绿绒蒿': function () {
       var B = '#8cc0e6';
@@ -551,6 +605,96 @@
       for (i = 0; i < 5; i++) out.push(lf(72 * i + 36, 20, W2));
       return flat(stones(), at(60, 62, 0, 1.06, out), [front()[0], front()[2]]);
     },
+    '紫玉盘杜鹃': function () { return rhodo({ fill: '#f3c4d4', blotch: '#a8324f', leaf: [50, 13, '#d5d9cf'], heads: [[32, 52, -30, .92], [88, 52, 30, .92], [40, 32, -16, .95], [80, 32, 16, .95], [60, 22, 0, .95], [48, 60, -8, .95], [73, 60, 10, .95], [60, 43, 0, 1.05]] }); },
+    '亮叶杜鹃': function () { return rhodo({ fill: '#f2a9c0', petals: 7, wide: 11, leaf: [42, 15], heads: [[34, 50, -20, 1.1], [86, 50, 20, 1.1], [48, 26, -8, 1.1], [77, 27, 10, 1.1], [60, 58, 0, 1.16]] }); },
+    '宽钟杜鹃': function () { return rhodo({ fill: '#fbe3e8', blotch: '#c1516d', spots: '#c1516d', wide: 18, leaf: [54, 10, '#c9a77a'], heads: [[33, 52, -26, 1], [87, 52, 26, 1], [44, 30, -12, 1.02], [76, 30, 12, 1.02], [60, 60, 0, 1.04], [60, 40, 0, 1.08]] }); },
+    '云南杜鹃': function () { return rhodo({ fill: '#f8cfdd', spots: '#d2485f', wide: 13, leaf: [30, 7], heads: [[34, 60, -14, .96], [86, 58, 12, .96], [44, 32, -10, 1.02], [78, 30, 12, 1.02], [61, 50, 0, 1.04]] }); },
+    '大白花杜鹃': function () { return rhodo({ fill: '#fffdf6', petals: 7, wide: 11, leaf: [46, 14], spots: '#a9b96a', heads: [[33, 48, -22, 1.18], [87, 48, 22, 1.18], [60, 26, 0, 1.18], [60, 58, 0, 1.2]] }); },
+    '卷叶杜鹃': function () { return rhodo({ fill: '#fdeaea', spots: '#c1516d', leaf: [54, 4.500, '#c99763'], heads: [[40, 52, -24, .84], [80, 52, 24, .84], [46, 35, -14, .84], [74, 35, 14, .84], [60, 28, 0, .84], [52, 62, -6, .84], [69, 62, 8, .84], [60, 46, 0, .92]] }); },
+    '樱草杜鹃': function () { return rhodo({ fill: '#fdf6e8', wide: 13, leaf: [24, 8, '#c99763'], heads: [[40, 58, -20, .72], [80, 58, 20, .72], [45, 42, -12, .72], [75, 42, 12, .72], [60, 34, 0, .72], [52, 66, -6, .72], [69, 66, 8, .72], [60, 51, 0, .78]] }); },
+    '平卧怒江杜鹃': function () {
+      function tw(x, y) { return at(x, y, 0, 1, [-80, 80, -48, 48, -16, 16].map(function (a, i) { return shape(petal(15, 6), i % 4 < 2 ? LEAF2 : LEAF, 'rotate(' + a + ')', 1.1); })); }
+      function f(x, y, r, s) { return at(x, y, r, s, flat(openFlower(5, 20, 17, '#d25a9c', .84), dots([[-3, -9], [0, -11], [3, -9], [0, -7]], '#8d2f5a', 1), [line('M0 0L-7 5M0 0L0 8M0 0L7 5', .8)], dots([[-7, 5], [0, 8], [7, 5]], '#fbe3a0', 1.3))); }
+      return flat([line('M4 108Q30 98 60 104Q92 110 116 98M36 101Q34 88 32 78M62 104Q62 86 62 70M92 107Q92 92 92 82', 2.6), line('M4 116Q60 110 116 116', 1.2)], tw(18, 104), tw(46, 104), tw(77, 108), tw(104, 104), tw(32, 90), tw(62, 86), tw(92, 92), f(31, 70, -10, 1.12), f(92, 74, 10, 1.08), f(62, 46, 0, 1.2));
+    },
+    '血红杜鹃': function () {
+      function bell(x, y, r, s) { return at(x, y, r, s, [line('M0 -10L0 0', 1.3), shape('M0 -1C-10 0 -12 12 -13 24Q-16 30 -11 30Q-8 25 -5 29Q0 34 5 29Q8 25 11 30Q16 30 13 24C12 12 10 0 0 -1Z', '#c4283a'), line('M-6 8L-7 22M0 6L0 25M6 8L7 22', .8), shape('M-5 1Q0 -4 5 1L3 4L-3 4Z', '#8d2f2a', '', 1)]); }
+      function lf(r, L, c) { return at(60, 42, r, 1, [shape(petal(L, 11, .02), c), line('M0 -4L0 ' + -L * .84, .9)]); }
+      return flat([line('M60 4L60 44', 3)], lf(-62, 40, LEAF), lf(62, 40, LEAF2), lf(-94, 44, LEAF2), lf(94, 44, LEAF), lf(-28, 34, LEAF2), lf(28, 34, LEAF), [line('M60 42Q42 44 34 56M60 42Q78 44 86 56M60 42L60 58', 1.3)], bell(33, 62, 12, 1.12), bell(87, 62, -12, 1.12), bell(60, 68, 0, 1.24));
+    },
+    '冷杉': function () {
+      var G = '#4f7d6c', G2 = '#6f9f86', out = [];
+      [[102, 36], [89, 33], [76, 29], [63, 25], [51, 20], [40, 15], [30, 10]].forEach(function (t, i) {
+        var y = t[0], w = t[1];
+        out.push(shape('M60 ' + (y - 14) + 'L' + (60 - w * .55) + ' ' + (y - 5) + 'L' + (60 - w) + ' ' + (y - 3) + 'L' + (60 - w * .8) + ' ' + (y + 1) + 'L' + (60 - w * .62) + ' ' + (y + 6) + 'L' + (60 - w * .45) + ' ' + (y + 1) + 'L' + (60 - w * .28) + ' ' + (y + 7) + 'L60 ' + (y + 2) + 'L' + (60 + w * .28) + ' ' + (y + 7) + 'L' + (60 + w * .45) + ' ' + (y + 1) + 'L' + (60 + w * .62) + ' ' + (y + 6) + 'L' + (60 + w * .8) + ' ' + (y + 1) + 'L' + (60 + w) + ' ' + (y - 3) + 'L' + (60 + w * .55) + ' ' + (y - 5) + 'Z', i % 2 ? G2 : G, '', 1.3));
+      });
+      function cone(x, y) { return shape('M-2.500 0C-4 -5 -3 -10 0 -11C3 -10 4 -5 2.500 0Z', '#6b5a9a', 'translate(' + x + ' ' + y + ')', 1); }
+      return flat([shape('M55 118L57 98L63 98L65 118Z', '#a98468')], out, [shape('M57 20L60 6L63 20Z', G, '', 1.3), cone(50, 46), cone(70, 47), cone(47, 58), cone(74, 58), cone(60, 36), line('M36 118Q60 113 86 118', 1.2)]);
+    },
+    '油麦吊云杉': function () {
+      function nd(x, y, n, L) { // a hanging twig
+        var p = [], i;
+        for (i = 0; i < n; i++) p.push(shape(lance(13, 2.200), i % 2 ? LEAF : LEAF2, 'translate(0 ' + i * 5.500 + ') rotate(' + (i % 2 ? 128 : -128) + ')', .9), shape(lance(13, 2.200), i % 2 ? LEAF2 : LEAF, 'translate(0 ' + (i * 5.500 + 2.500) + ') rotate(' + (i % 2 ? -128 : 128) + ')', .9));
+        return at(x, y, 0, 1, [line('M0 -4L0 ' + n * 5.500, 1.3)].concat(p));
+      }
+      function cone(x, y, s) {
+        var p = [shape('M0 0C-7 2 -11 10 -11 22C-11 35 -6 45 0 48C6 45 11 35 11 22C11 10 7 2 0 0Z', '#c0905f')], w = [7, 10, 11, 11, 10, 8], i, k, n, u;
+        for (i = 0; i < 6; i++) for (n = i % 2 ? 2 : 3, k = 0; k < n; k++) { u = w[i] * 2 / n; p.push(line('M' + (-w[i] + k * u) + ' ' + (6 + i * 7) + 'q' + u / 2 + ' ' + 8 + ' ' + u + ' 0', 1.1)); }
+        return at(x, y, 0, s, p);
+      }
+      return flat([line('M4 22Q56 10 116 26', 3.200)], nd(14, 24, 12), nd(30, 22, 15), nd(58, 20, 9), nd(88, 23, 15), nd(106, 27, 12), cone(45, 22, 1.3), cone(73, 24, 1.3));
+    },
+    '黄背栎': function () {
+      var O = '#d2a24c';
+      function lf(x, y, r, s, c) { return at(x, y, r, s, [shape('M0 0C-4 -2 -9 -5 -13 -11Q-11 -14 -15 -19Q-12 -22 -15 -28Q-10 -36 0 -40Q10 -36 15 -28Q12 -22 15 -19Q11 -14 13 -11C9 -5 4 -2 0 0Z', c), line('M0 0L0 -34M0 -8L-8 -14M0 -8L8 -14M0 -17L-9 -23M0 -17L9 -23M0 -26L-6 -31M0 -26L6 -31', .9)]); }
+      function acorn(x, y, r) { return at(x, y, r, 1, [shape('M-8 0C-9 10 -4 18 0 20C4 18 9 10 8 0Z', '#c79a6b'), shape('M-10 1C-11 -7 -5 -10 0 -10C5 -10 11 -7 10 1Q0 5 -10 1Z', '#8a6a4a'), line('M-5 -6l2 3M0 -7l0 3M5 -6l-2 3M0 -10L0 -15', .9)]); }
+      return flat([line('M60 118C58 96 62 70 60 40M60 92Q42 86 32 76M60 78Q78 72 90 62', 2.8)], lf(60, 96, 112, 1, O), lf(58, 104, -100, 1, LEAF2), lf(34, 78, -48, 1, LEAF), lf(88, 64, 52, 1, LEAF2), lf(60, 62, -56, .95, O), lf(60, 52, 40, .95, LEAF), lf(60, 44, -6, 1.05, LEAF2), acorn(44, 92, 0), acorn(78, 80, 0));
+    },
+    '滇西绿绒蒿': function () {
+      var V = '#6a57b8', V2 = '#8f7fd0';
+      function nod(x, y, r, s) { return at(x, y, r, s, flat([shape(petal(23, 11), V2, 'rotate(132)'), shape(petal(23, 11), V2, 'rotate(228)'), shape(petal(25, 12), V, 'rotate(158)'), shape(petal(25, 12), V, 'rotate(202)'), shape(petal(25, 13), V2, 'rotate(180)')], dots([[-3, 8], [3, 8], [0, 11], [-5, 12], [5, 12]], '#f6e3a0', 1.5))); }
+      function lf(r, L, c) { return leaf(petal(L, L * .2, .12), L, c, 60, 115, r); }
+      return flat(lf(-78, 38, LEAF), lf(78, 38, LEAF), lf(-50, 36, LEAF2), lf(50, 36, LEAF2), lf(-20, 28, LEAF), lf(20, 28, LEAF),
+        [line('M56 114C48 90 38 72 28 54Q24 46 20 50M60 114C60 80 60 50 64 24Q68 14 74 20M64 114C74 96 86 86 96 72Q100 66 102 72', 1.900), line('M50 98l-4 0M44 84l4-2M38 72l-4 1M60 92l4-2M60 76l-4-2M61 60l4-2M62 44l-4-2M74 98l4 2M86 85l3 3', .8)],
+        nod(20, 50, 8, 1.02), nod(74, 20, -8, 1.16), nod(102, 71, -4, .86));
+    },
+    '三叶紫堇': function () {
+      var B = '#6f93dc', B2 = '#a3bdf0', G = '#b7aca2';
+      function tri(x, y, r, s) { return at(x, y, r, s, [line('M0 8L0 0', 1.2), shape(petal(19, 14), G, 'rotate(-74)'), shape(petal(19, 14), G, 'rotate(74)'), shape(petal(21, 15), G), line('M0 0L0 -16M0 0L-14 -4M0 0L14 -4', .9)]); }
+      return flat(stones(), tri(24, 98, -26, 1.1), tri(97, 98, 26, 1.1), tri(50, 104, -4, .9), tri(76, 104, 6, .9), [line('M60 102Q58 84 60 66', 1.8)], spurred(38, 74, 10, 1.04, B, B2), spurred(84, 72, -8, 1.04, B, B2), spurred(46, 48, -8, 1.08, B, B2), spurred(80, 44, -26, 1.02, B, B2), spurred(64, 64, 0, 1.04, B, B2), front());
+    },
+    '黄堇': function () { return poppywort('#f0cf4a', '#f9e586'); },
+    '紫堇': function () { return poppywort('#a07fd0', '#c9b2ea'); },
+    '乌头': function () {
+      var V = '#5a63b8', V2 = '#7f88d2';
+      function h(x, y, r, s) { // the hooded flower
+        return at(x, y, r, s, [shape('M-3 6C-13 6 -16 16 -11 24C-5 22 -2 16 0 10Z', V2), shape('M4 6C12 8 15 17 10 24C4 22 1 16 0 10Z', V2), shape('M-12 8C-16 -8 -9 -21 2 -21C11 -21 14 -12 12 -4Q19 -1 20 5Q8 11 -12 8Z', V), line('M-7 3C-9 -7 -4 -15 3 -15', .8), dots([[0, 13], [-2, 17], [3, 17]], '#e9c63f', 1.4)]);
+      }
+      function lf(x, y, r, s, c) { return at(x, y, r, s, [-72, 72, -36, 36, 0].map(function (a) { return shape('M0 0L-3 -12L-9 -20L-4 -20L-4 -28L0 -23L4 -28L4 -20L9 -20L3 -12Z', c, 'rotate(' + a + ')', 1.1); })); }
+      return flat(lf(56, 114, -56, 1, LEAF), lf(64, 114, 56, 1, LEAF2), lf(60, 96, -8, .62, LEAF2), [line('M60 117C60 88 60 50 61 12', 2.6), line('M60 80Q48 78 38 70M60 72Q74 70 84 60M60 52Q50 50 42 42M60 42Q72 40 80 32M61 24Q58 18 60 14', 1.3)], h(34, 64, -6, 1), at(86, 56, 0, 1, [].concat(h(0, 0, 4, 1))), h(39, 36, -4, .94), h(82, 28, 6, .92), h(60, 24, 0, .84));
+    },
+    '风毛菊': function () {
+      var K = '#b16fb8';
+      function hd(x, y, r, s) {
+        var f = [], i; for (i = 0; i < 9; i++) { var u = i / 8 * 2 - 1; f.push(shape('M-1.600 0L' + (u * 3 - 2.500) + ' -15L' + u * 3 + ' -11L' + (u * 3 + 2.500) + ' -15L1.600 0Z', i % 2 ? K : '#c993cf', 'translate(' + u * 9 + ' -4) rotate(' + u * 34 + ')', 1)); }
+        return at(x, y, r, s, f.concat([shape('M-12 -5C-14 6 -9 16 0 18C9 16 14 6 12 -5Q0 -10 -12 -5Z', '#7d8f6c'), line('M-12 -2L-7 4L-3 -4L0 4L3 -4L7 4L12 -2M-10 7L-5 12L0 5L5 12L10 7', 1)]));
+      }
+      function lf(r, L, c) { return leaf(lance(L, 6.500), L, c, 60, 115, r); }
+      return flat(lf(-74, 42, LEAF), lf(74, 42, LEAF), lf(-48, 42, LEAF2), lf(48, 42, LEAF2), [line('M58 115C56 92 48 78 38 62M60 115C61 86 62 64 64 40M62 115C68 100 80 92 90 80', 2.1)], [shape(lance(18, 3.500), LEAF, 'translate(50 86) rotate(-70)', 1.1), shape(lance(18, 3.500), LEAF2, 'translate(62 80) rotate(64)', 1.1)], hd(35, 50, -14, 1), hd(94, 68, 16, .94), hd(64, 28, 0, 1.2));
+    },
+    '绵头雪莲': function () {
+      var W = '#f1ede4', out = [], i, j;
+      [[104, 9, 74], [92, 9, 58], [78, 7, 40]].forEach(function (r, j) { // narrow leaves under the woolly head
+        for (i = 0; i < r[1]; i++) { var u = i / (r[1] - 1) * 2 - 1; out.push(shape(lance(34, 4), i % 2 ? LEAF : LEAF2, 'translate(60 ' + r[0] + ') rotate(' + u * r[2] * 1.15 + ')', 1.1)); }
+      });
+      out.push(shape('M34 78Q26 70 33 62Q26 52 35 46Q32 35 43 32Q45 20 56 23Q63 14 71 22Q82 21 82 33Q92 37 87 47Q95 54 87 62Q93 71 84 78Q78 88 68 83Q60 91 51 84Q40 87 34 78Z', W));
+      [[46, 40], [60, 33], [74, 41], [42, 55], [56, 50], [70, 52], [81, 58], [50, 67], [64, 66], [76, 70]].forEach(function (p) { out = out.concat(at(p[0], p[1], (p[0] - 60) * .8, 1, [line('M-5 3Q-7 -4 -2 -6M5 3Q7 -4 2 -6', .8)].concat(dots([[-2.500, 0], [2.500, 0], [0, -3], [0, 3]], '#7d5a96', 1.9)))); });
+      return flat(stones(), out, front());
+    },
+    '花楸': function () { return ash(false); },
+    '西康花楸': function () { return ash(true); },
+    '委陵菜': function () { return cinquefoil(false); },
+    '蛇莓': function () { return cinquefoil(true); },
     '扫帚岩须': function () {
       function stem(x0, y0, r, L) {
         var p = [], n = Math.round(L / 6);
