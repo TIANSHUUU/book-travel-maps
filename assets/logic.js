@@ -78,6 +78,28 @@
       .sort(function (a, b) { return a.chapter - b.chapter; });
   }
 
+  // [11, 12, 13, 15] -> '11–13、15'
+  function numberRanges(list) {
+    var runs = [];
+    list.forEach(function (n) {
+      var last = runs[runs.length - 1];
+      if (last && n === last[1] + 1) last[1] = n;
+      else runs.push([n, n]);
+    });
+    return runs.map(function (r) {
+      return r[1] - r[0] > 1 ? r[0] + '–' + r[1] : r[0] === r[1] ? String(r[0]) : r[0] + '、' + r[1];
+    }).join('、');
+  }
+
+  // Where a place was visited in many chapters, the visit of the open chapter
+  // is shown alone and the rest are folded. Null: show them all.
+  var VISITS_SHOWN = 4;
+  function leadVisit(place, progress, chapter) {
+    var visits = visibleVisits(place, progress);
+    if (visits.length <= VISITS_SHOWN) return null;
+    return visits.filter(function (v) { return v.chapter === chapter; })[0] || null;
+  }
+
   function visibleCountryCodes(book, progress) {
     return unique(visiblePlaceIds(book, progress).map(function (id) {
       return book.places[id].country;
@@ -253,16 +275,18 @@
 
   // Plants seen at a place in the chapters read so far, each once, with the
   // notes of later visits added to the first one.
-  function visiblePlants(place, progress) {
-    var seen = [];
+  function visiblePlants(place, progress, chapter) {
+    var seen = [], now = [];
     visibleVisits(place, progress).forEach(function (v) {
       (v.plants || []).forEach(function (p) {
+        if (v.chapter === chapter) now.push(p.name);
         var known = seen.filter(function (s) { return s.name === p.name; })[0];
         if (known) known.note += '；' + p.note;
         else seen.push({ name: p.name, note: p.note });
       });
     });
-    return seen;
+    function here(p) { return now.indexOf(p.name) >= 0; }
+    return seen.filter(here).concat(seen.filter(function (p) { return !here(p); }));
   }
 
   function plantPhoto(plant) {
@@ -411,6 +435,8 @@
     visiblePlaceIds: visiblePlaceIds,
     chaptersOfPlace: chaptersOfPlace,
     visibleVisits: visibleVisits,
+    numberRanges: numberRanges,
+    leadVisit: leadVisit,
     visibleCountryCodes: visibleCountryCodes,
     chapterPlaceIds: chapterPlaceIds,
     labelOrder: labelOrder,

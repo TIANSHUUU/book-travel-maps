@@ -269,6 +269,7 @@
 
   var PLANTS_SHOWN = 4;
   var wholeList = false; // all of the place's plants are listed
+  var wholeStory = false; // all visits are shown, not only the open chapter's
   var openPlant = null; // the plant shown large
 
   function picture(src, name) {
@@ -363,6 +364,7 @@
     var p = state.book.places[state.place];
     if (lastPlace !== state.place) {
       wholeList = false;
+      wholeStory = false;
       openPlant = null;
     }
     var country = state.book.countries[p.country];
@@ -383,7 +385,7 @@
     var unit = BL.chapterUnit(state.book);
     var chapters = BL.chaptersOfPlace(state.book, state.place, state.progress);
     meta.appendChild(document.createTextNode(
-      ' · 第 ' + chapters.join('、') + ' ' + unit + (p.precision === 'approx' ? ' · 位置为大致估计' : '')));
+      ' · 第 ' + BL.numberRanges(chapters) + ' ' + unit + (p.precision === 'approx' ? ' · 位置为大致估计' : '')));
     box.appendChild(meta);
     if (p.elevation !== undefined) {
       var altitude = el('p', 'altitude');
@@ -394,13 +396,24 @@
     }
 
     box.appendChild(el('h3', null, '书中经历'));
-    BL.visibleVisits(p, state.progress).forEach(function (v) {
+    var visits = BL.visibleVisits(p, state.progress);
+    var lead = wholeStory ? null : BL.leadVisit(p, state.progress, state.chapter);
+    (lead ? [lead] : visits).forEach(function (v) {
       var para = el('p');
       para.appendChild(el('span', 'visit-ch', '第 ' + v.chapter + ' ' + unit));
       para.appendChild(document.createTextNode(v.text));
       box.appendChild(para);
     });
-    var plants = BL.visiblePlants(p, state.progress);
+    if (lead) {
+      box.appendChild(button('link-button more', '另外 ' + (visits.length - 1) + ' ' + unit + '的经历', function () {
+        var top = box.scrollTop;
+        wholeStory = true;
+        card(box, state, h);
+        box.scrollTop = top;
+        box.querySelector('.close').focus({ preventScroll: true });
+      }));
+    }
+    var plants = BL.visiblePlants(p, state.progress, state.chapter);
     if (plants.length) {
       box.appendChild(el('h3', null, '在这里见到的植物'));
       box.appendChild(plantList(state, plants, function (name) {

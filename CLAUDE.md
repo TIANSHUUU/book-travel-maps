@@ -236,6 +236,7 @@ python3 -m http.server 8765 --bind 127.0.0.1
   - 剖面图在 `assets/panels.js` 的 `profile`：植被带名放左边，分界海拔放右边，都不和折线重叠；改尺寸后要量一遍文字重叠。
   - 手绘图在 `assets/plant-art.js`，只有写了 `plants` 的书才加载。画法和主页一样是 Riso 双色：深蓝线条，色块略微错开，米色底。加一种就在 `ART` 里加一个函数，键用书里的植物名；画之前先看实物照片（花瓣数、叶形、花朝哪边开），画完缩到 58 像素再看一眼。
   - 列表里的小图依次用：手绘图、照片、花色圆点。
+- **去过很多次的地点**：经历超过 4 章、又正在看其中一章时，卡片只先显示这一章的经历，其余折叠成“另外 N 章的经历”，植物也把这一章的排在前面（`assets/logic.js` 的 `leadVisit`、`visiblePlants`）；没有打开章节时照旧全部列出。
 - **底图**：简洁为 Esri 街道图（CARTO 现在需要 API key），地形为 OpenTopoMap，卫星为 Esri 影像，地址都在 `assets/map-view.js` 的 `BASEMAPS` 里。版权声明是底图服务的使用条件，任何布局都不能挡住它：地点卡片在各种宽度下都会自动停在它上方（`assets/app.js` 的 `keepAttributionVisible`）。
 - **设计文档**：`docs/superpowers/specs/2026-12-20-book-travel-maps-design.md`，是整体设计和数据格式的来源。
 

@@ -351,6 +351,27 @@ test('visiblePlants joins what was seen at a place, up to the progress', () => {
   assert.deepEqual(BL.visiblePlants(peakBook.places.peak, 4), []);
 });
 
+test('visiblePlants puts what was seen in the open chapter first', () => {
+  assert.deepEqual(BL.visiblePlants(peakBook.places.hut, 3, 2).map(p => p.name), ['绿绒蒿', '松']);
+  const place = { visits: [{ chapter: 1, plants: [{ name: 'a', note: '1' }] }, { chapter: 2, plants: [{ name: 'b', note: '2' }] }] };
+  assert.deepEqual(BL.visiblePlants(place, 2, 2).map(p => p.name), ['b', 'a']);
+  assert.deepEqual(BL.visiblePlants(place, 2).map(p => p.name), ['a', 'b']);
+});
+
+test('numberRanges joins runs of three or more', () => {
+  assert.equal(BL.numberRanges([11, 12, 13, 14, 15, 17, 18, 20]), '11–15、17、18、20');
+  assert.equal(BL.numberRanges([3]), '3');
+  assert.equal(BL.numberRanges([]), '');
+});
+
+test('leadVisit picks the open chapter where a place has a long story', () => {
+  const place = { visits: [1, 2, 3, 4, 5].map(n => ({ chapter: n, text: 't' + n })) };
+  assert.equal(BL.leadVisit(place, 5, 3).text, 't3');
+  assert.equal(BL.leadVisit(place, 5, null), null); // no chapter open: show them all
+  assert.equal(BL.leadVisit(place, 5, 9), null);
+  assert.equal(BL.leadVisit(place, 4, 3), null); // four visits are short enough
+});
+
 test('plantPhoto builds the image and source links from the photo id', () => {
   const at = 'https://inaturalist-open-data.s3.amazonaws.com/photos/7/';
   assert.deepEqual(BL.plantPhoto(peakBook.plants['绿绒蒿']), {

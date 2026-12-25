@@ -123,6 +123,6 @@ window.BOOK_CATALOG = [
     "from": "雾浓顶",
     "to": "扎给神山",
     "from_en": "Wunongding",
-    "to_en": "Mt. Zhagei"
+    "to_en": "Zhagei"
   }
 ];
