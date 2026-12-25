@@ -287,7 +287,7 @@ window.BOOK_DATA["sovietistan"] = {
     {
       "n": 19,
       "title": "苹果之父",
-      "summary": "作者飞到此行最后一站阿拉木图，上市场尝当地苹果。本章还讲麦迪奥滑冰场的纪录，以及1943 年在苏联监狱里死于营养不良的植物学家瓦维洛夫。",
+      "summary": "作者飞到此行最后一站阿拉木图，上市场尝当地苹果。本章还讲麦迪奥滑冰场的纪录，以及 1943 年在苏联监狱里死于营养不良的植物学家瓦维洛夫。",
       "stops": [
         {
           "place": "almaty",
@@ -732,7 +732,8 @@ window.BOOK_DATA["sovietistan"] = {
       ],
       "about": "伊斯坦布尔原来的主要国际机场，位于城区西南、马尔马拉海边。当时土耳其航空的大量中亚航线在这里中转。",
       "then_now": "2019 年 4 月，客运航班全部迁到城北新建的伊斯坦布尔机场；老机场保留公务航空等功能，部分场地改作公园。",
-      "wiki": "https://zh.wikipedia.org/wiki/阿塔图尔克机场"
+      "wiki": "https://zh.wikipedia.org/wiki/阿塔图尔克机场",
+      "major": true
     },
     "ashgabat-airport": {
       "name": "阿什哈巴德机场",
@@ -790,7 +791,8 @@ window.BOOK_DATA["sovietistan"] = {
       ],
       "about": "土库曼斯坦首都，在科佩特山脉北麓、卡拉库姆沙漠南缘，由 1881 年的俄国驻防地发展起来。1948 年大地震几乎夷平全城，独立后又大规模改建成白色大理石城市。2013 年列入吉尼斯纪录，是白色大理石建筑最密集的城市。",
       "then_now": "当时在建的奥林匹克村后来承办了 2017 年亚洲室内与武道运动会。2022 年，别尔德穆哈梅多夫之子谢尔达尔接任总统。",
-      "wiki": "https://zh.wikipedia.org/wiki/阿什哈巴德"
+      "wiki": "https://zh.wikipedia.org/wiki/阿什哈巴德",
+      "major": true
     },
     "gypjak": {
       "name": "吉普恰克",
@@ -986,7 +988,8 @@ window.BOOK_DATA["sovietistan"] = {
       ],
       "about": "土库曼斯坦第二大城市，在梅尔夫遗址附近，现名是斯大林时代改的。周围沙漠下蕴藏大量天然气，是全国的天然气中心。",
       "then_now": "2013 年 9 月，马雷州的加尔金内什特大气田投产，进一步抬高了这一带在天然气出口中的分量。",
-      "wiki": "https://en.wikipedia.org/wiki/Mary,_Turkmenistan"
+      "wiki": "https://en.wikipedia.org/wiki/Mary,_Turkmenistan",
+      "major": true
     },
     "gonur-depe": {
       "name": "贡努尔德佩",
@@ -1018,7 +1021,8 @@ window.BOOK_DATA["sovietistan"] = {
         }
       ],
       "about": "里海东岸的港口城市，旧名克拉斯诺沃茨克，意为“红水”，1869 年俄国人在此建堡垒，1993 年改用首任总统的称号。居民中俄罗斯人、亚美尼亚人和阿塞拜疆人较多。",
-      "then_now": "2018 年 5 月，这里扩建的国际海港启用，成为里海东岸的重要货运枢纽。"
+      "then_now": "2018 年 5 月，这里扩建的国际海港启用，成为里海东岸的重要货运枢纽。",
+      "major": true
     },
     "awaza": {
       "name": "阿瓦扎",
@@ -1075,7 +1079,8 @@ window.BOOK_DATA["sovietistan"] = {
       ],
       "about": "里海东岸的石油城市，20 世纪 60 年代因周边发现铀矿而建，苏联时期叫舍甫琴柯，纪念曾被沙皇流放到这一带的乌克兰诗人。全城按苏联模式规划，以编号的小区划分。",
       "then_now": "中哈合作的阿克套港集装箱枢纽 2024 年 11 月开工，首期 2025 年 6 月投入运营，这座港口是穿越里海的“中间走廊”运输线上的重要一站。",
-      "wiki": "https://zh.wikipedia.org/wiki/阿克套"
+      "wiki": "https://zh.wikipedia.org/wiki/阿克套",
+      "major": true
     },
     "aralsk": {
       "name": "阿拉尔",
@@ -1100,7 +1105,8 @@ window.BOOK_DATA["sovietistan"] = {
       ],
       "about": "锡尔河口北面的小城，20 世纪 60 年代以前是咸海的重要渔港，城里的生计几乎都和鱼有关。湖水退走后工厂关闭，人口大量流失。",
       "then_now": "2025 年 10 月，阿拉尔区一家新的鱼类加工厂投产，设计年加工能力 6000 吨，主要产品梭鲈鱼片销往德国、丹麦和挪威。",
-      "wiki": "https://zh.wikipedia.org/wiki/阿拉尔_(哈萨克斯坦)"
+      "wiki": "https://zh.wikipedia.org/wiki/阿拉尔_(哈萨克斯坦)",
+      "major": true
     },
     "north-aral-shore": {
       "name": "北咸海岸边",
@@ -1150,7 +1156,8 @@ window.BOOK_DATA["sovietistan"] = {
       ],
       "about": "哈萨克斯坦南部的大城市，全国第三大城市。二战中哈萨克有大批士兵和平民死亡，胜利日在这里有游行、演讲和向老兵致敬的仪式。",
       "then_now": "2018 年人口超过一百万后升为直辖市，从原南哈萨克斯坦州划出，该州改名为突厥斯坦州。",
-      "wiki": "https://zh.wikipedia.org/wiki/奇姆肯特"
+      "wiki": "https://zh.wikipedia.org/wiki/奇姆肯特",
+      "major": true
     },
     "tulkibas": {
       "name": "图尔科巴斯",
@@ -1183,7 +1190,8 @@ window.BOOK_DATA["sovietistan"] = {
       ],
       "about": "哈萨克斯坦中部的煤矿城市。苏联时期周围是卡尔拉格劳动营，古拉格系统中最大的营地之一，关押过约八十万到一百万人（各说不一），许多被流放的民族也安置在这一带。法蒂玛圣母大教堂是为纪念受迫害者而建的天主教堂。",
       "then_now": "大教堂 2012 年 9 月祝圣，她来时启用还不到一年；2025 年天主教禧年期间，它被列为禧年朝圣教堂。城外多林卡村的卡尔拉格博物馆设在原营地管理总部。",
-      "wiki": "https://zh.wikipedia.org/wiki/卡拉干达"
+      "wiki": "https://zh.wikipedia.org/wiki/卡拉干达",
+      "major": true
     },
     "astana": {
       "name": "阿斯塔纳",
@@ -1200,7 +1208,8 @@ window.BOOK_DATA["sovietistan"] = {
       ],
       "about": "原是草原上的小城阿克莫拉，1997 年成为首都，次年更名阿斯塔纳，在哈萨克语里即首都之意。新区集中了大量外国建筑师设计的标志性建筑，到处都在施工。",
       "then_now": "2019 年改名努尔苏丹，2022 年 9 月又改回阿斯塔纳。2022 年 8 月更大的阿斯塔纳大清真寺开放，2026 年 5 月连接机场和火车站的首条轻轨通车。",
-      "wiki": "https://zh.wikipedia.org/wiki/阿斯塔纳"
+      "wiki": "https://zh.wikipedia.org/wiki/阿斯塔纳",
+      "major": true
     },
     "semey": {
       "name": "塞米巴拉金斯克",
@@ -1217,7 +1226,8 @@ window.BOOK_DATA["sovietistan"] = {
       ],
       "about": "哈萨克斯坦东部额尔齐斯河畔的城市，1718 年由俄国人建堡起家，现名塞梅。城西的草原是苏联最主要的核试验场，城市也因此闻名。",
       "then_now": "2022 年 6 月哈萨克斯坦增设阿拜州，塞梅成为州府。",
-      "wiki": "https://zh.wikipedia.org/wiki/塞米伊"
+      "wiki": "https://zh.wikipedia.org/wiki/塞米伊",
+      "major": true
     },
     "kurchatov": {
       "name": "库尔恰托夫",
@@ -1304,7 +1314,8 @@ window.BOOK_DATA["sovietistan"] = {
       ],
       "about": "雪山脚下的哈萨克斯坦最大城市和金融中心，1997 年以前是首都，1887 年曾毁于强烈地震。旧名阿尔玛-阿塔常被解释为“苹果之父”，周围山地是栽培苹果的起源地；山上的麦迪奥是著名的高山滑冰场。",
       "then_now": "2022 年 1 月的全国骚乱中，阿拉木图冲突最激烈，市政府大楼被焚。麦迪奥滑冰场 2025 年起关闭改造，计划 2027 年重开。",
-      "wiki": "https://zh.wikipedia.org/wiki/阿拉木图"
+      "wiki": "https://zh.wikipedia.org/wiki/阿拉木图",
+      "major": true
     },
     "almaty-old-square": {
       "name": "老广场",
@@ -1393,7 +1404,8 @@ window.BOOK_DATA["sovietistan"] = {
       ],
       "about": "塔吉克斯坦首都，原是以周一集市得名的小村，1929 年成为新加盟共和国的首府，到 1961 年为止叫斯大林巴德。那几十年盖起大批新古典主义建筑。",
       "then_now": "2013 年仍在兴建的大清真寺已在 2023 年 6 月启用。这些年城里拆掉了不少苏联时期建筑，如 2016 年的马雅可夫斯基剧院和 2025 年的罗哈特茶室。",
-      "wiki": "https://zh.wikipedia.org/wiki/杜尚别"
+      "wiki": "https://zh.wikipedia.org/wiki/杜尚别",
+      "major": true
     },
     "dushanbe-opera": {
       "name": "塔吉克歌剧与芭蕾舞剧院",
@@ -1564,7 +1576,8 @@ window.BOOK_DATA["sovietistan"] = {
       ],
       "about": "哈特隆地区的城市，当时是全国第四大城市，旅行指南几乎不提。可看的只有地方历史民族博物馆和环岛上作为纪念的全国第一台拖拉机。1992 至 1997 年内战期间，它是全国受创最重的城市，据估计数万人在此丧生。",
       "then_now": "2018 年 1 月改名博赫塔尔，是塔吉克清理乌兹别克语来源地名的一例，新名一般认为取自古代地区巴克特里亚。2019 年估计人口约 11 万。",
-      "wiki": "https://en.wikipedia.org/wiki/Bokhtar"
+      "wiki": "https://en.wikipedia.org/wiki/Bokhtar",
+      "major": true
     },
     "khorog": {
       "name": "霍罗格",
@@ -1581,7 +1594,8 @@ window.BOOK_DATA["sovietistan"] = {
       ],
       "about": "帕米尔地区（戈尔诺—巴达赫尚）的首府，紧邻阿富汗边界。飞杜尚别的航线要在山峰之间穿行，只能在晴朗无风时飞。",
       "then_now": "2012 年 7 月和 2022 年 5 月这里发生过军事行动与镇压；联合国专家当时转述说 2022 年可能多达约四十人死亡，官方公布的数字低得多。外国人进入仍须办特别许可。中断多年的杜尚别定期航班 2024 年秋复航。",
-      "wiki": "https://en.wikipedia.org/wiki/Khorugh"
+      "wiki": "https://en.wikipedia.org/wiki/Khorugh",
+      "major": true
     },
     "ishkashim": {
       "name": "伊什卡希姆",
@@ -1631,7 +1645,8 @@ window.BOOK_DATA["sovietistan"] = {
       ],
       "about": "海拔约 3650 米，前身是俄国在帕米尔最早的军事据点帕米尔斯基哨站。俄军驻守到 2005 年，撤走后当地失去一份稳定收入；居民多为吉尔吉斯人。",
       "then_now": "阿迦汗发展网络的资料说，2018 年 9 月穆尔加布镇通了电，电力来自翻修后的高原水电站。县里偏远居民点这些年又陆续装上太阳能电站，2026 年 6 月的报道说已建成 22 座。",
-      "wiki": "https://en.wikipedia.org/wiki/Murghab,_Tajikistan"
+      "wiki": "https://en.wikipedia.org/wiki/Murghab,_Tajikistan",
+      "major": true
     },
     "pamir-border-fence": {
       "name": "中国边境的铁丝网",
@@ -1706,7 +1721,8 @@ window.BOOK_DATA["sovietistan"] = {
       ],
       "about": "天山脚下的首都，雪水浇灌出中亚少见的浓密绿荫。1991 年以前叫伏龙芝，纪念生于本地的布尔什维克将领。被称作“白宫”的苏联时期政府大楼，在 2005 年和 2010 年两次被示威者冲击，2010 年那次有八十多人丧生。",
       "then_now": "总统一职在 2017 年由阿坦巴耶夫交给热恩别科夫，2020 年政局动荡后扎帕罗夫上台。2023 年 12 月修改国旗，把太阳的曲线光芒改直；2024 年 8 月，总统办公迁入新建成的“团结宫”。",
-      "wiki": "https://zh.wikipedia.org/wiki/比什凯克"
+      "wiki": "https://zh.wikipedia.org/wiki/比什凯克",
+      "major": true
     },
     "bokonbayevo": {
       "name": "波孔巴耶沃",
@@ -1854,7 +1870,8 @@ window.BOOK_DATA["sovietistan"] = {
       ],
       "about": "靠近乌兹别克斯坦边境的南方城市，2013 年时居民不到十万。2010 年 6 月的暴力从西南方、公路约一百公里外的奥什蔓延到这里，当时临时政府无力控制局面。吉尔吉斯国家委员会统计死者 426 人，其中 276 名乌兹别克人、105 名吉尔吉斯人；国际独立调查委员会估计约 470 人。事后的审判被多家人权组织批评。",
       "then_now": "2025 年 9 月，城市正式改名玛纳斯，纪念吉尔吉斯史诗里的英雄。",
-      "wiki": "https://en.wikipedia.org/wiki/Manas_(city)"
+      "wiki": "https://en.wikipedia.org/wiki/Manas_(city)",
+      "major": true
     },
     "jalal-abad-friendship-university": {
       "name": "人民友谊大学旧址",
@@ -1919,7 +1936,8 @@ window.BOOK_DATA["sovietistan"] = {
       ],
       "about": "费尔干纳盆地东部的城市，莫卧儿帝国建立者巴布尔 1483 年在此出生。1902 年大地震后唯一留下的清真寺又在 20 世纪 80 年代毁于火灾，只剩入口处的一段外墙。",
       "then_now": "2017 年索姆汇率并轨后，她当年去找的那种换钱黑市随之消失。安集延机场 2025 年完成了跑道和停机坪扩建，新航站楼 2026 年仍在施工。",
-      "wiki": "https://zh.wikipedia.org/wiki/安集延"
+      "wiki": "https://zh.wikipedia.org/wiki/安集延",
+      "major": true
     },
     "andijan-bobur-square": {
       "name": "巴布尔广场",
@@ -1972,7 +1990,8 @@ window.BOOK_DATA["sovietistan"] = {
       ],
       "about": "乌兹别克斯坦首都，中亚最大的城市。1966 年春天的一场大地震把老城几乎夷平，苏联随后按模范城市的样子重建，修了宽阔的大道、高层公寓和装饰华丽的地铁。",
       "then_now": "塔什干地铁过去按军事设施禁止拍照，2018 年解禁，装饰华丽的车站从此可以随意拍摄。",
-      "wiki": "https://zh.wikipedia.org/wiki/塔什干"
+      "wiki": "https://zh.wikipedia.org/wiki/塔什干",
+      "major": true
     },
     "nukus": {
       "name": "努库斯",
@@ -1993,7 +2012,8 @@ window.BOOK_DATA["sovietistan"] = {
       ],
       "about": "自治的卡拉卡尔帕克斯坦以这里为首府，街道宽阔冷清，多是苏联式楼房。风从干涸的咸海湖底吹来盐尘和残留的农药，冬天寒冷，夏天可到 50 摄氏度。苏联时期因军事设施，整个地区不准外国人进入。",
       "then_now": "2022 年 7 月，取消卡拉卡尔帕克斯坦自治地位条款的修宪草案引发抗议，官方公布 21 人死亡，人权观察称至少 21 人死亡、270 多人受伤。相关修改随后撤回。",
-      "wiki": "https://zh.wikipedia.org/wiki/努库斯"
+      "wiki": "https://zh.wikipedia.org/wiki/努库斯",
+      "major": true
     },
     "nukus-savitsky-museum": {
       "name": "努库斯艺术博物馆",
@@ -2044,7 +2064,8 @@ window.BOOK_DATA["sovietistan"] = {
       ],
       "about": "20 世纪 70 年代以前，这是乌兹别克斯坦仅有的临海城镇，有沙滩和渔船队，三万人靠捕鱼和鱼产加工为生。海退以后，罐头厂一度靠从摩尔曼斯克运来的冷冻鱼维持。",
       "then_now": "机场时隔三十年在 2022 年恢复了到努库斯的定期航班。周围干涸的湖底上在种梭梭固沙，联合国开发计划署 2025 年 3 月在木伊那克区种了 8 万株。乌兹别克棉花的处境也变了：2022 年 3 月，“棉花运动”联盟称上一年采收季未发现国家组织的强迫劳动，结束了对它的抵制。",
-      "wiki": "https://zh.wikipedia.org/wiki/莫伊诺克"
+      "wiki": "https://zh.wikipedia.org/wiki/莫伊诺克",
+      "major": true
     },
     "muynak-ship-graveyard": {
       "name": "船舶墓场",
@@ -2094,7 +2115,8 @@ window.BOOK_DATA["sovietistan"] = {
       ],
       "about": "花剌子模绿洲上的古城，1624 年起是希瓦汗国的首都，以奴隶市场闻名，1873 年落入俄国控制。十米高的土墙围着内城，城里建筑看似古老，多数其实建于 19 世纪，苏联时期大修，成了一座露天博物馆。最高的建筑伊斯兰霍贾宣礼塔到 1910 年前后才建成。",
       "then_now": "布哈拉到乌尔根奇、希瓦的铁路完成电气化，2026 年 5 月开通了从塔什干直达希瓦的高速列车，全程约七个半小时。",
-      "wiki": "https://zh.wikipedia.org/wiki/希瓦_(烏茲別克斯坦)"
+      "wiki": "https://zh.wikipedia.org/wiki/希瓦_(烏茲別克斯坦)",
+      "major": true
     },
     "khiva-kalta-minor": {
       "name": "卡塔米诺宣礼塔",
@@ -2160,8 +2182,9 @@ window.BOOK_DATA["sovietistan"] = {
         }
       ],
       "about": "11 世纪被称为圣城，是伊斯兰世界的重要中心。1220 年蒙古军队到来后城市毁于大火，今天的老城大多是 16 世纪乌兹别克王朝掌权以后的砖构建筑。更早留下的少数建筑里有 1127 年建成的格利扬尖塔，高约 46 米，除了宣礼还用来把死刑犯从塔顶推下，直到 20 世纪 20 年代才停止。",
-      "then_now": "2024 年，联合国教科文组织对紧邻老城的“永恒布哈拉”大型旅游中心工程表示担忧；乌兹别克媒体 2026 年 4 月称该项目后来暂停，现状不明。2026 年 11 月，当局又为 2027 年的国际双年展提出整修老城的计划。",
-      "wiki": "https://zh.wikipedia.org/wiki/布哈拉"
+      "then_now": "2024 年，联合国教科文组织对紧邻老城的“永恒布哈拉”大型旅游中心工程表示担忧；到 2026 年 5 月，工程停着，清出的地块仍空着。同年 11 月，当局又为 2027 年的国际双年展提出整修老城的计划。",
+      "wiki": "https://zh.wikipedia.org/wiki/布哈拉",
+      "major": true
     },
     "samarkand": {
       "name": "撒马尔罕",
@@ -2178,7 +2201,8 @@ window.BOOK_DATA["sovietistan"] = {
       ],
       "about": "丝绸之路上最重要的城市之一，7 世纪时是善于经商的粟特人的都城。跛子帖木儿 14 世纪把它建成帝国中心，从征服地带回工匠大兴土木；他 1405 年死于出征途中，遗体运回葬在城里的古尔埃米尔陵墓。",
       "then_now": "2022 年 3 月，撒马尔罕机场的新航站楼启用，每小时可接待的旅客从 400 人增到 1000 人；同年 9 月上海合作组织峰会在这里举行。",
-      "wiki": "https://zh.wikipedia.org/wiki/撒马尔罕"
+      "wiki": "https://zh.wikipedia.org/wiki/撒马尔罕",
+      "major": true
     },
     "samarkand-siyob-bazaar": {
       "name": "西约布市集",
@@ -2295,7 +2319,7 @@ window.BOOK_DATA["sovietistan"] = {
       "overview": "中亚人口最多的国家，夹在阿姆河与锡尔河之间，有撒马尔罕、布哈拉、希瓦等丝绸之路古城。苏联时期起大量种植棉花，引水灌溉是咸海萎缩的主因。",
       "food": "抓饭最有代表性，各地做法不同。此外常见烤馕、烤肉串、拉条子和带馅的萨姆萨，喝绿茶用小碗。",
       "peoples": "乌兹别克人占绝大多数，还有塔吉克人、俄罗斯人、卡拉卡尔帕克人等。撒马尔罕和布哈拉讲塔吉克语的人很多。",
-      "music": "传统古典声乐套曲“沙什马卡姆”流传于布哈拉一带。弹拨乐器都塔尔和手鼓是民间演奏的常客。",
+      "music": "传统古典声乐套曲“沙什木卡姆”流传于布哈拉一带。弹拨乐器都塔尔和手鼓是民间演奏的常客。",
       "at_the_time": "2013 年时卡里莫夫从独立起一直执政，新闻和异见受到严厉控制，被视为世界上最专制的政权之一。每年秋天政府动员大批公职人员和学生手工摘棉花。"
     }
   },
