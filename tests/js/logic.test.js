@@ -171,6 +171,21 @@ test('routeSketch breaks the line where no travel is drawn', () => {
   assert.equal((d.match(/L/g) || []).length, 2);
 });
 
+test('altitudeSketch draws the highest stop of each chapter, only for books with altitude zones', () => {
+  const hills = {
+    altitude_zones: [{ name: '谷', from: 0 }],
+    chapters: [
+      { n: 1, stops: [{ place: 'low' }, { place: 'top', mode: 'walk' }] },
+      { n: 2, stops: [{ place: 'unknown' }] },
+      { n: 3, stops: [{ place: 'low' }] }
+    ],
+    places: { low: { elevation: 2000 }, top: { elevation: 4000 }, unknown: {} }
+  };
+  assert.equal(BL.altitudeSketch(hills, 100, 150, 10), 'M10.0 45.0L90.0 105.0');
+  assert.equal(BL.altitudeSketch(Object.assign({}, hills, { altitude_zones: undefined }), 100, 150, 10), '');
+  assert.equal(BL.altitudeSketch(Object.assign({}, hills, { chapters: hills.chapters.slice(0, 2) }), 100, 150, 10), '');
+});
+
 const partsBook = Object.assign({}, book, {
   parts: [
     { title: '上', subtitle: '去程', from: 1 },

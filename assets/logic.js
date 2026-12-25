@@ -383,6 +383,26 @@
     return d.join(' ');
   }
 
+  // SVG path of the highest stop of each chapter, for books that tell their
+  // walks by altitude; it keeps to the middle two fifths of the height.
+  function altitudeSketch(book, width, height, pad) {
+    if (!(book.altitude_zones || []).length) return '';
+    var tops = sortedChapters(book).map(function (ch) {
+      return Math.max.apply(null, ch.stops.map(function (s) {
+        var h = book.places[s.place].elevation;
+        return h === undefined ? -Infinity : h;
+      }));
+    }).filter(isFinite);
+    if (tops.length < 2) return '';
+    var low = Math.min.apply(null, tops);
+    var span = Math.max.apply(null, tops) - low || 1;
+    return tops.map(function (h, i) {
+      var x = pad + (width - 2 * pad) * i / (tops.length - 1);
+      var y = height * (.7 - .4 * (h - low) / span);
+      return (i ? 'L' : 'M') + x.toFixed(1) + ' ' + y.toFixed(1);
+    }).join('');
+  }
+
   var api = {
     MODES: MODES,
     parseBookId: parseBookId,
@@ -415,7 +435,8 @@
     titleChunks: titleChunks,
     haversineKm: haversineKm,
     bookStats: bookStats,
-    routeSketch: routeSketch
+    routeSketch: routeSketch,
+    altitudeSketch: altitudeSketch
   };
 
   if (typeof module === 'object' && module.exports) {

@@ -27,7 +27,7 @@
       countries: function (n) { return n + ' 国'; },
       mapInChinese: '',
       open: '打开地图 →',
-      route: 'Route',
+      route: 'Route', altitude: 'Altitude',
       failed: '这本书的数据没能加载。',
       empty: '书架还是空的。',
       foot: '书的内容是自己写的章节概要和背景介绍，不含原文。地图库 Leaflet；底图 © Esri、OpenTopoMap 和 OpenStreetMap 贡献者。',
@@ -49,7 +49,7 @@
       countries: function (n) { return n + (n === 1 ? ' country' : ' countries'); },
       mapInChinese: 'Map in Chinese',
       open: 'Open map →',
-      route: 'Route',
+      route: 'Route', altitude: 'Altitude',
       failed: "This book's data didn't load.",
       empty: 'The shelf is empty for now.',
       foot: 'Chapter notes and place backgrounds are written afresh, with no text from the books themselves. Maps by Leaflet; tiles © Esri, OpenTopoMap and OpenStreetMap contributors.',
@@ -176,7 +176,7 @@
 
     var stub = el('div', 'ticket-stub');
     if (entry.sketch) stub.appendChild(routeArt(entry.sketch));
-    stub.appendChild(el('span', 'stub-label', t.route));
+    stub.appendChild(el('span', 'stub-label', entry.altitude ? t.altitude : t.route));
     card.appendChild(stub);
     return card;
   }
@@ -273,7 +273,8 @@
   Promise.all(catalog.map(function (meta) {
     return loadBook(meta.id).then(function (book) {
       if (!book || !book.chapters || !book.chapters.length) return { meta: meta, book: null, stats: null, sketch: '' };
-      return { meta: meta, book: book, stats: BL.bookStats(book), sketch: BL.routeSketch(book, 100, 150, 8) };
+      var altitude = BL.altitudeSketch(book, 100, 150, 8);
+      return { meta: meta, book: book, stats: BL.bookStats(book), sketch: altitude || BL.routeSketch(book, 100, 150, 8), altitude: !!altitude };
     });
   })).then(function (loaded) {
     entries = loaded;
