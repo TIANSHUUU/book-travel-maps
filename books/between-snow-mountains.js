@@ -1,0 +1,1756 @@
+window.BOOK_DATA = window.BOOK_DATA || {};
+window.BOOK_DATA["between-snow-mountains"] = {
+  "id": "between-snow-mountains",
+  "title": "在雪山和雪山之间",
+  "original_title": "",
+  "author": "乔阳",
+  "author_original": "",
+  "travel_year": 2018,
+  "travel_label": "2018—2019 年行走",
+  "then_year": 1913,
+  "chapter_unit": "节",
+  "fit_zoom": 13,
+  "basemap": "地形",
+  "altitude_zones": [
+    {
+      "name": "干热河谷",
+      "from": 0
+    },
+    {
+      "name": "针阔叶林",
+      "from": 2600
+    },
+    {
+      "name": "冷杉林",
+      "from": 3200
+    },
+    {
+      "name": "草甸和流石滩",
+      "from": 4300
+    }
+  ],
+  "parts": [
+    {
+      "title": "在雪山和雪山之间",
+      "from": 1
+    },
+    {
+      "title": "夏天的植物巡行",
+      "subtitle": "2018 年 5 月到 7 月初",
+      "from": 2
+    },
+    {
+      "title": "山中十日",
+      "subtitle": "2019 年 7 月 18 日到 8 月 3 日",
+      "from": 11
+    },
+    {
+      "title": "牵风",
+      "from": 28
+    }
+  ],
+  "plants": {
+    "黄背栎": {
+      "latin": "Quercus pannosa",
+      "color": "green"
+    },
+    "云南杜鹃": {
+      "latin": "Rhododendron yunnanense",
+      "color": "pink"
+    },
+    "亮叶杜鹃": {
+      "latin": "Rhododendron vernicosum",
+      "color": "pink"
+    },
+    "川滇小檗": {
+      "latin": "Berberis jamesiana",
+      "color": "yellow"
+    },
+    "绣球藤": {
+      "latin": "Clematis montana",
+      "color": "white"
+    },
+    "黄花杓兰": {
+      "latin": "Cypripedium flavum",
+      "color": "yellow"
+    },
+    "紫点杓兰": {
+      "latin": "Cypripedium guttatum",
+      "color": "white"
+    },
+    "大白花杜鹃": {
+      "latin": "Rhododendron decorum",
+      "color": "white"
+    },
+    "栎叶杜鹃": {
+      "latin": "Rhododendron phaeochrysum",
+      "color": "white"
+    },
+    "黄杯杜鹃": {
+      "latin": "Rhododendron wardii",
+      "color": "yellow"
+    },
+    "岩须": {
+      "latin": "Cassiope selaginoides",
+      "color": "white"
+    },
+    "雪山小报春": {
+      "latin": "Primula minor",
+      "color": "purple"
+    },
+    "紫玉盘杜鹃": {
+      "latin": "Rhododendron uvariifolium",
+      "color": "pink"
+    },
+    "宽钟杜鹃": {
+      "latin": "Rhododendron beesianum",
+      "color": "pink"
+    },
+    "苣叶脆蒴报春": {
+      "latin": "Primula sonchifolia"
+    },
+    "偏花报春": {
+      "latin": "Primula secundiflora",
+      "color": "red"
+    },
+    "丛菔": {
+      "latin": "Solms-laubachia pulcherrima",
+      "color": "pink"
+    },
+    "盘状雪灵芝": {
+      "latin": "Arenaria polytrichoides",
+      "color": "white"
+    },
+    "桃儿七": {
+      "latin": "Sinopodophyllum hexandrum",
+      "color": "pink"
+    },
+    "全缘叶绿绒蒿": {
+      "latin": "Meconopsis integrifolia",
+      "color": "yellow"
+    },
+    "陕甘瑞香": {
+      "latin": "Daphne tangutica"
+    },
+    "仙人掌": {
+      "latin": "Opuntia spp."
+    },
+    "紫花雪山报春": {
+      "latin": "Primula chionantha",
+      "color": "purple"
+    },
+    "中甸报春": {
+      "latin": "Primula chungensis",
+      "color": "yellow"
+    },
+    "穗花报春": {
+      "latin": "Primula deflexa",
+      "color": "purple"
+    },
+    "直距耧斗菜": {
+      "latin": "Aquilegia rockii",
+      "color": "purple"
+    },
+    "拟耧斗菜": {
+      "latin": "Paraquilegia microphylla",
+      "color": "purple"
+    },
+    "菠萝花": {
+      "latin": "Incarvillea spp."
+    },
+    "多小叶鸡肉参": {
+      "latin": "Incarvillea zhongdianensis"
+    },
+    "卷叶贝母": {
+      "latin": "Fritillaria cirrhosa",
+      "color": "red"
+    },
+    "驴蹄草": {
+      "latin": "Caltha palustris",
+      "color": "yellow"
+    },
+    "美丽绿绒蒿": {
+      "latin": "Meconopsis speciosa",
+      "color": "blue"
+    },
+    "金黄杜鹃": {
+      "latin": "Rhododendron rupicola var. chryseum",
+      "color": "yellow"
+    },
+    "樱草杜鹃": {
+      "latin": "Rhododendron primuliflorum"
+    },
+    "高原点地梅": {
+      "latin": "Androsace zambalensis",
+      "color": "pink"
+    },
+    "景天点地梅": {
+      "latin": "Androsace coccinea",
+      "color": "red"
+    },
+    "长鞭红景天": {
+      "latin": "Rhodiola fastigiata"
+    },
+    "鼠尾草": {
+      "latin": "Salvia spp.",
+      "color": "blue"
+    },
+    "梭砂贝母": {
+      "latin": "Fritillaria delavayi",
+      "color": "yellow"
+    },
+    "三叶紫堇": {
+      "latin": "Corydalis trifoliata",
+      "color": "blue"
+    },
+    "水母雪兔子": {
+      "latin": "Saussurea medusa"
+    },
+    "滇西绿绒蒿": {
+      "latin": "Meconopsis impedita",
+      "color": "purple"
+    },
+    "长叶绿绒蒿": {
+      "latin": "Meconopsis lancifolia",
+      "color": "blue"
+    },
+    "总状绿绒蒿": {
+      "latin": "Meconopsis racemosa",
+      "color": "blue"
+    },
+    "锈毛金腰": {
+      "latin": "Chrysosplenium davidianum",
+      "color": "yellow"
+    },
+    "女娄菜": {
+      "latin": "Silene spp."
+    },
+    "矮探春": {
+      "latin": "Chrysojasminum humile",
+      "color": "yellow"
+    },
+    "头状四照花": {
+      "latin": "Cornus capitata",
+      "color": "white"
+    },
+    "黄牡丹": {
+      "latin": "Paeonia delavayi",
+      "color": "yellow"
+    },
+    "丽江槭": {
+      "latin": "Acer forrestii",
+      "color": "green"
+    },
+    "云南铁杉": {
+      "latin": "Tsuga dumosa",
+      "color": "green"
+    },
+    "红豆杉": {
+      "latin": "Taxus wallichiana",
+      "color": "green"
+    },
+    "纤维鳞毛蕨": {
+      "latin": "Dryopteris xanthomelas",
+      "color": "green"
+    },
+    "展毛银莲花": {
+      "latin": "Anemonastrum demissum",
+      "color": "white"
+    },
+    "云南黄果冷杉": {
+      "latin": "Abies chensiensis subsp. salouenensis",
+      "color": "green"
+    },
+    "油麦吊云杉": {
+      "latin": "Picea brachytyla var. complanata",
+      "color": "green"
+    },
+    "岩陀": {
+      "latin": "Rodgersia aesculifolia",
+      "color": "red"
+    },
+    "贡山蓟": {
+      "latin": "Cirsium eriophoroides"
+    },
+    "荚果蕨": {
+      "latin": "Matteuccia struthiopteris",
+      "color": "green"
+    },
+    "横断山绿绒蒿": {
+      "latin": "Meconopsis pseudointegrifolia",
+      "color": "yellow"
+    },
+    "血红杜鹃": {
+      "latin": "Rhododendron sanguineum",
+      "color": "red"
+    },
+    "紫花百合": {
+      "latin": "Lilium souliei",
+      "color": "purple"
+    },
+    "平卧怒江杜鹃": {
+      "latin": "Rhododendron saluenense var. prostratum",
+      "color": "red"
+    },
+    "弯柱杜鹃": {
+      "latin": "Rhododendron campylogynum",
+      "color": "red"
+    },
+    "鹿药": {
+      "latin": "Maianthemum spp.",
+      "color": "red"
+    },
+    "硬枝点地梅": {
+      "latin": "Androsace rigida",
+      "color": "pink"
+    },
+    "云南洼瓣花": {
+      "latin": "Gagea yunnanensis"
+    },
+    "长柱独花报春": {
+      "latin": "Omphalogramma souliei",
+      "color": "purple"
+    },
+    "皱叶报春": {
+      "latin": "Primula bullata",
+      "color": "yellow"
+    },
+    "卷叶杜鹃": {
+      "latin": "Rhododendron roxieanum",
+      "color": "pink"
+    },
+    "高河菜": {
+      "latin": "Megacarpaea delavayi",
+      "color": "purple"
+    },
+    "红花岩梅": {
+      "latin": "Diapensia purpurea",
+      "color": "red"
+    },
+    "窄叶鲜卑花": {
+      "latin": "Sibiraea angustata",
+      "color": "white"
+    },
+    "金纹鸢尾": {
+      "latin": "Iris chrysographes",
+      "color": "purple"
+    },
+    "大果红杉": {
+      "latin": "Larix potaninii var. macrocarpa",
+      "color": "green"
+    },
+    "白刺花": {
+      "latin": "Sophora davidii",
+      "color": "white"
+    },
+    "两头毛": {
+      "latin": "Incarvillea arguta"
+    },
+    "香柏": {
+      "latin": "Juniperus pingii var. wilsonii",
+      "color": "green"
+    },
+    "刺花莲子草": {
+      "latin": "Alternanthera pungens"
+    },
+    "凹叶雀梅藤": {
+      "latin": "Sageretia horrida"
+    },
+    "君迁子": {
+      "latin": "Diospyros lotus"
+    },
+    "丝毛瑞香": {
+      "latin": "Daphne holosericea",
+      "color": "yellow"
+    },
+    "头花香薷": {
+      "latin": "Elsholtzia capituligera"
+    },
+    "曼陀罗": {
+      "latin": "Datura stramonium"
+    },
+    "宽叶荨麻": {
+      "latin": "Urtica laetevirens",
+      "color": "green"
+    },
+    "清香木": {
+      "latin": "Pistacia weinmanniifolia",
+      "color": "green"
+    },
+    "小蓝雪花": {
+      "latin": "Ceratostigma minus",
+      "color": "blue"
+    },
+    "芸香草": {
+      "latin": "Cymbopogon distans",
+      "color": "green"
+    },
+    "小叶羊蹄甲": {
+      "latin": "Bauhinia brachycarpa"
+    },
+    "华山松": {
+      "latin": "Pinus armandii",
+      "color": "green"
+    },
+    "华椴": {
+      "latin": "Tilia chinensis",
+      "color": "yellow"
+    },
+    "卷叶黄精": {
+      "latin": "Polygonatum cirrhifolium",
+      "color": "white"
+    },
+    "石蝴蝶": {
+      "latin": "Petrocosmea spp."
+    },
+    "澜沧黄杉": {
+      "latin": "Pseudotsuga sinensis",
+      "color": "green"
+    },
+    "青荚叶": {
+      "latin": "Helwingia japonica",
+      "color": "green"
+    },
+    "鹿蹄草": {
+      "latin": "Pyrola calliantha",
+      "color": "pink"
+    },
+    "云南大百合": {
+      "latin": "Cardiocrinum giganteum var. yunnanense",
+      "color": "white"
+    },
+    "蓝钟花": {
+      "latin": "Cyananthus spp.",
+      "color": "blue"
+    },
+    "黄花鼠尾草": {
+      "latin": "Salvia flava",
+      "color": "yellow"
+    },
+    "扁刺峨眉蔷薇": {
+      "latin": "Rosa omeiensis",
+      "color": "white"
+    },
+    "紫菀": {
+      "latin": "Aster spp.",
+      "color": "purple"
+    },
+    "风毛菊": {
+      "latin": "Saussurea spp."
+    },
+    "婆婆纳": {
+      "latin": "Veronica spp.",
+      "color": "blue"
+    },
+    "反瓣老鹳草": {
+      "latin": "Geranium refractum",
+      "color": "white"
+    },
+    "腋花扭柄花": {
+      "latin": "Streptopus simplex",
+      "color": "pink"
+    },
+    "尖被百合": {
+      "latin": "Lilium lophophorum",
+      "color": "yellow"
+    },
+    "拟秀丽绿绒蒿": {
+      "latin": "Meconopsis pseudovenusta",
+      "color": "blue"
+    },
+    "裹盔马先蒿": {
+      "latin": "Pedicularis spp.",
+      "color": "red"
+    },
+    "扫帚岩须": {
+      "latin": "Cassiope fastigiata",
+      "color": "white"
+    },
+    "丛生荽叶委陵菜": {
+      "latin": "Potentilla coriandrifolia var. dumosa"
+    },
+    "狭叶委陵菜": {
+      "latin": "Argentina stenophylla"
+    },
+    "高山柏": {
+      "latin": "Juniperus squamata",
+      "color": "green"
+    },
+    "密生菠萝花": {
+      "latin": "Incarvillea compacta"
+    },
+    "囊距紫堇": {
+      "latin": "Corydalis benecincta"
+    },
+    "扭连钱": {
+      "latin": "Marmoritis complanata"
+    },
+    "绵参": {
+      "latin": "Eriophyton wallichii"
+    }
+  },
+  "chapters": [
+    {
+      "n": 1,
+      "title": "雪山脚下的家",
+      "summary": "作者自述从四川小城来到滇西北，先住飞来寺，后搬到雾浓顶，在山里认植物十多年，后来因儿子读书迁居大理，仍每年回来。作者认为自然不只是风景，而是自己生命里的主要力量。",
+      "stops": [
+        {
+          "place": "feilaisi"
+        },
+        {
+          "place": "wunongding"
+        },
+        {
+          "place": "mekong-ridge",
+          "mode": "walk"
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "初春的前序",
+      "summary": "作者与摄影师威廉博士、植物专家潘发生老师约好夏天同行，自己先在五月探看各处花事：南极洛积雪未化，普金牧场报春初开，天宝雪山又落春雪。三人定下南极洛、普金牧场、曲宗贡和斯浓冰川四段行程。",
+      "stops": [
+        {
+          "place": "nanjiluo-lake"
+        },
+        {
+          "place": "pujin-gate"
+        },
+        {
+          "place": "benzilan"
+        },
+        {
+          "place": "tianbao"
+        },
+        {
+          "place": "pujin-gate"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "高山草甸与流石滩：湖边宿营",
+      "summary": "6 月 24 日在微雨中从牧场入口出发，经牛棚上到高山湖宿营。作者讲滇西北雨季与花期的关系，途中拦下碾压草甸的摩托车队，当天一行找到七种绿绒蒿。",
+      "stops": [
+        {
+          "place": "pujin-gate"
+        },
+        {
+          "place": "pujin-hut",
+          "mode": "walk"
+        },
+        {
+          "place": "pujin-lake",
+          "mode": "walk"
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title": "高山草甸与流石滩：登上山脊",
+      "summary": "6 月 25 日是全程唯一的晴天，威廉彻夜失眠留在营地。作者沿乱石陡坡寻找梭砂贝母、紫堇和雪兔子，登到山脊远望。作者认为高度能改变人的眼界，而贝母正因采挖迅速减少。",
+      "stops": [
+        {
+          "place": "pujin-lake"
+        },
+        {
+          "place": "pujin-ridge",
+          "mode": "walk"
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "title": "高山冰碛湖：冒雨上山",
+      "summary": "6 月 27 日从澜沧江边沿山谷往南极洛高山湖群走，整天大雨。森林植被随海拔一层层更换，傍晚在湖中巨岩上扎营，雨停后雪山倒影显现。作者认为那一刻的宁静难以言说。",
+      "stops": [
+        {
+          "place": "nanjiluo-river"
+        },
+        {
+          "place": "nanjiluo-shed",
+          "mode": "walk"
+        },
+        {
+          "place": "nanjiluo-waterfall",
+          "mode": "walk"
+        },
+        {
+          "place": "nanjiluo-camp",
+          "mode": "walk"
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "title": "高山冰碛湖：走到最高的湖",
+      "summary": "夜雨到黎明才停。6 月 28 日绕湖看花后，一行走向更高的湖，在岩壁和雪地间辨认杜鹃与报春。潘老师讲相隔一江的两条山脉物种不同，作者为即将到来的离别感到忧伤。",
+      "stops": [
+        {
+          "place": "nanjiluo-camp"
+        },
+        {
+          "place": "nanjiluo-lake",
+          "mode": "walk"
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "title": "从干热河谷前往冰川：过江",
+      "summary": "两位同伴在酒店休整时，作者独自去白马雪山森林，受寒感冒，看过大果红杉便返回。6 月 30 日一行从县城下到澜沧江河谷，过江住进斯浓村，备好马帮和物资。",
+      "stops": [
+        {
+          "place": "quzonggong"
+        },
+        {
+          "place": "my-larch",
+          "mode": "walk"
+        },
+        {
+          "place": "deqin"
+        },
+        {
+          "place": "bucun"
+        },
+        {
+          "place": "sinong"
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "title": "从干热河谷前往冰川：进山",
+      "summary": "7 月 1 日从斯浓村沿水渠上山，穿过蚂蟥出没的针阔叶林，经恰纳牧场爬上冰川侧脊，傍晚到央塘牧场。作者累到几乎走不动，却一路为树木和百合停步。",
+      "stops": [
+        {
+          "place": "sinong"
+        },
+        {
+          "place": "first-pine",
+          "mode": "walk"
+        },
+        {
+          "place": "qiana",
+          "mode": "walk"
+        },
+        {
+          "place": "yangtang",
+          "mode": "walk"
+        }
+      ]
+    },
+    {
+      "n": 9,
+      "title": "冰川侧脊上的暴雨",
+      "summary": "7 月 2 日清晨朝霞照红冰川，威廉发烧先下山。作者和潘老师沿侧脊往上看花，午后暴雨突至，作者在山脊上奔跑，又经险陡崖壁返回木屋。次日清晨雨过天晴，一行撤回村庄。",
+      "stops": [
+        {
+          "place": "yangtang"
+        },
+        {
+          "place": "sinong-ridge",
+          "mode": "walk"
+        },
+        {
+          "place": "yangtang",
+          "mode": "walk"
+        },
+        {
+          "place": "sinong",
+          "mode": "walk"
+        }
+      ]
+    },
+    {
+      "n": 10,
+      "title": "尾声：再过垭口",
+      "summary": "两天后一行乘车翻过白马雪山垭口，潘老师教辨认植物和藏语俗名，众人意外遇到白色的长叶绿绒蒿，最后在山谷前合影道别。作者希望这种连接能长久。",
+      "stops": [
+        {
+          "place": "baima-pass",
+          "mode": "car"
+        }
+      ]
+    }
+  ],
+  "places": {
+    "feilaisi": {
+      "name": "飞来寺",
+      "name_original": "飞来寺 Feilaisi",
+      "country": "CN",
+      "lat": 28.4463,
+      "lng": 98.8803,
+      "elevation": 3470,
+      "precision": "exact",
+      "about": "德钦县城南面澜沧江东岸坡上的村子，隔江正对梅里雪山，是游客看雪山的地方。",
+      "then_now": "1913 年进出阿墩子靠骡马和步行，沃德六月西行，是翻过县城南面的支脉下到澜沧江河谷。今天这里是看梅里雪山的热门观景地，公路直达。",
+      "wiki": "https://zh.wikipedia.org/wiki/梅里雪山",
+      "visits": [
+        {
+          "chapter": 1,
+          "text": "作者定居滇西北后最初住在飞来寺村。那时游客和俗务还少，抬头就是云端里的卡瓦格博，藏人朝拜和歌唱的情景让作者久久难忘。"
+        }
+      ]
+    },
+    "wunongding": {
+      "name": "雾浓顶村",
+      "name_original": "雾浓顶 Wunongding",
+      "country": "CN",
+      "lat": 28.4457,
+      "lng": 98.9169,
+      "elevation": 3500,
+      "precision": "exact",
+      "about": "白马雪山山脉上的藏族村子，夯土藏房前是青稞和洋芋地，后面是松树与栎树混交林。",
+      "then_now": "1913 年这一带的村寨靠种地和放牧过活，过往驮队走山路进出阿墩子。今天雾浓顶属德钦县升平镇，设有看梅里雪山的观景台。",
+      "visits": [
+        {
+          "chapter": 1,
+          "text": "旅游兴起后作者搬到这里的夯土藏房。清早常被山雀、松鼠和牛铃叫醒，平台上两棵黄背栎穿过地板生长；儿子也在村里和大狗一起长大。",
+          "plants": [
+            {
+              "name": "黄背栎",
+              "note": "穿过平台地板长高，橡果嗒嗒落下"
+            },
+            {
+              "name": "云南杜鹃",
+              "note": "屋后林中六月初才开，比低处晚半个多月"
+            },
+            {
+              "name": "亮叶杜鹃",
+              "note": "混在屋后栎松林里，花开到雨季初"
+            },
+            {
+              "name": "川滇小檗",
+              "note": "多刺的矮灌丛，当地人叫三根针"
+            },
+            {
+              "name": "绣球藤",
+              "note": "白花像悬在浓绿里"
+            },
+            {
+              "name": "黄花杓兰",
+              "note": "白桦林阴湿处齐膝高，很有气势"
+            },
+            {
+              "name": "紫点杓兰",
+              "note": "与黄花杓兰同在林下，模样秀气"
+            },
+            {
+              "name": "大白花杜鹃",
+              "note": "大栎树下成丛，松萝垂到花丛上"
+            }
+          ]
+        }
+      ]
+    },
+    "mekong-ridge": {
+      "name": "澜沧江边的山脊",
+      "name_original": "澜沧江边山脊 Lancang Jiang",
+      "country": "CN",
+      "lat": 28.432,
+      "lng": 98.8725,
+      "elevation": 3600,
+      "precision": "approx",
+      "about": "从雾浓顶走过去的一道陡山脊，脚下峭壁直落江边，对面是雪峰和冰川。",
+      "then_now": "1913 年沃德记下的澜沧江河谷闷热干燥，过江多靠溜索。今天江上已架公路桥，从高处望去仍是深切的峡谷和对岸的冰川。",
+      "visits": [
+        {
+          "chapter": 1,
+          "text": "天气合适时作者带上简单午餐走到这里，常坐在同一块窄石头上，靠着松树打盹，等阳光忽然打亮对面的冰川。"
+        }
+      ]
+    },
+    "nanjiluo-lake": {
+      "name": "南极洛最高的湖",
+      "name_original": "南极洛 Nanjiluo",
+      "country": "CN",
+      "lat": 27.9192,
+      "lng": 98.7888,
+      "elevation": 4330,
+      "precision": "exact",
+      "about": "碧罗雪山南极洛高山冰碛湖群里最高的一个湖，被岩壁和积雪环抱，湖岸是杜鹃灌丛和草甸。",
+      "then_now": "沃德 1913 年的考察没有写到这里。书中记录时这里属维西县巴迪乡；2024 年 9 月巴迪乡划归德钦县，南极洛的旅游活动也在同月底暂停。",
+      "visits": [
+        {
+          "chapter": 2,
+          "text": "5 月 3 日踏雪上到四千三百米以上，湖面还没完全解冻。下山途中看到瀑布上方冰凌未消，向阳坡上高大的杜鹃已经开花，午饭是热咖啡和自热火锅。",
+          "plants": [
+            {
+              "name": "雪山小报春",
+              "note": "融雪向阳处刚睁开的紫色小花"
+            },
+            {
+              "name": "栎叶杜鹃",
+              "note": "枝叶半埋雪中，花骨朵还很小"
+            },
+            {
+              "name": "黄杯杜鹃",
+              "note": "林缘积雪里只有小花苞"
+            },
+            {
+              "name": "岩须",
+              "note": "还是去年秋冬的黄棕色"
+            },
+            {
+              "name": "紫玉盘杜鹃",
+              "note": "半山向阳坡上约十米高，已经开花"
+            },
+            {
+              "name": "宽钟杜鹃",
+              "note": "开在紫玉盘杜鹃上方的坡地"
+            }
+          ]
+        },
+        {
+          "chapter": 6,
+          "text": "一位年轻的藏族同伴看岩壁上的花看得出神，走散了两个钟头。作者在湖边想起两年前带儿子翻越碧罗雪山后在此休息，又看见潘老师和威廉在雪地旁对着杜鹃低声交谈。",
+          "plants": [
+            {
+              "name": "拟耧斗菜",
+              "note": "石壁上成丛招摇，像粉彩画"
+            },
+            {
+              "name": "长柱独花报春",
+              "note": "紫红色花，作者初次见到"
+            },
+            {
+              "name": "皱叶报春",
+              "note": "黄白花瓣，经指点才认出"
+            },
+            {
+              "name": "红花岩梅",
+              "note": "和白花的岩梅相距不远"
+            },
+            {
+              "name": "栎叶杜鹃",
+              "note": "雪地边一大丛极美的白花"
+            },
+            {
+              "name": "卷叶杜鹃",
+              "note": "粉花，叶缘明显反卷"
+            },
+            {
+              "name": "滇西绿绒蒿",
+              "note": "湖上方草甸还零星开着"
+            },
+            {
+              "name": "高河菜",
+              "note": "草甸上多是它的紫花"
+            }
+          ]
+        }
+      ]
+    },
+    "pujin-gate": {
+      "name": "普金牧场入口",
+      "name_original": "普金牧场 Pujin",
+      "country": "CN",
+      "lat": 28.4128,
+      "lng": 98.9952,
+      "elevation": 3890,
+      "precision": "approx",
+      "about": "德钦县城东北、国道 214 以北的一处传统牧场，从入口进去是开满报春的山谷，属白马雪山保护区的实验区。",
+      "then_now": "1913 年这一带没有公路，翻白马雪山靠骡马驮队，六月初还要踏雪。今天 214 国道改走 2016 年通车的白马雪山隧道，翻垭口的旧路段不再是主道。",
+      "wiki": "https://zh.wikipedia.org/wiki/白马雪山",
+      "visits": [
+        {
+          "chapter": 2,
+          "text": "5 月 10 日牧民开始上山找虫草，作者从入口附近沿溪走到四千三百米处辨认绿绒蒿的基叶。5 月 28 日再来，林下和溪边的花已经多得让人兴奋，作者赶紧发消息给两位同伴。",
+          "plants": [
+            {
+              "name": "苣叶脆蒴报春",
+              "note": "五月上旬林间已开出八朵小花"
+            },
+            {
+              "name": "偏花报春",
+              "note": "溪边莲座叶里刚抽出花葶"
+            },
+            {
+              "name": "丛菔",
+              "note": "高处粉白花瓣上有红色脉纹"
+            },
+            {
+              "name": "盘状雪灵芝",
+              "note": "看似枯垫，别的花借它避寒"
+            },
+            {
+              "name": "桃儿七",
+              "note": "五月末在高处山谷里开花"
+            },
+            {
+              "name": "全缘叶绿绒蒿",
+              "note": "五月末溪边已开，比往年早"
+            },
+            {
+              "name": "陕甘瑞香",
+              "note": "和桃儿七同时开放"
+            },
+            {
+              "name": "川滇小檗",
+              "note": "开黄色小花，孩子用刺玩游戏"
+            }
+          ]
+        },
+        {
+          "chapter": 3,
+          "text": "6 月 24 日上午十点，一行站在开满鲜花的山谷里，溪流在报春花海中分岔。刚从高黎贡山连日大雨中赶来的威廉，见到耧斗菜便跪进泥水里拍摄。",
+          "plants": [
+            {
+              "name": "偏花报春",
+              "note": "玫红色，沿溪开成花海"
+            },
+            {
+              "name": "中甸报春",
+              "note": "金黄色，长到膝盖高"
+            },
+            {
+              "name": "穗花报春",
+              "note": "花海里深紫色的花"
+            },
+            {
+              "name": "直距耧斗菜",
+              "note": "岩石后一株紫花，戴着五角小帽"
+            }
+          ]
+        }
+      ]
+    },
+    "benzilan": {
+      "name": "奔子栏",
+      "name_original": "奔子栏 Benzilan",
+      "country": "CN",
+      "lat": 28.2435,
+      "lng": 99.302,
+      "elevation": 2060,
+      "precision": "exact",
+      "about": "金沙江边干热河谷里的集镇，是从香格里拉去德钦的必经之处。",
+      "then_now": "1913 年沃德在这里坐渡船过金沙江，看到春麦已经开镰，随后改用驴子驮行李。今天奔子栏属德钦县，公路桥取代了渡船。",
+      "wiki": "https://zh.wikipedia.org/wiki/奔子栏镇",
+      "visits": [
+        {
+          "chapter": 2,
+          "text": "从普金牧场下来，隔天回到金沙江河谷，镜头里换成了干热地带的花。",
+          "plants": [
+            {
+              "name": "仙人掌",
+              "note": "干热河谷里正开着花"
+            }
+          ]
+        }
+      ]
+    },
+    "tianbao": {
+      "name": "天宝雪山",
+      "name_original": "天宝雪山 Tianbao Xueshan",
+      "country": "CN",
+      "lat": 27.6568,
+      "lng": 99.913,
+      "elevation": 4620,
+      "precision": "exact",
+      "about": "香格里拉小中甸一带的高山，山顶附近有湖，春天积雪未化时报春和紫堇就开了。",
+      "then_now": "1913 年小中甸一带靠马帮往来丽江与藏区。今天公路和 2023 年通到香格里拉市区的丽香铁路，让进出这片高原容易了许多。",
+      "visits": [
+        {
+          "chapter": 2,
+          "text": "5 月 12 日上山，对一种开白花的雪山报春疑惑了一路，事后被潘老师笑作读死书。山顶湖边的小花刚开一夜就遇到春雪，大半埋在冰雪里。",
+          "plants": [
+            {
+              "name": "紫花雪山报春",
+              "note": "开的是白花，书上没见记载"
+            },
+            {
+              "name": "雪山小报春",
+              "note": "开放头一夜就被春雪盖住大半"
+            }
+          ]
+        }
+      ]
+    },
+    "pujin-hut": {
+      "name": "阿茸家的牛棚",
+      "name_original": "普金牧场牛棚 Pujin",
+      "country": "CN",
+      "lat": 28.4268,
+      "lng": 98.9961,
+      "elevation": 4170,
+      "precision": "approx",
+      "about": "溪边矮杜鹃林间小草甸上的夏季牛棚，石墙围成，雾浓顶村的牧民每年夏天在这里放牧、做酥油。",
+      "then_now": "1913 年沃德在阿墩子周围的高山上也常遇见赶牦牛上山的藏族牧人。今天夏季上牧场的做法还在，传统木片屋顶按统一要求换成了蓝色彩钢瓦。",
+      "visits": [
+        {
+          "chapter": 3,
+          "text": "途中为威廉找到最后的桃儿七花。牛棚是午饭处，咖啡、酥油茶、糌粑和风干牛肉；作者十来年几乎每个雨季都来住些天，潘老师教作者分辨两种黄花绿绒蒿。",
+          "plants": [
+            {
+              "name": "桃儿七",
+              "note": "多已结果，仅剩一朵躲在大叶下"
+            },
+            {
+              "name": "拟耧斗菜",
+              "note": "崖壁上只剩零星几朵"
+            },
+            {
+              "name": "菠萝花",
+              "note": "长在贴近溪流的地方"
+            },
+            {
+              "name": "多小叶鸡肉参",
+              "note": "与菠萝花同在溪边碎石坡"
+            },
+            {
+              "name": "全缘叶绿绒蒿",
+              "note": "灌丛下碗口大的黄花"
+            },
+            {
+              "name": "驴蹄草",
+              "note": "和报春一起铺满牛棚草地"
+            },
+            {
+              "name": "卷叶贝母",
+              "note": "暗红色花低垂，有的已谢"
+            },
+            {
+              "name": "鼠尾草",
+              "note": "一大簇蓝花，毛茸茸的"
+            }
+          ]
+        }
+      ]
+    },
+    "pujin-lake": {
+      "name": "普金牧场的高山湖",
+      "name_original": "普金牧场高山湖 Pujin",
+      "country": "CN",
+      "lat": 28.4792,
+      "lng": 99.0026,
+      "elevation": 4500,
+      "precision": "exact",
+      "about": "高山草甸与流石滩之间的小湖，东南面山谷尽头能望见白马雪山主峰。",
+      "then_now": "1913 年 8 月沃德在德钦东面山脊的一处湖边第一次找到美丽绿绒蒿，书中没有说就是这个湖。今天这片牧场有人骑越野摩托闯入，草甸和流石滩植被容易受损。",
+      "visits": [
+        {
+          "chapter": 3,
+          "text": "一路与邀喝茶的牧人招呼着上来。一队摩托车闯进牧场横冲直撞，吓得牦牛乱跑，作者拦车争执，几乎动手，最后互相道歉握手；傍晚搭帐篷生火，吃藏族同伴做的面片。",
+          "plants": [
+            {
+              "name": "美丽绿绒蒿",
+              "note": "天蓝色大花淋着雨挺立"
+            },
+            {
+              "name": "金黄杜鹃",
+              "note": "取代多色杜鹃，灌丛正盛"
+            },
+            {
+              "name": "樱草杜鹃",
+              "note": "与金黄杜鹃一起开在上部灌丛"
+            },
+            {
+              "name": "岩须",
+              "note": "六七厘米高，乳白铃铛花低垂"
+            },
+            {
+              "name": "高原点地梅",
+              "note": "花有白有粉，又叫糌粑点地梅"
+            },
+            {
+              "name": "景天点地梅",
+              "note": "莲座叶上抽出一葶朱红花球"
+            },
+            {
+              "name": "长鞭红景天",
+              "note": "密布在草甸与流石滩交界处"
+            }
+          ]
+        },
+        {
+          "chapter": 4,
+          "text": "清晨放晴，威廉因失眠无法上山，约好在营地附近走动。作者临行前答应替威廉去问候山脊那边的雪莲。"
+        }
+      ]
+    },
+    "pujin-ridge": {
+      "name": "锯齿形山脊",
+      "name_original": "白马雪山锯齿形山脊",
+      "country": "CN",
+      "lat": 28.4795,
+      "lng": 98.9925,
+      "elevation": 4900,
+      "precision": "approx",
+      "about": "湖西面的锯齿状石峰，坡上全是冻裂的乱石，接近雪线，向西能看到卡瓦格博。",
+      "then_now": "沃德 1913 年在阿墩子附近爬到高处的流石滩采集，也记过类似的高山植物。今天梭砂贝母这类药用植物因采挖明显少了。",
+      "visits": [
+        {
+          "chapter": 4,
+          "text": "几个人相距很远，靠垒石堆标记植物位置。作者费力爬近山脊，坐在东侧一块常坐的岩石上，看着黑云从西边压向卡瓦格博。",
+          "plants": [
+            {
+              "name": "梭砂贝母",
+              "note": "黄花低垂，四片叶子，已难得一见"
+            },
+            {
+              "name": "三叶紫堇",
+              "note": "叶色如石头，蓝紫花却很鲜艳"
+            },
+            {
+              "name": "水母雪兔子",
+              "note": "白茸如羽绒服，也叫水母雪莲花"
+            },
+            {
+              "name": "滇西绿绒蒿",
+              "note": "乱石间紫蓝色大花"
+            },
+            {
+              "name": "长叶绿绒蒿",
+              "note": "在陡峭流石滩上作伴"
+            },
+            {
+              "name": "总状绿绒蒿",
+              "note": "石坡上的蓝紫大花"
+            },
+            {
+              "name": "锈毛金腰",
+              "note": "背阴石缝里耀眼的黄色"
+            },
+            {
+              "name": "女娄菜",
+              "note": "绿紫纹的小灯笼花在强风里摇"
+            }
+          ]
+        }
+      ]
+    },
+    "nanjiluo-river": {
+      "name": "南极洛山谷口",
+      "name_original": "南极洛河谷口 Nanjiluo",
+      "country": "CN",
+      "lat": 27.925,
+      "lng": 98.93,
+      "elevation": 2000,
+      "precision": "approx",
+      "about": "南极洛溪流汇入澜沧江的地方，海拔约两千米的干热河谷，水渠边长着仙人掌。",
+      "then_now": "1913 年澜沧江河谷的村子之间靠山路和溜索往来。今天澜沧江这一段已建起里底、乌弄龙等水电站，蓄水后江面大为不同。",
+      "visits": [
+        {
+          "chapter": 5,
+          "text": "6 月 27 日从开着仙人掌花的江边启程，要沿山谷一路上升两千多米。出发不久第一滴雨就落下来。",
+          "plants": [
+            {
+              "name": "仙人掌",
+              "note": "在江边开着橙色的花"
+            },
+            {
+              "name": "矮探春",
+              "note": "山谷口的花已经落尽"
+            },
+            {
+              "name": "头状四照花",
+              "note": "水渠边仅剩一两株还有白苞片"
+            },
+            {
+              "name": "黄牡丹",
+              "note": "只剩去年的枯叶和果壳挂雨"
+            }
+          ]
+        }
+      ]
+    },
+    "nanjiluo-shed": {
+      "name": "铁杉树下的木棚",
+      "name_original": "南极洛半山木棚",
+      "country": "CN",
+      "lat": 27.9142,
+      "lng": 98.8617,
+      "elevation": 2970,
+      "precision": "approx",
+      "about": "上南极洛半路上一棵云南铁杉下的木棚，周围是红豆杉和铁杉的密林，可以躲雨。",
+      "then_now": "1913 年前后这样的深山没有公路，进出全靠步行和骡马。今天进南极洛的徒步活动受限制，动身前须向当地核实。",
+      "visits": [
+        {
+          "chapter": 5,
+          "text": "在木棚里躲雨喝茶。威廉讲世界各地部族的见闻和一个黑奴的惨事，作者听得落泪，躲到棚外淋雨；潘老师拉作者去看溪边的大树。",
+          "plants": [
+            {
+              "name": "云南铁杉",
+              "note": "溪边巨树，棚子就在它下面"
+            },
+            {
+              "name": "红豆杉",
+              "note": "十多米高的好几棵，令人安静"
+            },
+            {
+              "name": "丽江槭",
+              "note": "雨洗过的叶子清亮，翅果在长"
+            },
+            {
+              "name": "纤维鳞毛蕨",
+              "note": "大蓬舒展，叶背排着淡绿孢子囊"
+            },
+            {
+              "name": "展毛银莲花",
+              "note": "苞片由中心紫色渐变到白"
+            }
+          ]
+        }
+      ]
+    },
+    "nanjiluo-waterfall": {
+      "name": "南极洛大瀑布",
+      "name_original": "南极洛瀑布 Nanjiluo",
+      "country": "CN",
+      "lat": 27.9155,
+      "lng": 98.827,
+      "elevation": 3430,
+      "precision": "approx",
+      "about": "冷杉林下缘的一道大瀑布，是从阔叶与针叶混交林进入暗针叶林的地方。",
+      "then_now": "上游高山湖的水经这里奔向澜沧江，百年来水路大势未变。变化在人：南极洛一度成为徒步打卡地，踩踏和管理混乱引起舆论关注。",
+      "visits": [
+        {
+          "chapter": 5,
+          "text": "过了海拔三千四百米，瀑布水量很足，声响轰鸣，再往上就是冷杉林。",
+          "plants": [
+            {
+              "name": "云南黄果冷杉",
+              "note": "从云杉铁杉林上来便是它"
+            },
+            {
+              "name": "油麦吊云杉",
+              "note": "和铁杉组成瀑布下方的森林"
+            },
+            {
+              "name": "岩陀",
+              "note": "路边红花，又名七叶鬼灯檠"
+            },
+            {
+              "name": "贡山蓟",
+              "note": "直挺挺，花苞和枝叶裹着茸毛"
+            },
+            {
+              "name": "紫玉盘杜鹃",
+              "note": "瀑布上方的花已经谢了"
+            }
+          ]
+        }
+      ]
+    },
+    "nanjiluo-camp": {
+      "name": "南极洛第二个湖",
+      "name_original": "南极洛二号湖 Nanjiluo",
+      "country": "CN",
+      "lat": 27.9172,
+      "lng": 98.8111,
+      "elevation": 3890,
+      "precision": "exact",
+      "about": "冷杉林边的冰碛湖，湖中有一块篮球场大小的巨岩，长满金黄杜鹃，可以扎帐篷。",
+      "then_now": "沃德的考察没有走到这组湖泊。近年通往湖群的徒步线很热闹，暂停开放后当地设卡劝返游客。",
+      "visits": [
+        {
+          "chapter": 5,
+          "text": "几个人在湖南岸冒雨拍花，裤腿湿透。宿营地选在湖中巨岩上，走一脚宽的水淹木板桥过去；雨停后吃牛肉火锅，看雪峰和森林倒映湖中。",
+          "plants": [
+            {
+              "name": "宽钟杜鹃",
+              "note": "林缘蔷薇色大花球，雨里仍热烈"
+            },
+            {
+              "name": "栎叶杜鹃",
+              "note": "湖畔白花粉花，叶背黄褐柔软"
+            },
+            {
+              "name": "金黄杜鹃",
+              "note": "黄花开满了湖中的巨岩"
+            },
+            {
+              "name": "横断山绿绒蒿",
+              "note": "两朵淡黄大花薄如绢，相互依偎"
+            },
+            {
+              "name": "血红杜鹃",
+              "note": "紫黑花药围着淡黄花柱"
+            },
+            {
+              "name": "黄杯杜鹃",
+              "note": "对岸冷杉林里成片"
+            },
+            {
+              "name": "荚果蕨",
+              "note": "水边一大片，当地叫黄瓜香"
+            },
+            {
+              "name": "紫花百合",
+              "note": "在蕨丛里被雨打得垂头"
+            }
+          ]
+        },
+        {
+          "chapter": 6,
+          "text": "早饭时潘老师纠正说，昨天那种洋红小花是怒山才有的杜鹃。作者绕到湖北岸，再回南岸同大家会合。",
+          "plants": [
+            {
+              "name": "平卧怒江杜鹃",
+              "note": "洋红小花，澜沧江是它的界线"
+            },
+            {
+              "name": "金黄杜鹃",
+              "note": "帐篷门外一大丛金黄的花"
+            },
+            {
+              "name": "黄杯杜鹃",
+              "note": "湖北岸成片，常伴着冷杉"
+            },
+            {
+              "name": "岩须",
+              "note": "一簇十六朵嵌在石缝里"
+            },
+            {
+              "name": "弯柱杜鹃",
+              "note": "深紫红花质地像软骨，略透明"
+            },
+            {
+              "name": "鹿药",
+              "note": "斜伸的茎上红花朝下"
+            },
+            {
+              "name": "硬枝点地梅",
+              "note": "粉紫色团在鹿药下方"
+            },
+            {
+              "name": "云南洼瓣花",
+              "note": "被风雨打得凌乱不堪"
+            }
+          ]
+        }
+      ]
+    },
+    "quzonggong": {
+      "name": "曲宗贡",
+      "name_original": "曲宗贡 Quzonggong",
+      "country": "CN",
+      "lat": 28.3359,
+      "lng": 99.0437,
+      "elevation": 3900,
+      "precision": "exact",
+      "about": "白马雪山保护区在珠巴洛河边的一处基地，周围是沼泽草甸、杜鹃灌丛和森林。",
+      "then_now": "1913 年白马雪山还没有保护区，往来的是过路驮队和牧人。今天这一带划在国家级的白马雪山保护区里，保护区以滇金丝猴闻名。",
+      "wiki": "https://zh.wikipedia.org/wiki/白马雪山",
+      "visits": [
+        {
+          "chapter": 7,
+          "text": "作者独自前往，经过珠巴洛河，看草甸上各科小花混成花海。作者认为自己还不能平静客观地观察，仍会偏爱或鄙视某些花。",
+          "plants": [
+            {
+              "name": "窄叶鲜卑花",
+              "note": "河滩上花期已近尾声"
+            },
+            {
+              "name": "金黄杜鹃",
+              "note": "草甸灌丛下聚着各种小花"
+            },
+            {
+              "name": "金纹鸢尾",
+              "note": "花开得热闹，作者并不偏爱"
+            }
+          ]
+        }
+      ]
+    },
+    "my-larch": {
+      "name": "白马雪山第四牧场",
+      "name_original": "白马雪山第四牧场",
+      "country": "CN",
+      "lat": 28.3345,
+      "lng": 99.0,
+      "elevation": 4400,
+      "precision": "approx",
+      "about": "冷杉林边缘的高山牧场，长着作者惦记的一棵大果红杉。",
+      "then_now": "沃德 1913 年 6 月翻白马雪山时高原上还积着雪，路边有冻死的骡子。今天这片高山林草地受保护区管理。",
+      "visits": [
+        {
+          "chapter": 7,
+          "text": "本想上到流石滩，却受寒病倒，在小木屋勉强过了一夜，和自己的那棵树见过面就下山。",
+          "plants": [
+            {
+              "name": "大果红杉",
+              "note": "作者特意探望的老朋友"
+            }
+          ]
+        }
+      ]
+    },
+    "deqin": {
+      "name": "德钦县城",
+      "name_original": "德钦 Deqin（旧称阿墩子）",
+      "country": "CN",
+      "lat": 28.4862,
+      "lng": 98.9117,
+      "elevation": 3330,
+      "precision": "exact",
+      "about": "澜沧江东侧山沟里沿坡而建的县城，旧名阿墩子，是滇藏之间的商贸要站。",
+      "then_now": "1913 年这里是一条石板街的边境小镇，麝香买卖兴盛。因滑坡和泥石流隐患，县城 2026 年起整体迁往澜沧江边的叶枝镇。",
+      "wiki": "https://zh.wikipedia.org/wiki/德钦县",
+      "visits": [
+        {
+          "chapter": 7,
+          "text": "6 月 30 日全队在县城集合出发，车往下很快就从高处进入闷热的澜沧江河谷。"
+        }
+      ]
+    },
+    "bucun": {
+      "name": "布村",
+      "name_original": "布村 Bucun",
+      "country": "CN",
+      "lat": 28.4723,
+      "lng": 98.8203,
+      "elevation": 2130,
+      "precision": "exact",
+      "about": "澜沧江东岸干热河谷里的村子，正对明永冰川，附近有公路桥通往西岸。",
+      "then_now": "1913 年沃德在这个二三十户的村子过夜，次日从附近溜索过江，人和行李花了一个多小时。今天过江走公路桥。",
+      "visits": [
+        {
+          "chapter": 7,
+          "text": "麦子已经收完，作者想起十年前在此借宿、看夫妇夜里打场扬谷的情景，又去看沃德记过的那丛香柏，然后过桥。潘老师在江边指认一种外来小草。",
+          "plants": [
+            {
+              "name": "白刺花",
+              "note": "在河谷热风里垂着头"
+            },
+            {
+              "name": "两头毛",
+              "note": "在热浪中显得没精打采"
+            },
+            {
+              "name": "香柏",
+              "note": "沃德记过的那一丛还好好活着"
+            },
+            {
+              "name": "刺花莲子草",
+              "note": "原产南美，已扩散到澜沧江边"
+            }
+          ]
+        }
+      ]
+    },
+    "sinong": {
+      "name": "斯浓村",
+      "name_original": "斯农 Sinong",
+      "country": "CN",
+      "lat": 28.4864,
+      "lng": 98.8005,
+      "elevation": 2320,
+      "precision": "exact",
+      "about": "澜沧江西岸台地上的藏族村子，在斯浓冰川下方，房前屋后是果树和核桃树。",
+      "then_now": "1913 年沃德记下村里的石榴、梨树和打麦场，冰川水引进村中。今天村名写作斯农，属德钦县云岭乡，村里开了小旅店。",
+      "visits": [
+        {
+          "chapter": 7,
+          "text": "住进村里的小旅店，雇房东和亲戚做马夫。傍晚看河谷植物，闷热难当；夜里爬到老藏房屋顶听江声，马帮大叔打着手电来提醒撒盐防蚂蟥。",
+          "plants": [
+            {
+              "name": "凹叶雀梅藤",
+              "note": "同一株上花果并见"
+            },
+            {
+              "name": "君迁子",
+              "note": "黑色果实还没成熟"
+            },
+            {
+              "name": "丝毛瑞香",
+              "note": "黄绿小花藏在叶丛里"
+            },
+            {
+              "name": "头花香薷",
+              "note": "滇川藏交界处特有"
+            },
+            {
+              "name": "曼陀罗",
+              "note": "村里房前屋后都能见到"
+            },
+            {
+              "name": "宽叶荨麻",
+              "note": "幼嫩的叶子可以当野菜"
+            },
+            {
+              "name": "清香木",
+              "note": "可药用制香，煨桑时常闻到"
+            }
+          ]
+        },
+        {
+          "chapter": 8,
+          "text": "清早河谷里仍然燥热，作者盼着快些爬到清冷的高处。马帮和骡子驮上物资一起动身。",
+          "plants": [
+            {
+              "name": "小蓝雪花",
+              "note": "村边开得很多，像在送行"
+            },
+            {
+              "name": "芸香草",
+              "note": "村旁坡地上的香草"
+            },
+            {
+              "name": "小叶羊蹄甲",
+              "note": "贴地匍匐，没见到花"
+            }
+          ]
+        },
+        {
+          "chapter": 9,
+          "text": "拂晓前又下大雨，白天转晴，一行很快撤回村里，快得让作者觉得好像从没上去过。"
+        }
+      ]
+    },
+    "first-pine": {
+      "name": "第一棵华山松",
+      "name_original": "斯浓冰川峡谷步道",
+      "country": "CN",
+      "lat": 28.4975,
+      "lng": 98.7818,
+      "elevation": 2580,
+      "precision": "approx",
+      "about": "进斯浓冰川峡谷约六公里处，干热河谷灌丛到这里让位给针阔叶林。",
+      "then_now": "沃德 1913 年 7 月从斯农转进这条北面的山谷上山。今天村里仍从冰川河引水灌溉，步道有一段沿着水渠走。",
+      "visits": [
+        {
+          "chapter": 8,
+          "text": "沿白刺花和侧柏的陡坡爬到水渠边，路过一栋废弃的藏房。走了六公里，第一棵华山松出现，正合潘老师说的针叶林下限，雨点也落下来。",
+          "plants": [
+            {
+              "name": "华山松",
+              "note": "海拔表两千五百八十米处第一棵"
+            },
+            {
+              "name": "华椴",
+              "note": "叶子翻飞，苞片下挂三朵小花"
+            },
+            {
+              "name": "矮探春",
+              "note": "黄花小枝伸到路上"
+            },
+            {
+              "name": "川滇小檗",
+              "note": "结出一串串绿色小果"
+            },
+            {
+              "name": "卷叶黄精",
+              "note": "横伸一枝，缀满白色小花"
+            },
+            {
+              "name": "石蝴蝶",
+              "note": "和卷柏一起长在石壁上"
+            }
+          ]
+        }
+      ]
+    },
+    "qiana": {
+      "name": "恰纳牧场",
+      "name_original": "恰纳牧场 Qiana",
+      "country": "CN",
+      "lat": 28.4794,
+      "lng": 98.7505,
+      "elevation": 3280,
+      "precision": "exact",
+      "about": "斯浓冰川下方河边的牧场，河滩乱石累累，往上便沿冰川侧脊爬升。",
+      "then_now": "1913 年这条沟是牧人赶牦牛上高山牧场的路。据马帮大叔说，冰川比从前退缩了几百米。",
+      "visits": [
+        {
+          "chapter": 8,
+          "text": "两次过河，打茶吃糌粑后扎裤管撒盐防蚂蟥。走了十四公里时作者筋疲力尽，坐在河边石头上，马帮大姐递来一根棒棒糖，才又起身。",
+          "plants": [
+            {
+              "name": "澜沧黄杉",
+              "note": "球果苞鳞细长反翘，像三叉戟"
+            },
+            {
+              "name": "青荚叶",
+              "note": "绿浆果结在叶片正中"
+            },
+            {
+              "name": "鹿蹄草",
+              "note": "粉红茎上密生花朵，花柱伸出"
+            },
+            {
+              "name": "云南大百合",
+              "note": "林下成谷，还留十几枝白喇叭花"
+            },
+            {
+              "name": "红豆杉",
+              "note": "巨树下蕨类蓬勃，作者在此歇脚"
+            },
+            {
+              "name": "油麦吊云杉",
+              "note": "古老树种，和黄杉站在一起"
+            },
+            {
+              "name": "蓝钟花",
+              "note": "下雨时闭合，护住花蕊"
+            }
+          ]
+        }
+      ]
+    },
+    "yangtang": {
+      "name": "央塘牧场",
+      "name_original": "央塘牧场 Yangtang",
+      "country": "CN",
+      "lat": 28.4882,
+      "lng": 98.7236,
+      "elevation": 4000,
+      "precision": "exact",
+      "about": "斯浓冰川北侧冰碛上的牧场，冷杉林下有一排架空的小木屋，门外就是冰舌。",
+      "then_now": "沃德 1913 年考察这条冰川时，记过树线处牧人的石屋。2026 年德钦县发通告禁止在未开发区域徒步、露营，进山前需向当地核实。",
+      "wiki": "https://zh.wikipedia.org/wiki/梅里雪山",
+      "visits": [
+        {
+          "chapter": 8,
+          "text": "沿冰舌和冰川侧脊攀上来，雾中不时传来冰崩声，小飞虫叮得人满头包。住进架空的小木屋，烧茶烤火，躺着从门框里看冰川，很快睡去。"
+        },
+        {
+          "chapter": 9,
+          "text": "天亮看冰瀑布和裂缝间的蓝冰，马帮当即决定上山煨桑。暴雨后傍晚回到木屋，听潘老师说曾滑出十多米被灌丛拦住；半夜牛群受惊，马夫们怀疑有熊。",
+          "plants": [
+            {
+              "name": "黄花鼠尾草",
+              "note": "叶片肥厚多毛，逆光可见叶脉"
+            },
+            {
+              "name": "扁刺峨眉蔷薇",
+              "note": "屋外灌丛正开得好"
+            },
+            {
+              "name": "紫菀",
+              "note": "木屋外的草甸上开得极盛"
+            },
+            {
+              "name": "风毛菊",
+              "note": "和紫菀一起点缀灌丛草甸"
+            },
+            {
+              "name": "婆婆纳",
+              "note": "睁着蓝紫色的小花眼"
+            },
+            {
+              "name": "金黄杜鹃",
+              "note": "金黄的灌丛依旧开得炽烈"
+            }
+          ]
+        }
+      ]
+    },
+    "sinong-ridge": {
+      "name": "斯浓冰川北侧山脊",
+      "name_original": "斯浓冰川北侧山脊",
+      "country": "CN",
+      "lat": 28.494,
+      "lng": 98.716,
+      "elevation": 4400,
+      "precision": "approx",
+      "about": "央塘牧场上方与冰川平行的冰碛山脊，北坡较缓，南侧急切直下冰川谷地。",
+      "then_now": "1913 年 7 月 18 日沃德在这一带营地遇到几乎掀翻帐篷的暴风雨。今天卡瓦格博作为神山已禁止攀登，山脊上挂着经幡。",
+      "visits": [
+        {
+          "chapter": 9,
+          "text": "沿陡坡爬到山脊，坐下野餐、拍合影。和潘老师分开后继续向冰川走，黑云压来，下午在暴雨里奔跑，四点多决定从险峻的崖壁找路下撤，天擦黑才回到营地。",
+          "plants": [
+            {
+              "name": "反瓣老鹳草",
+              "note": "白瓣带淡紫条纹，向上反卷"
+            },
+            {
+              "name": "腋花扭柄花",
+              "note": "从岩须丛里抽出的粉色花碗"
+            },
+            {
+              "name": "尖被百合",
+              "note": "黄花瓣向中心聚拢，不张开"
+            },
+            {
+              "name": "扫帚岩须",
+              "note": "白铃铛花夹着棕黄的残花"
+            },
+            {
+              "name": "拟秀丽绿绒蒿",
+              "note": "蓝紫花藏在灌丛下"
+            },
+            {
+              "name": "裹盔马先蒿",
+              "note": "玫红圆胖花冠，盔向右扭"
+            },
+            {
+              "name": "美丽绿绒蒿",
+              "note": "石壁缝里天青色薄瓣"
+            },
+            {
+              "name": "拟耧斗菜",
+              "note": "淡紫套着淡黄，像两朵叠在一起"
+            }
+          ]
+        }
+      ]
+    },
+    "baima-pass": {
+      "name": "白马雪山垭口",
+      "name_original": "白马雪山垭口 Baima Xueshan",
+      "country": "CN",
+      "lat": 28.3833,
+      "lng": 99.0055,
+      "elevation": 4290,
+      "precision": "exact",
+      "about": "金沙江与澜沧江分水岭上的高山垭口，周围是冰川刻出的 U 型谷和流石滩。",
+      "then_now": "1913 年沃德沿电报线踏雪翻过这里的山口去阿墩子。2016 年 10 月白马雪山隧道通车后，214 国道车辆不必再翻垭口。",
+      "wiki": "https://zh.wikipedia.org/wiki/白马雪山",
+      "visits": [
+        {
+          "chapter": 10,
+          "text": "潘老师趴在地上讲两种委陵菜的藏语叫法，都同牦牛吃了酥油多还是奶渣多有关。下山时找到所有人都没见过的白色绿绒蒿，并以雪山和森林为背景拍了合照。",
+          "plants": [
+            {
+              "name": "长叶绿绒蒿",
+              "note": "罕见的白花变异，旁边一株蓝花"
+            },
+            {
+              "name": "丛生荽叶委陵菜",
+              "note": "藏语意为牦牛吃了酥油多的草"
+            },
+            {
+              "name": "狭叶委陵菜",
+              "note": "藏语意为牦牛吃了奶渣多的草"
+            },
+            {
+              "name": "高山柏",
+              "note": "一团团椭圆灌丛铺在坡上"
+            },
+            {
+              "name": "密生菠萝花",
+              "note": "灌丛旁开着四朵钟形大花"
+            },
+            {
+              "name": "囊距紫堇",
+              "note": "三片叶子灰褐如石头"
+            },
+            {
+              "name": "扭连钱",
+              "note": "披着毛茸茸的外套"
+            },
+            {
+              "name": "绵参",
+              "note": "裹着厚绒毛长在石滩上"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "countries": {
+    "CN": {
+      "name": "中国",
+      "overview": "本书写的是滇西北德钦一带的横断山区：云岭、怒山等南北向山脉之间夹着金沙江、澜沧江和怒江，属云南迪庆藏族自治州。从两千米的干热河谷到近五千米的流石滩，植被层层更换，六月中到九月中是雨季。",
+      "food": "山里常备酥油茶、糌粑、风干牛肉、酥油和奶渣，青稞酿酒，德钦还吃面片。雨季林中有松茸、牛肝菌等野生菌，河谷出产核桃、梨和石榴。",
+      "peoples": "书中写到的村寨以藏族为主，夏天把牛赶上高山牧场，住牛棚做酥油。人们把卡瓦格博看作神山，称它为爷爷一样的山神，在村边和山脊煨桑、挂经幡。",
+      "music": "藏族人聚在一起常唱古老的歌谣，篝火边、马帮途中、赞颂神山时都唱。德钦的弦子舞是当地有名的歌舞。",
+      "at_the_time": "书中拿来对照的 1913 年，清朝刚被推翻，川、滇与西藏地方在康区和藏东一带时有交战，阿墩子是边境上的商贸小镇。那时这里没有公路，货物靠马帮，过江靠渡船和溜索。"
+    }
+  }
+};
