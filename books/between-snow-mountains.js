@@ -185,7 +185,7 @@ window.BOOK_DATA["between-snow-mountains"] = {
       "color": "pink"
     },
     "景天点地梅": {
-      "latin": "Androsace coccinea",
+      "latin": "Androsace bulleyana",
       "color": "red"
     },
     "长鞭红景天": {
@@ -200,7 +200,7 @@ window.BOOK_DATA["between-snow-mountains"] = {
       "color": "yellow"
     },
     "三叶紫堇": {
-      "latin": "Corydalis trifoliata",
+      "latin": "Corydalis hemidicentra",
       "color": "blue"
     },
     "水母雪兔子": {
@@ -250,7 +250,7 @@ window.BOOK_DATA["between-snow-mountains"] = {
       "color": "green"
     },
     "纤维鳞毛蕨": {
-      "latin": "Dryopteris xanthomelas",
+      "latin": "Dryopteris sinofibrillosa",
       "color": "green"
     },
     "展毛银莲花": {
@@ -266,7 +266,7 @@ window.BOOK_DATA["between-snow-mountains"] = {
       "color": "green"
     },
     "岩陀": {
-      "latin": "Rodgersia aesculifolia",
+      "latin": "Rodgersia aesculifolia var. henricii",
       "color": "red"
     },
     "贡山蓟": {
@@ -331,10 +331,6 @@ window.BOOK_DATA["between-snow-mountains"] = {
       "latin": "Sibiraea angustata",
       "color": "white"
     },
-    "金纹鸢尾": {
-      "latin": "Iris chrysographes",
-      "color": "purple"
-    },
     "大果红杉": {
       "latin": "Larix potaninii var. macrocarpa",
       "color": "green"
@@ -374,7 +370,7 @@ window.BOOK_DATA["between-snow-mountains"] = {
       "color": "green"
     },
     "清香木": {
-      "latin": "Pistacia weinmanniifolia",
+      "latin": "Pistacia weinmannifolia",
       "color": "green"
     },
     "小蓝雪花": {
@@ -404,7 +400,7 @@ window.BOOK_DATA["between-snow-mountains"] = {
       "latin": "Petrocosmea spp."
     },
     "澜沧黄杉": {
-      "latin": "Pseudotsuga sinensis",
+      "latin": "Pseudotsuga forrestii",
       "color": "green"
     },
     "青荚叶": {
@@ -487,13 +483,20 @@ window.BOOK_DATA["between-snow-mountains"] = {
     },
     "绵参": {
       "latin": "Eriophyton wallichii"
+    },
+    "龙胆": {
+      "latin": "Gentiana spp."
+    },
+    "西康花楸": {
+      "latin": "Sorbus prattii",
+      "color": "white"
     }
   },
   "chapters": [
     {
       "n": 1,
       "title": "雪山脚下的家",
-      "summary": "作者自述从四川小城来到滇西北，先住飞来寺，后搬到雾浓顶，在山里认植物十多年，后来因儿子读书迁居大理，仍每年回来。作者认为自然不只是风景，而是自己生命里的主要力量。",
+      "summary": "作者自述从四川小城来到滇西北，先住飞来寺，后搬到雾浓顶，在山里认植物 10 多年，后来因儿子读书迁居大理，仍每年回来。作者认为自然不只是风景，而是自己生命里的主要力量。",
       "stops": [
         {
           "place": "feilaisi"
@@ -510,7 +513,7 @@ window.BOOK_DATA["between-snow-mountains"] = {
     {
       "n": 2,
       "title": "初春的前序",
-      "summary": "作者与摄影师威廉博士、植物专家潘发生老师约好夏天同行，自己先在五月探看各处花事：南极洛积雪未化，普金牧场报春初开，天宝雪山又落春雪。三人定下南极洛、普金牧场、曲宗贡和斯浓冰川四段行程。",
+      "summary": "作者与摄影师威廉博士、植物专家潘发生老师约好夏天同行，自己先在 5 月探看各处花事：南极洛积雪未化，普金牧场报春初开，天宝雪山又落春雪。行程最后定在南极洛、普金牧场、曲宗贡和斯浓冰川四处。",
       "stops": [
         {
           "place": "nanjiluo-lake"
@@ -564,7 +567,7 @@ window.BOOK_DATA["between-snow-mountains"] = {
     {
       "n": 5,
       "title": "高山冰碛湖：冒雨上山",
-      "summary": "6 月 27 日从澜沧江边沿山谷往南极洛高山湖群走，整天大雨。森林植被随海拔一层层更换，傍晚在湖中巨岩上扎营，雨停后雪山倒影显现。作者认为那一刻的宁静难以言说。",
+      "summary": "6 月 27 日从澜沧江边沿山谷往南极洛高山湖群走，整天大雨。森林植被随海拔一层层更换，傍晚在湖中巨岩上扎营，雨停后雪山倒影显现，一行人都被这片宁静打动，沉默下来。",
       "stops": [
         {
           "place": "nanjiluo-river"
@@ -586,7 +589,7 @@ window.BOOK_DATA["between-snow-mountains"] = {
     {
       "n": 6,
       "title": "高山冰碛湖：走到最高的湖",
-      "summary": "夜雨到黎明才停。6 月 28 日绕湖看花后，一行走向更高的湖，在岩壁和雪地间辨认杜鹃与报春。潘老师讲相隔一江的两条山脉物种不同，作者为即将到来的离别感到忧伤。",
+      "summary": "夜雨到黎明才停。6 月 28 日绕湖看花后，一行走向更高的湖。潘老师纠正了一种杜鹃的名字，作者由此想到，相隔一江的两条山脉各有独有的植物；临别之际又生出忧伤。",
       "stops": [
         {
           "place": "nanjiluo-camp"
@@ -686,7 +689,7 @@ window.BOOK_DATA["between-snow-mountains"] = {
       "elevation": 3470,
       "precision": "exact",
       "about": "德钦县城南面澜沧江东岸坡上的村子，隔江正对梅里雪山，是游客看雪山的地方。",
-      "then_now": "1913 年进出阿墩子靠骡马和步行，沃德六月西行，是翻过县城南面的支脉下到澜沧江河谷。今天这里是看梅里雪山的热门观景地，公路直达。",
+      "then_now": "1913 年进出阿墩子靠骡马和步行，沃德 6 月西行，是翻过县城南面的支脉下到澜沧江河谷。今天这里是看梅里雪山的热门观景地，公路直达。",
       "wiki": "https://zh.wikipedia.org/wiki/梅里雪山",
       "visits": [
         {
@@ -716,7 +719,7 @@ window.BOOK_DATA["between-snow-mountains"] = {
             },
             {
               "name": "云南杜鹃",
-              "note": "屋后林中六月初才开，比低处晚半个多月"
+              "note": "屋后林中 6 月初才开，比低处晚半个多月"
             },
             {
               "name": "亮叶杜鹃",
@@ -772,11 +775,11 @@ window.BOOK_DATA["between-snow-mountains"] = {
       "elevation": 4330,
       "precision": "exact",
       "about": "碧罗雪山南极洛高山冰碛湖群里最高的一个湖，被岩壁和积雪环抱，湖岸是杜鹃灌丛和草甸。",
-      "then_now": "沃德 1913 年的考察没有写到这里。书中记录时这里属维西县巴迪乡；2024 年 9 月巴迪乡划归德钦县，南极洛的旅游活动也在同月底暂停。",
+      "then_now": "沃德 1913 年的考察没有写到这里。书中记录时这里属维西县巴迪乡；2024 年 9 月巴迪乡划归德钦县，同月底暂停旅游，2026 年以实名预约、限流、定位管控的方式重新开放。",
       "visits": [
         {
           "chapter": 2,
-          "text": "5 月 3 日踏雪上到四千三百米以上，湖面还没完全解冻。下山途中看到瀑布上方冰凌未消，向阳坡上高大的杜鹃已经开花，午饭是热咖啡和自热火锅。",
+          "text": "5 月 3 日踏雪上到 4300 米以上，湖面还没完全解冻。半路上瀑布上方仍布满冰凌，向阳坡上高大的杜鹃已经开花；午饭是热咖啡和自热火锅。",
           "plants": [
             {
               "name": "雪山小报春",
@@ -796,7 +799,7 @@ window.BOOK_DATA["between-snow-mountains"] = {
             },
             {
               "name": "紫玉盘杜鹃",
-              "note": "半山向阳坡上约十米高，已经开花"
+              "note": "半山向阳坡上约 10 米高，已经开花"
             },
             {
               "name": "宽钟杜鹃",
@@ -839,6 +842,22 @@ window.BOOK_DATA["between-snow-mountains"] = {
             {
               "name": "高河菜",
               "note": "草甸上多是它的紫花"
+            },
+            {
+              "name": "弯柱杜鹃",
+              "note": "深紫红花质地像软骨，略透明"
+            },
+            {
+              "name": "鹿药",
+              "note": "斜伸的茎上红花朝下"
+            },
+            {
+              "name": "硬枝点地梅",
+              "note": "粉紫色团在鹿药下方"
+            },
+            {
+              "name": "云南洼瓣花",
+              "note": "被风雨打得凌乱不堪"
             }
           ]
         }
@@ -853,16 +872,16 @@ window.BOOK_DATA["between-snow-mountains"] = {
       "elevation": 3890,
       "precision": "approx",
       "about": "德钦县城东北、国道 214 以北的一处传统牧场，从入口进去是开满报春的山谷，属白马雪山保护区的实验区。",
-      "then_now": "1913 年这一带没有公路，翻白马雪山靠骡马驮队，六月初还要踏雪。今天 214 国道改走 2016 年通车的白马雪山隧道，翻垭口的旧路段不再是主道。",
+      "then_now": "1913 年这一带没有公路，翻白马雪山靠骡马驮队，6 月初还要踏雪。今天 214 国道改走 2016 年通车的白马雪山隧道，翻垭口的旧路段不再是主道。",
       "wiki": "https://zh.wikipedia.org/wiki/白马雪山",
       "visits": [
         {
           "chapter": 2,
-          "text": "5 月 10 日牧民开始上山找虫草，作者从入口附近沿溪走到四千三百米处辨认绿绒蒿的基叶。5 月 28 日再来，林下和溪边的花已经多得让人兴奋，作者赶紧发消息给两位同伴。",
+          "text": "5 月 10 日牧民开始上山找虫草，作者从入口附近沿溪走到 4300 米处辨认绿绒蒿的基叶。5 月 28 日再来，林下和溪边的花已经多得让人兴奋，作者赶紧发消息给两位同伴。",
           "plants": [
             {
               "name": "苣叶脆蒴报春",
-              "note": "五月上旬林间已开出八朵小花"
+              "note": "5 月上旬林间已开出八朵小花"
             },
             {
               "name": "偏花报春",
@@ -878,11 +897,11 @@ window.BOOK_DATA["between-snow-mountains"] = {
             },
             {
               "name": "桃儿七",
-              "note": "五月末在高处山谷里开花"
+              "note": "5 月末在高处山谷里开花"
             },
             {
               "name": "全缘叶绿绒蒿",
-              "note": "五月末溪边已开，比往年早"
+              "note": "5 月末溪边已开，比往年早"
             },
             {
               "name": "陕甘瑞香",
@@ -896,7 +915,7 @@ window.BOOK_DATA["between-snow-mountains"] = {
         },
         {
           "chapter": 3,
-          "text": "6 月 24 日上午十点，一行站在开满鲜花的山谷里，溪流在报春花海中分岔。刚从高黎贡山连日大雨中赶来的威廉，见到耧斗菜便跪进泥水里拍摄。",
+          "text": "6 月 24 日上午 10 点，一行站在开满鲜花的山谷里，溪流在报春花海中分岔。刚从高黎贡山连日大雨中赶来的威廉，见到耧斗菜便跪进泥水里拍摄。",
           "plants": [
             {
               "name": "偏花报春",
@@ -978,11 +997,11 @@ window.BOOK_DATA["between-snow-mountains"] = {
       "elevation": 4170,
       "precision": "approx",
       "about": "溪边矮杜鹃林间小草甸上的夏季牛棚，石墙围成，雾浓顶村的牧民每年夏天在这里放牧、做酥油。",
-      "then_now": "1913 年沃德在阿墩子周围的高山上也常遇见赶牦牛上山的藏族牧人。今天夏季上牧场的做法还在，传统木片屋顶按统一要求换成了蓝色彩钢瓦。",
+      "then_now": "1913 年沃德在阿墩子周围的高山上也常遇见赶牦牛上山的藏族牧人。今天夏季上牧场的做法还在，书中记录时传统木片屋顶已按统一要求换成蓝色彩钢瓦。",
       "visits": [
         {
           "chapter": 3,
-          "text": "途中为威廉找到最后的桃儿七花。牛棚是午饭处，咖啡、酥油茶、糌粑和风干牛肉；作者十来年几乎每个雨季都来住些天，潘老师教作者分辨两种黄花绿绒蒿。",
+          "text": "途中为威廉找到最后的桃儿七花。牛棚是午饭处，咖啡、酥油茶、糌粑和风干牛肉；作者 10 来年几乎每个雨季都来住些天，潘老师教作者分辨两种黄花绿绒蒿。",
           "plants": [
             {
               "name": "桃儿七",
@@ -1029,7 +1048,7 @@ window.BOOK_DATA["between-snow-mountains"] = {
       "elevation": 4500,
       "precision": "exact",
       "about": "高山草甸与流石滩之间的小湖，东南面山谷尽头能望见白马雪山主峰。",
-      "then_now": "1913 年 8 月沃德在德钦东面山脊的一处湖边第一次找到美丽绿绒蒿，书中没有说就是这个湖。今天这片牧场有人骑越野摩托闯入，草甸和流石滩植被容易受损。",
+      "then_now": "1913 年 8 月沃德在德钦东面山脊的一处湖边第一次找到美丽绿绒蒿，书中没有说就是这个湖。今天这一带属白马雪山保护区；2026 年德钦县发通告禁止在未开发区域徒步、露营，进山前需向当地核实。",
       "visits": [
         {
           "chapter": 3,
@@ -1049,7 +1068,7 @@ window.BOOK_DATA["between-snow-mountains"] = {
             },
             {
               "name": "岩须",
-              "note": "六七厘米高，乳白铃铛花低垂"
+              "note": "6、7 厘米高，乳白铃铛花低垂"
             },
             {
               "name": "高原点地梅",
@@ -1062,6 +1081,10 @@ window.BOOK_DATA["between-snow-mountains"] = {
             {
               "name": "长鞭红景天",
               "note": "密布在草甸与流石滩交界处"
+            },
+            {
+              "name": "龙胆",
+              "note": "朝天的花随光开合，镜头一挡就闭上"
             }
           ]
         },
@@ -1117,6 +1140,10 @@ window.BOOK_DATA["between-snow-mountains"] = {
             {
               "name": "女娄菜",
               "note": "绿紫纹的小灯笼花在强风里摇"
+            },
+            {
+              "name": "盘状雪灵芝",
+              "note": "枯垫正转绿，开满细碎的白花"
             }
           ]
         }
@@ -1130,12 +1157,12 @@ window.BOOK_DATA["between-snow-mountains"] = {
       "lng": 98.93,
       "elevation": 2000,
       "precision": "approx",
-      "about": "南极洛溪流汇入澜沧江的地方，海拔约两千米的干热河谷，水渠边长着仙人掌。",
+      "about": "南极洛溪流汇入澜沧江的地方，海拔约 2000 米的干热河谷，江边长着仙人掌。",
       "then_now": "1913 年澜沧江河谷的村子之间靠山路和溜索往来。今天澜沧江这一段已建起里底、乌弄龙等水电站，蓄水后江面大为不同。",
       "visits": [
         {
           "chapter": 5,
-          "text": "6 月 27 日从开着仙人掌花的江边启程，要沿山谷一路上升两千多米。出发不久第一滴雨就落下来。",
+          "text": "6 月 27 日从开着仙人掌花的江边启程，要沿山谷一路上升 2000 多米。出发不久第一滴雨就落下来。",
           "plants": [
             {
               "name": "仙人掌",
@@ -1166,7 +1193,7 @@ window.BOOK_DATA["between-snow-mountains"] = {
       "elevation": 2970,
       "precision": "approx",
       "about": "上南极洛半路上一棵云南铁杉下的木棚，周围是红豆杉和铁杉的密林，可以躲雨。",
-      "then_now": "1913 年前后这样的深山没有公路，进出全靠步行和骡马。今天进南极洛的徒步活动受限制，动身前须向当地核实。",
+      "then_now": "1913 年前后这样的深山没有公路，进出全靠步行和骡马。今天进南极洛要先预约，动身前要向当地核实开放情况。",
       "visits": [
         {
           "chapter": 5,
@@ -1178,7 +1205,7 @@ window.BOOK_DATA["between-snow-mountains"] = {
             },
             {
               "name": "红豆杉",
-              "note": "十多米高的好几棵，令人安静"
+              "note": "10 多米高的好几棵，令人安静"
             },
             {
               "name": "丽江槭",
@@ -1191,6 +1218,10 @@ window.BOOK_DATA["between-snow-mountains"] = {
             {
               "name": "展毛银莲花",
               "note": "苞片由中心紫色渐变到白"
+            },
+            {
+              "name": "西康花楸",
+              "note": "白色小花已枯，开始结果"
             }
           ]
         }
@@ -1205,11 +1236,11 @@ window.BOOK_DATA["between-snow-mountains"] = {
       "elevation": 3430,
       "precision": "approx",
       "about": "冷杉林下缘的一道大瀑布，是从阔叶与针叶混交林进入暗针叶林的地方。",
-      "then_now": "上游高山湖的水经这里奔向澜沧江，百年来水路大势未变。变化在人：南极洛一度成为徒步打卡地，踩踏和管理混乱引起舆论关注。",
+      "then_now": "上游高山湖的水经这里奔向澜沧江，百年来水路大势未变。变化在人：南极洛一度成为徒步打卡地，踩踏植被、管理粗放引起舆论关注。",
       "visits": [
         {
           "chapter": 5,
-          "text": "过了海拔三千四百米，瀑布水量很足，声响轰鸣，再往上就是冷杉林。",
+          "text": "过了海拔 3400 米，瀑布水量很足，声响轰鸣，再往上就是冷杉林。",
           "plants": [
             {
               "name": "云南黄果冷杉",
@@ -1244,7 +1275,7 @@ window.BOOK_DATA["between-snow-mountains"] = {
       "elevation": 3890,
       "precision": "exact",
       "about": "冷杉林边的冰碛湖，湖中有一块篮球场大小的巨岩，长满金黄杜鹃，可以扎帐篷。",
-      "then_now": "沃德的考察没有走到这组湖泊。近年通往湖群的徒步线很热闹，暂停开放后当地设卡劝返游客。",
+      "then_now": "沃德的考察没有走到这组湖泊。后来通往湖群的徒步线一度很热闹，2024 年起停了约两年。",
       "visits": [
         {
           "chapter": 5,
@@ -1302,23 +1333,7 @@ window.BOOK_DATA["between-snow-mountains"] = {
             },
             {
               "name": "岩须",
-              "note": "一簇十六朵嵌在石缝里"
-            },
-            {
-              "name": "弯柱杜鹃",
-              "note": "深紫红花质地像软骨，略透明"
-            },
-            {
-              "name": "鹿药",
-              "note": "斜伸的茎上红花朝下"
-            },
-            {
-              "name": "硬枝点地梅",
-              "note": "粉紫色团在鹿药下方"
-            },
-            {
-              "name": "云南洼瓣花",
-              "note": "被风雨打得凌乱不堪"
+              "note": "一簇 16 朵嵌在石缝里"
             }
           ]
         }
@@ -1347,10 +1362,6 @@ window.BOOK_DATA["between-snow-mountains"] = {
             {
               "name": "金黄杜鹃",
               "note": "草甸灌丛下聚着各种小花"
-            },
-            {
-              "name": "金纹鸢尾",
-              "note": "花开得热闹，作者并不偏爱"
             }
           ]
         }
@@ -1369,7 +1380,7 @@ window.BOOK_DATA["between-snow-mountains"] = {
       "visits": [
         {
           "chapter": 7,
-          "text": "本想上到流石滩，却受寒病倒，在小木屋勉强过了一夜，和自己的那棵树见过面就下山。",
+          "text": "本想上到流石滩，却受寒感冒，在山里一间小木屋勉强住了一夜，看过自己的那棵树就返回。",
           "plants": [
             {
               "name": "大果红杉",
@@ -1393,7 +1404,7 @@ window.BOOK_DATA["between-snow-mountains"] = {
       "visits": [
         {
           "chapter": 7,
-          "text": "6 月 30 日全队在县城集合出发，车往下很快就从高处进入闷热的澜沧江河谷。"
+          "text": "6 月 30 日全队在县城集合出发，很快就从高处下到闷热的澜沧江河谷。"
         }
       ]
     },
@@ -1410,7 +1421,7 @@ window.BOOK_DATA["between-snow-mountains"] = {
       "visits": [
         {
           "chapter": 7,
-          "text": "麦子已经收完，作者想起十年前在此借宿、看夫妇夜里打场扬谷的情景，又去看沃德记过的那丛香柏，然后过桥。潘老师在江边指认一种外来小草。",
+          "text": "麦子已经收完，作者想起 10 年前在此借宿、看夫妇夜里打场扬谷的情景，又去看沃德记过的那丛香柏，然后过桥。潘老师在江边指认一种外来小草。",
           "plants": [
             {
               "name": "白刺花",
@@ -1509,16 +1520,16 @@ window.BOOK_DATA["between-snow-mountains"] = {
       "lng": 98.7818,
       "elevation": 2580,
       "precision": "approx",
-      "about": "进斯浓冰川峡谷约六公里处，干热河谷灌丛到这里让位给针阔叶林。",
+      "about": "进斯浓冰川峡谷约 6 公里处，干热河谷灌丛到这里让位给针阔叶林。",
       "then_now": "沃德 1913 年 7 月从斯农转进这条北面的山谷上山。今天村里仍从冰川河引水灌溉，步道有一段沿着水渠走。",
       "visits": [
         {
           "chapter": 8,
-          "text": "沿白刺花和侧柏的陡坡爬到水渠边，路过一栋废弃的藏房。走了六公里，第一棵华山松出现，正合潘老师说的针叶林下限，雨点也落下来。",
+          "text": "沿白刺花和侧柏的陡坡爬到水渠边，路过一栋废弃的藏房。走了 6 公里，第一棵华山松出现，正和常绿针叶林的下限吻合，雨点也落下来。",
           "plants": [
             {
               "name": "华山松",
-              "note": "海拔表两千五百八十米处第一棵"
+              "note": "海拔表显示 2580 米时遇到的第一棵"
             },
             {
               "name": "华椴",
@@ -1557,7 +1568,7 @@ window.BOOK_DATA["between-snow-mountains"] = {
       "visits": [
         {
           "chapter": 8,
-          "text": "两次过河，打茶吃糌粑后扎裤管撒盐防蚂蟥。走了十四公里时作者筋疲力尽，坐在河边石头上，马帮大姐递来一根棒棒糖，才又起身。",
+          "text": "两次过河，打茶吃糌粑后扎裤管撒盐防蚂蟥。走了 14 公里时作者筋疲力尽，坐在河边石头上，马帮大姐递来一根棒棒糖，才又起身。",
           "plants": [
             {
               "name": "澜沧黄杉",
@@ -1586,6 +1597,10 @@ window.BOOK_DATA["between-snow-mountains"] = {
             {
               "name": "蓝钟花",
               "note": "下雨时闭合，护住花蕊"
+            },
+            {
+              "name": "紫玉盘杜鹃",
+              "note": "路边几株，花期已经过了"
             }
           ]
         }
@@ -1600,7 +1615,7 @@ window.BOOK_DATA["between-snow-mountains"] = {
       "elevation": 4000,
       "precision": "exact",
       "about": "斯浓冰川北侧冰碛上的牧场，冷杉林下有一排架空的小木屋，门外就是冰舌。",
-      "then_now": "沃德 1913 年考察这条冰川时，记过树线处牧人的石屋。2026 年德钦县发通告禁止在未开发区域徒步、露营，进山前需向当地核实。",
+      "then_now": "沃德 1913 年考察这条冰川时，记过树线处牧人的石屋。百年间梅里雪山一带的冰川总体在退缩，营地前看到的冰舌已和当年不同。",
       "wiki": "https://zh.wikipedia.org/wiki/梅里雪山",
       "visits": [
         {
@@ -1609,7 +1624,7 @@ window.BOOK_DATA["between-snow-mountains"] = {
         },
         {
           "chapter": 9,
-          "text": "天亮看冰瀑布和裂缝间的蓝冰，马帮当即决定上山煨桑。暴雨后傍晚回到木屋，听潘老师说曾滑出十多米被灌丛拦住；半夜牛群受惊，马夫们怀疑有熊。",
+          "text": "天亮看冰瀑布和裂缝间的蓝冰，马帮当即决定上山煨桑。暴雨后傍晚回到木屋，听潘老师说曾滑出 10 多米被灌丛拦住；半夜牛群受惊，马夫们怀疑有熊。",
           "plants": [
             {
               "name": "黄花鼠尾草",
@@ -1652,7 +1667,7 @@ window.BOOK_DATA["between-snow-mountains"] = {
       "visits": [
         {
           "chapter": 9,
-          "text": "沿陡坡爬到山脊，坐下野餐、拍合影。和潘老师分开后继续向冰川走，黑云压来，下午在暴雨里奔跑，四点多决定从险峻的崖壁找路下撤，天擦黑才回到营地。",
+          "text": "沿陡坡爬到山脊，坐下野餐、给大家拍照。和潘老师分开后继续向冰川走，黑云压来，下午在暴雨里奔跑，4 点多决定从险峻的崖壁找路下撤，天擦黑才回到营地。",
           "plants": [
             {
               "name": "反瓣老鹳草",
@@ -1685,6 +1700,10 @@ window.BOOK_DATA["between-snow-mountains"] = {
             {
               "name": "拟耧斗菜",
               "note": "淡紫套着淡黄，像两朵叠在一起"
+            },
+            {
+              "name": "油麦吊云杉",
+              "note": "金黄色雄花正等风来传粉"
             }
           ]
         }
@@ -1746,7 +1765,7 @@ window.BOOK_DATA["between-snow-mountains"] = {
   "countries": {
     "CN": {
       "name": "中国",
-      "overview": "本书写的是滇西北德钦一带的横断山区：云岭、怒山等南北向山脉之间夹着金沙江、澜沧江和怒江，属云南迪庆藏族自治州。从两千米的干热河谷到近五千米的流石滩，植被层层更换，六月中到九月中是雨季。",
+      "overview": "本书写的是滇西北德钦一带的横断山区：云岭、怒山等南北向山脉之间夹着金沙江、澜沧江和怒江，属云南迪庆藏族自治州。从 2000 米的干热河谷到近 5000 米的流石滩，植被层层更换，6 月中到 9 月中是雨季。",
       "food": "山里常备酥油茶、糌粑、风干牛肉、酥油和奶渣，青稞酿酒，德钦还吃面片。雨季林中有松茸、牛肝菌等野生菌，河谷出产核桃、梨和石榴。",
       "peoples": "书中写到的村寨以藏族为主，夏天把牛赶上高山牧场，住牛棚做酥油。人们把卡瓦格博看作神山，称它为爷爷一样的山神，在村边和山脊煨桑、挂经幡。",
       "music": "藏族人聚在一起常唱古老的歌谣，篝火边、马帮途中、赞颂神山时都唱。德钦的弦子舞是当地有名的歌舞。",
