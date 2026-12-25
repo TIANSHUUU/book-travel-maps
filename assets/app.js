@@ -57,7 +57,13 @@
     state.book = book;
     document.title = book.title + ' · 读书地图';
     $('book-title').textContent = book.title;
-    $('book-orig').textContent = [book.original_title, book.author_original].filter(Boolean).join(' · ');
+    if (book.original_title) $('book-orig').textContent = book.original_title + (book.author_original ? ' · ' : '');
+    if (book.author_original) {
+      var author = document.createElement('span'); // a name never splits across lines
+      author.className = 'orig-author';
+      author.textContent = book.author_original;
+      $('book-orig').appendChild(author);
+    }
     $('book-meta').textContent = [book.author, BL.travelLabel(book)].filter(Boolean).join(' · ');
     $('drawer-toggle').addEventListener('click', toggleDrawer);
     syncDrawerState();
@@ -165,19 +171,22 @@
     keepAttributionVisible();
   }
 
-  // On narrow screens the card is a bottom sheet; lift it above the map's
-  // bottom controls so the base-map attribution (a licence condition) stays visible.
+  // Keep the base-map attribution (a licence condition) visible under the card.
+  // On narrow screens the card is a full-width bottom sheet, so it clears both
+  // bottom corners; on wider ones it clears the attribution, which wraps to two
+  // lines on medium widths.
   function keepAttributionVisible() {
     var card = $('card');
-    if (card.hidden || !window.matchMedia('(max-width: 760px)').matches) {
+    if (card.hidden) {
       card.style.bottom = '';
       return;
     }
+    var narrow = window.matchMedia('(max-width: 760px)').matches;
     var lift = 0;
-    document.querySelectorAll('#map .leaflet-bottom').forEach(function (c) {
+    document.querySelectorAll('#map .leaflet-bottom' + (narrow ? '' : '.leaflet-right')).forEach(function (c) {
       lift = Math.max(lift, c.offsetHeight);
     });
-    card.style.bottom = lift + 'px';
+    card.style.bottom = (narrow ? lift : Math.max(24, lift + 8)) + 'px';
   }
 
   function toggleDrawer() {
