@@ -107,5 +107,22 @@ window.BOOK_CATALOG = [
     "to": "阿墩子",
     "from_en": "Myitkyina",
     "to_en": "Atuntze"
+  },
+  {
+    "id": "between-snow-mountains",
+    "title": "在雪山和雪山之间",
+    "original_title": "",
+    "title_en": "Between the Snow Mountains",
+    "subtitle_en": "Zai Xueshan he Xueshan Zhijian",
+    "author": "乔阳",
+    "author_en": "Qiao Yang",
+    "travel_year": 2018,
+    "travel_label": "2018–2019",
+    "region": "云南德钦",
+    "region_en": "Deqin, northwest Yunnan",
+    "from": "雾浓顶",
+    "to": "扎给神山",
+    "from_en": "Wunongding",
+    "to_en": "Mt. Zhagei"
   }
 ];

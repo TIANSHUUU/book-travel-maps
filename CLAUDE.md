@@ -17,6 +17,7 @@
 | 《茶马古道》李旭，1986–2019 年考察 | `chama-gudao` | 32 章（前言算第 1 章，尾声算第 32 章）、292 个地点，epub；路线画古道本身（见“写作规则”的例外），今昔对比看 20 世纪 40 年代 |
 | 《仙那度》威廉·达尔林普尔，1986 | `in-xanadu` | 35 节（原书八章加尾声，按路段切开）、96 个地点，中英对照 PDF，依据英文原文写 |
 | 《神秘的滇藏河流》金敦·沃德，1913 | `mystery-rivers` | 21 章、77 个地点，扫描版 PDF 经文字识别，对照 1923 年英文原版核实 |
+| 《在雪山和雪山之间》乔阳，2018—2019 | `between-snow-mountains` | 29 节、33 个地点，PDF；带海拔剖面和植物，今昔对比看 1913 年 |
 | 示例书（不在书架上，开发和测试用，不要删） | `demo-trip` | 3 章 |
 
 - **书架主页 `index.html`**：Riso 双色印刷风格，是咖啡追踪器 https://tianshuuu.github.io/coffee-tracker/ 的姊妹站。
@@ -117,6 +118,7 @@ python3 -m http.server 8765 --bind 127.0.0.1
    - 必填：`id`、`title`、`original_title`（没有就写空字符串）、`author`、`travel_year`、`region`（地区，用顿号隔开）。
    - 主页的中英双语车票还要：`title_en`、`author_en`、`region_en`；中文书可以加拼音 `subtitle_en`；车票上的起止地名 `from`、`to`、`from_en`、`to_en`，用有代表性的地名，不一定是第一站和最后一站。
    - 章数、地点数、公里数、主要交通方式和路线轮廓由主页从数据文件自动算出，不用手写。
+   - 写了 `altitude_zones` 的书，票根画的是每节到过的最高处连成的海拔线，不是路线轮廓（`assets/logic.js` 的 `altitudeSketch`）。
 5. **全书检查**：
    - 三项检查：`check_book`、`copycheck`、`wikicheck`。
    - 再跑 `python3 tools/check_book.py books/<id>.js --geocode`（每个地点大约一秒，放到后台跑），逐条看警告。大部分警告是查询服务找到了别处的同名地方，或者返回了省、州的中心点，只要坐标在逐章审查时核对过就不用改。中国的小地名几乎全会报警告，参考价值不大：改在每个坐标周围约 50 公里内只用中文地名查 Nominatim（`bounded=1` 加 `viewbox`），专看标 `exact` 的点。地点多时更快的办法：用 Overpass 一次查三十个点，每个点写 `nwr(around:6000,纬度,经度)["name"~"地名|今名"]`，只把没对上的再单独查（《茶马古道》192 个点只剩 15 个要细看）。
