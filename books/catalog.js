@@ -124,5 +124,20 @@ window.BOOK_CATALOG = [
     "to": "扎给神山",
     "from_en": "Wunongding",
     "to_en": "Zhagei"
+  },
+  {
+    "id": "sovietistan",
+    "title": "中亚行纪",
+    "original_title": "Sovjetistan",
+    "title_en": "Sovietistan",
+    "author": "埃丽卡·法特兰",
+    "author_en": "Erika Fatland",
+    "travel_year": 2013,
+    "region": "中亚五国",
+    "region_en": "The five Central Asian republics",
+    "from": "阿什哈巴德",
+    "to": "塔什干",
+    "from_en": "Ashgabat",
+    "to_en": "Tashkent"
   }
 ];
