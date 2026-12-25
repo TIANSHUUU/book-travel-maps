@@ -855,7 +855,7 @@ window.BOOK_DATA["mystery-rivers"] = {
     },
     "kambaiti": {
       "name": "康拜帝山山口",
-      "name_original": "甘拜地 Kambaiti / Kanpaikti",
+      "name_original": "Kambaiti，今甘拜地",
       "country": "MM",
       "lat": 25.41,
       "lng": 98.121,
@@ -875,7 +875,7 @@ window.BOOK_DATA["mystery-rivers"] = {
     },
     "ku-yung-kai": {
       "name": "古雍盖",
-      "name_original": "古永（今腾冲市猴桥镇）Guyong",
+      "name_original": "Ku-yung-kai，今腾冲市猴桥镇古永",
       "country": "CN",
       "lat": 25.3231,
       "lng": 98.2778,
@@ -891,7 +891,7 @@ window.BOOK_DATA["mystery-rivers"] = {
     },
     "tengyue": {
       "name": "腾越",
-      "name_original": "腾冲 Tengchong",
+      "name_original": "T‘eng-yueh，今腾冲",
       "country": "CN",
       "lat": 25.0233,
       "lng": 98.4936,
@@ -913,7 +913,7 @@ window.BOOK_DATA["mystery-rivers"] = {
     },
     "dali": {
       "name": "大理府",
-      "name_original": "大理 Dali",
+      "name_original": "Tali-fu，今大理古城",
       "country": "CN",
       "lat": 25.696,
       "lng": 100.164,
@@ -935,7 +935,7 @@ window.BOOK_DATA["mystery-rivers"] = {
     },
     "jianchuan": {
       "name": "剑川",
-      "name_original": "剑川 Jianchuan",
+      "name_original": "Chien-ch‘uan，今剑川",
       "country": "CN",
       "lat": 26.5401,
       "lng": 99.9046,
@@ -956,7 +956,7 @@ window.BOOK_DATA["mystery-rivers"] = {
     },
     "lijiang": {
       "name": "丽江",
-      "name_original": "丽江 Lijiang",
+      "name_original": "Li-kiang，今丽江古城",
       "country": "CN",
       "lat": 26.874,
       "lng": 100.2352,
@@ -978,7 +978,7 @@ window.BOOK_DATA["mystery-rivers"] = {
     },
     "ganhaizi": {
       "name": "干海子",
-      "name_original": "可能在今文海一带 Ganhaizi",
+      "name_original": "Kan-hai-tzu，可能在今文海一带",
       "country": "CN",
       "lat": 26.9908,
       "lng": 100.161,
@@ -994,7 +994,7 @@ window.BOOK_DATA["mystery-rivers"] = {
     },
     "yangtze-ferry": {
       "name": "长江渡口",
-      "name_original": "金沙江渡口（约在虎跳峡镇附近）Jinshajiang",
+      "name_original": "金沙江渡口，约在今虎跳峡镇附近",
       "country": "CN",
       "lat": 27.17,
       "lng": 100.064,
@@ -1011,7 +1011,7 @@ window.BOOK_DATA["mystery-rivers"] = {
     },
     "chao-chiao-to": {
       "name": "草桥头",
-      "name_original": "Chao-ch'iao-t'o（冲江河峡谷中）",
+      "name_original": "Chao-ch‘iao-to，在今冲江河峡谷中",
       "country": "CN",
       "lat": 27.223,
       "lng": 100.026,
@@ -1027,7 +1027,7 @@ window.BOOK_DATA["mystery-rivers"] = {
     },
     "chungtien-south-camp": {
       "name": "中甸高原南缘营地",
-      "name_original": "小中甸以南 Xiaozhongdian",
+      "name_original": "今小中甸以南",
       "country": "CN",
       "lat": 27.48,
       "lng": 99.84,
@@ -1051,7 +1051,7 @@ window.BOOK_DATA["mystery-rivers"] = {
     },
     "zhongdian": {
       "name": "中甸",
-      "name_original": "香格里拉 Xianggelila (Shangri-La)",
+      "name_original": "Chung-tien，今香格里拉",
       "country": "CN",
       "lat": 27.825,
       "lng": 99.707,
@@ -1073,7 +1073,7 @@ window.BOOK_DATA["mystery-rivers"] = {
     },
     "napahai": {
       "name": "高原北端的小湖",
-      "name_original": "纳帕海 Napahai",
+      "name_original": "今纳帕海",
       "country": "CN",
       "lat": 27.8796,
       "lng": 99.6405,
@@ -1090,7 +1090,7 @@ window.BOOK_DATA["mystery-rivers"] = {
     },
     "tantui": {
       "name": "滩堆村",
-      "name_original": "汤堆 Tangdui",
+      "name_original": "Tan-tui，今汤堆",
       "country": "CN",
       "lat": 27.9967,
       "lng": 99.5419,
@@ -1106,7 +1106,7 @@ window.BOOK_DATA["mystery-rivers"] = {
     },
     "hsien-to": {
       "name": "贤多",
-      "name_original": "形朵（今奔子栏对岸一带）Xingduo",
+      "name_original": "Hsien-to，约今形朵",
       "country": "CN",
       "lat": 28.1583,
       "lng": 99.4127,
@@ -1122,7 +1122,7 @@ window.BOOK_DATA["mystery-rivers"] = {
     },
     "pang-tzu-la": {
       "name": "梆子拉",
-      "name_original": "奔子栏 Benzilan",
+      "name_original": "Pang-tzu-la，今奔子栏",
       "country": "CN",
       "lat": 28.2435,
       "lng": 99.302,
@@ -1144,7 +1144,7 @@ window.BOOK_DATA["mystery-rivers"] = {
     },
     "tung-chu-ling": {
       "name": "东初岭",
-      "name_original": "东竹林寺 Dongzhulin",
+      "name_original": "Tung-chu-ling，今东竹林寺",
       "country": "CN",
       "lat": 28.2652,
       "lng": 99.2321,
@@ -1161,7 +1161,7 @@ window.BOOK_DATA["mystery-rivers"] = {
     },
     "pai-ma-la": {
       "name": "白马雪山山口",
-      "name_original": "白马雪山垭口 Baima Xueshan",
+      "name_original": "Pai-ma-la，今白马雪山垭口",
       "country": "CN",
       "lat": 28.3833,
       "lng": 99.0055,
@@ -1186,7 +1186,7 @@ window.BOOK_DATA["mystery-rivers"] = {
     },
     "atuntzu": {
       "name": "阿墩子",
-      "name_original": "德钦县城 Deqin",
+      "name_original": "A-tun-tzu，今德钦县城",
       "country": "CN",
       "lat": 28.4862,
       "lng": 98.9117,
@@ -1240,7 +1240,7 @@ window.BOOK_DATA["mystery-rivers"] = {
     },
     "pu-village": {
       "name": "普村",
-      "name_original": "布村 Bu Cun",
+      "name_original": "Pu，今布村",
       "country": "CN",
       "lat": 28.4723,
       "lng": 98.8203,
@@ -1264,7 +1264,7 @@ window.BOOK_DATA["mystery-rivers"] = {
     },
     "milong": {
       "name": "米龙寨",
-      "name_original": "明永村 Mingyong",
+      "name_original": "Milong，今明永村",
       "country": "CN",
       "lat": 28.4716,
       "lng": 98.788,
@@ -1284,7 +1284,7 @@ window.BOOK_DATA["mystery-rivers"] = {
     },
     "lower-temple": {
       "name": "下木庙",
-      "name_original": "太子庙 Taizi Miao",
+      "name_original": "今明永太子庙",
       "country": "CN",
       "lat": 28.4565,
       "lng": 98.756,
@@ -1300,7 +1300,7 @@ window.BOOK_DATA["mystery-rivers"] = {
     },
     "upper-temple": {
       "name": "上木庙",
-      "name_original": "莲花庙 Lianhua Si",
+      "name_original": "今明永莲花庙",
       "country": "CN",
       "lat": 28.4525,
       "lng": 98.746,
@@ -1325,7 +1325,7 @@ window.BOOK_DATA["mystery-rivers"] = {
     },
     "silong": {
       "name": "斯龙寨",
-      "name_original": "斯农村 Sinong",
+      "name_original": "Silong，今斯农村",
       "country": "CN",
       "lat": 28.4864,
       "lng": 98.8005,
@@ -1353,7 +1353,7 @@ window.BOOK_DATA["mystery-rivers"] = {
     },
     "dokerla-meadow": {
       "name": "朵卡拉山下花甸",
-      "name_original": "多克拉垭口东侧 Dokerla",
+      "name_original": "今多克拉垭口东侧",
       "country": "CN",
       "lat": 28.275,
       "lng": 98.735,
@@ -1373,7 +1373,7 @@ window.BOOK_DATA["mystery-rivers"] = {
     },
     "londre": {
       "name": "龙德里",
-      "name_original": "今永支 Yongzhi / Londre",
+      "name_original": "Londre，今永支",
       "country": "CN",
       "lat": 28.1958,
       "lng": 98.8215,
@@ -1393,7 +1393,7 @@ window.BOOK_DATA["mystery-rivers"] = {
     },
     "kakarpo-camp": {
       "name": "卡格博营地",
-      "name_original": "斯农冰川北侧山脊 Sinong",
+      "name_original": "今斯农冰川北侧山脊",
       "country": "CN",
       "lat": 28.494,
       "lng": 98.726,
@@ -1414,7 +1414,7 @@ window.BOOK_DATA["mystery-rivers"] = {
     },
     "atuntzu-ridge-camp": {
       "name": "阿墩子后山营地",
-      "name_original": "长江—湄公河分水岭，德钦县城东北山谷",
+      "name_original": "今德钦县城东北山谷",
       "country": "CN",
       "lat": 28.515,
       "lng": 98.937,
@@ -1450,7 +1450,7 @@ window.BOOK_DATA["mystery-rivers"] = {
     },
     "tsaya-pass": {
       "name": "扎雅峰下雪山口",
-      "name_original": "白马雪山扎雅峰北侧（Tsa-ya）",
+      "name_original": "Tsa-ya，今白马雪山扎拉雀尼峰北侧",
       "country": "CN",
       "lat": 28.346,
       "lng": 98.955,
@@ -1517,7 +1517,7 @@ window.BOOK_DATA["mystery-rivers"] = {
     },
     "adong-pass": {
       "name": "阿墩子北山口",
-      "name_original": "阿墩子—阿东山口",
+      "name_original": "今德钦县城北面，往阿东的山口",
       "country": "CN",
       "lat": 28.508,
       "lng": 98.9,
@@ -1553,7 +1553,7 @@ window.BOOK_DATA["mystery-rivers"] = {
     },
     "jong": {
       "name": "雍寨",
-      "name_original": "Jong，大约在今扭巴村一带",
+      "name_original": "Jong，约今扭巴村一带",
       "country": "CN",
       "lat": 28.5254,
       "lng": 98.793,
@@ -1912,7 +1912,7 @@ window.BOOK_DATA["mystery-rivers"] = {
         }
       ],
       "name": "桑达以南雪山垭口",
-      "name_original": "Saung-ta–Kieunatong 山口",
+      "name_original": "今松塔与秋那桶之间",
       "country": "CN",
       "lat": 28.17,
       "lng": 98.54,
@@ -2299,7 +2299,7 @@ window.BOOK_DATA["mystery-rivers"] = {
     },
     "xiaguan": {
       "name": "下关",
-      "name_original": "下关 Xiaguan",
+      "name_original": "Hsia-kuan，今大理市下关",
       "country": "CN",
       "lat": 25.5916,
       "lng": 100.2297,
@@ -2316,7 +2316,7 @@ window.BOOK_DATA["mystery-rivers"] = {
     },
     "yangbi": {
       "name": "漾濞",
-      "name_original": "漾濞 Yangbi",
+      "name_original": "Yang-pi，今漾濞",
       "country": "CN",
       "lat": 25.67,
       "lng": 99.958,

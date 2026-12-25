@@ -92,5 +92,20 @@ window.BOOK_CATALOG = [
     "to": "元上都",
     "from_en": "Jerusalem",
     "to_en": "Xanadu"
+  },
+  {
+    "id": "mystery-rivers",
+    "title": "神秘的滇藏河流",
+    "original_title": "The Mystery Rivers of Tibet",
+    "title_en": "The Mystery Rivers of Tibet",
+    "author": "金敦·沃德",
+    "author_en": "F. Kingdon Ward",
+    "travel_year": 1913,
+    "region": "缅北、滇西北、藏东南",
+    "region_en": "Upper Burma, Yunnan and Tibet",
+    "from": "密支那",
+    "to": "阿墩子",
+    "from_en": "Myitkyina",
+    "to_en": "Atuntze"
   }
 ];
