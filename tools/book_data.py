@@ -77,9 +77,12 @@ def _check_fragment(fragment):
     chapter = fragment.get("chapter")
     if chapter is not None and not (isinstance(chapter, dict) and isinstance(chapter.get("n"), int)):
         raise ValueError('"chapter" must be an object with an integer "n"')
-    for key in ("places", "countries"):
+    for key in ("places", "countries", "plants"):
         if key in fragment and not isinstance(fragment[key], dict):
             raise ValueError('"%s" must be an object' % key)
+    for name, plant in fragment.get("plants", {}).items():
+        if not isinstance(plant, dict):
+            raise ValueError('plant "%s" must be an object' % name)
     for pid, place in fragment.get("places", {}).items():
         if not isinstance(place, dict):
             raise ValueError('place "%s" must be an object' % pid)
@@ -94,9 +97,10 @@ def _check_fragment(fragment):
 def merge_fragment(book, fragment):
     """Merge one chapter's fragment into book (in place) and return book.
 
-    fragment = {"chapter": {...}, "places": {...}, "countries": {...}}, each key optional.
-    A chapter replaces the chapter with the same n. An existing place or country
-    keeps a field unless the fragment gives a non-empty value for it. Visits are
+    fragment = {"chapter": {...}, "places": {...}, "countries": {...}, "plants": {...}},
+    each key optional.
+    A chapter replaces the chapter with the same n. An existing place, country
+    or plant keeps a field unless the fragment gives a non-empty value for it. Visits are
     merged by chapter; the fragment's visit wins.
     """
     _check_fragment(fragment)
@@ -119,6 +123,12 @@ def merge_fragment(book, fragment):
     for code, country in fragment.get("countries", {}).items():
         current = book["countries"].setdefault(code, {})
         for key, value in country.items():
+            if _filled(value):
+                current[key] = value
+
+    for name, plant in fragment.get("plants", {}).items():
+        current = book.setdefault("plants", {}).setdefault(name, {})
+        for key, value in plant.items():
             if _filled(value):
                 current[key] = value
     return book

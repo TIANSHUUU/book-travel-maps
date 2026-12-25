@@ -75,6 +75,19 @@ class MergeTest(unittest.TestCase):
         self.assertEqual(self.book["countries"]["PE"], {"name": "秘鲁", "food": "黄辣酱土豆"})
 
 
+    def test_plants_are_added_and_keep_filled_fields(self):
+        merge = lambda plants: book_data.merge_fragment(self.book, {"plants": plants})  # noqa: E731
+        merge({"绿绒蒿": {"latin": "Meconopsis", "color": "blue"}})
+        merge({"绿绒蒿": {"latin": "Meconopsis speciosa", "color": ""}, "松": {"latin": "Pinus"}})
+        self.assertEqual(self.book["plants"], {
+            "绿绒蒿": {"latin": "Meconopsis speciosa", "color": "blue"}, "松": {"latin": "Pinus"}})
+        with self.assertRaises(ValueError):
+            merge({"松": "Pinus"})
+
+    def test_a_book_without_plants_gets_no_plants_field(self):
+        self.assertNotIn("plants", book_data.merge_fragment(self.book, self.chapter(1, "一")))
+
+
 class CliTest(unittest.TestCase):
     def test_new_then_merge(self):
         with tempfile.TemporaryDirectory() as d:

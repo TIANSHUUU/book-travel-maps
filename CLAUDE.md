@@ -33,6 +33,7 @@ book.html, assets/app.js                       地图页：启动、状态、进
 assets/map-view.js                             Leaflet 图层；底图地址在开头的 BASEMAPS
 assets/panels.js                               侧栏、章节目录、地点卡片、国家页
 assets/logic.js                                纯函数（路线、可见性、统计、路线轮廓），Node 测试覆盖
+assets/plant-art.js                             手绘植物图，每种一个函数，输出 SVG
 assets/style.css                               地图页样式
 assets/pineapple-traveler.png                  菠萝旅行者原图（底稿，不直接用于网页）
 assets/pineapple-hero.jpg, pineapple-head.png, favicon-*.png, apple-touch-icon.png   由原图派生（见“网站”）
@@ -101,6 +102,17 @@ python3 -m http.server 8765 --bind 127.0.0.1
    年份不是单独一年的书，用文字标签代替：`"travel_label": "1986—2019 年考察"` 替换书名下的“X 年旅行”，`"then_label": "20 世纪 40 年代"` 替换“今昔”标题里的年份。`travel_year` 仍然要写（检查要求，也作兜底）。书架条目里的 `travel_label` 中英文共用，只写数字（`"1986–2019"`）。
    原书章很长、自己按路段切成小节的书，加可选的 `"chapter_unit": "节"`：进度、目录、卡片和中文车票都改说“第 X 节”，原书的章放进 `parts`（《仙那度》就是这样）。不写就是“章”。
    大城市加可选的 `"major": true`（写作时先不管，全书写完后统一标，每本十来处到二十几处）：地图上放不下所有地名时，优先显示它们。书里没有城市本身这个点时，标城里最有代表性的一处（《重走》的昆明标在西南联大旧址）。
+   走路、认植物的书可以加海拔和植物（《在雪山和雪山之间》），全部可以不写，设计见 `docs/superpowers/specs/2026-12-25-altitude-and-plants-design.md`：
+   ```json
+   "fit_zoom": 13,
+   "basemap": "地形",
+   "altitude_zones": [{"name": "干热河谷", "from": 0}, {"name": "针阔叶林", "from": 2600}],
+   "plants": {"美丽绿绒蒿": {"latin": "Meconopsis speciosa", "color": "blue", "photo": {"id": 704028273, "credit": "Wang.QG，CC BY 4.0"}}}
+   ```
+   - `fit_zoom` 是打开章节时最多放大到几级（默认 9），`basemap` 是默认底图，`altitude_zones` 从低到高，第一带从 0 开始。
+   - 地点加 `"elevation": 4300`（整数，米）：卡片显示海拔，同一章里两站以上有海拔、而且高低不同时，目录里画剖面图。先用书里写的数字；书里没有，用地形数据。
+   - 经历加 `"plants": [{"name": "美丽绿绒蒿", "note": "天青色，长在石壁的缝里"}]`，`name` 必须在全书的 `plants` 里。
+   - `color` 是花色：`white`、`yellow`、`pink`、`red`、`purple`、`blue`、`green`，看不出花色就不写。照片只用 iNaturalist 上 CC0 和 CC BY 的，写照片编号和“作者，授权”，图片直接从它的公开图库读取，不存进仓库。
 4. **上书架**：前两章做完后，在 `books/catalog.js` 里加一条：
    - 必填：`id`、`title`、`original_title`（没有就写空字符串）、`author`、`travel_year`、`region`（地区，用顿号隔开）。
    - 主页的中英双语车票还要：`title_en`、`author_en`、`region_en`；中文书可以加拼音 `subtitle_en`；车票上的起止地名 `from`、`to`、`from_en`、`to_en`，用有代表性的地名，不一定是第一站和最后一站。
@@ -160,6 +172,7 @@ python3 -m http.server 8765 --bind 127.0.0.1
     },
     "lima": {"visits": [{"chapter": 16, "text": "已有地点只需给出本章的经历。"}]}
   },
+  "plants": {"（只有写植物的书才有）": {"latin": "学名", "color": "blue"}},
   "countries": {
     "PE": {"name": "秘鲁", "overview": "…", "food": "…", "peoples": "…", "music": "…", "at_the_time": "…"}
   }
@@ -217,6 +230,10 @@ python3 -m http.server 8765 --bind 127.0.0.1
   - 放大到 6 级以上才显示，而且只显示互不遮挡的；其余的放大后出现，圆点始终都在、都能点。
   - 先后顺序在 `assets/logic.js` 的 `labelOrder`：大城市（`major`），正在看的章节的地点，去过的章数多的，书中先出现的。
   - 名字默认放在圆点右边；正在看的章节的地点，右边放不下时可以放左边（`assets/map-view.js` 的 `updateLabels`）。没有左边这一条，会有章节一个本章地名都不剩。
+- **海拔剖面和植物**：
+  - 剖面图在 `assets/panels.js` 的 `profile`：植被带名放左边，分界海拔放右边，都不和折线重叠；改尺寸后要量一遍文字重叠。
+  - 手绘图在 `assets/plant-art.js`，只有写了 `plants` 的书才加载。画法和主页一样是 Riso 双色：深蓝线条，色块略微错开，米色底。加一种就在 `ART` 里加一个函数，键用书里的植物名；画之前先看实物照片（花瓣数、叶形、花朝哪边开），画完缩到 58 像素再看一眼。
+  - 列表里的小图依次用：手绘图、照片、花色圆点。
 - **底图**：简洁为 Esri 街道图（CARTO 现在需要 API key），地形为 OpenTopoMap，卫星为 Esri 影像，地址都在 `assets/map-view.js` 的 `BASEMAPS` 里。版权声明是底图服务的使用条件，任何布局都不能挡住它：地点卡片在各种宽度下都会自动停在它上方（`assets/app.js` 的 `keepAttributionVisible`）。
 - **设计文档**：`docs/superpowers/specs/2026-12-20-book-travel-maps-design.md`，是整体设计和数据格式的来源。
 
@@ -244,7 +261,6 @@ python3 -m http.server 8765 --bind 127.0.0.1
 ## 待办与已知问题
 
 - 地图页英文版：界面文字约 40 条，中等偏小；内容翻译约十万字，工作量大，要另外评估。数据格式需要加英文字段。
-- 窄屏下点地点按钮时，侧栏收起、地图变大，那个地点可能跑到可视范围之外。可以在收起后重新定位到这个地点。
 - `extract_text.py` 还不支持只有新式目录文件（nav）、没有 NCX 目录的 EPUB 3：目前会明确报错。
 - `tools/country_bbox.json` 没包括一些海岛（哥伦比亚的圣安德烈斯、巴西的费尔南多·迪诺罗尼亚等），用到时再补。
 - 统计行的“/”是在页面加载、字体就绪和窗口变化时由脚本处理的，以后改统计行时要保留这几处调用。车票上的数字行不走这个脚本，它的“·”由 `assets/home.css` 的 `.ticket-nums` 处理。
