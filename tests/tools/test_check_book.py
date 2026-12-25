@@ -116,6 +116,48 @@ class CheckTest(unittest.TestCase):
             book["parts"] = bad
             self.assertError(book, "part")
 
+    def test_altitude_and_plant_fields_are_optional_and_checked(self):
+        def book():
+            b = valid_book()
+            b["fit_zoom"], b["basemap"] = 13, "地形"
+            b["altitude_zones"] = [{"name": "河谷", "from": 0}, {"name": "森林", "from": 2600}]
+            b["plants"] = {"绿绒蒿": {"latin": "Meconopsis speciosa", "color": "blue",
+                                   "photo": {"id": 7, "credit": "某人，CC BY 4.0"}},
+                           "松": {"latin": "Pinus armandii"}}
+            b["places"]["lima"]["elevation"] = 150
+            b["places"]["lima"]["visits"][0]["plants"] = [
+                {"name": "绿绒蒿", "note": "天青色"}, {"name": "松", "note": "很高"}]
+            return b
+
+        self.assertEqual(self.errors_of(book()), [])
+        lima = lambda b: b["places"]["lima"]  # noqa: E731
+        seen = lambda b: lima(b)["visits"][0]["plants"]  # noqa: E731
+        for change, fragment in [
+            (lambda b: b.update(fit_zoom="13"), "fit_zoom"),
+            (lambda b: b.update(fit_zoom=40), "fit_zoom"),
+            (lambda b: b.update(basemap="夜间"), "basemap"),
+            (lambda b: b.update(altitude_zones=[]), "altitude_zones"),
+            (lambda b: b["altitude_zones"][0].update({"from": 100}), "start at 0"),
+            (lambda b: b["altitude_zones"][1].update({"from": 0}), "must go up"),
+            (lambda b: b["altitude_zones"][1].pop("name"), "missing name"),
+            (lambda b: b.update(plants=[]), "plants must be an object"),
+            (lambda b: b["plants"]["松"].pop("latin"), "missing latin"),
+            (lambda b: b["plants"]["绿绒蒿"].update(color="teal"), "color"),
+            (lambda b: b["plants"]["绿绒蒿"]["photo"].pop("credit"), "photo"),
+            (lambda b: b["plants"]["绿绒蒿"]["photo"].update(id="7"), "photo"),
+            (lambda b: b["plants"].update(柏={"latin": "Cupressus"}), "not seen at any place"),
+            (lambda b: lima(b).update(elevation="150"), "elevation"),
+            (lambda b: lima(b).update(elevation=9000), "elevation"),
+            (lambda b: lima(b)["visits"][0].update(plants={}), "plants must be a list"),
+            (lambda b: seen(b)[0].update(name="没有"), "not in the book's plants"),
+            (lambda b: seen(b)[0].pop("note"), "has no note"),
+            (lambda b: seen(b)[1].update(name="绿绒蒿"), "listed twice"),
+        ]:
+            with self.subTest(fragment=fragment):
+                b = book()
+                change(b)
+                self.assertError(b, fragment)
+
     def test_horse_is_a_known_mode(self):
         book = valid_book()
         book["chapters"][0]["stops"][1]["mode"] = "horse"

@@ -213,6 +213,71 @@
     return kind === 'at_the_time' ? when + '前后的时局' : when + '与今天';
   }
 
+  // The chapter's stops that have an altitude, in travel order, starting where
+  // its first leg starts. Empty when there is no climb or descent to show.
+  function chapterProfile(book, n) {
+    var stops = [];
+    buildLegs(book, n).forEach(function (leg) {
+      if (leg.chapter === n && !stops.length) stops.push(leg.from);
+    });
+    book.chapters.forEach(function (ch) {
+      if (ch.n !== n) return;
+      if (!(ch.stops[0] && ch.stops[0].mode)) stops = [];
+      ch.stops.forEach(function (s) { stops.push(s.place); });
+    });
+    var points = stops.filter(function (id) { return book.places[id].elevation !== undefined; })
+      .map(function (id) { return { id: id, elevation: book.places[id].elevation }; });
+    var climbs = points.some(function (p) { return p.elevation !== points[0].elevation; });
+    return climbs ? points : [];
+  }
+
+  // The altitude zones between low and high, cut to that range. `edge` tells
+  // that the band's lower side is a real zone boundary.
+  function profileBands(zones, low, high) {
+    return (zones || []).map(function (z, i) {
+      return {
+        name: z.name,
+        index: i,
+        from: Math.max(low, z.from),
+        to: Math.min(high, i + 1 < zones.length ? zones[i + 1].from : high),
+        edge: z.from > low
+      };
+    }).filter(function (b) { return b.to > b.from; });
+  }
+
+  function zoneName(book, elevation) {
+    var name = '';
+    (book.altitude_zones || []).forEach(function (z) { if (elevation >= z.from) name = z.name; });
+    return name;
+  }
+
+  // Plants seen at a place in the chapters read so far, each once, with the
+  // notes of later visits added to the first one.
+  function visiblePlants(place, progress) {
+    var seen = [];
+    visibleVisits(place, progress).forEach(function (v) {
+      (v.plants || []).forEach(function (p) {
+        var known = seen.filter(function (s) { return s.name === p.name; })[0];
+        if (known) known.note += '；' + p.note;
+        else seen.push({ name: p.name, note: p.note });
+      });
+    });
+    return seen;
+  }
+
+  function plantPhoto(plant) {
+    var photo = plant && plant.photo;
+    if (!photo) return null;
+    var base = 'https://inaturalist-open-data.s3.amazonaws.com/photos/' + photo.id + '/';
+    var ext = '.' + (photo.ext || 'jpg');
+    return {
+      small: base + 'small' + ext,
+      medium: base + 'medium' + ext,
+      page: 'https://www.inaturalist.org/photos/' + photo.id,
+      credit: photo.credit
+    };
+  }
+
   function googleMapsUrl(place) {
     return 'https://www.google.com/maps/search/?api=1&query=' + place.lat + ',' + place.lng;
   }
@@ -339,6 +404,11 @@
     yearLabel: yearLabel,
     travelLabel: travelLabel,
     chapterUnit: chapterUnit,
+    chapterProfile: chapterProfile,
+    profileBands: profileBands,
+    zoneName: zoneName,
+    visiblePlants: visiblePlants,
+    plantPhoto: plantPhoto,
     googleMapsUrl: googleMapsUrl,
     wikiUrl: wikiUrl,
     paragraphs: paragraphs,

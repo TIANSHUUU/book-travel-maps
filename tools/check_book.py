@@ -27,6 +27,8 @@ MODES = {"train", "bus", "car", "boat", "plane", "walk", "horse"}
 PRECISIONS = {"exact", "approx"}
 PLACE_TEXT = ("name", "name_original", "country", "about", "then_now")
 COUNTRY_TEXT = ("name", "overview", "food", "peoples", "music", "at_the_time")
+BASEMAPS = {"简洁", "地形", "卫星"}  # names in assets/map-view.js
+PLANT_COLORS = {"white", "yellow", "pink", "red", "purple", "blue", "green"}
 BBOX_TOLERANCE = 0.5
 LONG_LEG_KM = 1500
 SAME_SPOT_KM = 0.5
@@ -78,6 +80,74 @@ def part_errors(parts, chapter_count):
     return out
 
 
+def zone_errors(zones):
+    """Errors in the optional "altitude_zones" list: vegetation belts from low to high."""
+    if not isinstance(zones, list) or not zones:
+        return ["book: altitude_zones must be a non-empty list (leave it out if there are none)"]
+    out, previous = [], None
+    for i, zone in enumerate(zones, 1):
+        where = "altitude zone %d" % i
+        if not isinstance(zone, dict):
+            out.append("%s: must be an object" % where)
+            continue
+        if not _text(zone.get("name")):
+            out.append("%s: missing name" % where)
+        start = zone.get("from")
+        if not _is_int(start):
+            out.append("%s: from must be a whole number of metres" % where)
+            continue
+        if i == 1 and start != 0:
+            out.append("%s: the first zone must start at 0" % where)
+        elif previous is not None and start <= previous:
+            out.append("%s: from must go up from zone to zone" % where)
+        previous = start
+    return out
+
+
+def plant_errors(book):
+    """Errors in the optional "plants" of the book and of each visit."""
+    catalog, out = book.get("plants", {}), []
+    if not isinstance(catalog, dict):
+        return ["book: plants must be an object keyed by the plant's name"]
+    for name, plant in catalog.items():
+        where = "plant %s" % name
+        if not isinstance(plant, dict):
+            out.append("%s: must be an object" % where)
+            continue
+        if not _text(plant.get("latin")):
+            out.append("%s: missing latin" % where)
+        if "color" in plant and plant["color"] not in PLANT_COLORS:
+            out.append("%s: color must be one of %s" % (where, ", ".join(sorted(PLANT_COLORS))))
+        photo = plant.get("photo")
+        if photo is not None and not (isinstance(photo, dict) and _is_int(photo.get("id"))
+                                      and _text(photo.get("credit"))):
+            out.append("%s: photo needs a whole-number id and a credit" % where)
+    seen = set()
+    for pid, place in book["places"].items():
+        visits = place.get("visits") if isinstance(place, dict) else None
+        for visit in visits if isinstance(visits, list) else []:
+            if not isinstance(visit, dict) or "plants" not in visit:
+                continue
+            where = "place %s: visit in chapter %s" % (pid, visit.get("chapter"))
+            if not isinstance(visit["plants"], list):
+                out.append("%s: plants must be a list" % where)
+                continue
+            here = set()
+            for item in visit["plants"]:
+                name = item.get("name") if isinstance(item, dict) else None
+                if not isinstance(name, str) or name not in catalog:
+                    out.append("%s: plant %r is not in the book's plants" % (where, name))
+                    continue
+                if name in here:
+                    out.append("%s: plant %s is listed twice" % (where, name))
+                if not _text(item.get("note")):
+                    out.append("%s: plant %s has no note" % (where, name))
+                here.add(name)
+            seen |= here
+    out.extend("plant %s: not seen at any place" % name for name in catalog if name not in seen)
+    return out
+
+
 def check_book(book, bboxes):
     """Return (errors, warnings), both lists of strings."""
     errors, warnings = [], []
@@ -104,6 +174,13 @@ def check_book(book, bboxes):
         err("book: chapters must be a list; places and countries must be objects")
         return errors, warnings
 
+    if "fit_zoom" in book and not (_is_int(book["fit_zoom"]) and 5 <= book["fit_zoom"] <= 17):
+        err("book: fit_zoom must be a whole number from 5 to 17")
+    if "basemap" in book and book["basemap"] not in BASEMAPS:
+        err("book: basemap must be one of %s" % "、".join(sorted(BASEMAPS)))
+    if "altitude_zones" in book:
+        errors.extend(zone_errors(book["altitude_zones"]))
+    errors.extend(plant_errors(book))
     if "parts" in book:
         errors.extend(part_errors(book["parts"], len(chapters)))
 
@@ -162,6 +239,8 @@ def check_book(book, bboxes):
             err("%s: wiki must be an https:// link" % where)
         if "major" in p and p["major"] is not True:
             err("%s: major must be true (leave it out otherwise)" % where)
+        if "elevation" in p and not (_is_int(p["elevation"]) and -430 <= p["elevation"] <= 8849):
+            err("%s: elevation must be a whole number of metres" % where)
         if not appears:
             err("%s: not used in any chapter's stops" % where)
         visits = p.get("visits")

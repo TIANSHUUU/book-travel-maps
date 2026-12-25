@@ -40,16 +40,32 @@
         showError('数据文件里没有这本书：' + id);
       } else if (!(book.chapters && book.chapters.length)) {
         showError('这本书还没有章节数据。');
+      } else if (book.plants) {
+        loadPlantArt(function () { tryInit(book); });
       } else {
-        try {
-          init(book);
-        } catch (e) {
-          showError('这本书的数据有问题：' + e.message);
-          console.error(e);
-        }
+        tryInit(book);
       }
     };
     script.onerror = function () { showError('没有找到数据文件 books/' + id + '.js'); };
+    document.body.appendChild(script);
+  }
+
+  function tryInit(book) {
+    try {
+      init(book);
+    } catch (e) {
+      showError('这本书的数据有问题：' + e.message);
+      console.error(e);
+    }
+  }
+
+  // Only books that list plants need the drawings; without them the list
+  // falls back to photos.
+  function loadPlantArt(done) {
+    var script = document.createElement('script');
+    script.src = 'assets/plant-art.js';
+    script.onload = done;
+    script.onerror = done;
     document.body.appendChild(script);
   }
 
@@ -70,8 +86,7 @@
     window.addEventListener('resize', keepAttributionVisible);
     document.addEventListener('keydown', function (e) {
       if (e.key === 'Escape' && state.place && !$('card').hidden) {
-        state.place = null;
-        renderCard();
+        closePlace();
       }
     });
     $('layout').hidden = false;
@@ -81,7 +96,7 @@
         $('tile-notice').hidden = false;
         setTimeout(function () { $('tile-notice').hidden = true; }, 8000);
       }
-    });
+    }, { basemap: book.basemap, fitZoom: book.fit_zoom });
     state.progress = BL.clampProgress(loadProgress(book.id), book.chapters.length);
     state.openParts = BL.openPartsAfter(book, [], null, state.progress);
     // On narrow screens the sidebar decides the map's height, so it goes first.
@@ -136,7 +151,19 @@
 
   function selectPlace(id) {
     state.place = id;
+    if (!state.country) renderSidebar(); // redrawing would scroll the country page to its top
     collapseDrawerIfNarrow();
+    renderCard();
+    var card = $('card');
+    var narrow = window.matchMedia('(max-width: 760px)').matches;
+    var map = $('map').getBoundingClientRect();
+    var box = card.getBoundingClientRect();
+    mapView.reveal(state.book, id, narrow ? 0 : map.right - box.left, narrow ? map.bottom - box.top : 0);
+  }
+
+  function closePlace() {
+    state.place = null;
+    if (!state.country) renderSidebar();
     renderCard();
   }
 
@@ -159,7 +186,7 @@
 
   function renderCard() {
     window.Panels.card($('card'), state, {
-      onClose: function () { state.place = null; renderCard(); },
+      onClose: closePlace,
       onCountry: function (code) {
         state.country = code;
         renderSidebar();

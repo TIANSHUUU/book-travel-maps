@@ -45,8 +45,8 @@
     // Rebuilding the list drops focus, so put it back on the same row.
     var list = root.querySelector('.chapter-list');
     var active = document.activeElement;
-    var key = list.contains(active) && ['n', 'part'].filter(function (k) { return active.dataset[k]; })[0];
-    var selector = key && 'button[data-' + key + '="' + active.dataset[key] + '"]';
+    var key = list.contains(active) && ['n', 'part', 'place'].filter(function (k) { return active.dataset[k]; })[0];
+    var selector = key && active.tagName + '[data-' + key + '="' + active.dataset[key] + '"]';
     renderChapterList(list, state, h);
     var again = selector && list.querySelector(selector);
     if (again) again.focus({ preventScroll: true });
@@ -157,14 +157,81 @@
     BL.paragraphs(ch.summary).forEach(function (t) {
       li.appendChild(el('p', 'chapter-summary', t));
     });
+    var chart = profile(ch.n, state, h);
+    if (chart) li.appendChild(chart);
     var places = el('ul', 'chapter-places');
     BL.chapterPlaceIds(state.book, ch.n).forEach(function (id) {
       var item = el('li');
-      item.appendChild(button(null, state.book.places[id].name, function () { h.onPlace(id); }));
+      var b = button(state.place === id ? 'on' : null, state.book.places[id].name, function () { h.onPlace(id); });
+      b.dataset.place = id;
+      item.appendChild(b);
       places.appendChild(item);
     });
     li.appendChild(places);
     return li;
+  }
+
+  var ZONE_COLORS = ['#f3e3c3', '#dcead0', '#c3dccb', '#e4e6ee', '#f1f2f6'];
+
+  function svg(tag, attrs, text) {
+    var e = document.createElementNS('http://www.w3.org/2000/svg', tag);
+    Object.keys(attrs).forEach(function (k) { e.setAttribute(k, attrs[k]); });
+    if (text) e.textContent = text;
+    return e;
+  }
+
+  // The altitude of the chapter's stops, left to right in travel order, over
+  // the vegetation belts. Belt names sit in the left margin, their limits in
+  // the right one, so neither runs into the line.
+  function profile(n, state, h) {
+    var points = BL.chapterProfile(state.book, n);
+    if (!points.length) return null;
+    var W = 284, H = 176, LEFT = 72, RIGHT = 42;
+    var metres = points.map(function (p) { return p.elevation; });
+    var lowest = Math.min.apply(null, metres);
+    var highest = Math.max.apply(null, metres);
+    var pad = Math.max(120, (highest - lowest) * 0.17);
+    var low = lowest - pad;
+    var high = highest + pad;
+    function x(i) { return LEFT + 10 + i * (W - LEFT - RIGHT - 20) / (points.length - 1); }
+    function y(m) { return (high - m) / (high - low) * H; }
+
+    var root = svg('svg', { viewBox: '0 0 ' + W + ' ' + H, role: 'group', 'aria-label': '沿途海拔' });
+    BL.profileBands(state.book.altitude_zones, low, high).forEach(function (band) {
+      var top = y(band.to);
+      var height = y(band.from) - top;
+      root.appendChild(svg('rect', { x: 0, y: top, width: W, height: height, fill: ZONE_COLORS[band.index % ZONE_COLORS.length] }));
+      if (height >= 14) root.appendChild(svg('text', { x: 6, y: top + height / 2 + 4, 'class': 'zone' }, band.name));
+      if (band.edge) root.appendChild(svg('text', { x: W - 5, y: y(band.from) + 4, 'class': 'zone', 'text-anchor': 'end' }, String(band.from)));
+    });
+    root.appendChild(svg('polyline', {
+      'class': 'line',
+      points: points.map(function (p, i) { return x(i) + ',' + y(p.elevation); }).join(' ')
+    }));
+    points.forEach(function (p, i) {
+      var on = state.place === p.id;
+      var g = svg('g', {
+        'class': on ? 'stop on' : 'stop', tabindex: '0', role: 'button', 'data-place': p.id,
+        'aria-label': state.book.places[p.id].name + '，海拔约 ' + p.elevation + ' 米'
+      });
+      var at = { cx: x(i), cy: y(p.elevation) };
+      g.appendChild(svg('circle', { cx: at.cx, cy: at.cy, r: 13, fill: 'transparent' })); // easy to tap
+      g.appendChild(svg('circle', { cx: at.cx, cy: at.cy, r: on ? 6 : 4, 'class': 'dot' }));
+      var isHigh = i === metres.indexOf(highest);
+      if (isHigh || i === metres.indexOf(lowest)) {
+        g.appendChild(svg('text', { x: at.cx, y: at.cy + (isHigh ? -11 : 19), 'class': 'metres', 'text-anchor': 'middle' }, String(p.elevation)));
+      }
+      g.addEventListener('click', function () { h.onPlace(p.id); });
+      g.addEventListener('keydown', function (e) {
+        if (e.key !== 'Enter' && e.key !== ' ') return;
+        e.preventDefault();
+        h.onPlace(p.id);
+      });
+      root.appendChild(g);
+    });
+    var figure = el('figure', 'profile');
+    figure.appendChild(root);
+    return figure;
   }
 
   function renderCountry(root, state, h) {
@@ -200,6 +267,89 @@
     return a;
   }
 
+  var PLANTS_SHOWN = 4;
+  var wholeList = false; // all of the place's plants are listed
+  var openPlant = null; // the plant shown large
+
+  function picture(src, name) {
+    var img = el('img');
+    img.src = src;
+    img.alt = name + '的照片';
+    return img;
+  }
+
+  function drawing(cls, name) {
+    var box = el('span', cls);
+    box.innerHTML = window.PlantArt.svg(name); // our own drawings, never book data
+    return box;
+  }
+
+  function plantList(state, plants, redraw) {
+    var box = el('div');
+    var all = wholeList || plants.length <= PLANTS_SHOWN + 1;
+    var list = el('ul', 'plants');
+    (all ? plants : plants.slice(0, PLANTS_SHOWN)).forEach(function (seen) {
+      list.appendChild(plantItem(seen, state.book.plants[seen.name], redraw));
+    });
+    box.appendChild(list);
+    if (!all) {
+      box.appendChild(button('link-button more', '还有 ' + (plants.length - PLANTS_SHOWN) + ' 种', function () {
+        wholeList = true;
+        redraw(plants[PLANTS_SHOWN].name);
+      }));
+    }
+    return box;
+  }
+
+  function plantItem(seen, plant, redraw) {
+    var name = seen.name;
+    var drawn = !!window.PlantArt && window.PlantArt.has(name);
+    var photo = BL.plantPhoto(plant);
+    var open = openPlant === name;
+    var li = el('li');
+    var row = !drawn && !photo ? el('div', 'plant-row') : button('plant-row', null, function () {
+      openPlant = open ? null : name;
+      redraw(name);
+    });
+    if (drawn || photo) row.setAttribute('aria-expanded', String(open));
+    row.dataset.plant = name;
+    if (drawn) {
+      row.appendChild(drawing('plant-pic', name));
+    } else if (photo) {
+      var pic = el('span', 'plant-pic');
+      var small = picture(photo.small, name);
+      small.addEventListener('error', function () { small.remove(); });
+      pic.appendChild(small);
+      row.appendChild(pic);
+    } else {
+      var dot = el('span', 'plant-pic');
+      dot.appendChild(el('span', 'petal petal-' + (plant.color || 'green')));
+      row.appendChild(dot);
+    }
+    var text = el('span', 'plant-text');
+    text.appendChild(el('span', 'plant-name', name));
+    var latin = el('i', 'latin', plant.latin);
+    latin.lang = 'la';
+    text.appendChild(latin);
+    text.appendChild(el('span', 'plant-note', seen.note));
+    row.appendChild(text);
+    li.appendChild(row);
+    if (!open) return li;
+
+    var big = el('div', 'plant-big');
+    if (drawn) big.appendChild(drawing('plant-draw', name));
+    li.appendChild(big);
+    if (photo) {
+      var credit = el('p', 'credit', '照片：' + photo.credit + '，');
+      credit.appendChild(link(photo.page, 'iNaturalist'));
+      var img = picture(photo.medium, name);
+      img.addEventListener('error', function () { img.remove(); credit.remove(); });
+      big.appendChild(img);
+      li.appendChild(credit);
+    }
+    return li;
+  }
+
   // h: { onClose(), onCountry(code) }
   var lastPlace = null;
 
@@ -211,6 +361,10 @@
       return;
     }
     var p = state.book.places[state.place];
+    if (lastPlace !== state.place) {
+      wholeList = false;
+      openPlant = null;
+    }
     var country = state.book.countries[p.country];
     box.textContent = '';
 
@@ -231,6 +385,13 @@
     meta.appendChild(document.createTextNode(
       ' · 第 ' + chapters.join('、') + ' ' + unit + (p.precision === 'approx' ? ' · 位置为大致估计' : '')));
     box.appendChild(meta);
+    if (p.elevation !== undefined) {
+      var altitude = el('p', 'altitude');
+      altitude.appendChild(el('strong', null, '海拔约 ' + p.elevation + ' 米'));
+      var zone = BL.zoneName(state.book, p.elevation);
+      if (zone) altitude.appendChild(el('span', null, zone));
+      box.appendChild(altitude);
+    }
 
     box.appendChild(el('h3', null, '书中经历'));
     BL.visibleVisits(p, state.progress).forEach(function (v) {
@@ -239,6 +400,18 @@
       para.appendChild(document.createTextNode(v.text));
       box.appendChild(para);
     });
+    var plants = BL.visiblePlants(p, state.progress);
+    if (plants.length) {
+      box.appendChild(el('h3', null, '在这里见到的植物'));
+      box.appendChild(plantList(state, plants, function (name) {
+        var top = box.scrollTop;
+        card(box, state, h);
+        box.scrollTop = top;
+        var row = box.querySelector('[data-plant="' + name + '"]');
+        row.focus({ preventScroll: true });
+        row.parentNode.scrollIntoView({ block: 'nearest' });
+      }));
+    }
     box.appendChild(el('h3', null, '这是个什么地方'));
     addParagraphs(box, p.about);
     box.appendChild(el('h3', null, BL.yearLabel(BL.thenYear(state.book), 'then_now')));

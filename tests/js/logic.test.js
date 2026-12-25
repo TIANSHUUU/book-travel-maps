@@ -275,3 +275,73 @@ test('pickLabels tries a label\'s other spots before dropping it', () => {
   assert.deepEqual(BL.pickLabels([taken, { id: 'b', boxes: [labelBox(10, 0), labelBox(-60, 0)] }], 2), { a: 0, b: 1 });
   assert.deepEqual(BL.pickLabels([taken, { id: 'b', boxes: [labelBox(10, 0), labelBox(-20, 0)] }], 2), { a: 0 });
 });
+
+const peakBook = {
+  altitude_zones: [{ name: '河谷', from: 0 }, { name: '森林', from: 2600 }, { name: '流石滩', from: 4300 }],
+  plants: { 绿绒蒿: { latin: 'Meconopsis', color: 'blue', photo: { id: 7, credit: 'A，CC BY 4.0' } }, 松: { latin: 'Pinus' } },
+  chapters: [
+    { n: 1, stops: [{ place: 'town' }, { place: 'river', mode: 'car' }] },
+    { n: 2, stops: [{ place: 'hut', mode: 'walk' }, { place: 'peak', mode: 'walk' }, { place: 'hut', mode: 'walk' }] },
+    { n: 3, stops: [{ place: 'hut' }] },
+    { n: 4, stops: [{ place: 'nowhere' }, { place: 'peak' }] }
+  ],
+  places: {
+    town: { elevation: 3300, visits: [] },
+    river: { elevation: 2100, visits: [] },
+    hut: {
+      elevation: 3900,
+      visits: [
+        { chapter: 3, text: 'x', plants: [{ name: '绿绒蒿', note: '谢了' }, { name: '松', note: '高' }] },
+        { chapter: 2, text: 'x', plants: [{ name: '绿绒蒿', note: '初开' }] }
+      ]
+    },
+    peak: { elevation: 4300, visits: [{ chapter: 2, text: 'x' }] },
+    nowhere: { visits: [] }
+  }
+};
+
+test('chapterProfile lists the stops with their altitude, from where the first leg starts', () => {
+  const ids = (n) => BL.chapterProfile(peakBook, n).map((p) => p.id + ':' + p.elevation);
+  assert.deepEqual(ids(1), ['town:3300', 'river:2100']);
+  assert.deepEqual(ids(2), ['river:2100', 'hut:3900', 'peak:4300', 'hut:3900']);
+});
+
+test('chapterProfile is empty when there is no climb to show', () => {
+  assert.deepEqual(BL.chapterProfile(peakBook, 3), []);
+  assert.deepEqual(BL.chapterProfile(peakBook, 4), []);
+  assert.deepEqual(BL.chapterProfile(book, 1), []);
+});
+
+test('profileBands cuts the zones to the range the profile shows', () => {
+  assert.deepEqual(BL.profileBands(peakBook.altitude_zones, 2000, 4000), [
+    { name: '河谷', index: 0, from: 2000, to: 2600, edge: false },
+    { name: '森林', index: 1, from: 2600, to: 4000, edge: true }
+  ]);
+  assert.deepEqual(BL.profileBands(peakBook.altitude_zones, 3000, 4000), [
+    { name: '森林', index: 1, from: 3000, to: 4000, edge: false }
+  ]);
+  assert.deepEqual(BL.profileBands(undefined, 0, 10), []);
+});
+
+test('zoneName gives the belt an altitude lies in', () => {
+  assert.equal(BL.zoneName(peakBook, 2599), '河谷');
+  assert.equal(BL.zoneName(peakBook, 4300), '流石滩');
+  assert.equal(BL.zoneName({}, 4300), '');
+});
+
+test('visiblePlants joins what was seen at a place, up to the progress', () => {
+  assert.deepEqual(BL.visiblePlants(peakBook.places.hut, 2), [{ name: '绿绒蒿', note: '初开' }]);
+  assert.deepEqual(BL.visiblePlants(peakBook.places.hut, 3),
+    [{ name: '绿绒蒿', note: '初开；谢了' }, { name: '松', note: '高' }]);
+  assert.deepEqual(BL.visiblePlants(peakBook.places.peak, 4), []);
+});
+
+test('plantPhoto builds the image and source links from the photo id', () => {
+  const at = 'https://inaturalist-open-data.s3.amazonaws.com/photos/7/';
+  assert.deepEqual(BL.plantPhoto(peakBook.plants['绿绒蒿']), {
+    small: at + 'small.jpg', medium: at + 'medium.jpg', page: 'https://www.inaturalist.org/photos/7', credit: 'A，CC BY 4.0'
+  });
+  assert.equal(BL.plantPhoto({ photo: { id: 7, ext: 'jpeg', credit: 'A' } }).medium, at + 'medium.jpeg');
+  assert.equal(BL.plantPhoto(peakBook.plants['松']), null);
+  assert.equal(BL.plantPhoto(undefined), null);
+});

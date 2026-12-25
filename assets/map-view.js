@@ -37,12 +37,14 @@
   var LABEL_OFFSET = 6;
   var LABEL_DISTANCE = LABEL_OFFSET + 6; // from dot to name: Leaflet adds a 6px margin
 
-  function create(container, handlers) {
+  // options: { basemap: name of the one to start with, fitZoom: closest zoom when framing places }
+  function create(container, handlers, options) {
     // No view yet: the first fitPlaces sets it, so call that before draw.
     var map = L.map(container, { worldCopyJump: true, zoomSnap: 0.5 });
     var baseLayers = {};
     var tileErrorReported = false;
-    BASEMAPS.forEach(function (b, i) {
+    var first = BASEMAPS.filter(function (b) { return b.name === options.basemap; })[0] || BASEMAPS[0];
+    BASEMAPS.forEach(function (b) {
       var layer = L.tileLayer(b.url, b.options);
       layer.on('tileerror', function () {
         if (tileErrorReported) return;
@@ -50,7 +52,7 @@
         handlers.onTileError();
       });
       baseLayers[b.name] = layer;
-      if (i === 0) layer.addTo(map);
+      if (b === first) layer.addTo(map);
     });
     var narrow = window.matchMedia('(max-width: 760px)').matches;
     L.control.layers(baseLayers, null, { position: 'topright', collapsed: narrow }).addTo(map);
@@ -157,15 +159,21 @@
       if (pts.length === 1) {
         map.setView(pts[0], 8);
       } else {
-        map.fitBounds(pts, { padding: [40, 40], maxZoom: 9 });
+        map.fitBounds(pts, { padding: [40, 40], maxZoom: options.fitZoom || 9 });
       }
+    }
+
+    // Moves the map just enough to show a place clear of the card, which covers
+    // `right` or `bottom` pixels of it.
+    function reveal(book, id, right, bottom) {
+      map.panInside(latlng(book, id), { paddingTopLeft: [60, 30], paddingBottomRight: [right + 30, bottom + 30] });
     }
 
     function resize() {
       map.invalidateSize();
     }
 
-    return { draw: draw, fitPlaces: fitPlaces, resize: resize };
+    return { draw: draw, fitPlaces: fitPlaces, reveal: reveal, resize: resize };
   }
 
   window.MapView = { create: create };

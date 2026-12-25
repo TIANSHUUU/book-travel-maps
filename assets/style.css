@@ -58,6 +58,18 @@ button:focus-visible, a:focus-visible, input:focus-visible { outline: 2px solid 
 .part-subtitle { grid-column: 2 / -1; color: var(--muted); font-size: 13px; line-height: 1.5; }
 .part-head.unread { position: static; }
 .part-head.unread .part-title, .part-chapters .locked { color: #7a8592; }
+/* Altitude of a chapter's stops. */
+.profile { max-width: 360px; margin: 0 4px 12px; }
+.profile svg { display: block; width: 100%; border-radius: 6px; }
+.profile .zone { fill: #57606b; font-size: 11px; font-variant-numeric: tabular-nums; }
+.profile .line { fill: none; stroke: var(--route); stroke-width: 2; stroke-linejoin: round; }
+.profile .stop { cursor: pointer; }
+.profile .stop:focus { outline: none; }
+.profile .dot { fill: #fff; stroke: var(--route); stroke-width: 2; }
+.profile .stop.on .dot { fill: var(--route); }
+.profile .stop:focus-visible .dot { stroke: var(--accent); stroke-width: 4; }
+.profile .metres { fill: var(--ink); font-size: 12px; font-weight: 600; font-variant-numeric: tabular-nums; paint-order: stroke; stroke: #fff; stroke-width: 3px; stroke-linejoin: round; }
+.chapter-places button.on { border-color: var(--route); color: var(--route); }
 .country-panel h2 { font-size: 24px; margin: 8px 0 12px; }
 .country-panel h3, .card h3 { margin: 16px 0 4px; color: var(--muted); font-size: 13px; font-weight: 600; }
 .country-panel p, .card p { margin: 0 0 6px; }
@@ -71,6 +83,30 @@ button:focus-visible, a:focus-visible, input:focus-visible { outline: 2px solid 
 .card .orig { color: var(--muted); }
 .card .meta { color: var(--muted); font-size: 13px; }
 .card .visit-ch { margin-right: 6px; color: var(--route); font-size: 13px; }
+.card .altitude { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 8px; margin-top: 8px; }
+.card .altitude span { color: var(--muted); font-size: 13px; }
+.plants { list-style: none; margin: 0; padding: 0; }
+.plants li { padding: 3px 0; }
+.plant-row { display: flex; align-items: center; gap: 10px; width: 100%; padding: 0; border: 0; border-radius: 8px; background: none; color: inherit; text-align: left; }
+.plant-pic { flex: none; display: grid; place-items: center; width: 58px; height: 58px; border-radius: 8px; background: #f7f4ea; overflow: hidden; }
+.plant-pic svg, .plant-pic img, .plant-draw svg, .plant-big img { display: block; width: 100%; height: 100%; }
+.plant-pic img, .plant-big img { object-fit: cover; }
+.petal { width: 16px; height: 16px; border: 1px solid rgba(28, 31, 36, .28); border-radius: 50%; }
+.petal-white { background: #fff; }
+.petal-yellow { background: #f2c230; }
+.petal-pink { background: #f0a6bf; }
+.petal-red { background: #cf3f5b; }
+.petal-purple { background: #9a7cc4; }
+.petal-blue { background: #7fb2dc; }
+.petal-green { background: #7fa77a; border-radius: 3px 12px; }
+.plant-name { margin-right: 6px; }
+.latin { display: inline-block; color: var(--muted); font-size: 13px; }
+.plant-note { display: block; color: var(--muted); font-size: 13px; line-height: 1.45; }
+.plant-big { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin: 8px 0 4px; }
+.plant-draw, .plant-big img { aspect-ratio: 1; border-radius: 8px; background: #f7f4ea; }
+.plant-draw { padding: 4px; }
+.card .credit { color: var(--muted); font-size: 12px; }
+.card .more { margin-top: 4px; font-size: 14px; }
 .card .links { display: flex; gap: 16px; margin-top: 14px; font-size: 14px; }
 .error-box { max-width: 520px; margin: 80px auto; padding: 24px; text-align: center; }
 .leaflet-tooltip.place-label { display: none; padding: 0 0 0 2px; border: 0; background: transparent; box-shadow: none; color: var(--ink); font-size: 12px; font-weight: 600; text-shadow: 0 0 3px #fff, 0 0 3px #fff, 0 0 3px #fff; }
