@@ -68,15 +68,28 @@ window.BOOK_DATA["between-snow-mountains"] = {
     },
     "绣球藤": {
       "latin": "Clematis montana",
-      "color": "white"
+      "color": "white",
+      "photo": {
+        "id": 315723093,
+        "credit": "CC0",
+        "ext": "jpeg"
+      }
     },
     "黄花杓兰": {
       "latin": "Cypripedium flavum",
-      "color": "yellow"
+      "color": "yellow",
+      "photo": {
+        "id": 714898025,
+        "credit": "Morten Ross，CC BY 4.0"
+      }
     },
     "紫点杓兰": {
       "latin": "Cypripedium guttatum",
-      "color": "white"
+      "color": "white",
+      "photo": {
+        "id": 135663168,
+        "credit": "Akr，CC BY 4.0"
+      }
     },
     "大白花杜鹃": {
       "latin": "Rhododendron decorum",
@@ -88,11 +101,20 @@ window.BOOK_DATA["between-snow-mountains"] = {
     },
     "黄杯杜鹃": {
       "latin": "Rhododendron wardii",
-      "color": "yellow"
+      "color": "yellow",
+      "photo": {
+        "id": 718053373,
+        "credit": "Morten Ross，CC BY 4.0"
+      }
     },
     "岩须": {
       "latin": "Cassiope selaginoides",
-      "color": "white"
+      "color": "white",
+      "photo": {
+        "id": 178357427,
+        "credit": "Andreas Taeger，CC BY 4.0",
+        "ext": "jpeg"
+      }
     },
     "雪山小报春": {
       "latin": "Primula minor",
@@ -111,7 +133,11 @@ window.BOOK_DATA["between-snow-mountains"] = {
     },
     "偏花报春": {
       "latin": "Primula secundiflora",
-      "color": "red"
+      "color": "red",
+      "photo": {
+        "id": 710867824,
+        "credit": "Morten Ross，CC BY 4.0"
+      }
     },
     "丛菔": {
       "latin": "Solms-laubachia pulcherrima",
@@ -123,29 +149,54 @@ window.BOOK_DATA["between-snow-mountains"] = {
     },
     "桃儿七": {
       "latin": "Sinopodophyllum hexandrum",
-      "color": "pink"
+      "color": "pink",
+      "photo": {
+        "id": 341870763,
+        "credit": "TonyT，CC BY 4.0"
+      }
     },
     "全缘叶绿绒蒿": {
       "latin": "Meconopsis integrifolia",
-      "color": "yellow"
+      "color": "yellow",
+      "photo": {
+        "id": 705370356,
+        "credit": "Morten Ross，CC BY 4.0"
+      }
     },
     "陕甘瑞香": {
-      "latin": "Daphne tangutica"
+      "latin": "Daphne tangutica",
+      "photo": {
+        "id": 432390792,
+        "credit": "CC0",
+        "ext": "jpeg"
+      }
     },
     "仙人掌": {
       "latin": "Opuntia spp."
     },
     "紫花雪山报春": {
       "latin": "Primula chionantha",
-      "color": "purple"
+      "color": "purple",
+      "photo": {
+        "id": 722947946,
+        "credit": "Morten Ross，CC BY 4.0"
+      }
     },
     "中甸报春": {
       "latin": "Primula chungensis",
-      "color": "yellow"
+      "color": "yellow",
+      "photo": {
+        "id": 672678348,
+        "credit": "CC0"
+      }
     },
     "穗花报春": {
       "latin": "Primula deflexa",
-      "color": "purple"
+      "color": "purple",
+      "photo": {
+        "id": 718062013,
+        "credit": "Morten Ross，CC BY 4.0"
+      }
     },
     "直距耧斗菜": {
       "latin": "Aquilegia rockii",
@@ -153,25 +204,46 @@ window.BOOK_DATA["between-snow-mountains"] = {
     },
     "拟耧斗菜": {
       "latin": "Paraquilegia microphylla",
-      "color": "purple"
+      "color": "purple",
+      "photo": {
+        "id": 699238425,
+        "credit": "Morten Ross，CC BY 4.0"
+      }
     },
     "菠萝花": {
       "latin": "Incarvillea spp."
     },
     "多小叶鸡肉参": {
-      "latin": "Incarvillea zhongdianensis"
+      "latin": "Incarvillea zhongdianensis",
+      "photo": {
+        "id": 714886792,
+        "credit": "Morten Ross，CC BY 4.0"
+      }
     },
     "卷叶贝母": {
       "latin": "Fritillaria cirrhosa",
-      "color": "red"
+      "color": "red",
+      "photo": {
+        "id": 61307066,
+        "credit": "Siddarth Machado，CC BY 4.0",
+        "ext": "jpeg"
+      }
     },
     "驴蹄草": {
       "latin": "Caltha palustris",
-      "color": "yellow"
+      "color": "yellow",
+      "photo": {
+        "id": 66264943,
+        "credit": "Corvi Zeman，CC BY 4.0"
+      }
     },
     "美丽绿绒蒿": {
       "latin": "Meconopsis speciosa",
-      "color": "blue"
+      "color": "blue",
+      "photo": {
+        "id": 704028273,
+        "credit": "Wang.QG，CC BY 4.0"
+      }
     },
     "金黄杜鹃": {
       "latin": "Rhododendron rupicola var. chryseum",
@@ -187,7 +259,11 @@ window.BOOK_DATA["between-snow-mountains"] = {
     },
     "景天点地梅": {
       "latin": "Androsace bulleyana",
-      "color": "red"
+      "color": "red",
+      "photo": {
+        "id": 714885723,
+        "credit": "Morten Ross，CC BY 4.0"
+      }
     },
     "长鞭红景天": {
       "latin": "Rhodiola fastigiata"
@@ -213,11 +289,19 @@ window.BOOK_DATA["between-snow-mountains"] = {
     },
     "长叶绿绒蒿": {
       "latin": "Meconopsis lancifolia",
-      "color": "blue"
+      "color": "blue",
+      "photo": {
+        "id": 583692584,
+        "credit": "Jiao Sun (孙娇)，CC BY 4.0"
+      }
     },
     "总状绿绒蒿": {
       "latin": "Meconopsis racemosa",
-      "color": "blue"
+      "color": "blue",
+      "photo": {
+        "id": 678033839,
+        "credit": "Vladislav Isaev，CC BY 4.0"
+      }
     },
     "锈毛金腰": {
       "latin": "Chrysosplenium davidianum",
@@ -228,15 +312,27 @@ window.BOOK_DATA["between-snow-mountains"] = {
     },
     "矮探春": {
       "latin": "Chrysojasminum humile",
-      "color": "yellow"
+      "color": "yellow",
+      "photo": {
+        "id": 78176805,
+        "credit": "Ramnarayan K，CC BY 4.0"
+      }
     },
     "头状四照花": {
       "latin": "Cornus capitata",
-      "color": "white"
+      "color": "white",
+      "photo": {
+        "id": 415898895,
+        "credit": "Morten Ross，CC BY 4.0"
+      }
     },
     "黄牡丹": {
       "latin": "Paeonia delavayi",
-      "color": "yellow"
+      "color": "yellow",
+      "photo": {
+        "id": 705369332,
+        "credit": "Morten Ross，CC BY 4.0"
+      }
     },
     "丽江槭": {
       "latin": "Acer forrestii",
@@ -244,11 +340,20 @@ window.BOOK_DATA["between-snow-mountains"] = {
     },
     "云南铁杉": {
       "latin": "Tsuga dumosa",
-      "color": "green"
+      "color": "green",
+      "photo": {
+        "id": 764536276,
+        "credit": "tlaloc27，CC BY 4.0"
+      }
     },
     "红豆杉": {
       "latin": "Taxus wallichiana",
-      "color": "green"
+      "color": "green",
+      "photo": {
+        "id": 179911033,
+        "credit": "T R Shankar Raman，CC BY 4.0",
+        "ext": "jpeg"
+      }
     },
     "纤维鳞毛蕨": {
       "latin": "Dryopteris sinofibrillosa",
@@ -256,7 +361,11 @@ window.BOOK_DATA["between-snow-mountains"] = {
     },
     "展毛银莲花": {
       "latin": "Anemonastrum demissum",
-      "color": "white"
+      "color": "white",
+      "photo": {
+        "id": 693151824,
+        "credit": "CC0"
+      }
     },
     "云南黄果冷杉": {
       "latin": "Abies chensiensis subsp. salouenensis",
@@ -271,11 +380,19 @@ window.BOOK_DATA["between-snow-mountains"] = {
       "color": "red"
     },
     "贡山蓟": {
-      "latin": "Cirsium eriophoroides"
+      "latin": "Cirsium eriophoroides",
+      "photo": {
+        "id": 417569641,
+        "credit": "Morten Ross，CC BY 4.0"
+      }
     },
     "荚果蕨": {
       "latin": "Matteuccia struthiopteris",
-      "color": "green"
+      "color": "green",
+      "photo": {
+        "id": 4099950,
+        "credit": "CC0"
+      }
     },
     "横断山绿绒蒿": {
       "latin": "Meconopsis pseudointegrifolia",
@@ -287,7 +404,12 @@ window.BOOK_DATA["between-snow-mountains"] = {
     },
     "紫花百合": {
       "latin": "Lilium souliei",
-      "color": "purple"
+      "color": "purple",
+      "photo": {
+        "id": 432384998,
+        "credit": "CC0",
+        "ext": "jpeg"
+      }
     },
     "平卧怒江杜鹃": {
       "latin": "Rhododendron saluenense var. prostratum",
@@ -295,7 +417,11 @@ window.BOOK_DATA["between-snow-mountains"] = {
     },
     "弯柱杜鹃": {
       "latin": "Rhododendron campylogynum",
-      "color": "red"
+      "color": "red",
+      "photo": {
+        "id": 704516112,
+        "credit": "Wang.QG，CC BY 4.0"
+      }
     },
     "鹿药": {
       "latin": "Maianthemum spp.",
@@ -314,7 +440,11 @@ window.BOOK_DATA["between-snow-mountains"] = {
     },
     "皱叶报春": {
       "latin": "Primula bullata",
-      "color": "yellow"
+      "color": "yellow",
+      "photo": {
+        "id": 485061115,
+        "credit": "Toby Y，CC BY 4.0"
+      }
     },
     "卷叶杜鹃": {
       "latin": "Rhododendron roxieanum",
@@ -322,11 +452,19 @@ window.BOOK_DATA["between-snow-mountains"] = {
     },
     "高河菜": {
       "latin": "Megacarpaea delavayi",
-      "color": "purple"
+      "color": "purple",
+      "photo": {
+        "id": 683297278,
+        "credit": "Morten Ross，CC BY 4.0"
+      }
     },
     "红花岩梅": {
       "latin": "Diapensia purpurea",
-      "color": "red"
+      "color": "red",
+      "photo": {
+        "id": 699244661,
+        "credit": "Morten Ross，CC BY 4.0"
+      }
     },
     "窄叶鲜卑花": {
       "latin": "Sibiraea angustata",
@@ -338,37 +476,69 @@ window.BOOK_DATA["between-snow-mountains"] = {
     },
     "白刺花": {
       "latin": "Sophora davidii",
-      "color": "white"
+      "color": "white",
+      "photo": {
+        "id": 347519517,
+        "credit": "Jay Pruett，CC BY 4.0"
+      }
     },
     "两头毛": {
-      "latin": "Incarvillea arguta"
+      "latin": "Incarvillea arguta",
+      "photo": {
+        "id": 13343827,
+        "credit": "Étienne Léveillé-Bourret，CC BY 4.0",
+        "ext": "jpeg"
+      }
     },
     "香柏": {
       "latin": "Juniperus pingii var. wilsonii",
       "color": "green"
     },
     "刺花莲子草": {
-      "latin": "Alternanthera pungens"
+      "latin": "Alternanthera pungens",
+      "photo": {
+        "id": 189116706,
+        "credit": "aacocucci，CC BY 4.0",
+        "ext": "jpeg"
+      }
     },
     "凹叶雀梅藤": {
       "latin": "Sageretia horrida"
     },
     "君迁子": {
-      "latin": "Diospyros lotus"
+      "latin": "Diospyros lotus",
+      "photo": {
+        "id": 499800380,
+        "credit": "Aljaž，CC BY 4.0",
+        "ext": "jpeg"
+      }
     },
     "丝毛瑞香": {
       "latin": "Daphne holosericea",
       "color": "yellow"
     },
     "头花香薷": {
-      "latin": "Elsholtzia capituligera"
+      "latin": "Elsholtzia capituligera",
+      "photo": {
+        "id": 694577243,
+        "credit": "CC0"
+      }
     },
     "曼陀罗": {
-      "latin": "Datura stramonium"
+      "latin": "Datura stramonium",
+      "photo": {
+        "id": 618377,
+        "credit": "botanygirl，CC BY 4.0",
+        "ext": "JPG"
+      }
     },
     "宽叶荨麻": {
       "latin": "Urtica laetevirens",
-      "color": "green"
+      "color": "green",
+      "photo": {
+        "id": 153108381,
+        "credit": "Nina Filippova，CC BY 4.0"
+      }
     },
     "清香木": {
       "latin": "Pistacia weinmannifolia",
@@ -376,7 +546,11 @@ window.BOOK_DATA["between-snow-mountains"] = {
     },
     "小蓝雪花": {
       "latin": "Ceratostigma minus",
-      "color": "blue"
+      "color": "blue",
+      "photo": {
+        "id": 699868035,
+        "credit": "Wang.QG，CC BY 4.0"
+      }
     },
     "芸香草": {
       "latin": "Cymbopogon distans",
@@ -406,11 +580,21 @@ window.BOOK_DATA["between-snow-mountains"] = {
     },
     "青荚叶": {
       "latin": "Helwingia japonica",
-      "color": "green"
+      "color": "green",
+      "photo": {
+        "id": 241529272,
+        "credit": "Jacy Chen，CC BY 4.0",
+        "ext": "jpeg"
+      }
     },
     "鹿蹄草": {
       "latin": "Pyrola calliantha",
-      "color": "pink"
+      "color": "pink",
+      "photo": {
+        "id": 179105102,
+        "credit": "Andreas Taeger，CC BY 4.0",
+        "ext": "jpeg"
+      }
     },
     "云南大百合": {
       "latin": "Cardiocrinum giganteum var. yunnanense",
@@ -426,7 +610,11 @@ window.BOOK_DATA["between-snow-mountains"] = {
     },
     "扁刺峨眉蔷薇": {
       "latin": "Rosa omeiensis",
-      "color": "white"
+      "color": "white",
+      "photo": {
+        "id": 705285629,
+        "credit": "Morten Ross，CC BY 4.0"
+      }
     },
     "紫菀": {
       "latin": "Aster spp.",
@@ -441,19 +629,36 @@ window.BOOK_DATA["between-snow-mountains"] = {
     },
     "反瓣老鹳草": {
       "latin": "Geranium refractum",
-      "color": "white"
+      "color": "white",
+      "photo": {
+        "id": 420141483,
+        "credit": "Morten Ross，CC BY 4.0"
+      }
     },
     "腋花扭柄花": {
       "latin": "Streptopus simplex",
-      "color": "pink"
+      "color": "pink",
+      "photo": {
+        "id": 61061306,
+        "credit": "Siddarth Machado，CC BY 4.0",
+        "ext": "jpeg"
+      }
     },
     "尖被百合": {
       "latin": "Lilium lophophorum",
-      "color": "yellow"
+      "color": "yellow",
+      "photo": {
+        "id": 695208474,
+        "credit": "CC0"
+      }
     },
     "拟秀丽绿绒蒿": {
       "latin": "Meconopsis pseudovenusta",
-      "color": "blue"
+      "color": "blue",
+      "photo": {
+        "id": 703287541,
+        "credit": "Wang.QG，CC BY 4.0"
+      }
     },
     "裹盔马先蒿": {
       "latin": "Pedicularis spp.",
@@ -461,7 +666,11 @@ window.BOOK_DATA["between-snow-mountains"] = {
     },
     "扫帚岩须": {
       "latin": "Cassiope fastigiata",
-      "color": "white"
+      "color": "white",
+      "photo": {
+        "id": 196735029,
+        "credit": "CC0"
+      }
     },
     "丛生荽叶委陵菜": {
       "latin": "Potentilla coriandrifolia var. dumosa"
@@ -471,19 +680,36 @@ window.BOOK_DATA["between-snow-mountains"] = {
     },
     "高山柏": {
       "latin": "Juniperus squamata",
-      "color": "green"
+      "color": "green",
+      "photo": {
+        "id": 47359035,
+        "credit": "agujaceratops，CC BY 4.0",
+        "ext": "jpeg"
+      }
     },
     "密生菠萝花": {
-      "latin": "Incarvillea compacta"
+      "latin": "Incarvillea compacta",
+      "photo": {
+        "id": 699262480,
+        "credit": "Morten Ross，CC BY 4.0"
+      }
     },
     "囊距紫堇": {
-      "latin": "Corydalis benecincta"
+      "latin": "Corydalis benecincta",
+      "photo": {
+        "id": 710878262,
+        "credit": "Morten Ross，CC BY 4.0"
+      }
     },
     "扭连钱": {
       "latin": "Marmoritis complanata"
     },
     "绵参": {
-      "latin": "Eriophyton wallichii"
+      "latin": "Eriophyton wallichii",
+      "photo": {
+        "id": 583529307,
+        "credit": "Jiao Sun (孙娇)，CC BY 4.0"
+      }
     },
     "龙胆": {
       "latin": "Gentiana spp."
@@ -494,7 +720,11 @@ window.BOOK_DATA["between-snow-mountains"] = {
     },
     "圆穗蓼": {
       "latin": "Bistorta macrophylla",
-      "color": "pink"
+      "color": "pink",
+      "photo": {
+        "id": 305386778,
+        "credit": "Morten Ross，CC BY 4.0"
+      }
     },
     "乌头": {
       "latin": "Aconitum spp.",
@@ -513,7 +743,11 @@ window.BOOK_DATA["between-snow-mountains"] = {
     },
     "锡金报春": {
       "latin": "Primula sikkimensis",
-      "color": "yellow"
+      "color": "yellow",
+      "photo": {
+        "id": 418749659,
+        "credit": "Morten Ross，CC BY 4.0"
+      }
     },
     "高原毛茛": {
       "latin": "Ranunculus tanguticus",
@@ -521,11 +755,20 @@ window.BOOK_DATA["between-snow-mountains"] = {
     },
     "椭圆叶花锚": {
       "latin": "Halenia elliptica",
-      "color": "blue"
+      "color": "blue",
+      "photo": {
+        "id": 320780929,
+        "credit": "Subir B. Shakya，CC BY 4.0",
+        "ext": "jpeg"
+      }
     },
     "尼泊尔香青": {
       "latin": "Anaphalis nepalensis",
-      "color": "white"
+      "color": "white",
+      "photo": {
+        "id": 703226176,
+        "credit": "CC0"
+      }
     },
     "火绒草": {
       "latin": "Leontopodium spp.",
@@ -540,11 +783,19 @@ window.BOOK_DATA["between-snow-mountains"] = {
       "color": "white"
     },
     "粗茎秦艽": {
-      "latin": "Gentiana crassicaulis"
+      "latin": "Gentiana crassicaulis",
+      "photo": {
+        "id": 705153345,
+        "credit": "Wang.QG，CC BY 4.0"
+      }
     },
     "大钟花": {
       "latin": "Megacodon stylophorus",
-      "color": "green"
+      "color": "green",
+      "photo": {
+        "id": 429276265,
+        "credit": "Morten Ross，CC BY 4.0"
+      }
     },
     "花楸": {
       "latin": "Sorbus spp.",
@@ -600,6 +851,9 @@ window.BOOK_DATA["between-snow-mountains"] = {
     },
     "绵头雪莲": {
       "latin": "Saussurea laniceps"
+    },
+    "绿绒蒿": {
+      "latin": "Meconopsis spp."
     }
   },
   "chapters": [
@@ -937,7 +1191,7 @@ window.BOOK_DATA["between-snow-mountains"] = {
     {
       "n": 22,
       "title": "7 月 29 日：梦里的四季",
-      "summary": "半梦半醒间，作者顺着花期把春、夏、秋、冬想了一遍，从冰凌化水一直想到龙胆开到最低的牛棚、夏牧场结束。醒来天色还早，便起身去扎给神山。",
+      "summary": "半梦半醒间，作者顺着花期把春、夏、秋、冬想了一遍，从冰凌化水一直想到龙胆开到最低的牛棚、夏牧场结束、冬天下山。醒来天色还早，便起身去扎给神山。",
       "stops": [
         {
           "place": "juniper-hut"
@@ -955,7 +1209,7 @@ window.BOOK_DATA["between-snow-mountains"] = {
     {
       "n": 23,
       "title": "7 月 30 日：小雨里的姜可乐",
-      "summary": "小雨天作者留在牛棚，煮姜可乐、清点食物，用很长篇幅想隐逸这件事：王维、陶渊明、王羲之、华兹华斯。作者认为回到自然是人的恒久本性，而史书里看得到的归隐大多要有物质基础。",
+      "summary": "小雨天作者留在牛棚，煮姜可乐、清点食物，用很长篇幅想隐逸这件事：王维、陶渊明、王羲之、华兹华斯。作者认为回到自然是人的恒久本性，而文学史里记下的归隐大多要有物质基础。",
       "stops": [
         {
           "place": "juniper-hut"
@@ -974,7 +1228,7 @@ window.BOOK_DATA["between-snow-mountains"] = {
     },
     {
       "n": 25,
-      "title": "8 月 1 日：雨里和雨后的客人",
+      "title": "8 月 1 日：雨停后的来客",
       "summary": "作者在草甸和山顶之间走了个来回，和马群一起淋雨。雨后上山采药的一对夫妻来牛棚烤火喝茶，午后又来了两位朋友，准备顺便接作者回去。",
       "stops": [
         {
@@ -1009,6 +1263,9 @@ window.BOOK_DATA["between-snow-mountains"] = {
           "place": "juniper-hut"
         },
         {
+          "place": "pujin-pass"
+        },
+        {
           "place": "pujin-hut",
           "mode": "car"
         }
@@ -1035,7 +1292,7 @@ window.BOOK_DATA["between-snow-mountains"] = {
     {
       "n": 29,
       "title": "初冬：雪和各种时间",
-      "summary": "从雾浓顶旧居的一场初雪写到大理的日子，作者谈时间：村里人按花开记日子，班车也不赶钟点，钟表带来的秩序是后来的事。作者认为时间里既有永恒也有轮回，自己愿意依身体和四季的节奏生活。",
+      "summary": "从雾浓顶旧居的一场初雪写到大理的日子，作者谈时间：村里人按花开记日子，班车也不赶钟点，钟表带来的秩序是后来的事。作者认为自然向人提示过永恒和轮回两种时间，自己愿意依身体和四季的节奏生活。",
       "stops": [
         {
           "place": "wunongding"
@@ -1063,7 +1320,8 @@ window.BOOK_DATA["between-snow-mountains"] = {
           "chapter": 1,
           "text": "作者定居滇西北后最初住在飞来寺村。那时游客和俗务还少，抬头就是云端里的卡瓦格博，藏人朝拜和歌唱的情景让作者久久难忘。"
         }
-      ]
+      ],
+      "major": true
     },
     "wunongding": {
       "name": "雾浓顶村",
@@ -1128,7 +1386,8 @@ window.BOOK_DATA["between-snow-mountains"] = {
             }
           ]
         }
-      ]
+      ],
+      "major": true
     },
     "mekong-ridge": {
       "name": "澜沧江边的山脊",
@@ -1242,7 +1501,8 @@ window.BOOK_DATA["between-snow-mountains"] = {
             }
           ]
         }
-      ]
+      ],
+      "major": true
     },
     "pujin-gate": {
       "name": "普金牧场入口",
@@ -1344,7 +1604,8 @@ window.BOOK_DATA["between-snow-mountains"] = {
             }
           ]
         }
-      ]
+      ],
+      "major": true
     },
     "tianbao": {
       "name": "天宝雪山",
@@ -1428,7 +1689,7 @@ window.BOOK_DATA["between-snow-mountains"] = {
           "plants": [
             {
               "name": "绵头雪莲",
-              "note": "来路弯道石缝里饱满的一株，被人摘走"
+              "note": "下山弯道石缝里饱满的一株，被人摘走"
             }
           ]
         }
@@ -1509,7 +1770,8 @@ window.BOOK_DATA["between-snow-mountains"] = {
             }
           ]
         }
-      ]
+      ],
+      "major": true
     },
     "pujin-ridge": {
       "name": "锯齿形山脊",
@@ -1833,7 +2095,8 @@ window.BOOK_DATA["between-snow-mountains"] = {
           "chapter": 7,
           "text": "6 月 30 日全队在县城集合出发，很快就从高处下到闷热的澜沧江河谷。"
         }
-      ]
+      ],
+      "major": true
     },
     "bucun": {
       "name": "布村",
@@ -1937,7 +2200,8 @@ window.BOOK_DATA["between-snow-mountains"] = {
           "chapter": 9,
           "text": "拂晓前又下大雨，白天转晴，一行很快撤回村里，快得让作者觉得好像从没上去过。"
         }
-      ]
+      ],
+      "major": true
     },
     "first-pine": {
       "name": "第一棵华山松",
@@ -2186,7 +2450,8 @@ window.BOOK_DATA["between-snow-mountains"] = {
             }
           ]
         }
-      ]
+      ],
+      "major": true
     },
     "pujin-pass": {
       "name": "普金牧场垭口",
@@ -2218,6 +2483,20 @@ window.BOOK_DATA["between-snow-mountains"] = {
             {
               "name": "马先蒿",
               "note": "流石滩上到处都是"
+            }
+          ]
+        },
+        {
+          "chapter": 27,
+          "text": "下山的车在冰雹和雨里穿行，中途停在一道山脊顶上的流石滩，从路线推断就在这个垭口一带。作者看着雨中发亮的碎石和花，觉得已经找不出更多赞美的话。",
+          "plants": [
+            {
+              "name": "紫堇",
+              "note": "在雨里和黑色片石一起发亮"
+            },
+            {
+              "name": "绿绒蒿",
+              "note": "开在雨中的碎石之间"
             }
           ]
         }
@@ -2322,7 +2601,7 @@ window.BOOK_DATA["between-snow-mountains"] = {
         },
         {
           "chapter": 21,
-          "text": "穿过溪边吃草的马群，在两侧山脊间走走停停，坐在水边就着酥油茶吃饼，看石头上的橙红地衣。晚上从床下拖出一块青白纹的石板当桌子，吃胡萝卜牛肉焖饭和野葱炒菌子，想起了儿子。",
+          "text": "穿过溪边吃草的马群，在两侧山脊间走走停停，坐在水边就着酥油茶吃饼，看石头上的橙红地衣。晚饭用前两天从床下拖出的青白纹石板当桌子，吃胡萝卜牛肉焖饭和野葱炒菌子，想起了儿子。",
           "plants": [
             {
               "name": "香柏",
@@ -2364,7 +2643,7 @@ window.BOOK_DATA["between-snow-mountains"] = {
         },
         {
           "chapter": 24,
-          "text": "用木棍和刀在草甸上挖出一个圆锥形的深坑取出木香，对碎石道歉又道谢，再把土盖回去。夕阳里想起圆穗蓼在川西藏区叫“羊羔花”。",
+          "text": "用木棍和刀在草甸上挖出一个圆锥形的深坑取出木香，数完石子，只觉得该说抱歉和谢谢，再把土盖回去。夕阳里想起圆穗蓼在川西藏区叫“羊羔花”。",
           "plants": [
             {
               "name": "木香",
@@ -2392,7 +2671,7 @@ window.BOOK_DATA["between-snow-mountains"] = {
         },
         {
           "chapter": 26,
-          "text": "晚饭的菌子锅好吃得很，星星也如约出现，马群走来，作者在心里向它们告别。一位朋友走过来，两人一个背沃德、一个背卢梭，笑了起来。"
+          "text": "晚饭的菌子锅好吃得很，星星也如约出现，马群走来，作者在心里向它们告别。一位朋友走过来问作者在想什么，作者背了一段沃德，朋友想起了卢梭，两人笑了起来。"
         },
         {
           "chapter": 27,
@@ -2428,11 +2707,12 @@ window.BOOK_DATA["between-snow-mountains"] = {
             },
             {
               "name": "棱子芹",
-              "note": "来时数到 12 朵正开"
+              "note": "刚来时记下有 12 朵正开"
             }
           ]
         }
-      ]
+      ],
+      "major": true
     },
     "quiet-meadow": {
       "name": "最好在的地方",
@@ -2510,7 +2790,7 @@ window.BOOK_DATA["between-snow-mountains"] = {
       "elevation": 3940,
       "precision": "approx",
       "about": "山谷上游小溪的源头处，瀑布上方是高山冰碛湖，水雾里偶尔现出彩色。",
-      "then_now": "沃德 1913 年翻白马雪山时注意到，白马雪山的冰川已经大量消退，留下一些顶端有湖的悬谷。今天进山前要向当地核实能否通行。",
+      "then_now": "沃德 1913 年翻白马雪山时注意到，那里的冰川已经大量消退，留下一些顶端有湖的悬谷。今天进山前要向当地核实能否通行。",
       "visits": [
         {
           "chapter": 16,
@@ -2579,6 +2859,10 @@ window.BOOK_DATA["between-snow-mountains"] = {
           "chapter": 26,
           "text": "三个人一路不多停留，直上最高处，看山脊向北延伸、瀑布溪流像掌纹一样密布，马群在云雾间隙里走动。作者累得躺在阳光下，背后冰凉，身前晒得厉害；下山时跑着唱歌。",
           "plants": [
+            {
+              "name": "绿绒蒿",
+              "note": "上山路上开着，没有多做停留"
+            },
             {
               "name": "香柏",
               "note": "太阳升高，林子里的香气越来越浓"
@@ -2666,9 +2950,10 @@ window.BOOK_DATA["between-snow-mountains"] = {
       "visits": [
         {
           "chapter": 29,
-          "text": "作者有时到苍山溪边一座刻着“暂寄”二字的寺院喝茶，在家看书、看星星换方位。儿子给作者讲白鹭的诗，作者由此写下对时间直行与轮回的想法。"
+          "text": "作者有时到苍山溪边一座刻着“暂寄”二字的寺院喝茶，在家看书、看星星换方位。儿子把几首写白鹭的诗串起来讲给作者听，两人打开家门，看白鹭飞过春雨里的稻田。"
         }
-      ]
+      ],
+      "major": true
     }
   },
   "countries": {
