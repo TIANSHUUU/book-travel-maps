@@ -92,6 +92,10 @@
     map.on('zoomend', updateLabels);
     updateLabels();
 
+    var zooming = false;
+    map.on('zoomstart', function () { zooming = true; });
+    map.on('zoomend', function () { zooming = false; });
+
     function latlng(book, id) {
       var p = book.places[id];
       return [p.lat, p.lng];
@@ -157,7 +161,7 @@
       map.invalidateSize({ pan: false }); // the sidebar may have changed the map's height
       var pts = ids.map(function (id) { return latlng(book, id); });
       if (pts.length === 1) {
-        map.setView(pts[0], 8);
+        map.setView(pts[0], options.fitZoom || 8);
       } else {
         map.fitBounds(pts, { padding: [40, 40], maxZoom: options.fitZoom || 9 });
       }
@@ -166,6 +170,10 @@
     // Moves the map just enough to show a place clear of the card, which covers
     // `right` or `bottom` pixels of it.
     function reveal(book, id, right, bottom) {
+      if (zooming) { // the end of a zoom would undo the move
+        map.once('moveend', function () { reveal(book, id, right, bottom); });
+        return;
+      }
       map.panInside(latlng(book, id), { paddingTopLeft: [60, 30], paddingBottomRight: [right + 30, bottom + 30] });
     }
 
