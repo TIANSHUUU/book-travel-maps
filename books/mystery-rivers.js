@@ -402,6 +402,176 @@ window.BOOK_DATA["mystery-rivers"] = {
           "mode": "horse"
         }
       ]
+    },
+    {
+      "n": 11,
+      "title": "在通往萨尔温江的路上",
+      "summary": "11 月 6 日起他沿玉曲河谷辗转南下，翻过顿都拉山口，下到萨尔温江（怒江）边的杰纳，想再走半天去门工。当地人和门工来的头人以西藏局势动荡、他没有护照为由劝阻，他只得掉头沿江南下，改走独龙江方向。",
+      "stops": [
+        {
+          "place": "tong-la"
+        },
+        {
+          "place": "chumilatong",
+          "mode": "horse"
+        },
+        {
+          "place": "wabu",
+          "mode": "horse"
+        },
+        {
+          "place": "kabu",
+          "mode": "walk"
+        },
+        {
+          "place": "rata",
+          "mode": "walk"
+        },
+        {
+          "place": "tondu-la",
+          "mode": "walk"
+        },
+        {
+          "place": "lumpu",
+          "mode": "walk"
+        },
+        {
+          "place": "jana",
+          "mode": "walk"
+        }
+      ]
+    },
+    {
+      "n": 12,
+      "title": "矮子与奴隶",
+      "summary": "11 月 9 日起沿萨尔温江南下，先骑马驮行李，再换独木舟穿峡谷，最后翻一座雪山口到切乌纳通。书中用很长篇幅讨论怒族的来历，作者推测他们与独龙江一带的人亲缘很近，和察龙藏人掳人为奴有关。",
+      "stops": [
+        {
+          "place": "jana"
+        },
+        {
+          "place": "lakora",
+          "mode": "horse"
+        },
+        {
+          "place": "trenge",
+          "mode": "horse"
+        },
+        {
+          "place": "laungpa",
+          "mode": "boat"
+        },
+        {
+          "place": "saung-ta",
+          "mode": "boat"
+        },
+        {
+          "place": "saungta-pass",
+          "mode": "walk"
+        },
+        {
+          "place": "kieunatong",
+          "mode": "walk"
+        }
+      ]
+    },
+    {
+      "n": 13,
+      "title": "在怒族人中",
+      "summary": "从切乌纳通沿江下行到察木当，想翻贡巴拉雪山去独龙江，但没人肯替他背行李。他只好继续南下，经左顿、毕比里进入语言不通的地带，11 月 18 日走到傈僳人的马狮达。",
+      "stops": [
+        {
+          "place": "kieunatong"
+        },
+        {
+          "place": "num-chi",
+          "mode": "walk"
+        },
+        {
+          "place": "tra-mu-tang",
+          "mode": "walk"
+        },
+        {
+          "place": "choton",
+          "mode": "walk"
+        },
+        {
+          "place": "bibili",
+          "mode": "walk"
+        },
+        {
+          "place": "pang-ta",
+          "mode": "walk"
+        },
+        {
+          "place": "u-wa",
+          "mode": "walk"
+        },
+        {
+          "place": "ma-shih-ta",
+          "mode": "walk"
+        }
+      ]
+    },
+    {
+      "n": 14,
+      "title": "傈僳族人和龙人",
+      "summary": "进入傈僳人地区后，作者记下他们的衣饰、房屋、墓葬和婚俗，并推测其来历。11 月 19 日走到沙埂附近，不进沙埂就折向西面支谷的足里，雇到翻译，准备去独龙江。",
+      "stops": [
+        {
+          "place": "ma-shih-ta"
+        },
+        {
+          "place": "lo-pa-ta",
+          "mode": "walk"
+        },
+        {
+          "place": "tzu-li",
+          "mode": "walk"
+        }
+      ]
+    },
+    {
+      "n": 15,
+      "title": "通向独龙江之路",
+      "summary": "11 月 20 日到 12 月初，他两次上到霍瓦底想翻雪山去独龙江，先遇雨雪，后来脚夫不肯走，又得知察木当官员已下令禁止傈僳人替他背行李。他回到沙埂，改从下游另寻山路，到了齐兰达。",
+      "stops": [
+        {
+          "place": "tzu-li"
+        },
+        {
+          "place": "ho-wa-ti",
+          "mode": "walk"
+        },
+        {
+          "place": "tzu-li",
+          "mode": "walk"
+        },
+        {
+          "place": "sukin",
+          "mode": "walk"
+        },
+        {
+          "place": "tzu-li",
+          "mode": "walk"
+        },
+        {
+          "place": "ho-wa-ti",
+          "mode": "walk"
+        },
+        {
+          "place": "tzu-li",
+          "mode": "walk"
+        },
+        {
+          "place": "sukin",
+          "mode": "walk"
+        },
+        {
+          "place": "chilanda",
+          "mode": "walk"
+        }
+      ]
     }
   ],
   "places": {
@@ -1181,6 +1351,426 @@ window.BOOK_DATA["mystery-rivers"] = {
       ],
       "about": "玉曲大河湾中间的一道低垭口，书中记海拔约 3595 米，山脊向北隔开玉曲与萨尔温江河谷。",
       "then_now": "即今天地图上的达古拉垭口。"
+    },
+    "wabu": {
+      "visits": [
+        {
+          "chapter": 11,
+          "text": "11 月 6 日下午到达，引来狗叫和围观，一位老妇人拦着门不让进。见过世面、会说汉语的头人很快找来几位老年妇女当脚夫，让他 5 点后就继续赶路。"
+        }
+      ],
+      "name": "瓦布",
+      "name_original": "Wabu，今瓦布村",
+      "country": "CN",
+      "lat": 28.6761,
+      "lng": 98.4459,
+      "precision": "exact",
+      "about": "玉曲边一处谷口的村子，村民在山口冲积出的台地上修了层层梯田。",
+      "then_now": "今天地图上仍有瓦布村。"
+    },
+    "kabu": {
+      "visits": [
+        {
+          "chapter": 11,
+          "text": "月光下他走在脚夫前面，天黑后靠狗叫和灯火找到村子。二三十个高大的男人挤进屋里看他，人们说碧土的大喇嘛正在村里，他没有去求见。"
+        }
+      ],
+      "name": "卡布",
+      "name_original": "Kabu，约今格布村",
+      "country": "CN",
+      "lat": 28.6097,
+      "lng": 98.4516,
+      "precision": "exact",
+      "about": "玉曲边约十五户的村子，气候极干旱，只种玉米和荞麦。",
+      "then_now": "约当今天地图上的格布村。"
+    },
+    "rata": {
+      "visits": [
+        {
+          "chapter": 11,
+          "text": "11 月 7 日过木悬臂桥到玉曲左岸，贴着河走到这里更换脚力。不久玉曲从东面一道石峡里冲出，他则继续向南，绕到了几天前翻过的那道长山嘴的尽头。"
+        }
+      ],
+      "name": "瑞达",
+      "name_original": "Rata，约今热达",
+      "country": "CN",
+      "lat": 28.5837,
+      "lng": 98.4584,
+      "precision": "exact",
+      "about": "玉曲河谷里的村子，是离开玉曲、上山去萨尔温江前的一站。",
+      "then_now": "约当今天地图上的热达。"
+    },
+    "tondu-la": {
+      "visits": [
+        {
+          "chapter": 11,
+          "text": "11 月 7 日穿过松桦混交林，下午 4 点登上山口。向南望去，萨尔温江河谷像一条长廊，尽头桑达上方立着一座雪峰，斜阳把一道道光柱投过河谷。"
+        }
+      ],
+      "name": "顿都拉",
+      "name_original": "Tondu-la，今堂堆拉卡一带",
+      "country": "CN",
+      "lat": 28.5418,
+      "lng": 98.4593,
+      "precision": "exact",
+      "about": "玉曲与萨尔温江之间的山口，书中记海拔约 3825 米。",
+      "then_now": "今天地图上，堂堆村南面有堂堆拉卡垭口。"
+    },
+    "lumpu": {
+      "visits": [
+        {
+          "chapter": 11,
+          "text": "下山约一千二百米，穿过一道刻着藏文的无门木门框进村，住头人家，这一天走了 17 个小时。次日早晨头人说局势不稳，没有命令不能送他去门工，几经劝说才同意他下到杰纳。"
+        }
+      ],
+      "name": "拉姆普",
+      "name_original": "Lumpu，今龙普村",
+      "country": "CN",
+      "lat": 28.5188,
+      "lng": 98.4553,
+      "precision": "exact",
+      "about": "山脚三角形谷地里的村子，耕地间散布着几座大房子。",
+      "then_now": "今天是察隅县察瓦龙乡的龙普村。"
+    },
+    "jana": {
+      "visits": [
+        {
+          "chapter": 11,
+          "text": "村民记得他 1911 年来过，起初答应送他去门工，随后又说怕掉脑袋。晚上门工来的头人说藏中正在打仗、他又没有护照，跪着献上毯子求他别去；他也在街上放留声机，趁众人听得入神拍了照片。"
+        },
+        {
+          "chapter": 12,
+          "text": "11 月 9 日出发后，杰纳人和接替的人为驮马起了争执，他朝一名阻拦的杰纳男子鼻子上打了一下，冲突才平息，随后答应到拉果拉就把牲口送回。"
+        }
+      ],
+      "name": "杰纳",
+      "name_original": "Jana，约今扎那",
+      "country": "CN",
+      "lat": 28.4828,
+      "lng": 98.4605,
+      "precision": "exact",
+      "about": "萨尔温江边阶地上的村子，石墙泥屋挤在崖下，主要种玉米，村上方有佛塔和嘛呢石堆。村民自称藏族、说藏语，作者认为妇女的装束与别处不同。",
+      "then_now": "今天的察瓦龙乡政府就在扎那一带，属西藏察隅县。",
+      "wiki": "https://zh.wikipedia.org/wiki/察瓦龙乡"
+    },
+    "lakora": {
+      "visits": [
+        {
+          "chapter": 12,
+          "text": "天黑后到达。次日早晨等脚夫时，他蹚过从卡格博下来的冰川急流，沿朝朵卡拉的转经路走了一小段；还遇到一队在门工被挡回、要翻朵卡拉返回澜沧江的汉族商人。"
+        }
+      ],
+      "name": "拉果拉",
+      "name_original": "Lakora，约今阿丙寺一带",
+      "country": "CN",
+      "lat": 28.359,
+      "lng": 98.465,
+      "precision": "approx",
+      "about": "冰川溪流汇入萨尔温江处的小寺，有一座白塔和一间小屋。途中不远有温泉，岩石上刻着经文和图像。",
+      "then_now": "这一带今天有阿丙寺。"
+    },
+    "trenge": {
+      "visits": [
+        {
+          "chapter": 12,
+          "text": "走过悬在峡谷上的石板路来到渡口，在这里雇了一只独木舟。他躺在行李箱上顺流而下，看到崖壁上的洪水痕比当时水面高出约 4.6 米。"
+        }
+      ],
+      "name": "郴仡",
+      "name_original": "Trenge，约今扎恩对岸渡口",
+      "country": "CN",
+      "lat": 28.2985,
+      "lng": 98.4735,
+      "precision": "approx",
+      "about": "溪口小村前的渡口，村子在对岸，有山路通往独龙江。",
+      "then_now": "江西岸今天有扎恩村。"
+    },
+    "laungpa": {
+      "visits": [
+        {
+          "chapter": 12,
+          "text": "坐独木舟约一小时到达，稍作停留后换船继续下行。"
+        }
+      ],
+      "name": "郎巴",
+      "name_original": "Laungpa，约今龙普",
+      "country": "CN",
+      "lat": 28.2633,
+      "lng": 98.4772,
+      "precision": "exact",
+      "about": "书中所记第一个怒族村子。峡谷到这里开始有树，干旱河谷接近尽头。",
+      "then_now": "今天松塔村旁仍有叫龙普的小村。"
+    },
+    "saung-ta": {
+      "visits": [
+        {
+          "chapter": 12,
+          "text": "黄昏靠岸，船夫敲打船帮招呼村民来搬箱子。村里人记得他 1911 年北上门工的事，很是友好；他买玉米面让人做成石板烙饼，11 月 11 日中午由一群老妇人背行李出发。"
+        }
+      ],
+      "name": "桑达",
+      "name_original": "Saung-ta，今松塔村",
+      "country": "CN",
+      "lat": 28.2314,
+      "lng": 98.4916,
+      "precision": "exact",
+      "about": "干旱河谷里最靠南的村子，房屋是藏式平顶，村民是怒族，养很多山羊。下游花岗岩峡谷以南气候骤然湿润。",
+      "then_now": "今天仍叫松塔，属西藏察隅县察瓦龙乡。"
+    },
+    "saungta-pass": {
+      "visits": [
+        {
+          "chapter": 12,
+          "text": "11 月 11 日晚在约 3200 米的水边露营，躺在松林下认星星。次日穿过挂着冰柱的杜鹃林踏雪翻越山口，遇到背粮食进藏换盐的怒族人；下坡极陡，夜里宿在急流边的崖下。"
+        }
+      ],
+      "name": "桑达以南雪山垭口",
+      "name_original": "Saung-ta–Kieunatong 山口",
+      "country": "CN",
+      "lat": 28.17,
+      "lng": 98.54,
+      "precision": "approx",
+      "about": "冬季绕开江边峡谷的翻山路上的垭口，骡马过不去。书里没有记名称，位置按前后行程估定。",
+      "then_now": "今天丙中洛到察瓦龙已通公路，即所谓丙察察线的一段。"
+    },
+    "kieunatong": {
+      "visits": [
+        {
+          "chapter": 12,
+          "text": "11 月 13 日中午前顺溪走出密林，望见下方法国传教士白墙的房子，途中又遇到几拨背玉米面进藏的怒族人。"
+        },
+        {
+          "chapter": 13,
+          "text": "他拜访了 1911 年结识的吉尼斯蒂尔神父，半小时后察木当的一位军官也到了。黄昏下到江边，摸黑找不到路，两个孩子打着松明来接，乘独木舟过江，18 个人挤在一间小屋过夜；当夜山上下了初雪。"
+        }
+      ],
+      "name": "切乌纳通",
+      "name_original": "Kieunatong，今秋那桶",
+      "country": "CN",
+      "lat": 28.0773,
+      "lng": 98.5792,
+      "precision": "exact",
+      "about": "溪口冲积扇上的村子，两岸开了梯田，有法国天主教传教点。",
+      "then_now": "今天是贡山县丙中洛镇秋那桶村。"
+    },
+    "num-chi": {
+      "visits": [
+        {
+          "chapter": 13,
+          "text": "走到一个有溜索的大村对岸时，脚夫想就地换班，他抢过唯一的溜板威胁要扔进江里，一行人才继续走到这里换人。"
+        }
+      ],
+      "name": "纳姆齐",
+      "name_original": "Num-chi",
+      "country": "CN",
+      "lat": 28.042,
+      "lng": 98.593,
+      "precision": "approx",
+      "about": "切乌纳通与察木当之间、江右岸的村子。再往前是一道结晶石灰岩峡谷，树上挂满兰花和蕨类。",
+      "then_now": "今天的地图上没查到这个村名。"
+    },
+    "tra-mu-tang": {
+      "visits": [
+        {
+          "chapter": 13,
+          "text": "借住在一位娶了怒族妻子的汉族移民家。去独龙江的脚夫怎么也雇不到，他认为是当局不许村民帮忙；怒族头人送来一只鸡致意，只肯派人送他沿江南下，他只得放弃翻越察木当山口。"
+        }
+      ],
+      "name": "察木当",
+      "name_original": "Tra-mu-tang（菖蒲桶），今丙中洛",
+      "country": "CN",
+      "lat": 28.0181,
+      "lng": 98.6215,
+      "precision": "exact",
+      "about": "萨尔温江冲出峡谷后的开阔河湾，约四十户人家，梯田上方的旧寺院当时改作衙门和兵营，驻十来个士兵。",
+      "then_now": "今天是贡山县丙中洛镇。",
+      "wiki": "https://zh.wikipedia.org/wiki/丙中洛镇"
+    },
+    "choton": {
+      "visits": [
+        {
+          "chapter": 13,
+          "text": "在这里更换脚夫。骡马好走的路到此为止，往下河谷收窄，水上也急滩渐多。"
+        }
+      ],
+      "name": "左顿",
+      "name_original": "Choton",
+      "country": "CN",
+      "lat": 27.976,
+      "lng": 98.653,
+      "precision": "approx",
+      "about": "江边村子，有渡口通对岸的齐奥拉，从那里有两条翻山路通往澜沧江。",
+      "then_now": "今天的地图上没查到这个村名；对岸的齐奥拉约是今天的茶拉。"
+    },
+    "bibili": {
+      "visits": [
+        {
+          "chapter": 13,
+          "text": "晚上到达，住在只有一间屋的人家，五个孩子和小猪、猫、小狗一起在火塘边的灰里玩，看上去很快活。"
+        }
+      ],
+      "name": "毕比里",
+      "name_original": "Bibili，今比毕里",
+      "country": "CN",
+      "lat": 27.9434,
+      "lng": 98.6532,
+      "precision": "exact",
+      "about": "分在两岸的散居村子，房屋小，只种荞麦、玉米和少量旱稻。",
+      "then_now": "今天地图上写作比毕里。"
+    },
+    "pang-ta": {
+      "visits": [
+        {
+          "chapter": 13,
+          "text": "中午在村子对岸歇脚。从这里往南，几乎遇不到会说藏语的人，只通傈僳语和怒语。"
+        }
+      ],
+      "name": "邦达对岸",
+      "name_original": "Pang-ta（今捧当对岸）",
+      "country": "CN",
+      "lat": 27.893,
+      "lng": 98.67,
+      "precision": "approx",
+      "about": "邦达是高岸上房屋分散的大村，有白塔和嘛呢石堆，还能见到个别僧人，藏传佛教的影响到这一带已是末梢。",
+      "then_now": "对岸即今贡山县捧当乡驻地。",
+      "wiki": "https://zh.wikipedia.org/wiki/捧当乡"
+    },
+    "u-wa": {
+      "visits": [
+        {
+          "chapter": 13,
+          "text": "在江边一间怒族木屋过夜，清早阳光从木墙缝里射进来，照得满屋烟尘发亮。"
+        }
+      ],
+      "name": "乌瓦",
+      "name_original": "U-wa",
+      "country": "CN",
+      "lat": 27.872,
+      "lng": 98.682,
+      "precision": "approx",
+      "about": "江边的怒族村子，房屋没有窗和烟囱，屋顶开始用石板。",
+      "then_now": "今天的地图上没查到这个村名。"
+    },
+    "ma-shih-ta": {
+      "visits": [
+        {
+          "chapter": 13,
+          "text": "11 月 18 日本该过江却没过，只得在右岸爬高绕崖，经过一个傈僳寨子，翻山嘴时望见对岸玉拉甘的梯田，然后走到这里。头人门外很快聚起了人群。"
+        },
+        {
+          "chapter": 14,
+          "text": "第一个上来挑行李的是一位戴白纽扣头饰的傈僳姑娘。村里正过节，留他喝玉米酒，席间有人争吵到手按刀鞘又作罢；次日一早八九个脚夫顺利到齐，他对傈僳人颇生好感。"
+        }
+      ],
+      "name": "马狮达",
+      "name_original": "Ma-shih-ta",
+      "country": "CN",
+      "lat": 27.835,
+      "lng": 98.685,
+      "precision": "approx",
+      "about": "江边山嘴上的小村，西面一座雪山下的缺口是通往独龙江的主要路线所经。",
+      "then_now": "今天的地图上没查到这个村名。"
+    },
+    "lo-pa-ta": {
+      "visits": [
+        {
+          "chapter": 14,
+          "text": "脚夫很快换好，头人还拿来煮玉米和一竹筒酒。往前又换一次人，攀着树根藤条翻过临江的峭壁。"
+        }
+      ],
+      "name": "洛巴达",
+      "name_original": "Lo-pa-ta",
+      "country": "CN",
+      "lat": 27.8,
+      "lng": 98.678,
+      "precision": "approx",
+      "about": "马狮达与沙埂之间的村子。",
+      "then_now": "今天的地图上没查到这个村名。"
+    },
+    "tzu-li": {
+      "visits": [
+        {
+          "chapter": 14,
+          "text": "他在这里碰上一群从澜沧江来卖盐、棉线和衣服的汉族小贩，雇了其中一个通几种语言的人做翻译，讲好送到缅甸的木王。11 月 20 日，一队来自独龙江的俅族人（独龙族）也到了村里，他们拿药材、兽皮、麝香等换盐和棉纱。"
+        },
+        {
+          "chapter": 15,
+          "text": "11 月 20 日从这里上行。此后往返沙埂和霍瓦底，几次经过。"
+        }
+      ],
+      "name": "足里",
+      "name_original": "Tzu-li",
+      "country": "CN",
+      "lat": 27.761,
+      "lng": 98.624,
+      "precision": "approx",
+      "about": "支流分成两股处的傈僳村子，左岸八间屋，对岸六间。村旁坟上盖着木架，摆着死者的用具，有的还悬着纸鸟。",
+      "then_now": "今天的地图上没查到这个村名。"
+    },
+    "ho-wa-ti": {
+      "visits": [
+        {
+          "chapter": 15,
+          "text": "11 月 22 日下午出发，在雨雪中露营两晚，其中一晚在一棵空心大树旁搭油布避雨、躺着读莎士比亚，24 日因雪和缺粮退回。12 月 2 日再来，脚夫一拖再拖；5 日翻译才吐露，两天前已有信差送来禁止替他运行李的命令。"
+        }
+      ],
+      "name": "霍瓦底",
+      "name_original": "Ho-wa-ti",
+      "country": "CN",
+      "lat": 27.79,
+      "lng": 98.62,
+      "precision": "approx",
+      "about": "足里以北山谷里十来户的傈僳小村，种南瓜、豆子和旱稻，是翻雪山去独龙江前最后的落脚处。",
+      "then_now": "2014 年高黎贡山独龙江公路隧道贯通，进出独龙江不再因大雪封山中断半年。"
+    },
+    "sukin": {
+      "visits": [
+        {
+          "chapter": 15,
+          "text": "11 月 26 日下来采办，买了盐、棉纱和印度卢比，闲时看人放长线钓鱼、淘金，12 月 1 日离开。12 月 6 日又回到这里，7 日再沿江南下。"
+        }
+      ],
+      "name": "沙埂",
+      "name_original": "Sukin，今贡山县城茨开",
+      "country": "CN",
+      "lat": 27.741,
+      "lng": 98.6675,
+      "precision": "exact",
+      "about": "近百户的大村，多数是傈僳人，北头有汉人房屋和两家店铺。书中注明后来官员驻在这里，因为位置比察木当居中。",
+      "then_now": "今天是贡山独龙族怒族自治县县城所在的茨开镇。",
+      "wiki": "https://zh.wikipedia.org/wiki/茨开镇"
+    },
+    "chilanda": {
+      "visits": [
+        {
+          "chapter": 15,
+          "text": "12 月 7 日脚夫半路撂下行李回家，翻译也声明不去独龙江。途中一位姓高的军官盘问护照，并揭了翻译的底；到齐兰达后，村民见兵就跑，次日仍雇不到人。"
+        }
+      ],
+      "name": "齐兰达",
+      "name_original": "Chilanda，今其郎当",
+      "country": "CN",
+      "lat": 27.6673,
+      "lng": 98.7289,
+      "precision": "exact",
+      "about": "沙埂下游数公里的溪口村子，江中有险滩；对面宽谷里的大村有小路翻山通往独龙江。",
+      "then_now": "今天地图上写作其郎当。"
+    },
+    "chumilatong": {
+      "visits": [
+        {
+          "chapter": 11,
+          "text": "11 月 5 日摸黑下山后在此投宿。房主一家九口，两个已许给寺院的男孩让出屋子，睡到屋顶上。次日一早他折回山口方向看雪峰，好不容易雇到五匹小马，10 点后上路。"
+        }
+      ],
+      "name": "楚米拉冬",
+      "name_original": "Chu-mi-la-tung",
+      "country": "CN",
+      "lat": 28.655,
+      "lng": 98.457,
+      "precision": "approx",
+      "about": "拉章塘山口下方浅谷里的小村，书中记只有四座小房子，用水很紧张。",
+      "then_now": "今天的地图上没查到这个村名。"
     }
   },
   "countries": {
