@@ -73,6 +73,9 @@ window.BOOK_DATA["sovietistan"] = {
       "summary": "离开首都，作者在卡拉库姆沙漠里接连走访牧村和荒僻遗迹，受到不通俄语的村民招待。她也从几位向导、司机那里听到对政权截然不同的看法。",
       "stops": [
         {
+          "place": "ashgabat"
+        },
+        {
           "place": "karakum-camel-village",
           "mode": "car"
         },
@@ -257,6 +260,9 @@ window.BOOK_DATA["sovietistan"] = {
       "summary": "作者飞到塞米巴拉金斯克，走访苏联核试验场的行政中心库尔恰托夫、第一颗原子弹的爆点和受辐射影响的萨尔扎尔村。本章讲四百多次核试验和它们留下的后果。",
       "stops": [
         {
+          "place": "astana"
+        },
+        {
           "place": "semey",
           "mode": "plane"
         },
@@ -290,6 +296,9 @@ window.BOOK_DATA["sovietistan"] = {
       "summary": "作者飞到此行最后一站阿拉木图，上市场尝当地苹果。本章还讲麦迪奥滑冰场的纪录，以及 1943 年在苏联监狱里死于营养不良的植物学家瓦维洛夫。",
       "stops": [
         {
+          "place": "semey"
+        },
+        {
           "place": "almaty",
           "mode": "plane"
         }
@@ -310,6 +319,9 @@ window.BOOK_DATA["sovietistan"] = {
       "title": "一记重击",
       "summary": "离开前最后一天，作者出城拜访据说能治病的比法蒂玛，挨了一顿拳打、被浇了几桶水，又跟着去山上的圣地祈祷。当晚回到阿拉木图，第二天飞回奥斯陆，春季旅行结束。",
       "stops": [
+        {
+          "place": "almaty"
+        },
         {
           "place": "ungurtas",
           "mode": "car"
@@ -346,6 +358,9 @@ window.BOOK_DATA["sovietistan"] = {
       "title": "与时代脱节",
       "summary": "作者穿过积水漆黑的安索布隧道进入雅格诺布山谷，跟导游和赶驴人徒步数日。说着粟特语后裔语言的雅格诺比人 1970 年被强制迁往低地，返乡者寥寥；她在山里赶上一场婚礼，听到艰苦生活的种种讲述。",
       "stops": [
+        {
+          "place": "dushanbe"
+        },
         {
           "place": "anzob-tunnel",
           "mode": "car"
@@ -679,6 +694,9 @@ window.BOOK_DATA["sovietistan"] = {
       "title": "终点站",
       "summary": "作者坐高速列车回到塔什干，跑遍五星酒店找能用的取款机，在私家车里听司机们对时局的不同看法。本章讲总统长女古丽娜拉·卡里莫娃的风光与 2014 年被软禁，并回望中亚五国的处境。",
       "stops": [
+        {
+          "place": "samarkand"
+        },
         {
           "place": "tashkent",
           "mode": "train"
