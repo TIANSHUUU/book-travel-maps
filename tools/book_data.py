@@ -108,12 +108,19 @@ def merge_life(old, new, chapter):
 
 
 def merge_sign(book, sign):
-    """Update the sign of the same place, or of the same name, in that year; else add one."""
+    """Update the sign of the same place, or of the same name, in that year; else add one.
+
+    Shops may share a name: then the nearest to the new position is meant.
+    """
     signs = book.setdefault("signs", [])
     same_era = [s for s in signs if s["era"] == sign["era"]]
     found = [s for s in same_era if sign.get("place") and s.get("place") == sign["place"]] or \
         [s for s in same_era if sign.get("name") and s.get("name") == sign["name"]
          and s.get("place") in (None, sign.get("place"))]
+    if len(found) > 1:
+        if not (sign.get("lat") and sign.get("lng")):
+            raise ValueError("%d signs are called %s in %s: give lat and lng" % (len(found), sign["name"], sign["era"]))
+        found.sort(key=lambda s: abs(s["lat"] - sign["lat"]) + abs(s["lng"] - sign["lng"]))
     current = found[0] if found else {"era": sign["era"]}
     if not found:
         signs.append(current)

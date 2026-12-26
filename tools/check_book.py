@@ -325,6 +325,12 @@ def street_errors(book):
     for item in book["eras"] + book["kinds"]:
         if isinstance(item, dict) and not _text(item.get("label", item.get("name"))):
             out.append("%s: missing its label or name" % item.get("id"))
+    for era in book["eras"]:
+        row = era.get("row") if isinstance(era, dict) else None
+        if row is not None and not (isinstance(row, dict) and _text(row.get("title"))
+                                    and row.get("count", kinds[0]) in kinds
+                                    and row.get("missing", "west") in ("west", "east")):
+            out.append("era %s: row needs a title; count is a kind, missing is west or east" % era.get("id"))
     for kind in book["kinds"]:
         if isinstance(kind, dict) and (kind.get("color") not in KIND_COLORS or kind.get("shape") not in KIND_SHAPES):
             out.append("kind %s: color must be one of %s, shape one of %s" % (
@@ -368,9 +374,9 @@ def street_errors(book):
         if name is not None:
             if not _text(name):
                 out.append("%s: name must be text (leave it out if it can't be read)" % where)
-            elif (era, name) in names:
-                out.append("%s: this name is already on the map of that year" % where)
-            names.add((era, name))
+            elif (era, name, sign.get("lat"), sign.get("lng")) in names:  # two shops may share a name
+                out.append("%s: the same sign is already on the map of that year" % where)
+            names.add((era, name, sign.get("lat"), sign.get("lng")))
         if "side" in sign and sign["side"] not in SIGN_SIDES:
             out.append("%s: side must be N, S, E or W" % where)
         for key in ("row", "moved"):

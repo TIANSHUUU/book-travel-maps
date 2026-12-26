@@ -201,6 +201,21 @@ class StreetTest(unittest.TestCase):
                            {"signs": [{"era": "1921", "name": "松村", "place": "b"}]})
         self.assertEqual([s["place"] for s in book["signs"]], ["a", "b"])
 
+    def test_shops_that_share_a_name_are_told_apart_by_where_they_stand(self):
+        both = {"signs": [{"era": "1939", "name": "松村", "lat": 1, "lng": 1, "place": "a"},
+                          {"era": "1939", "name": "松村", "lat": 1, "lng": 2, "place": "b"}]}
+        book = self.merged(both)
+        for sign in book["signs"]:
+            del sign["place"]
+        book_data.merge_fragment(book, {"signs": [{"era": "1939", "name": "松村", "place": "c", "lat": 1, "lng": 1.9}]})
+        self.assertEqual([s.get("place") for s in book["signs"]], [None, "c"])
+        book_data.merge_fragment(book, {"signs": [{"era": "1939", "name": "松村", "lat": 1, "lng": 1}]})
+        self.assertEqual(len(book["signs"]), 2)
+        for sign in book["signs"]:
+            sign.pop("place", None)
+        with self.assertRaises(ValueError):
+            book_data.merge_fragment(book, {"signs": [{"era": "1939", "name": "松村", "place": "c"}]})
+
     def test_signs_need_a_year_and_a_name_or_place(self):
         for signs in ({}, [{"era": "1921"}], [{"name": "松村"}]):
             with self.subTest(signs=signs), self.assertRaises(ValueError):

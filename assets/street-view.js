@@ -250,13 +250,17 @@
       strip.textContent = '';
       var signs = BL.rowSigns(book, era);
       var counted = row.count || book.kinds[0].id;
-      function count(side) { return signs[side].filter(function (s) { return s.kind === counted; }).length; }
+      // The old plan may leave out a stretch: that is not the same as no shops.
+      function count(side) {
+        if (row.missing === side) return '没有图';
+        return signs[side].filter(function (s) { return s.kind === counted; }).length + ' 家';
+      }
 
       var head = el('div', 'strip-head');
       var west = el('span', null, '← ' + book.row_ends.west + '　');
-      west.appendChild(el('strong', null, '西段 ' + count('west') + ' 家'));
+      west.appendChild(el('strong', null, '西段 ' + count('west')));
       var east = el('span');
-      east.appendChild(el('strong', null, '东段 ' + count('east') + ' 家'));
+      east.appendChild(el('strong', null, '东段 ' + count('east')));
       east.appendChild(document.createTextNode('　' + book.row_ends.east + ' →'));
       head.appendChild(west);
       var title = el('span', 'strip-title', row.title);
