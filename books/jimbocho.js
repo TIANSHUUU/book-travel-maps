@@ -461,6 +461,192 @@ window.BOOK_DATA["jimbocho"] = {
           "place": "tokyo-eigo"
         }
       ]
+    },
+    {
+      "n": 12,
+      "title": "催生旧书店街的法令",
+      "summary": "这一节列出明治十年代到二十年代前后这一带已有的旧书店，再讲法令怎样推出一条旧书街：出版从行会许可改为向政府呈报，开旧书店要像旧货商那样领执照、受警察监督，新书店和旧书店从此分开经营。作者认为，学校扎堆而书店稀少，正给了几个门外汉机会。",
+      "era": "1880",
+      "stops": [
+        {
+          "place": "yuhikaku"
+        },
+        {
+          "place": "sanseido"
+        },
+        {
+          "place": "fuzambo"
+        },
+        {
+          "place": "nakanishiya"
+        },
+        {
+          "place": "takaoka"
+        }
+      ]
+    },
+    {
+      "n": 13,
+      "title": "有斐阁",
+      "summary": "忍藩下级武士的儿子江草斧太郎放下学业去书店当学徒，再到一桥开旧书店。他借钱给学生、替他们作保，等这些人成了学者，又请他们写书、到学校推销。作者认为，从学生的“旧书银行”长成为作者出书的出版社，是神保町书店典型的路子。",
+      "era": "1880",
+      "stops": [
+        {
+          "place": "yuhikaku"
+        },
+        {
+          "place": "kaisei-gakko"
+        }
+      ]
+    },
+    {
+      "n": 14,
+      "title": "三省堂书店",
+      "summary": "龟井忠一开的木屐店毁于四谷大火，夫妇俩转做旧书。他到别家店里把卖书的客人拉过来，收价高一成；妻子万喜子学德语、英语，把洋书生意撑了起来。货不够卖，他们就翻印教科书、编词典，1888 年的大词典让“词典找三省堂”传开。",
+      "era": "1880",
+      "stops": [
+        {
+          "place": "sanseido"
+        },
+        {
+          "place": "torindo"
+        }
+      ]
+    },
+    {
+      "n": 15,
+      "title": "富山房",
+      "summary": "富山房的前身是小野梓办的出版社东洋馆。从土佐来东京的同乡少年坂本嘉治马在那里当学徒，小野病逝后，他拿着详细的收支预算向小野的义兄借到二百元，1886 年在神保町开旧书小店，后来靠浅白的经济学入门书和中学教科书做大。",
+      "era": "1880",
+      "stops": [
+        {
+          "place": "toyokan-press"
+        },
+        {
+          "place": "fuzambo"
+        }
+      ]
+    },
+    {
+      "n": 16,
+      "title": "东京堂书店",
+      "summary": "作者先忆起学生时代在东京堂二楼买法语教材，再讲它的来历：它在出版大户博文馆扶持下开张，卖杂志、新书和杂货，并不是一开始就做经销。创办人高桥新一郎从越后汤泽来，一年多后回乡，把店交给女婿省吾。",
+      "era": "1880",
+      "stops": [
+        {
+          "place": "tokyodo"
+        }
+      ]
+    },
+    {
+      "n": 17,
+      "title": "东京堂进军书籍经销领域",
+      "summary": "高桥省吾是博文馆创办人大桥佐平的三儿子。他 1891 年接手后开办批发部，专门经销博文馆以外各家的书刊，还印目录寄给各地书店；次年神田大火烧了店，他索性重建成新式店面。作者猜测，大桥家是想先一步把全国经销网握在手里。",
+      "era": "1880",
+      "stops": [
+        {
+          "place": "tokyodo"
+        },
+        {
+          "place": "uedaya"
+        }
+      ]
+    },
+    {
+      "n": 18,
+      "title": "中西屋书店的回忆",
+      "summary": "大佛次郎少年时的歇脚处、夏目漱石《门》里主人公下电车看见的洋书橱窗，作者认为都是中西屋。他查丸善社史和旧地图，弄清这家清库存的旧书店在今天小川町三丁目一带，并认为它是日本近代文学起步的母体。",
+      "era": "1903",
+      "stops": [
+        {
+          "place": "nakanishiya"
+        },
+        {
+          "place": "tomeikan"
+        }
+      ]
+    },
+    {
+      "n": 19,
+      "title": "中西屋的威廉·布莱克",
+      "summary": "作者借永井龙男的短篇小说《一只手套》讲中西屋怎样改变一个人：神学院学生迷上书架上的布莱克画集，书被买走后失魂落魄，惹出一场风波。这一节还讲到中西屋出版的豪华儿童绘本，1920 年并入丸善，以及从店里分出的文房堂。",
+      "era": "1903",
+      "stops": [
+        {
+          "place": "nakanishiya"
+        },
+        {
+          "place": "nikolai"
+        },
+        {
+          "place": "bunbodo"
+        }
+      ]
+    },
+    {
+      "n": 20,
+      "title": "白桦派与东条书店",
+      "summary": "这一节讲一家被遗忘的名店东条书店：店主热心带人，不少摆地摊、开租书铺的人在它指点下改开旧书店；白桦派作家缺钱时来卖画册，掌柜池田清太郎是幸德秋水的朋友。1892 年大火以后，和式书铺衰落，神保町成了洋书旧书店的天下。",
+      "era": "1903",
+      "stops": [
+        {
+          "place": "tojo"
+        },
+        {
+          "place": "tojo-branch"
+        },
+        {
+          "place": "daiundo"
+        },
+        {
+          "place": "daigakudo"
+        }
+      ]
+    },
+    {
+      "n": 21,
+      "title": "流窜贩子 高山清太郎",
+      "summary": "作者依据反町茂雄的采访，讲高山总店创办人怎样从替学生跑腿卖书起家：1913 年大火后借分发慰问品混脸熟，用豪华装修唬住房东开分店，又靠倒卖教材样书和囤积教科书赚钱，直到关东大地震把库存烧光。",
+      "era": "1921",
+      "stops": [
+        {
+          "place": "takayama"
+        },
+        {
+          "place": "tojo"
+        },
+        {
+          "place": "seisoku"
+        }
+      ]
+    },
+    {
+      "n": 22,
+      "title": "跑腿帮事业勃兴",
+      "summary": "“跑腿的”在旧书行当里指穿梭各处小店淘便宜书、转卖给大书商赚差价的人。他们拜师学艺，师徒互相接济，也有不抢生意的规矩，大多赚多少花多少；少数能攒钱的后来自己开店，神保町的旧书街由此初具模样。",
+      "era": "1903",
+      "stops": [
+        {
+          "place": "matsumura"
+        },
+        {
+          "place": "hagado"
+        }
+      ]
+    },
+    {
+      "n": 23,
+      "title": "《衣鱼的往事 明治大正篇》",
+      "summary": "旧书商反町茂雄采访同行，理出一部明治大正旧书史：维新后和书几乎当废纸，买主多是英国人、中国使馆人员；1889 年东海道线通车，邮购目录让关西古籍涌向东京；精装新书大量出版，几年后变成旧书，神保町随之壮大。",
+      "era": "1880",
+      "stops": [
+        {
+          "place": "rinrokaku"
+        },
+        {
+          "place": "isseido"
+        }
+      ]
     }
   ],
   "places": {
@@ -706,6 +892,10 @@ window.BOOK_DATA["jimbocho"] = {
         {
           "chapter": 8,
           "text": "综理加藤弘之请求去掉校名里的“东京”，改叫开成大学校，结果留下的是“东京”，去掉的是“开成”。文部大辅田中不二麿另向政府申请在国府台建大学的经费，一直申请到 1880 年。"
+        },
+        {
+          "chapter": 13,
+          "text": "东京大学和预备门的学生是有斐阁盯准的主顾。江木衷回忆，住一桥宿舍时常去卖书，这位书生气的老板急了连自己的衣服都当掉帮学生。"
         }
       ]
     },
@@ -1060,6 +1250,697 @@ window.BOOK_DATA["jimbocho"] = {
           "text": "高田早苗常拉坪内逍遥等人来喝酒吃天妇罗，每人花二三十钱，为此还挨过浜尾新的训。店里的姑娘阿鹤后来当了艺伎，作者引高田的话说，这段事启发了《当世书生气质》里的爱情故事。"
         }
       ]
+    },
+    "yuhikaku": {
+      "name": "有斐阁",
+      "name_original": "有斐閣",
+      "country": "JP",
+      "kind": "new",
+      "lat": 35.69521,
+      "lng": 139.75742,
+      "precision": "exact",
+      "life": [
+        {
+          "when": "1877",
+          "text": "在一桥通町开旧书店，起初叫有史阁",
+          "chapter": 12
+        },
+        {
+          "when": "1879",
+          "text": "店名改为有斐阁，取自《大学》里的“有斐君子”",
+          "chapter": 13
+        },
+        {
+          "when": "1887",
+          "text": "为老主顾江木衷出版刑法著作，在法律书出版上立足",
+          "chapter": 13
+        }
+      ],
+      "then_now": "今天是法律书出版社，总社仍在神田神保町二丁目。",
+      "visits": [
+        {
+          "chapter": 12,
+          "text": "书店分布图里记作“一桥通町”的有斐阁。作者认为它是这一带今天还兴旺的书店和出版社里创办最早的，起步时是面向学生的法律类旧书店。"
+        },
+        {
+          "chapter": 13,
+          "text": "1877 年，江草租下旗本家长屋的一角，开间约两间，把书排在店前的门板上卖。第二年存货就卖空了，他在《读卖新闻》登广告高价收书。"
+        }
+      ],
+      "wiki": "https://ja.wikipedia.org/wiki/有斐閣"
+    },
+    "sanseido": {
+      "name": "三省堂书店",
+      "name_original": "三省堂書店",
+      "country": "JP",
+      "kind": "new",
+      "lat": 35.69548,
+      "lng": 139.76087,
+      "precision": "exact",
+      "life": [
+        {
+          "when": "1881",
+          "text": "龟井忠一、万喜子夫妇在里神保町一番地开旧书店",
+          "chapter": 12
+        },
+        {
+          "when": "1883",
+          "text": "和另外三家结成“四书房同盟”，合出参考书和教科书",
+          "chapter": 14
+        },
+        {
+          "when": "1888",
+          "text": "脱离同盟单独出版，推出《韦伯斯特新刊大辞典》的日译本",
+          "chapter": 14
+        },
+        {
+          "when": "1915",
+          "text": "出版部门分出去另立公司",
+          "chapter": 14
+        }
+      ],
+      "then_now": "仍在原来的位置；旧楼 2022 年关闭重建，2026 年 3 月新楼开业。",
+      "visits": [
+        {
+          "chapter": 12,
+          "text": "分布图把它记在里神保町，店主龟井忠一。作者称它为神保町之王，强调它开业时只是一家旧书店，店址至今没变。"
+        },
+        {
+          "chapter": 14,
+          "text": "1881 年，夫妇俩以押金五十元、月租五元租下约十八坪的铺面。据三省堂店史，那时小川町才热闹，这一带租金便宜得出奇；忠一只好到同行店里“截客”，作者推断他卖书也比别家便宜。"
+        }
+      ],
+      "wiki": "https://ja.wikipedia.org/wiki/三省堂書店"
+    },
+    "fuzambo": {
+      "name": "富山房",
+      "name_original": "冨山房",
+      "country": "JP",
+      "kind": "new",
+      "lat": 35.69543,
+      "lng": 139.75981,
+      "precision": "exact",
+      "life": [
+        {
+          "when": "1886",
+          "text": "坂本嘉治马创立富山房，从旧书店做起",
+          "chapter": 12
+        },
+        {
+          "when": "1887—1896",
+          "text": "出版天野为之的《经济原论》，大为畅销",
+          "chapter": 15
+        },
+        {
+          "when": "1935",
+          "text": "坂本嘉治马决定为小野梓铸铜像，次年捐给早稻田大学",
+          "chapter": 15
+        }
+      ],
+      "then_now": "今天作为出版社仍在营业，社名写作“冨山房”。",
+      "visits": [
+        {
+          "chapter": 12,
+          "text": "里神保町清单上的富山房。今天它主要做出版，当初同样是靠旧书起家。"
+        },
+        {
+          "chapter": 15,
+          "text": "1886 年 3 月 1 日开张，铺子在里神保町九番地，原是一家玻璃店，月租三元六十钱，开间只有一间。书填不满书架，坂本把地图横过来遮空处，头一天卖了四元。"
+        }
+      ],
+      "wiki": "https://ja.wikipedia.org/wiki/冨山房"
+    },
+    "nakanishiya": {
+      "name": "中西屋",
+      "name_original": "中西屋",
+      "country": "JP",
+      "kind": "new",
+      "lat": 35.69512,
+      "lng": 139.76146,
+      "precision": "approx",
+      "life": [
+        {
+          "when": "1881",
+          "text": "丸善的早矢仕有的为清西洋书库存，以个人名义开店",
+          "chapter": 12
+        },
+        {
+          "when": "1897",
+          "text": "法人改为早矢仕有的之子山田九郎",
+          "chapter": 19
+        },
+        {
+          "when": "1920",
+          "text": "丸善改组，这里成为丸善神田支店",
+          "chapter": 19
+        }
+      ],
+      "then_now": "店已不存在，原址在今天小川町三丁目一带。",
+      "visits": [
+        {
+          "chapter": 12,
+          "text": "分布图记在表神保町。作者说它今天已经没有了，却是讲神保町历史绕不开的一家，和法国文学渊源很深。"
+        },
+        {
+          "chapter": 18,
+          "text": "大佛次郎回忆，约 1913、1914 年备考时常钻进这家昏暗的洋书店买插图童话和地理杂志。作者还推断，小林秀雄 1924 年在神田一家店头撞见兰波诗集，那家店只能是中西屋。"
+        },
+        {
+          "chapter": 19,
+          "text": "小说里的学生天天来翻那本要价十二三元的书。现实中，学徒出身的伊村金之助在这里主编童话绘本，请岩谷小波、小川未明等人执笔，是中西屋的中兴功臣。"
+        }
+      ],
+      "kin": [
+        "maruzen"
+      ]
+    },
+    "takaoka": {
+      "name": "高冈书店",
+      "name_original": "高岡書店",
+      "country": "JP",
+      "kind": "new",
+      "lat": 35.69542,
+      "lng": 139.75956,
+      "precision": "approx",
+      "life": [
+        {
+          "when": "1885",
+          "text": "高冈安太郎创业，店开在麹町",
+          "chapter": 12
+        },
+        {
+          "when": "1891",
+          "text": "迁到神田神保町",
+          "chapter": 12
+        }
+      ],
+      "then_now": "后来以专卖漫画出名，2019 年 3 月歇业。",
+      "visits": [
+        {
+          "chapter": 12,
+          "text": "清单上让作者最吃惊的名字：成书时漫画迷眼中的圣地，原来明治年间就开张了。据旧书行业的五十年史，高冈安太郎起初开在麹町，1891 年才搬来。"
+        }
+      ]
+    },
+    "torindo": {
+      "name": "桃林堂",
+      "name_original": "桃林堂",
+      "country": "JP",
+      "kind": "used",
+      "lat": 35.6926,
+      "lng": 139.7662,
+      "precision": "approx",
+      "life": [
+        {
+          "when": "1881",
+          "text": "石川贵知已在做旧书生意，弟弟忠一跟着观摩",
+          "chapter": 14
+        },
+        {
+          "when": "1888",
+          "text": "牵头联合抵制三省堂的预订大词典",
+          "chapter": 14
+        }
+      ],
+      "then_now": "美土代町四丁目的旧址没有查到今天是哪里。",
+      "visits": [
+        {
+          "chapter": 14,
+          "text": "忠一二哥石川贵知的旧书店。他起初反对弟弟开书店，后来一起结盟出书，又因三省堂绕过经销商登报预售而带头抵制，最后落败。"
+        }
+      ],
+      "kin": [
+        "sanseido"
+      ]
+    },
+    "toyokan-press": {
+      "name": "东洋馆",
+      "name_original": "東洋館書店",
+      "country": "JP",
+      "kind": "new",
+      "lat": 35.6953,
+      "lng": 139.7661,
+      "precision": "approx",
+      "life": [
+        {
+          "when": "1883",
+          "text": "小野梓创办，出版书籍，也进口西洋书",
+          "chapter": 15
+        },
+        {
+          "when": "1886",
+          "text": "小野梓病逝，留下的事务由坂本收尾",
+          "chapter": 15
+        }
+      ],
+      "then_now": "原址在今天小川町的十字路口一带，确切地点没有查到。",
+      "visits": [
+        {
+          "chapter": 15,
+          "text": "坂本回忆，他凭一封介绍信找到挂着“东洋馆办公室”牌子的房子，在二楼第一次见到小野梓。他完全不懂外语，靠晚上用功，一年半后升为掌柜。"
+        }
+      ],
+      "kin": [
+        "fuzambo"
+      ]
+    },
+    "tokyodo": {
+      "name": "东京堂书店",
+      "name_original": "東京堂書店",
+      "country": "JP",
+      "kind": "new",
+      "lat": 35.6953,
+      "lng": 139.76015,
+      "precision": "exact",
+      "life": [
+        {
+          "when": "1890",
+          "text": "3 月 10 日高桥新一郎在表神保町三番地开业",
+          "chapter": 16
+        },
+        {
+          "when": "1891",
+          "text": "省吾接手，开办批发部和地方零售部",
+          "chapter": 17
+        },
+        {
+          "when": "1892",
+          "text": "4 月神田大火中烧毁，另租一番地的地皮重建",
+          "chapter": 17
+        },
+        {
+          "when": "1929",
+          "text": "建成二层木造店楼，二楼设画廊",
+          "chapter": 16
+        },
+        {
+          "when": "1941",
+          "text": "经销业务并入官方的统一配给公司",
+          "chapter": 17
+        },
+        {
+          "when": "1981",
+          "text": "六层新馆建成",
+          "chapter": 16
+        }
+      ],
+      "then_now": "今天仍在铃兰大道开店。",
+      "visits": [
+        {
+          "chapter": 16,
+          "text": "原是一家和服衣料店的铺面，月租十八元。作者回忆，1969 年末他为买法语读本走进像仓库一样高大的店堂，二楼的法文原版书后来日渐缩小直至消失。"
+        },
+        {
+          "chapter": 17,
+          "text": "各地和市内书店的伙计背着包袱来进货，博文馆的人也把外地来的采购员领到这里。经销做成了全国第一，1941 年却随全国经销商一起被战时体制合并，之后没有再做经销。"
+        }
+      ],
+      "wiki": "https://ja.wikipedia.org/wiki/東京堂書店"
+    },
+    "uedaya": {
+      "name": "上田屋",
+      "name_original": "上田屋",
+      "country": "JP",
+      "kind": "new",
+      "lat": 35.69546,
+      "lng": 139.76055,
+      "precision": "approx",
+      "life": [
+        {
+          "when": "1887",
+          "text": "在神田开零售书店，兼做批发",
+          "chapter": 17
+        }
+      ],
+      "then_now": "后来是否还在、原址今天是什么都没有查到。",
+      "visits": [
+        {
+          "chapter": 17,
+          "text": "神田这一带做经销比东京堂还早的一家。据当时在这里做工的小酒五一郎回忆，每天都有跑腿伙计和书店小老板扛着包袱来进货。"
+        }
+      ]
+    },
+    "tomeikan": {
+      "name": "东明馆",
+      "name_original": "東明館",
+      "country": "JP",
+      "kind": "other",
+      "lat": 35.69569,
+      "lng": 139.76045,
+      "precision": "approx",
+      "life": [
+        {
+          "when": "1892",
+          "text": "神田大火以后建成的砖造劝业场",
+          "chapter": 18
+        }
+      ],
+      "then_now": "旧址一带今天是沿街楼房，劝业场早已不存。",
+      "visits": [
+        {
+          "chapter": 18,
+          "text": "这座点着煤气灯的劝业场是当年神田的地标，像今天的购物中心。丸善社史里一幅版画把它画在中西屋背后，作者靠它定出了中西屋的位置。"
+        }
+      ]
+    },
+    "nikolai": {
+      "name": "尼古拉堂",
+      "name_original": "東京復活大聖堂",
+      "country": "JP",
+      "kind": "other",
+      "lat": 35.69798,
+      "lng": 139.76535,
+      "precision": "exact",
+      "life": [
+        {
+          "when": "1891",
+          "text": "大圣堂建成"
+        }
+      ],
+      "then_now": "仍立在骏河台，是东京复活大圣堂。",
+      "visits": [
+        {
+          "chapter": 19,
+          "text": "小说里的主人公是这里附设神学院的学生。年末下课后，他常站在堂旁的藤架下俯望神田街市。"
+        }
+      ],
+      "wiki": "https://ja.wikipedia.org/wiki/東京復活大聖堂"
+    },
+    "bunbodo": {
+      "name": "文房堂",
+      "name_original": "文房堂",
+      "country": "JP",
+      "kind": "other",
+      "lat": 35.69527,
+      "lng": 139.76093,
+      "precision": "exact",
+      "life": [
+        {
+          "when": "1887",
+          "text": "借中西屋店铺的一角卖文具",
+          "chapter": 19
+        },
+        {
+          "when": "1922",
+          "text": "今天所在位置的楼房落成"
+        }
+      ],
+      "then_now": "这家画材文具店还在铃兰大道营业，旧楼保留了正面外墙。",
+      "visits": [
+        {
+          "chapter": 19,
+          "text": "早矢仕民治让亲戚池田次吉郎在中西屋一角卖文具，渐渐做成独立的店。作者说它现在的建筑在神保町数一数二地珍贵。"
+        }
+      ],
+      "kin": [
+        "nakanishiya"
+      ]
+    },
+    "tojo": {
+      "name": "东条书店",
+      "name_original": "東条書店",
+      "country": "JP",
+      "kind": "used",
+      "lat": 35.69567,
+      "lng": 139.75836,
+      "precision": "approx",
+      "life": [
+        {
+          "when": "1887—1896",
+          "text": "东条仁太郎在里神保町五番地开店；后来总店迁往南神保町，这里改作分店",
+          "chapter": 20
+        },
+        {
+          "when": "1923",
+          "text": "地震后的临时店屋由今和次郎一派设计，正面画满壁画",
+          "chapter": 20
+        },
+        {
+          "when": "1939",
+          "text": "二代店主东条英次去世，店随之关门",
+          "chapter": 20
+        }
+      ],
+      "then_now": "店在 1939 年前后关张，今天神保町已经没有它。",
+      "visits": [
+        {
+          "chapter": 20,
+          "text": "东条仁太郎原在须田町摆露天书摊。木田实回忆，掌柜池田清太郎让他这个穷学生把画册带回家看；作者认为池田是幸德秋水等社会主义者的支持者。"
+        },
+        {
+          "chapter": 21,
+          "text": "高山回忆，早年替高等师范学生卖书常找东条书店：有本书学生估价八元，东条竟出到十八元，他报给学生十五元，两头得利。在他眼里东条为人最正直。"
+        }
+      ]
+    },
+    "tojo-branch": {
+      "name": "东条分店",
+      "name_original": "東条書店支店",
+      "country": "JP",
+      "kind": "used",
+      "lat": 35.69581,
+      "lng": 139.75837,
+      "precision": "approx",
+      "life": [
+        {
+          "when": "1935 前后",
+          "text": "分店歇业",
+          "chapter": 20
+        }
+      ],
+      "then_now": "原址在神保町路口一角，这家分店早已不在。",
+      "visits": [
+        {
+          "chapter": 20,
+          "text": "东条书店起家的老铺面就在这一带：据旧书行业的五十年史，总店搬走后这里成了分号。占住好口岸，在作者看来正是东条做大的一个原因。"
+        }
+      ],
+      "kin": [
+        "tojo"
+      ]
+    },
+    "daiundo": {
+      "name": "大云堂",
+      "name_original": "大雲堂書店",
+      "country": "JP",
+      "kind": "used",
+      "lat": 35.69574,
+      "lng": 139.75853,
+      "precision": "exact",
+      "life": [
+        {
+          "when": "约 1897",
+          "text": "大云久藏摆过露天书摊后，受东条书店指点开店",
+          "chapter": 20
+        },
+        {
+          "when": "1899",
+          "text": "市区改正，从今川小路迁到神保町",
+          "chapter": 20
+        }
+      ],
+      "then_now": "今天仍在神保町一丁目营业。",
+      "visits": [
+        {
+          "chapter": 20,
+          "text": "大云久藏原在须田町支小书摊，得东条书店指点，没用三年就自立开店。作者说到他写书时这家店依然兴旺。"
+        }
+      ],
+      "kin": [
+        "tojo"
+      ]
+    },
+    "daigakudo": {
+      "name": "大学堂",
+      "name_original": "大学堂",
+      "country": "JP",
+      "kind": "used",
+      "lat": 35.69581,
+      "lng": 139.75848,
+      "precision": "approx",
+      "life": [
+        {
+          "when": "1921",
+          "text": "旧书店地图上开在大云堂东边",
+          "chapter": 20
+        },
+        {
+          "when": "1939",
+          "text": "地图上这里已换成丸冈广文堂",
+          "chapter": 20
+        }
+      ],
+      "then_now": "店已经没有了，原址在神保町一丁目的靖国大道南侧。",
+      "visits": [
+        {
+          "chapter": 20,
+          "text": "创办人近田喜太郎和大云久藏一样，从须田町的露天书摊起步，在东条书店指点下开店。"
+        }
+      ],
+      "kin": [
+        "tojo"
+      ]
+    },
+    "takayama": {
+      "name": "高山本店",
+      "name_original": "高山本店",
+      "country": "JP",
+      "kind": "used",
+      "lat": 35.69578,
+      "lng": 139.75737,
+      "precision": "exact",
+      "life": [
+        {
+          "when": "1911—1912",
+          "text": "高山清太郎花二百元在北神保町盘下一家书店",
+          "chapter": 21
+        },
+        {
+          "when": "1913",
+          "text": "躲过大火，随后在南神保町开分店",
+          "chapter": 21
+        },
+        {
+          "when": "1923",
+          "text": "囤积的大批教科书在地震后的大火中烧光",
+          "chapter": 21
+        }
+      ],
+      "then_now": "今天在神田古书中心一楼；店方自述的创业年份可上溯到 1875 年的久留米。",
+      "visits": [
+        {
+          "chapter": 21,
+          "text": "清太郎约在 1911 年才有了自己的店。1913 年大火后他给同行送水桶、雨伞和酒菜，结交了人脉。开分店时书架空空，他就挂牌接受订书，再到别处找货，一年便还清了本该两年归还的欠款。"
+        }
+      ],
+      "kin": [
+        "tojo"
+      ]
+    },
+    "seisoku": {
+      "name": "正则英语学校（正则学园）",
+      "name_original": "正則英語学校",
+      "country": "JP",
+      "kind": "school",
+      "lat": 35.69258,
+      "lng": 139.76153,
+      "precision": "exact",
+      "life": [
+        {
+          "when": "1896",
+          "text": "斋藤秀三郎创办正则英语学校",
+          "chapter": 21
+        }
+      ],
+      "then_now": "今天是正则学园高中，仍在神田锦町。",
+      "visits": [
+        {
+          "chapter": 21,
+          "text": "高山见校门前一家旧书店生意火爆，就租下附近一间鞋店也开一家。这所学校连同预备校有一万两千多学生，换学年时教材买卖极旺。"
+        }
+      ],
+      "wiki": "https://ja.wikipedia.org/wiki/正則学園高等学校"
+    },
+    "matsumura": {
+      "name": "松村书店",
+      "name_original": "松村書店",
+      "country": "JP",
+      "kind": "used",
+      "lat": 35.69583,
+      "lng": 139.75924,
+      "precision": "approx",
+      "life": [
+        {
+          "when": "1887—1896",
+          "text": "松村音松的店打进小川町",
+          "chapter": 22
+        }
+      ],
+      "then_now": "这家以西洋旧书知名的老店已经歇业。",
+      "visits": [
+        {
+          "chapter": 22,
+          "text": "深泽良太郎称赞，明治中期跑腿行当里最了不起的是松村音松：别人天天吃喝花光，他洗手不干后开了自己的书店。"
+        }
+      ]
+    },
+    "hagado": {
+      "name": "芳贺堂",
+      "name_original": "芳賀書店",
+      "country": "JP",
+      "kind": "used",
+      "lat": 35.6961,
+      "lng": 139.75777,
+      "precision": "approx",
+      "life": [
+        {
+          "when": "1887—1896",
+          "text": "芳贺大三郎从僧人改行开旧书店",
+          "chapter": 22
+        },
+        {
+          "when": "1930",
+          "text": "芳贺大三郎去世",
+          "chapter": 22
+        }
+      ],
+      "then_now": "原位置后来开了岩松堂，今天是银行；神保町现在的芳贺书店是另一家。",
+      "visits": [
+        {
+          "chapter": 22,
+          "text": "深泽回忆，芳贺也是从跑腿转行，和朋友门部合伙开了书店。作者曾把他和今天的芳贺书店混为一谈，经读者来信指出后更正。"
+        }
+      ]
+    },
+    "rinrokaku": {
+      "name": "琳琅阁",
+      "name_original": "琳琅閣書店",
+      "country": "JP",
+      "kind": "used",
+      "lat": 35.6966,
+      "lng": 139.7678,
+      "precision": "approx",
+      "life": [
+        {
+          "when": "1875",
+          "text": "在东京创业"
+        },
+        {
+          "when": "1877—1887",
+          "text": "向杨守敬、黎庶昌出售大量汉籍古书",
+          "chapter": 23
+        }
+      ],
+      "then_now": "今天的琳琅阁书店在文京区本乡营业。",
+      "visits": [
+        {
+          "chapter": 23,
+          "text": "淡路町这家店的创始人斋藤兼藏外号“圣经”。明治十年代（约 1877—1887 年），清国公使馆的杨守敬、黎庶昌惊叹日本的汉籍便宜，大批买走的书就出自他手。"
+        }
+      ]
+    },
+    "isseido": {
+      "name": "一诚堂",
+      "name_original": "一誠堂書店",
+      "country": "JP",
+      "kind": "used",
+      "lat": 35.69582,
+      "lng": 139.75887,
+      "precision": "exact",
+      "life": [
+        {
+          "when": "1927",
+          "text": "反町茂雄从东大法学部毕业，到这里住店当学徒",
+          "chapter": 23
+        }
+      ],
+      "then_now": "今天仍在神保町一丁目营业。",
+      "visits": [
+        {
+          "chapter": 23,
+          "text": "作者用“马莱伯终于出现了”形容反町茂雄：他 1927 年进店当学徒，五年后到本乡自立门户，开始收集和整理旧书行业自己的历史。"
+        }
+      ]
     }
   },
   "countries": {
@@ -1213,7 +2094,8 @@ window.BOOK_DATA["jimbocho"] = {
       "lng": 139.75796,
       "name": "东条分店",
       "side": "S",
-      "row": true
+      "row": true,
+      "place": "tojo-branch"
     },
     {
       "era": "1903",
@@ -1245,7 +2127,8 @@ window.BOOK_DATA["jimbocho"] = {
       "lat": 35.6961,
       "lng": 139.75777,
       "name": "芳贺总店",
-      "side": "N"
+      "side": "N",
+      "place": "hagado"
     },
     {
       "era": "1903",
@@ -1309,7 +2192,8 @@ window.BOOK_DATA["jimbocho"] = {
       "lat": 35.69542,
       "lng": 139.75956,
       "name": "高冈书店",
-      "side": "N"
+      "side": "N",
+      "place": "takaoka"
     },
     {
       "era": "1903",
@@ -1317,7 +2201,8 @@ window.BOOK_DATA["jimbocho"] = {
       "lat": 35.69543,
       "lng": 139.75981,
       "name": "富山房",
-      "side": "N"
+      "side": "N",
+      "place": "fuzambo"
     },
     {
       "era": "1903",
@@ -1341,7 +2226,8 @@ window.BOOK_DATA["jimbocho"] = {
       "lat": 35.69546,
       "lng": 139.76055,
       "name": "上田屋",
-      "side": "N"
+      "side": "N",
+      "place": "uedaya"
     },
     {
       "era": "1903",
@@ -1349,7 +2235,8 @@ window.BOOK_DATA["jimbocho"] = {
       "lat": 35.69548,
       "lng": 139.76087,
       "name": "三省堂书店",
-      "side": "N"
+      "side": "N",
+      "place": "sanseido"
     },
     {
       "era": "1903",
@@ -1389,7 +2276,8 @@ window.BOOK_DATA["jimbocho"] = {
       "lat": 35.6953,
       "lng": 139.76015,
       "name": "东京堂书店",
-      "side": "S"
+      "side": "S",
+      "place": "tokyodo"
     },
     {
       "era": "1903",
@@ -1429,7 +2317,8 @@ window.BOOK_DATA["jimbocho"] = {
       "lat": 35.69521,
       "lng": 139.75742,
       "name": "有斐阁",
-      "side": "S"
+      "side": "S",
+      "place": "yuhikaku"
     },
     {
       "era": "1903",
@@ -1445,7 +2334,8 @@ window.BOOK_DATA["jimbocho"] = {
       "lat": 35.69567,
       "lng": 139.75836,
       "name": "东条书店",
-      "side": "E"
+      "side": "E",
+      "place": "tojo"
     },
     {
       "era": "1903",
@@ -1469,7 +2359,8 @@ window.BOOK_DATA["jimbocho"] = {
       "lat": 35.69632,
       "lng": 139.75783,
       "name": "近田",
-      "side": "W"
+      "side": "W",
+      "place": "daigakudo"
     },
     {
       "era": "1903",
@@ -1500,7 +2391,8 @@ window.BOOK_DATA["jimbocho"] = {
       "kind": "other",
       "lat": 35.69569,
       "lng": 139.76045,
-      "name": "东明馆"
+      "name": "东明馆",
+      "place": "tomeikan"
     },
     {
       "era": "1903",
@@ -1514,7 +2406,8 @@ window.BOOK_DATA["jimbocho"] = {
       "kind": "new",
       "lat": 35.69512,
       "lng": 139.76146,
-      "name": "中西屋"
+      "name": "中西屋",
+      "place": "nakanishiya"
     },
     {
       "era": "1903",
@@ -1778,7 +2671,9 @@ window.BOOK_DATA["jimbocho"] = {
       "lng": 139.75837,
       "name": "东条分店",
       "side": "S",
-      "row": true
+      "row": true,
+      "place": "tojo-branch",
+      "moved": true
     },
     {
       "era": "1921",
@@ -1787,7 +2682,8 @@ window.BOOK_DATA["jimbocho"] = {
       "lng": 139.75842,
       "name": "大云堂",
       "side": "S",
-      "row": true
+      "row": true,
+      "place": "daiundo"
     },
     {
       "era": "1921",
@@ -1796,7 +2692,9 @@ window.BOOK_DATA["jimbocho"] = {
       "lng": 139.75848,
       "name": "大学堂",
       "side": "S",
-      "row": true
+      "row": true,
+      "place": "daigakudo",
+      "moved": true
     },
     {
       "era": "1921",
@@ -1841,7 +2739,8 @@ window.BOOK_DATA["jimbocho"] = {
       "lng": 139.75887,
       "name": "一诚堂",
       "side": "S",
-      "row": true
+      "row": true,
+      "place": "isseido"
     },
     {
       "era": "1921",
@@ -1875,7 +2774,9 @@ window.BOOK_DATA["jimbocho"] = {
       "lng": 139.75924,
       "name": "松村书店",
       "side": "S",
-      "row": true
+      "row": true,
+      "place": "matsumura",
+      "moved": true
     },
     {
       "era": "1921",
@@ -1997,7 +2898,8 @@ window.BOOK_DATA["jimbocho"] = {
       "lng": 139.76107,
       "name": "三省堂书店",
       "side": "S",
-      "row": true
+      "row": true,
+      "place": "sanseido"
     },
     {
       "era": "1921",
@@ -2264,7 +3166,8 @@ window.BOOK_DATA["jimbocho"] = {
       "lat": 35.69521,
       "lng": 139.75741,
       "name": "有斐阁",
-      "side": "S"
+      "side": "S",
+      "place": "yuhikaku"
     },
     {
       "era": "1921",
@@ -2272,7 +3175,8 @@ window.BOOK_DATA["jimbocho"] = {
       "lat": 35.6953,
       "lng": 139.76015,
       "name": "东京堂书店",
-      "side": "S"
+      "side": "S",
+      "place": "tokyodo"
     },
     {
       "era": "1921",
@@ -2280,7 +3184,8 @@ window.BOOK_DATA["jimbocho"] = {
       "lat": 35.69543,
       "lng": 139.75982,
       "name": "富山房",
-      "side": "N"
+      "side": "N",
+      "place": "fuzambo"
     },
     {
       "era": "1939",
@@ -2487,7 +3392,8 @@ window.BOOK_DATA["jimbocho"] = {
       "lng": 139.75914,
       "name": "松村书店",
       "side": "S",
-      "row": true
+      "row": true,
+      "place": "matsumura"
     },
     {
       "era": "1939",
@@ -2523,7 +3429,8 @@ window.BOOK_DATA["jimbocho"] = {
       "lng": 139.75889,
       "name": "一诚堂",
       "side": "S",
-      "row": true
+      "row": true,
+      "place": "isseido"
     },
     {
       "era": "1939",
@@ -2577,7 +3484,8 @@ window.BOOK_DATA["jimbocho"] = {
       "lng": 139.75845,
       "name": "大云堂",
       "side": "S",
-      "row": true
+      "row": true,
+      "place": "daiundo"
     },
     {
       "era": "1939",
@@ -2962,7 +3870,8 @@ window.BOOK_DATA["jimbocho"] = {
       "lat": 35.69548,
       "lng": 139.76095,
       "name": "三省堂书店",
-      "side": "N"
+      "side": "N",
+      "place": "sanseido"
     },
     {
       "era": "1939",
@@ -2970,7 +3879,8 @@ window.BOOK_DATA["jimbocho"] = {
       "lat": 35.69547,
       "lng": 139.76075,
       "name": "上田屋",
-      "side": "N"
+      "side": "N",
+      "place": "uedaya"
     },
     {
       "era": "1939",
@@ -2978,7 +3888,8 @@ window.BOOK_DATA["jimbocho"] = {
       "lat": 35.69545,
       "lng": 139.76033,
       "name": "富山房",
-      "side": "N"
+      "side": "N",
+      "place": "fuzambo"
     },
     {
       "era": "1939",
@@ -2994,7 +3905,8 @@ window.BOOK_DATA["jimbocho"] = {
       "lat": 35.69541,
       "lng": 139.75922,
       "name": "高冈书店",
-      "side": "N"
+      "side": "N",
+      "place": "takaoka"
     },
     {
       "era": "1939",
@@ -3010,7 +3922,8 @@ window.BOOK_DATA["jimbocho"] = {
       "lat": 35.69531,
       "lng": 139.76033,
       "name": "东京堂书店",
-      "side": "S"
+      "side": "S",
+      "place": "tokyodo"
     },
     {
       "era": "1939",
@@ -3159,7 +4072,8 @@ window.BOOK_DATA["jimbocho"] = {
       "lat": 35.69522,
       "lng": 139.75766,
       "name": "有斐阁",
-      "side": "S"
+      "side": "S",
+      "place": "yuhikaku"
     },
     {
       "era": "1939",
@@ -3329,7 +4243,8 @@ window.BOOK_DATA["jimbocho"] = {
       "lat": 35.69487,
       "lng": 139.76191,
       "name": "丸善",
-      "side": "S"
+      "side": "S",
+      "place": "nakanishiya"
     },
     {
       "era": "1939",
@@ -4119,7 +5034,8 @@ window.BOOK_DATA["jimbocho"] = {
       "lat": 35.69549,
       "lng": 139.76108,
       "name": "三省堂书店",
-      "side": "S"
+      "side": "S",
+      "place": "sanseido"
     },
     {
       "era": "1947",
@@ -4295,7 +5211,8 @@ window.BOOK_DATA["jimbocho"] = {
       "lat": 35.69582,
       "lng": 139.75895,
       "name": "松村书店",
-      "side": "S"
+      "side": "S",
+      "place": "matsumura"
     },
     {
       "era": "1947",
@@ -4303,7 +5220,8 @@ window.BOOK_DATA["jimbocho"] = {
       "lat": 35.69582,
       "lng": 139.75889,
       "name": "一诚堂",
-      "side": "S"
+      "side": "S",
+      "place": "isseido"
     },
     {
       "era": "1947",
@@ -4326,7 +5244,8 @@ window.BOOK_DATA["jimbocho"] = {
       "lat": 35.69581,
       "lng": 139.75853,
       "name": "大云堂",
-      "side": "S"
+      "side": "S",
+      "place": "daiundo"
     },
     {
       "era": "1947",
@@ -4450,7 +5369,8 @@ window.BOOK_DATA["jimbocho"] = {
       "lat": 35.69477,
       "lng": 139.7618,
       "name": "丸善",
-      "side": "S"
+      "side": "S",
+      "place": "nakanishiya"
     },
     {
       "era": "1947",
@@ -4573,7 +5493,8 @@ window.BOOK_DATA["jimbocho"] = {
       "lat": 35.69541,
       "lng": 139.75924,
       "name": "高冈书店",
-      "side": "N"
+      "side": "N",
+      "place": "takaoka"
     },
     {
       "era": "1947",
@@ -4897,7 +5818,9 @@ window.BOOK_DATA["jimbocho"] = {
       "lng": 139.75737,
       "name": "高山本店",
       "side": "S",
-      "row": true
+      "row": true,
+      "place": "takayama",
+      "moved": true
     },
     {
       "era": "now",
@@ -4970,7 +5893,8 @@ window.BOOK_DATA["jimbocho"] = {
       "lng": 139.75853,
       "name": "大云堂",
       "side": "S",
-      "row": true
+      "row": true,
+      "place": "daiundo"
     },
     {
       "era": "now",
@@ -5016,7 +5940,8 @@ window.BOOK_DATA["jimbocho"] = {
       "lng": 139.75885,
       "name": "一诚堂",
       "side": "S",
-      "row": true
+      "row": true,
+      "place": "isseido"
     },
     {
       "era": "now",
@@ -5176,7 +6101,8 @@ window.BOOK_DATA["jimbocho"] = {
       "kind": "new",
       "lat": 35.69518,
       "lng": 139.76001,
-      "name": "东京堂书店"
+      "name": "东京堂书店",
+      "place": "tokyodo"
     },
     {
       "era": "now",
@@ -5258,7 +6184,8 @@ window.BOOK_DATA["jimbocho"] = {
       "kind": "new",
       "lat": 35.69554,
       "lng": 139.76072,
-      "name": "三省堂书店"
+      "name": "三省堂书店",
+      "place": "sanseido"
     },
     {
       "era": "now",
@@ -5522,6 +6449,303 @@ window.BOOK_DATA["jimbocho"] = {
       "kind": "other",
       "lat": 35.6959,
       "lng": 139.7592
+    },
+    {
+      "era": "1880",
+      "name": "有斐阁",
+      "place": "yuhikaku",
+      "kind": "new",
+      "lat": 35.69521,
+      "lng": 139.75742
+    },
+    {
+      "era": "1880",
+      "name": "三省堂书店",
+      "place": "sanseido",
+      "kind": "new",
+      "lat": 35.69548,
+      "lng": 139.76087
+    },
+    {
+      "era": "1880",
+      "name": "富山房",
+      "place": "fuzambo",
+      "kind": "new",
+      "lat": 35.69543,
+      "lng": 139.75981
+    },
+    {
+      "era": "1880",
+      "name": "中西屋",
+      "place": "nakanishiya",
+      "kind": "new",
+      "lat": 35.69512,
+      "lng": 139.76146
+    },
+    {
+      "era": "1880",
+      "name": "高冈书店",
+      "place": "takaoka",
+      "kind": "new",
+      "lat": 35.69542,
+      "lng": 139.75956
+    },
+    {
+      "era": "1880",
+      "name": "后凋阁",
+      "kind": "used",
+      "lat": 35.6961,
+      "lng": 139.7674
+    },
+    {
+      "era": "1880",
+      "name": "赤泽常助",
+      "kind": "used",
+      "lat": 35.6964,
+      "lng": 139.768
+    },
+    {
+      "era": "1880",
+      "name": "魁真楼",
+      "kind": "used",
+      "lat": 35.6937,
+      "lng": 139.7704
+    },
+    {
+      "era": "1880",
+      "name": "青山堂",
+      "kind": "used",
+      "lat": 35.6922,
+      "lng": 139.7668
+    },
+    {
+      "era": "1880",
+      "name": "樫木屋",
+      "kind": "used",
+      "lat": 35.6955,
+      "lng": 139.7521
+    },
+    {
+      "era": "1880",
+      "name": "桃林堂",
+      "place": "torindo",
+      "kind": "used",
+      "lat": 35.6926,
+      "lng": 139.7662
+    },
+    {
+      "era": "1880",
+      "name": "开新堂",
+      "kind": "new",
+      "lat": 35.69533,
+      "lng": 139.76079
+    },
+    {
+      "era": "1880",
+      "name": "十字屋（锦町）",
+      "kind": "used",
+      "lat": 35.694,
+      "lng": 139.7641
+    },
+    {
+      "era": "1880",
+      "name": "东洋馆",
+      "place": "toyokan-press",
+      "kind": "new",
+      "lat": 35.6953,
+      "lng": 139.7661
+    },
+    {
+      "era": "1880",
+      "name": "东京堂书店",
+      "place": "tokyodo",
+      "kind": "new",
+      "lat": 35.6953,
+      "lng": 139.76015
+    },
+    {
+      "era": "1880",
+      "name": "上田屋",
+      "place": "uedaya",
+      "kind": "new",
+      "lat": 35.69546,
+      "lng": 139.76055
+    },
+    {
+      "era": "1921",
+      "name": "丸善神田支店",
+      "place": "nakanishiya",
+      "kind": "new",
+      "lat": 35.69512,
+      "lng": 139.76146
+    },
+    {
+      "era": "1880",
+      "name": "文房堂",
+      "place": "bunbodo",
+      "kind": "other",
+      "lat": 35.69506,
+      "lng": 139.7615
+    },
+    {
+      "era": "1903",
+      "name": "文房堂",
+      "place": "bunbodo",
+      "kind": "other",
+      "lat": 35.69506,
+      "lng": 139.7615
+    },
+    {
+      "era": "1939",
+      "name": "文房堂",
+      "place": "bunbodo",
+      "kind": "other",
+      "lat": 35.69527,
+      "lng": 139.76093
+    },
+    {
+      "era": "now",
+      "name": "文房堂",
+      "place": "bunbodo",
+      "kind": "other",
+      "lat": 35.69527,
+      "lng": 139.76093
+    },
+    {
+      "era": "1903",
+      "name": "尼古拉堂",
+      "place": "nikolai",
+      "kind": "other",
+      "lat": 35.69798,
+      "lng": 139.76535
+    },
+    {
+      "era": "1921",
+      "name": "尼古拉堂",
+      "place": "nikolai",
+      "kind": "other",
+      "lat": 35.69798,
+      "lng": 139.76535
+    },
+    {
+      "era": "1939",
+      "name": "尼古拉堂",
+      "place": "nikolai",
+      "kind": "other",
+      "lat": 35.69798,
+      "lng": 139.76535
+    },
+    {
+      "era": "1947",
+      "name": "尼古拉堂",
+      "place": "nikolai",
+      "kind": "other",
+      "lat": 35.69798,
+      "lng": 139.76535
+    },
+    {
+      "era": "1980",
+      "name": "尼古拉堂",
+      "place": "nikolai",
+      "kind": "other",
+      "lat": 35.69798,
+      "lng": 139.76535
+    },
+    {
+      "era": "now",
+      "name": "尼古拉堂",
+      "place": "nikolai",
+      "kind": "other",
+      "lat": 35.69798,
+      "lng": 139.76535
+    },
+    {
+      "era": "1880",
+      "name": "东条书店",
+      "place": "tojo",
+      "kind": "used",
+      "lat": 35.69575,
+      "lng": 139.75834
+    },
+    {
+      "era": "1903",
+      "name": "大云堂",
+      "place": "daiundo",
+      "kind": "used",
+      "lat": 35.69549,
+      "lng": 139.75839
+    },
+    {
+      "era": "1921",
+      "name": "高山书店",
+      "place": "takayama",
+      "kind": "used",
+      "lat": 35.69622,
+      "lng": 139.75772
+    },
+    {
+      "era": "1903",
+      "name": "正则英语学校",
+      "place": "seisoku",
+      "kind": "school",
+      "lat": 35.69258,
+      "lng": 139.76153
+    },
+    {
+      "era": "1921",
+      "name": "正则英语学校",
+      "place": "seisoku",
+      "kind": "school",
+      "lat": 35.69258,
+      "lng": 139.76153
+    },
+    {
+      "era": "1939",
+      "name": "正则商业学校",
+      "place": "seisoku",
+      "kind": "school",
+      "lat": 35.69258,
+      "lng": 139.76153
+    },
+    {
+      "era": "1947",
+      "name": "正则商业学校",
+      "place": "seisoku",
+      "kind": "school",
+      "lat": 35.69258,
+      "lng": 139.76153
+    },
+    {
+      "era": "1980",
+      "name": "正则学园",
+      "place": "seisoku",
+      "kind": "school",
+      "lat": 35.69258,
+      "lng": 139.76153
+    },
+    {
+      "era": "now",
+      "name": "正则学园",
+      "place": "seisoku",
+      "kind": "school",
+      "lat": 35.69258,
+      "lng": 139.76153
+    },
+    {
+      "era": "1903",
+      "name": "松村书店",
+      "place": "matsumura",
+      "kind": "used",
+      "lat": 35.6953,
+      "lng": 139.7638
+    },
+    {
+      "era": "1880",
+      "name": "琳琅阁",
+      "place": "rinrokaku",
+      "kind": "used",
+      "lat": 35.6966,
+      "lng": 139.7678
     }
   ]
 };
