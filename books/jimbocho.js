@@ -647,6 +647,160 @@ window.BOOK_DATA["jimbocho"] = {
           "place": "isseido"
         }
       ]
+    },
+    {
+      "n": 24,
+      "title": "明治大学",
+      "summary": "东京大学各学部 1884 至 1885 年起陆续迁往本乡，神田却没有冷清下来，因为私立法律学校正一所接一所地办起来。作者借明治法律学校的例子找原因：讲师白天另有官厅或大学的职务，学生白天也要做工，课只能排在早晚，校舍自然要靠近皇居和官厅。",
+      "era": "1880",
+      "stops": [
+        {
+          "place": "meiji-univ"
+        },
+        {
+          "place": "kaisei-gakko"
+        }
+      ]
+    },
+    {
+      "n": 25,
+      "title": "中央大学",
+      "summary": "中央大学的前身英吉利法律学校，1885 年由一批学过英国法的法学家在神田锦町创办，其中好几位正在东京大学法学部任教。作者认为，东大突然停办用日语授课的别科法学系，加上增岛六一郎想把伦敦律师学院式的实务教育带回来，促成了这所学校。",
+      "era": "1880",
+      "stops": [
+        {
+          "place": "chuo-univ"
+        }
+      ]
+    },
+    {
+      "n": 26,
+      "title": "专修大学",
+      "summary": "专修大学的前身专修学校 1880 年 9 月开办，作者称它开了日本私立法律学校的头，创办人是一批刚从美国学成归来的青年，法律之外还教经济。作者认为，它后来被其他几所学校拉开距离，大概和 1890 年前后的法典论争中英美法系失势有关。",
+      "era": "1880",
+      "stops": [
+        {
+          "place": "senshu-univ"
+        }
+      ]
+    },
+    {
+      "n": 27,
+      "title": "日本大学",
+      "summary": "日本大学的前身日本法律学校 1889 年创办，发起人大多是留学德国的年轻法学家，主张法律要合乎本国的历史和国情。司法大臣山田显义出借校舍和资金，又为它争取“特别认可”资格，反倒惹出风波。学校一度决议废校，毕业生反对后重建，迁到三崎町。",
+      "era": "1880",
+      "stops": [
+        {
+          "place": "nihon-univ"
+        }
+      ]
+    },
+    {
+      "n": 28,
+      "title": "法政大学",
+      "summary": "法政大学今天在富士见，前身却是神田的两所法国法学校：萨埵正邦苦撑起来的东京法学校，和法语学校附设的法律科。两校 1889 年合并后不久迁出神田。作者想象，假如它留在小川町，几所名校就会在神田聚齐。",
+      "era": "1880",
+      "stops": [
+        {
+          "place": "hosei-univ"
+        }
+      ]
+    },
+    {
+      "n": 29,
+      "title": "东京外国语学校与东京商业学校",
+      "summary": "官立学校并没有全部离开神田。作者讲述 1885 年的一场“文教政变”：森有礼趁暑假把东京外国语学校并进商业学校，一桥的校舍换了主人，接手的学校就是后来的一桥大学。外国语学校 1897 年复活，在神田一直办到 1921 年。",
+      "era": "1880",
+      "stops": [
+        {
+          "place": "hitotsubashi"
+        },
+        {
+          "place": "tufs"
+        }
+      ]
+    },
+    {
+      "n": 30,
+      "title": "共立女子职业学校诞生",
+      "summary": "1885 年的学校合并也波及东京女子师范学校。不满文部省朝令夕改的教师宫川保全辞职，1886 年联合一批同道办起共立女子职业学校，教女子能谋生的手艺。作者在它的后身共立女子大学教过三十多年书。",
+      "era": "1880",
+      "stops": [
+        {
+          "place": "kyoritsu"
+        }
+      ]
+    },
+    {
+      "n": 31,
+      "title": "成立学舍与漱石",
+      "summary": "神田除了大学，还挤满了为考大学预备门而设的预备校，当时它们实际上就是中学。作者跟着夏目漱石的自述走：从锦华小学进府立一中，因为那里的“正则科”不教英语而退学，读了一年汉学塾，再进骏河台的成立学舍，一年后考上预备门。",
+      "era": "1880",
+      "stops": [
+        {
+          "place": "seiritsu"
+        },
+        {
+          "place": "kinka-sho"
+        },
+        {
+          "place": "kyoritsu-gakko"
+        }
+      ]
+    },
+    {
+      "n": 32,
+      "title": "哥儿与东京物理学校",
+      "summary": "漱石把小说《哥儿》的主人公写成物理学校的毕业生。作者追查这所“神田的物理学校”：东京大学法语物理学科的毕业生 1881 年办起夜间讲习所，几经搬迁和风灾，靠同人捐钱、义务授课撑下来，以进门容易毕业难出名。",
+      "era": "1880",
+      "stops": [
+        {
+          "place": "butsuri"
+        },
+        {
+          "place": "seiritsu"
+        },
+        {
+          "place": "suetomiya"
+        }
+      ]
+    },
+    {
+      "n": 33,
+      "title": "骏台预备校",
+      "summary": "研究神田历史的人常常忽略预备校。作者理出它的起落：明治后期各种预备校遍地开花，私立大学也办，让预科生和考生同堂上课；1918 年《大学令》以后大学陆续收手，独立经营的研数学馆、骏台高等预备校这类学校壮大起来。",
+      "era": "1939",
+      "stops": [
+        {
+          "place": "sundai"
+        },
+        {
+          "place": "kensu"
+        }
+      ]
+    },
+    {
+      "n": 34,
+      "title": "百科学校、东京显微镜院、邮轮俱乐部自行车练习场、东京政治学校、济生学舍",
+      "summary": "作者翻《风俗画报》的神田增刊，里面的学校五花八门：教新兵的、教显微镜的、教骑自行车的、培养记者的。作者又借女医吉冈弥生的自传看备考医师的济生学舍，结论是：只要有人肯教、有人想靠学问出头，学校就办得起来，而这股热情都涌到了神田。",
+      "era": "1903",
+      "stops": [
+        {
+          "place": "hyakka"
+        },
+        {
+          "place": "kenbikyo"
+        },
+        {
+          "place": "seiji-gakko"
+        },
+        {
+          "place": "saisei"
+        },
+        {
+          "place": "taisei-chugaku"
+        }
+      ]
     }
   ],
   "places": {
@@ -896,6 +1050,10 @@ window.BOOK_DATA["jimbocho"] = {
         {
           "chapter": 13,
           "text": "东京大学和预备门的学生是有斐阁盯准的主顾。江木衷回忆，住一桥宿舍时常去卖书，这位书生气的老板急了连自己的衣服都当掉帮学生。"
+        },
+        {
+          "chapter": 24,
+          "text": "明治大学的三位创办人 1870 年底住进大学南校的宿舍，读法语。作者认为，学校改为只用英语授课，是法语生纷纷转往司法省法律学校的缘故。"
         }
       ]
     },
@@ -959,6 +1117,31 @@ window.BOOK_DATA["jimbocho"] = {
           "when": "1874",
           "text": "英语科分出，成立东京英语学校",
           "chapter": 8
+        },
+        {
+          "when": "1885",
+          "text": "法语、德语科并入大学预备门，其余并入东京商业学校，学校实际上被废",
+          "chapter": 29
+        },
+        {
+          "when": "1897",
+          "text": "以高等商业学校附属外国语学校的名义复活",
+          "chapter": 29
+        },
+        {
+          "when": "1899",
+          "text": "独立出来，恢复东京外国语学校的校名",
+          "chapter": 29
+        },
+        {
+          "when": "1913",
+          "text": "校舍毁于神田大火，在锦町搭建临时校舍",
+          "chapter": 29
+        },
+        {
+          "when": "1921",
+          "text": "迁出神田，搬到麹町区元卫町",
+          "chapter": 29
         }
       ],
       "then_now": "今天是东京外国语大学，校园在府中市；一桥路口附近立有发祥地纪念碑。",
@@ -971,6 +1154,10 @@ window.BOOK_DATA["jimbocho"] = {
         {
           "chapter": 8,
           "text": "当时设法、德、俄、中文和英语各科。报英语的人太多，各语种失衡，作者推测这是英语科 1874 年单独分出去办学的原因。"
+        },
+        {
+          "chapter": 29,
+          "text": "甲午战争以后，政府急需俄语、汉语、朝鲜语人才，老校友推动学校复办。作者认为，留在神田的这些年里，它对旧书街的形成出过一份力。"
         }
       ]
     },
@@ -1225,6 +1412,10 @@ window.BOOK_DATA["jimbocho"] = {
         {
           "chapter": 10,
           "text": "高田早苗寄住在舅舅家，每天来这里学英语。他回忆这所学校很时髦，教师多是外国人，却有不少是船员出身、嗜酒暴躁的人。"
+        },
+        {
+          "chapter": 31,
+          "text": "作者认为漱石提到的“共立学舍”就是这所学校。它由佐野鼎创办，佐野去世后高桥是清接手重建，考大学预备门的合格率最高；正冈子规 1883 年也到这里补习。"
         }
       ]
     },
@@ -1941,6 +2132,655 @@ window.BOOK_DATA["jimbocho"] = {
           "text": "作者用“马莱伯终于出现了”形容反町茂雄：他 1927 年进店当学徒，五年后到本乡自立门户，开始收集和整理旧书行业自己的历史。"
         }
       ]
+    },
+    "meiji-univ": {
+      "name": "明治大学",
+      "name_original": "明治大学",
+      "country": "JP",
+      "kind": "school",
+      "lat": 35.69748,
+      "lng": 139.76151,
+      "precision": "exact",
+      "life": [
+        {
+          "when": "1881",
+          "text": "以“明治法律学校”之名在有乐町的旧岛原藩邸开校",
+          "chapter": 24
+        },
+        {
+          "when": "1886",
+          "text": "12 月迁到神田骏河台南甲贺町",
+          "chapter": 24
+        },
+        {
+          "when": "1903",
+          "text": "改称明治大学"
+        },
+        {
+          "when": "1911",
+          "text": "迁到骏河台的现校址"
+        }
+      ],
+      "visits": [
+        {
+          "chapter": 24,
+          "text": "创办人是岸本辰雄与宫城浩藏、矢代操，三人都是各藩选送的贡进生，又一同从大学南校转到司法省的法律学校。岸本、宫城留法归来时欠着债，应矢代之邀到讲法学舍兼课；学舍里一批和监事闹翻的学生退学后上门请求办学，三人便在 1880 年底递交申请。开校时学生四十四人，讲师只有他们三个，不领薪水。"
+        }
+      ],
+      "then_now": "今天仍在骏河台，1998 年建成的 Liberty Tower 是校园中心。",
+      "wiki": "https://zh.wikipedia.org/wiki/明治大学"
+    },
+    "chuo-univ": {
+      "name": "中央大学",
+      "name_original": "中央大学",
+      "country": "JP",
+      "kind": "school",
+      "lat": 35.69767,
+      "lng": 139.76428,
+      "precision": "approx",
+      "life": [
+        {
+          "when": "1885",
+          "text": "“英吉利法律学校”获准开办，9 月在锦町二丁目开课",
+          "chapter": 25
+        },
+        {
+          "when": "1889",
+          "text": "改称东京法学院",
+          "chapter": 25
+        },
+        {
+          "when": "1903",
+          "text": "改称东京法学院大学",
+          "chapter": 25
+        },
+        {
+          "when": "1905",
+          "text": "改称中央大学",
+          "chapter": 25
+        },
+        {
+          "when": "1926",
+          "text": "从神田锦町迁到骏河台"
+        }
+      ],
+      "visits": [
+        {
+          "chapter": 25,
+          "text": "校舍是增岛花四千多元从三菱手里买下的旧宅院，此前办过三菱商业学校和明治义塾。9 月 19 日的建校庆典请来政界、司法界的大批要人，停办别科的东大综理加藤弘之称身体不适，没有出席。作者认为，当时社会几乎把它看作第二个东大法学部。"
+        }
+      ],
+      "then_now": "2023 年启用的中央大学骏河台校舍，今天是法科大学院等所在地。",
+      "wiki": "https://ja.wikipedia.org/wiki/中央大学"
+    },
+    "senshu-univ": {
+      "name": "专修大学",
+      "name_original": "専修大学",
+      "country": "JP",
+      "kind": "school",
+      "lat": 35.69611,
+      "lng": 139.75348,
+      "precision": "exact",
+      "life": [
+        {
+          "when": "1880",
+          "text": "相马永胤、田尻稻次郎等人在京桥办起专修学校",
+          "chapter": 26
+        },
+        {
+          "when": "1882",
+          "text": "迁到神田中猿乐町",
+          "chapter": 26
+        },
+        {
+          "when": "1885",
+          "text": "迁到今川小路自建的新校舍",
+          "chapter": 26
+        },
+        {
+          "when": "1893",
+          "text": "法律科停止招生，只留经济科",
+          "chapter": 26
+        },
+        {
+          "when": "1913",
+          "text": "改称私立专修大学"
+        },
+        {
+          "when": "1923",
+          "text": "校舍在关东大地震中烧毁"
+        }
+      ],
+      "visits": [
+        {
+          "chapter": 26,
+          "text": "几个创办人在纽约、纽黑文读书时就结了社，约好回国办一所用日语讲课的法律学校。起步时手头拮据，先借庆应义塾和三汊学舍的地方开课。迁来神田，是因为师生白天都要上班，相马、田尻、目贺田等人又各有要职，这里离官厅近。"
+        }
+      ],
+      "then_now": "今天仍在原地，是专修大学的神田校区。",
+      "wiki": "https://zh.wikipedia.org/wiki/專修大學"
+    },
+    "nihon-univ": {
+      "name": "日本大学",
+      "name_original": "日本大学",
+      "country": "JP",
+      "kind": "school",
+      "lat": 35.6996,
+      "lng": 139.7547,
+      "precision": "approx",
+      "life": [
+        {
+          "when": "1889",
+          "text": "10 月日本法律学校获准开办，借皇典讲究所的校舍上夜课",
+          "chapter": 27
+        },
+        {
+          "when": "1890",
+          "text": "9 月正式开课",
+          "chapter": 27
+        },
+        {
+          "when": "1893",
+          "text": "校方决议废校，在毕业生反对下收回",
+          "chapter": 27
+        },
+        {
+          "when": "1896",
+          "text": "迁到三崎町练兵场旧地",
+          "chapter": 27
+        },
+        {
+          "when": "1903",
+          "text": "改称日本大学"
+        },
+        {
+          "when": "1923",
+          "text": "三崎町和骏河台的校舍在关东大地震中烧毁"
+        }
+      ],
+      "visits": [
+        {
+          "chapter": 27,
+          "text": "皇典讲究所是研究国学的机构，每天五点以后把校舍借给这所学校。山田想绕过“建校满三年”的条件，让它接手讲究所的法学部门，登报宣传时露了底，几所老牌法律学校群起质问，文部省驳回了申请。"
+        }
+      ],
+      "then_now": "今天三崎町和骏河台仍是日本大学几个学部的所在地。",
+      "wiki": "https://zh.wikipedia.org/wiki/日本大学"
+    },
+    "hosei-univ": {
+      "name": "法政大学",
+      "name_original": "法政大学",
+      "country": "JP",
+      "kind": "school",
+      "lat": 35.696,
+      "lng": 139.7417,
+      "precision": "approx",
+      "life": [
+        {
+          "when": "1880",
+          "text": "东京法学社在骏河台北甲贺町开课，同年迁到锦町二丁目",
+          "chapter": 28
+        },
+        {
+          "when": "1881",
+          "text": "改称东京法学校",
+          "chapter": 28
+        },
+        {
+          "when": "1884",
+          "text": "迁到小川町一座砖造的旧劝业场",
+          "chapter": 28
+        },
+        {
+          "when": "1889",
+          "text": "与东京法语学校合并为和法兰西法律学校",
+          "chapter": 28
+        },
+        {
+          "when": "1890",
+          "text": "在富士见町的新校舍举行迁校仪式，离开神田"
+        },
+        {
+          "when": "1903",
+          "text": "改称法政大学",
+          "chapter": 28
+        }
+      ],
+      "visits": [
+        {
+          "chapter": 28,
+          "text": "京都出身的萨埵正邦靠法语追随法国法学家布瓦索纳德，没设校长，以“主理”之名经营学校；布瓦索纳德每周来讲民法，后来亲任教务长。校规不许议论政事，作者认为是为了不让在政府任职的布瓦索纳德受牵连。"
+        }
+      ],
+      "then_now": "今天的法政大学本部在千代田区富士见，已经不在神田。",
+      "wiki": "https://ja.wikipedia.org/wiki/法政大学"
+    },
+    "hitotsubashi": {
+      "name": "东京商业学校（一桥大学）",
+      "name_original": "東京商業学校（一橋大学）",
+      "country": "JP",
+      "kind": "school",
+      "lat": 35.6924,
+      "lng": 139.7576,
+      "precision": "approx",
+      "life": [
+        {
+          "when": "1875",
+          "text": "森有礼在银座开办商法讲习所",
+          "chapter": 29
+        },
+        {
+          "when": "1884",
+          "text": "改称东京商业学校",
+          "chapter": 29
+        },
+        {
+          "when": "1885",
+          "text": "并入东京外国语学校的校舍，通称“一桥”",
+          "chapter": 29
+        },
+        {
+          "when": "1887",
+          "text": "改称高等商业学校",
+          "chapter": 29
+        },
+        {
+          "when": "1902",
+          "text": "改称东京高等商业学校",
+          "chapter": 29
+        },
+        {
+          "when": "1920",
+          "text": "升格为东京商科大学",
+          "chapter": 29
+        }
+      ],
+      "visits": [
+        {
+          "chapter": 29,
+          "text": "森有礼早年想办官立商业学校被拒，归国进文部省后，把商业学校、外国语学校和后者附设的高等商业学校三校合一。士族出身居多的外语生瞧不起商人子弟为主的商业学校，俄语科的长谷川辰之助愤而退学，他就是日后的小说家二叶亭四迷。"
+        }
+      ],
+      "then_now": "今天一桥大学本部在国立市，一桥二丁目的如水会馆是它的同窗会馆。",
+      "wiki": "https://zh.wikipedia.org/wiki/一桥大学",
+      "kin": [
+        "tufs"
+      ]
+    },
+    "kyoritsu": {
+      "name": "共立女子职业学校",
+      "name_original": "共立女子職業学校",
+      "country": "JP",
+      "kind": "school",
+      "lat": 35.69346,
+      "lng": 139.75811,
+      "precision": "exact",
+      "life": [
+        {
+          "when": "1886",
+          "text": "3 月宫川借本乡一处裁缝私塾开班，9 月正式创立共立女子职业学校",
+          "chapter": 30
+        },
+        {
+          "when": "1928",
+          "text": "改称共立女子专门学校"
+        },
+        {
+          "when": "1949",
+          "text": "改制为共立女子大学"
+        }
+      ],
+      "visits": [
+        {
+          "chapter": 30,
+          "text": "“共立”是志同道合者一起办学的意思，发起人二十九人，女性占多数。学校从本乡迁到锦町二丁目，又搬进一桥通町空出来的银行簿记讲习所。学生做的衣帽刺绣公开出售，收入的一半替本人存进邮局，毕业时交还。正冈子规的妹妹律在他去世后来这里读书，后来留校教裁缝。"
+        }
+      ],
+      "then_now": "今天是共立女子大学，仍在一桥二丁目一带。",
+      "wiki": "https://ja.wikipedia.org/wiki/共立女子大学"
+    },
+    "seiritsu": {
+      "name": "成立学舍",
+      "name_original": "成立学舎",
+      "country": "JP",
+      "kind": "school",
+      "lat": 35.6999,
+      "lng": 139.7605,
+      "precision": "approx",
+      "life": [
+        {
+          "when": "1877",
+          "text": "成立学舍创办，作者推测前身是今川小路的成立学校",
+          "chapter": 31
+        },
+        {
+          "when": "1883",
+          "text": "夏目漱石入学备考",
+          "chapter": 31
+        }
+      ],
+      "visits": [
+        {
+          "chapter": 31,
+          "text": "漱石回忆校舍又脏又破，窗户没有窗扇，学生穿着鞋进教室，教师多是为挣学费来兼课的大学生。可是课本全用外文原版，几乎没有英语底子的漱石拼了一年，考进了大学预备门。"
+        },
+        {
+          "chapter": 32,
+          "text": "1886 年 9 月起，物理学校一度借用这里的校舍。作者认为，漱石住得很近，路过母校时应当看见过。"
+        }
+      ],
+      "then_now": "这所预备校早已不在，原址在骏河台旧铃木町一带。"
+    },
+    "kinka-sho": {
+      "name": "锦华小学",
+      "name_original": "錦華小学校",
+      "country": "JP",
+      "kind": "school",
+      "lat": 35.69717,
+      "lng": 139.76032,
+      "precision": "exact",
+      "life": [
+        {
+          "when": "1873",
+          "text": "建校"
+        },
+        {
+          "when": "1878",
+          "text": "夏目漱石从这里毕业",
+          "chapter": 31
+        }
+      ],
+      "visits": [
+        {
+          "chapter": 31,
+          "text": "漱石此前换过两所小学，最后转到锦华小学毕业。作者认为它就是今天的御茶水小学。"
+        }
+      ],
+      "then_now": "今天是千代田区立御茶水小学。"
+    },
+    "butsuri": {
+      "name": "东京物理学校",
+      "name_original": "東京物理学校",
+      "country": "JP",
+      "kind": "school",
+      "lat": 35.6996,
+      "lng": 139.7413,
+      "precision": "approx",
+      "life": [
+        {
+          "when": "1881",
+          "text": "东京物理学讲习所借饭田町的稚松小学开课",
+          "chapter": 32
+        },
+        {
+          "when": "1882",
+          "text": "在今川小路建起自己的校舍",
+          "chapter": 32
+        },
+        {
+          "when": "1883",
+          "text": "改称东京物理学校",
+          "chapter": 32
+        },
+        {
+          "when": "1884",
+          "text": "今川小路的校舍毁于暴风雨",
+          "chapter": 32
+        },
+        {
+          "when": "1886",
+          "text": "先借骏河台成立学舍的校舍，11 月再搬到小川町一番地",
+          "chapter": 32
+        },
+        {
+          "when": "1906",
+          "text": "迁到牛込神乐坂",
+          "chapter": 32
+        }
+      ],
+      "visits": [
+        {
+          "chapter": 32,
+          "text": "十六名同人结成盟约，每人捐三十元，每周白教两次课，缺一次罚钱，学校的债也一起背。小说里的“哥儿”路过看见招生就报了名，作者认为漱石料定读者知道这所学校毕业有多难；漱石身边也有中村恭平、樱井房记等几位创办人。"
+        }
+      ],
+      "then_now": "今天是东京理科大学，神乐坂仍有校区。",
+      "wiki": "https://ja.wikipedia.org/wiki/東京物理学校"
+    },
+    "suetomiya": {
+      "name": "末富屋",
+      "name_original": "末富屋",
+      "country": "JP",
+      "kind": "other",
+      "lat": 35.7,
+      "lng": 139.7601,
+      "precision": "approx",
+      "life": [
+        {
+          "when": "1885",
+          "text": "夏目漱石和同学住进这家下宿",
+          "chapter": 32
+        }
+      ],
+      "visits": [
+        {
+          "chapter": 32,
+          "text": "漱石在大学预备门读书时，和中村是公等约十人在猿乐町的这家下宿过集体生活，成立学舍旧址就在跟前。"
+        }
+      ],
+      "then_now": "下宿早已不在，确切门牌没有查到。"
+    },
+    "sundai": {
+      "name": "骏台高等预备校",
+      "name_original": "駿台高等予備校",
+      "country": "JP",
+      "kind": "school",
+      "lat": 35.69859,
+      "lng": 139.76409,
+      "precision": "exact",
+      "life": [
+        {
+          "when": "1918",
+          "text": "山崎寿春在神田桥开办高等学校备考讲习会",
+          "chapter": 33
+        },
+        {
+          "when": "1927",
+          "text": "借大日本国民中学会的教室办起骏台高等预备校",
+          "chapter": 33
+        },
+        {
+          "when": "1939",
+          "text": "买下尼古拉堂旁的一块地，即后来一号馆的所在",
+          "chapter": 33
+        }
+      ],
+      "visits": [
+        {
+          "chapter": 33,
+          "text": "山崎是明治大学的英语讲师，兼教明大办的预备校，1927 年那所预备校停办，他另立门户。借来的教室后来用不成，又向明大租到猿乐町闲置的女子部校舍。他说自 1933 年起的五年最难，欠着几十笔债。"
+        }
+      ],
+      "then_now": "今天是骏台预备学校，一号馆仍在骏河台二丁目。",
+      "wiki": "https://ja.wikipedia.org/wiki/駿台予備学校",
+      "kin": [
+        "meiji-univ"
+      ]
+    },
+    "kensu": {
+      "name": "研数学馆",
+      "name_original": "研数学館",
+      "country": "JP",
+      "kind": "school",
+      "lat": 35.69912,
+      "lng": 139.75565,
+      "precision": "exact",
+      "life": [
+        {
+          "when": "1897",
+          "text": "数学家奥平浪太郎办起数学私塾",
+          "chapter": 33
+        },
+        {
+          "when": "1919",
+          "text": "增设英语科，转为综合预备校",
+          "chapter": 33
+        },
+        {
+          "when": "1929",
+          "text": "钢筋混凝土的新校舍建成",
+          "chapter": 33
+        },
+        {
+          "when": "2000",
+          "text": "停办预备校"
+        }
+      ],
+      "visits": [
+        {
+          "chapter": 33,
+          "text": "明治后期神田一带的预备校里，它是独立经营的两家之一。作者说，它转型退出预备校以后，法人总部仍设在西神田的旧校舍。"
+        }
+      ],
+      "then_now": "今天是资助理学研究的财团法人，本部仍在西神田二丁目。",
+      "wiki": "https://ja.wikipedia.org/wiki/研数学館"
+    },
+    "hyakka": {
+      "name": "百科学校",
+      "name_original": "百科学校",
+      "country": "JP",
+      "kind": "school",
+      "lat": 35.693,
+      "lng": 139.7605,
+      "precision": "approx",
+      "life": [
+        {
+          "when": "1896",
+          "text": "在锦町三丁目创办，起初叫尚武学校",
+          "chapter": 34
+        }
+      ],
+      "visits": [
+        {
+          "chapter": 34,
+          "text": "原本培养陆军士官预备生，后来改为给即将入伍的新兵做先期训练，从七月学到十一月，再加军事操练。"
+        }
+      ],
+      "then_now": "这所学校后来的下落没有查到。"
+    },
+    "kenbikyo": {
+      "name": "东京显微镜院",
+      "name_original": "東京顕微鏡院",
+      "country": "JP",
+      "kind": "school",
+      "lat": 35.6958,
+      "lng": 139.7622,
+      "precision": "approx",
+      "life": [
+        {
+          "when": "1891",
+          "text": "远山椿吉创立东京显微镜院"
+        },
+        {
+          "when": "约 1899",
+          "text": "《风俗画报》神田增刊记下它设在小川町一番地",
+          "chapter": 34
+        }
+      ],
+      "visits": [
+        {
+          "chapter": 34,
+          "text": "三个月教会显微镜的用法和原理，后来兼做医师考试的备考学校。作者认为，济生学舍的学生要补显微镜操作，就会来这类地方。"
+        }
+      ],
+      "then_now": "今天的一般财团法人东京显微镜院仍用这个名称。"
+    },
+    "seiji-gakko": {
+      "name": "东京政治学校",
+      "name_original": "東京政治学校",
+      "country": "JP",
+      "kind": "school",
+      "lat": 35.6956,
+      "lng": 139.7597,
+      "precision": "approx",
+      "life": [
+        {
+          "when": "约 1899",
+          "text": "借里神保町九番地数理学馆的校舍办学",
+          "chapter": 34
+        }
+      ],
+      "visits": [
+        {
+          "chapter": 34,
+          "text": "仿照巴黎政治学院，号称培养官员、议员、外交官，实际上主要培养新闻记者。校长松本君平写过日本新闻学的开山之作，讲师多是报纸主笔；出钱的星亨遇刺后，学校一度险些关门。"
+        }
+      ],
+      "then_now": "这所学校早已不存。"
+    },
+    "saisei": {
+      "name": "济生学舍",
+      "name_original": "済生学舎",
+      "country": "JP",
+      "kind": "school",
+      "lat": 35.704,
+      "lng": 139.764,
+      "precision": "approx",
+      "life": [
+        {
+          "when": "1876",
+          "text": "长谷川泰在本乡元町创办",
+          "chapter": 34
+        },
+        {
+          "when": "1884",
+          "text": "开始招收女生",
+          "chapter": 34
+        },
+        {
+          "when": "1903",
+          "text": "突然停办",
+          "chapter": 34
+        }
+      ],
+      "visits": [
+        {
+          "chapter": 34,
+          "text": "这是给考行医执照的人补课的私立医学校，九千多人从这里出身。吉冈弥生 1889 年入学，记得教室挤到走廊上；老师都是兼职，课从清早排起。1900 年它拒收女生，吉冈夫妇便在饭田町办起东京女医学校。"
+        }
+      ],
+      "then_now": "学校已经不存；日本医科大学把它看作自己的前身。"
+    },
+    "taisei-chugaku": {
+      "name": "大成中学",
+      "name_original": "大成中学校",
+      "country": "JP",
+      "kind": "school",
+      "lat": 35.69987,
+      "lng": 139.75622,
+      "precision": "approx",
+      "life": [
+        {
+          "when": "1897",
+          "text": "以大成学馆之名创办"
+        },
+        {
+          "when": "约 1899",
+          "text": "国语传习所的本部设在校内",
+          "chapter": 34
+        },
+        {
+          "when": "1946",
+          "text": "迁到三鷹"
+        }
+      ],
+      "visits": [
+        {
+          "chapter": 34,
+          "text": "吉冈弥生学德语之余，还到三崎町的国语传习所听落合直文等人讲《源氏》《竹取》两部物语。这个周日学校就设在大成中学里。"
+        }
+      ],
+      "then_now": "今天是大成高中，在三鹰市。"
     }
   },
   "countries": {
@@ -3035,7 +3875,8 @@ window.BOOK_DATA["jimbocho"] = {
       "lat": 35.69966,
       "lng": 139.75634,
       "name": "大成中学",
-      "side": "E"
+      "side": "E",
+      "place": "taisei-chugaku"
     },
     {
       "era": "1921",
@@ -4196,7 +5037,8 @@ window.BOOK_DATA["jimbocho"] = {
       "lat": 35.69717,
       "lng": 139.76177,
       "name": "明治大学",
-      "side": "W"
+      "side": "W",
+      "place": "meiji-univ"
     },
     {
       "era": "1939",
@@ -4479,7 +5321,8 @@ window.BOOK_DATA["jimbocho"] = {
       "lat": 35.69847,
       "lng": 139.75666,
       "name": "研数学馆",
-      "side": "W"
+      "side": "W",
+      "place": "kensu"
     },
     {
       "era": "1939",
@@ -4686,7 +5529,8 @@ window.BOOK_DATA["jimbocho"] = {
       "lat": 35.69927,
       "lng": 139.75656,
       "name": "日本大学",
-      "side": "E"
+      "side": "E",
+      "place": "nihon-univ"
     },
     {
       "era": "1939",
@@ -4694,7 +5538,8 @@ window.BOOK_DATA["jimbocho"] = {
       "lat": 35.69987,
       "lng": 139.75622,
       "name": "大成中学",
-      "side": "E"
+      "side": "E",
+      "place": "taisei-chugaku"
     },
     {
       "era": "1939",
@@ -5417,7 +6262,8 @@ window.BOOK_DATA["jimbocho"] = {
       "lat": 35.69703,
       "lng": 139.7617,
       "name": "明治大学",
-      "side": "W"
+      "side": "W",
+      "place": "meiji-univ"
     },
     {
       "era": "1947",
@@ -6746,6 +7592,459 @@ window.BOOK_DATA["jimbocho"] = {
       "kind": "used",
       "lat": 35.6966,
       "lng": 139.7678
+    },
+    {
+      "era": "1880",
+      "name": "明治法律学校",
+      "place": "meiji-univ",
+      "kind": "school",
+      "lat": 35.6976,
+      "lng": 139.7624
+    },
+    {
+      "era": "1903",
+      "name": "明治大学",
+      "place": "meiji-univ",
+      "kind": "school",
+      "lat": 35.6976,
+      "lng": 139.7624
+    },
+    {
+      "era": "1921",
+      "name": "明治大学",
+      "place": "meiji-univ",
+      "kind": "school",
+      "lat": 35.69748,
+      "lng": 139.76151,
+      "moved": true
+    },
+    {
+      "era": "1980",
+      "name": "明治大学",
+      "place": "meiji-univ",
+      "kind": "school",
+      "lat": 35.69748,
+      "lng": 139.76151
+    },
+    {
+      "era": "now",
+      "name": "明治大学",
+      "place": "meiji-univ",
+      "kind": "school",
+      "lat": 35.69748,
+      "lng": 139.76151
+    },
+    {
+      "era": "1880",
+      "name": "英吉利法律学校",
+      "place": "chuo-univ",
+      "kind": "school",
+      "lat": 35.6935,
+      "lng": 139.7643
+    },
+    {
+      "era": "1903",
+      "name": "东京法学院大学",
+      "place": "chuo-univ",
+      "kind": "school",
+      "lat": 35.6935,
+      "lng": 139.7643
+    },
+    {
+      "era": "1921",
+      "name": "中央大学",
+      "place": "chuo-univ",
+      "kind": "school",
+      "lat": 35.6935,
+      "lng": 139.7643
+    },
+    {
+      "era": "1939",
+      "name": "中央大学",
+      "place": "chuo-univ",
+      "kind": "school",
+      "lat": 35.69767,
+      "lng": 139.76428,
+      "moved": true
+    },
+    {
+      "era": "1947",
+      "name": "中央大学",
+      "place": "chuo-univ",
+      "kind": "school",
+      "lat": 35.69767,
+      "lng": 139.76428
+    },
+    {
+      "era": "now",
+      "name": "中央大学",
+      "place": "chuo-univ",
+      "kind": "school",
+      "lat": 35.69767,
+      "lng": 139.76428
+    },
+    {
+      "era": "1880",
+      "name": "专修学校",
+      "place": "senshu-univ",
+      "kind": "school",
+      "lat": 35.69611,
+      "lng": 139.75348
+    },
+    {
+      "era": "1903",
+      "name": "专修学校",
+      "place": "senshu-univ",
+      "kind": "school",
+      "lat": 35.69611,
+      "lng": 139.75348
+    },
+    {
+      "era": "1921",
+      "name": "专修大学",
+      "place": "senshu-univ",
+      "kind": "school",
+      "lat": 35.69611,
+      "lng": 139.75348
+    },
+    {
+      "era": "1939",
+      "name": "专修大学",
+      "place": "senshu-univ",
+      "kind": "school",
+      "lat": 35.69611,
+      "lng": 139.75348
+    },
+    {
+      "era": "1980",
+      "name": "专修大学",
+      "place": "senshu-univ",
+      "kind": "school",
+      "lat": 35.69611,
+      "lng": 139.75348
+    },
+    {
+      "era": "now",
+      "name": "专修大学",
+      "place": "senshu-univ",
+      "kind": "school",
+      "lat": 35.69611,
+      "lng": 139.75348
+    },
+    {
+      "era": "1880",
+      "name": "日本法律学校",
+      "place": "nihon-univ",
+      "kind": "school",
+      "lat": 35.6998,
+      "lng": 139.749
+    },
+    {
+      "era": "1903",
+      "name": "日本大学",
+      "place": "nihon-univ",
+      "kind": "school",
+      "lat": 35.6996,
+      "lng": 139.7547,
+      "moved": true
+    },
+    {
+      "era": "1921",
+      "name": "日本大学",
+      "place": "nihon-univ",
+      "kind": "school",
+      "lat": 35.6996,
+      "lng": 139.7547
+    },
+    {
+      "era": "1980",
+      "name": "日本大学",
+      "place": "nihon-univ",
+      "kind": "school",
+      "lat": 35.6996,
+      "lng": 139.7547
+    },
+    {
+      "era": "now",
+      "name": "日本大学",
+      "place": "nihon-univ",
+      "kind": "school",
+      "lat": 35.6996,
+      "lng": 139.7547
+    },
+    {
+      "era": "1880",
+      "name": "东京法学校",
+      "place": "hosei-univ",
+      "kind": "school",
+      "lat": 35.6963,
+      "lng": 139.7626
+    },
+    {
+      "era": "1880",
+      "name": "东京商业学校",
+      "place": "hitotsubashi",
+      "kind": "school",
+      "lat": 35.6924,
+      "lng": 139.7576
+    },
+    {
+      "era": "1903",
+      "name": "东京高等商业学校",
+      "place": "hitotsubashi",
+      "kind": "school",
+      "lat": 35.6924,
+      "lng": 139.7576
+    },
+    {
+      "era": "1921",
+      "name": "东京商科大学",
+      "place": "hitotsubashi",
+      "kind": "school",
+      "lat": 35.6924,
+      "lng": 139.7576
+    },
+    {
+      "era": "1903",
+      "name": "东京外国语学校",
+      "place": "tufs",
+      "kind": "school",
+      "lat": 35.6926,
+      "lng": 139.7597,
+      "moved": true
+    },
+    {
+      "era": "1921",
+      "name": "东京外国语学校",
+      "place": "tufs",
+      "kind": "school",
+      "lat": 35.6926,
+      "lng": 139.7597
+    },
+    {
+      "era": "1880",
+      "name": "共立女子职业学校",
+      "place": "kyoritsu",
+      "kind": "school",
+      "lat": 35.69346,
+      "lng": 139.75811
+    },
+    {
+      "era": "1903",
+      "name": "共立女子职业学校",
+      "place": "kyoritsu",
+      "kind": "school",
+      "lat": 35.69346,
+      "lng": 139.75811
+    },
+    {
+      "era": "1921",
+      "name": "共立女子职业学校",
+      "place": "kyoritsu",
+      "kind": "school",
+      "lat": 35.69346,
+      "lng": 139.75811
+    },
+    {
+      "era": "1939",
+      "name": "共立女子专门学校",
+      "place": "kyoritsu",
+      "kind": "school",
+      "lat": 35.69346,
+      "lng": 139.75811
+    },
+    {
+      "era": "1980",
+      "name": "共立女子大学",
+      "place": "kyoritsu",
+      "kind": "school",
+      "lat": 35.69346,
+      "lng": 139.75811
+    },
+    {
+      "era": "now",
+      "name": "共立女子大学",
+      "place": "kyoritsu",
+      "kind": "school",
+      "lat": 35.69346,
+      "lng": 139.75811
+    },
+    {
+      "era": "1880",
+      "name": "成立学舍",
+      "place": "seiritsu",
+      "kind": "school",
+      "lat": 35.6999,
+      "lng": 139.7605
+    },
+    {
+      "era": "1880",
+      "name": "锦华小学",
+      "place": "kinka-sho",
+      "kind": "school",
+      "lat": 35.69717,
+      "lng": 139.76032
+    },
+    {
+      "era": "1903",
+      "name": "锦华小学",
+      "place": "kinka-sho",
+      "kind": "school",
+      "lat": 35.69717,
+      "lng": 139.76032
+    },
+    {
+      "era": "1921",
+      "name": "锦华小学",
+      "place": "kinka-sho",
+      "kind": "school",
+      "lat": 35.69717,
+      "lng": 139.76032
+    },
+    {
+      "era": "1939",
+      "name": "锦华小学",
+      "place": "kinka-sho",
+      "kind": "school",
+      "lat": 35.69717,
+      "lng": 139.76032
+    },
+    {
+      "era": "1980",
+      "name": "锦华小学",
+      "place": "kinka-sho",
+      "kind": "school",
+      "lat": 35.69717,
+      "lng": 139.76032
+    },
+    {
+      "era": "now",
+      "name": "御茶水小学",
+      "place": "kinka-sho",
+      "kind": "school",
+      "lat": 35.69717,
+      "lng": 139.76032
+    },
+    {
+      "era": "1880",
+      "name": "东京物理学校",
+      "place": "butsuri",
+      "kind": "school",
+      "lat": 35.6965,
+      "lng": 139.7629
+    },
+    {
+      "era": "1903",
+      "name": "东京物理学校",
+      "place": "butsuri",
+      "kind": "school",
+      "lat": 35.6965,
+      "lng": 139.7629
+    },
+    {
+      "era": "1880",
+      "name": "末富屋",
+      "place": "suetomiya",
+      "kind": "other",
+      "lat": 35.7,
+      "lng": 139.7601
+    },
+    {
+      "era": "1939",
+      "name": "骏台高等预备校",
+      "place": "sundai",
+      "kind": "school",
+      "lat": 35.6993,
+      "lng": 139.7592
+    },
+    {
+      "era": "1947",
+      "name": "骏台高等预备校",
+      "place": "sundai",
+      "kind": "school",
+      "lat": 35.69859,
+      "lng": 139.76409,
+      "moved": true
+    },
+    {
+      "era": "1980",
+      "name": "骏台预备校",
+      "place": "sundai",
+      "kind": "school",
+      "lat": 35.69859,
+      "lng": 139.76409
+    },
+    {
+      "era": "now",
+      "name": "骏台预备校",
+      "place": "sundai",
+      "kind": "school",
+      "lat": 35.69859,
+      "lng": 139.76409
+    },
+    {
+      "era": "1980",
+      "name": "研数学馆",
+      "place": "kensu",
+      "kind": "school",
+      "lat": 35.69912,
+      "lng": 139.75565
+    },
+    {
+      "era": "now",
+      "name": "研数学馆",
+      "place": "kensu",
+      "kind": "school",
+      "lat": 35.69912,
+      "lng": 139.75565
+    },
+    {
+      "era": "1903",
+      "name": "百科学校",
+      "place": "hyakka",
+      "kind": "school",
+      "lat": 35.693,
+      "lng": 139.7605
+    },
+    {
+      "era": "1903",
+      "name": "东京显微镜院",
+      "place": "kenbikyo",
+      "kind": "school",
+      "lat": 35.6958,
+      "lng": 139.7622
+    },
+    {
+      "era": "1903",
+      "name": "东京政治学校",
+      "place": "seiji-gakko",
+      "kind": "school",
+      "lat": 35.6956,
+      "lng": 139.7597
+    },
+    {
+      "era": "1880",
+      "name": "济生学舍",
+      "place": "saisei",
+      "kind": "school",
+      "lat": 35.704,
+      "lng": 139.764
+    },
+    {
+      "era": "1903",
+      "name": "济生学舍",
+      "place": "saisei",
+      "kind": "school",
+      "lat": 35.704,
+      "lng": 139.764
+    },
+    {
+      "era": "1903",
+      "name": "大成中学",
+      "place": "taisei-chugaku",
+      "kind": "school",
+      "lat": 35.69987,
+      "lng": 139.75622
     }
   ]
 };
