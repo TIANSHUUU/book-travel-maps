@@ -107,11 +107,23 @@ window.BOOK_DATA["jimbocho"] = {
     {
       "id": "1880",
       "label": "1880 年前后",
+      "no_rails": true,
+      "frame": [
+        [
+          35.6921,
+          139.7552
+        ],
+        [
+          35.6967,
+          139.7616
+        ]
+      ],
       "source": "位置按书中文字和旧町名估算"
     },
     {
       "id": "1903",
       "label": "约 1903 年",
+      "no_rails": true,
       "source": "位置按书中旧图估算",
       "row": {
         "title": "靖国大道南侧",

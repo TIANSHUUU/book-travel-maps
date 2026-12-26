@@ -313,6 +313,10 @@ def _ids(items, what, out):
     return seen
 
 
+def _is_frame(frame):
+    return isinstance(frame, list) and len(frame) == 2 and all(_valid_coords(c) for c in frame)
+
+
 def street_errors(book):
     """Errors in a book that shows one street through the years ("eras" and "signs")."""
     if "eras" not in book:
@@ -331,12 +335,14 @@ def street_errors(book):
                                     and row.get("count", kinds[0]) in kinds
                                     and row.get("missing", "west") in ("west", "east")):
             out.append("era %s: row needs a title; count is a kind, missing is west or east" % era.get("id"))
+        if isinstance(era, dict) and "frame" in era and not _is_frame(era["frame"]):
+            out.append("era %s: frame must be two [lat, lng] corners" % era.get("id"))
     for kind in book["kinds"]:
         if isinstance(kind, dict) and (kind.get("color") not in KIND_COLORS or kind.get("shape") not in KIND_SHAPES):
             out.append("kind %s: color must be one of %s, shape one of %s" % (
                 kind.get("id"), ", ".join(sorted(KIND_COLORS)), ", ".join(sorted(KIND_SHAPES))))
     frame = book.get("frame")
-    if not (isinstance(frame, list) and len(frame) == 2 and all(_valid_coords(c) for c in frame)):
+    if not _is_frame(frame):
         return out + ["book: frame must be two [lat, lng] corners"]
     ends = book.get("row_ends")
     if not (isinstance(ends, dict) and all(_text(ends.get(k)) for k in ("west", "east", "mark"))

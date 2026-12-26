@@ -75,6 +75,7 @@
       var eraChanged = !current || current.era !== state.era;
       current = { era: state.era };
       drawBar(progress, state.era, eraChanged);
+      ground.showRails(!eraOf(state.era).no_rails);
       moves.clearLayers();
       dots.clearLayers();
       shown = [];
@@ -320,10 +321,12 @@
     map.on('moveend', drawNames);
 
     // The stretch of street the book is about; on a phone only the middle of
-    // it, close enough to read the names.
-    function home() {
-      var frame = L.latLngBounds(book.frame);
-      if (narrow()) map.setView([frame.getCenter().lat, book.row_ends.mark_lng + 0.0005], 17.9);
+    // it, close enough to read the names. A year with few signs, spread wide,
+    // may have a frame of its own.
+    function home(era) {
+      var own = (eraOf(era || current && current.era) || {}).frame;
+      var frame = L.latLngBounds(own || book.frame);
+      if (narrow() && !own) map.setView([frame.getCenter().lat, book.row_ends.mark_lng + 0.0005], 17.9);
       else map.fitBounds(frame, { padding: [4, 4] });
     }
 
@@ -334,7 +337,7 @@
     function fitPlaces(b, ids) {
       map.invalidateSize({ pan: false });
       var points = ids.map(placeAt);
-      var frame = L.latLngBounds(book.frame).pad(0.05);
+      var frame = L.latLngBounds((current && eraOf(current.era) || {}).frame || book.frame).pad(0.05);
       if (!current || points.every(function (p) { return frame.contains(p); })) home();
       else map.fitBounds(points, { padding: [70, 70], maxZoom: options.fitZoom || 18 });
     }
@@ -365,6 +368,7 @@
     plan.roads.forEach(function (r) { add(r.lines, r.width, 2.4, '#d8cfb8'); });
     plan.roads.forEach(function (r) { add(r.lines, r.width, 0, '#fffefa'); });
     add(plan.rails, 1.5, 1, '#a9a18c', '7 4');
+    var rails = lines[lines.length - 1][0];
     function widths() {
       var size = map.getZoom();
       if (size === undefined) return;
@@ -372,6 +376,11 @@
       lines.forEach(function (l) { l[0].setStyle({ weight: Math.max(1, l[1] / metresPerPixel + l[2]) }); });
     }
     map.on('zoomend viewreset', widths);
+    // The oldest years come before the railway.
+    group.showRails = function (on) {
+      if (on === group.hasLayer(rails)) return;
+      if (on) { group.addLayer(rails); widths(); } else group.removeLayer(rails);
+    };
     return group;
   }
 

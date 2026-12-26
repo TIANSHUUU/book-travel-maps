@@ -123,7 +123,7 @@
   // region the whole book covers.
   function fitAll() {
     if (mapView.home) { // a street has a stretch of its own to start from
-      mapView.home();
+      mapView.home(state.era);
       return;
     }
     var n = state.progress || state.book.chapters.length;
