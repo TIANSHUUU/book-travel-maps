@@ -164,7 +164,7 @@ window.BOOK_DATA["jimbocho"] = {
       "id": "1980",
       "label": "1980 年前后",
       "since": "1978 大学外迁",
-      "source": "位置按书中文字估算"
+      "source": "书中写到的，加上旧图和今天都在原处的店"
     },
     {
       "id": "now",
@@ -11119,6 +11119,213 @@ window.BOOK_DATA["jimbocho"] = {
       "lng": 139.75575,
       "name": "楠林南阳堂",
       "place": "nanyodo-suidobashi"
+    },
+    {
+      "era": "1980",
+      "kind": "used",
+      "lat": 35.70073,
+      "lng": 139.75543,
+      "name": "有文堂"
+    },
+    {
+      "era": "1980",
+      "kind": "used",
+      "lat": 35.6957,
+      "lng": 139.7559,
+      "name": "山本书店",
+      "side": "S"
+    },
+    {
+      "era": "1980",
+      "kind": "used",
+      "lat": 35.6957,
+      "lng": 139.75633,
+      "name": "北泽书店",
+      "side": "S",
+      "place": "kitazawa"
+    },
+    {
+      "era": "1980",
+      "kind": "used",
+      "lat": 35.69576,
+      "lng": 139.75691,
+      "name": "长岛书店",
+      "side": "S"
+    },
+    {
+      "era": "1980",
+      "kind": "used",
+      "lat": 35.69575,
+      "lng": 139.75697,
+      "name": "古贺书店",
+      "side": "S"
+    },
+    {
+      "era": "1980",
+      "kind": "used",
+      "lat": 35.69576,
+      "lng": 139.75719,
+      "name": "南海堂",
+      "side": "S"
+    },
+    {
+      "era": "1980",
+      "kind": "used",
+      "lat": 35.69576,
+      "lng": 139.75723,
+      "name": "原书房",
+      "side": "S"
+    },
+    {
+      "era": "1980",
+      "kind": "used",
+      "lat": 35.69573,
+      "lng": 139.75727,
+      "name": "饭岛书店",
+      "side": "S"
+    },
+    {
+      "era": "1980",
+      "kind": "used",
+      "lat": 35.69574,
+      "lng": 139.75853,
+      "name": "大云堂",
+      "side": "S",
+      "place": "daiundo"
+    },
+    {
+      "era": "1980",
+      "kind": "used",
+      "lat": 35.69578,
+      "lng": 139.75872,
+      "name": "明伦馆",
+      "side": "S"
+    },
+    {
+      "era": "1980",
+      "kind": "used",
+      "lat": 35.69581,
+      "lng": 139.75885,
+      "name": "一诚堂",
+      "side": "S",
+      "place": "isseido"
+    },
+    {
+      "era": "1980",
+      "kind": "used",
+      "lat": 35.69582,
+      "lng": 139.75939,
+      "name": "十字屋",
+      "side": "S",
+      "place": "jujiya"
+    },
+    {
+      "era": "1980",
+      "kind": "used",
+      "lat": 35.69582,
+      "lng": 139.75943,
+      "name": "大久保书店",
+      "side": "S"
+    },
+    {
+      "era": "1980",
+      "kind": "used",
+      "lat": 35.69583,
+      "lng": 139.7595,
+      "name": "田村书店",
+      "side": "S"
+    },
+    {
+      "era": "1980",
+      "kind": "used",
+      "lat": 35.69583,
+      "lng": 139.75956,
+      "name": "小宫山书店",
+      "side": "S",
+      "place": "komiyama"
+    },
+    {
+      "era": "1980",
+      "kind": "used",
+      "lat": 35.69584,
+      "lng": 139.75987,
+      "name": "一心堂",
+      "side": "S",
+      "place": "isshindo"
+    },
+    {
+      "era": "1980",
+      "kind": "used",
+      "lat": 35.69584,
+      "lng": 139.75998,
+      "name": "悠久堂",
+      "side": "S",
+      "place": "yukyudo"
+    },
+    {
+      "era": "1980",
+      "kind": "new",
+      "lat": 35.69518,
+      "lng": 139.76001,
+      "name": "东京堂书店",
+      "place": "tokyodo"
+    },
+    {
+      "era": "1980",
+      "kind": "used",
+      "lat": 35.69581,
+      "lng": 139.76004,
+      "name": "村山书店",
+      "side": "S"
+    },
+    {
+      "era": "1980",
+      "kind": "used",
+      "lat": 35.69583,
+      "lng": 139.76023,
+      "name": "玉英堂",
+      "side": "S"
+    },
+    {
+      "era": "1980",
+      "kind": "used",
+      "lat": 35.69583,
+      "lng": 139.76028,
+      "name": "东阳堂",
+      "side": "S",
+      "place": "toyodo"
+    },
+    {
+      "era": "1980",
+      "kind": "used",
+      "lat": 35.69585,
+      "lng": 139.76051,
+      "name": "大屋书房",
+      "side": "S",
+      "place": "ohya"
+    },
+    {
+      "era": "1980",
+      "kind": "new",
+      "lat": 35.69554,
+      "lng": 139.76072,
+      "name": "三省堂书店",
+      "place": "sanseido"
+    },
+    {
+      "era": "1980",
+      "kind": "used",
+      "lat": 35.6952,
+      "lng": 139.76111,
+      "name": "南洋堂"
+    },
+    {
+      "era": "1980",
+      "name": "文房堂",
+      "place": "bunbodo",
+      "kind": "other",
+      "lat": 35.69527,
+      "lng": 139.76093
     }
   ]
 };
