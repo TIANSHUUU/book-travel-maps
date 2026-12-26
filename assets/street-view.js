@@ -79,7 +79,7 @@
       current = { era: state.era };
       if (!state.place && !map.options.maxBounds) map.setMaxBounds(edges);
       drawBar(progress, state.era, eraChanged);
-      ground.showRails(!eraOf(state.era).no_rails);
+      ground.showRails(!(eraOf(state.era) || {}).no_rails); // no year before reading starts
       moves.clearLayers();
       dots.clearLayers();
       shown = [];
