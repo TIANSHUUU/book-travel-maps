@@ -1538,13 +1538,8 @@ window.BOOK_DATA["jimbocho"] = {
           "chapter": 12
         },
         {
-          "when": "1887—1896",
+          "when": "1886",
           "text": "出版天野为之的《经济原论》，大为畅销",
-          "chapter": 15
-        },
-        {
-          "when": "1935",
-          "text": "坂本嘉治马决定为小野梓铸铜像，次年捐给早稻田大学",
           "chapter": 15
         }
       ],
@@ -1566,8 +1561,8 @@ window.BOOK_DATA["jimbocho"] = {
       "name_original": "中西屋",
       "country": "JP",
       "kind": "new",
-      "lat": 35.69512,
-      "lng": 139.76146,
+      "lat": 35.69497,
+      "lng": 139.76165,
       "precision": "approx",
       "life": [
         {
@@ -1577,7 +1572,7 @@ window.BOOK_DATA["jimbocho"] = {
         },
         {
           "when": "1897",
-          "text": "法人改为早矢仕有的之子山田九郎",
+          "text": "店主名义改为早矢仕有的之子山田九郎",
           "chapter": 19
         },
         {
@@ -1610,8 +1605,8 @@ window.BOOK_DATA["jimbocho"] = {
       "name_original": "高岡書店",
       "country": "JP",
       "kind": "new",
-      "lat": 35.69542,
-      "lng": 139.75956,
+      "lat": 35.69541,
+      "lng": 139.75924,
       "precision": "approx",
       "life": [
         {
@@ -1767,7 +1762,7 @@ window.BOOK_DATA["jimbocho"] = {
       "visits": [
         {
           "chapter": 17,
-          "text": "神田这一带做经销比东京堂还早的一家。据当时在这里做工的小酒五一郎回忆，每天都有跑腿伙计和书店小老板扛着包袱来进货。"
+          "text": "神田这一带做经销比东京堂还早的一家。据当时在这里做工的小酒井五一郎回忆，每天都有跑腿伙计和书店小老板扛着包袱来进货。"
         }
       ]
     },
@@ -1832,6 +1827,10 @@ window.BOOK_DATA["jimbocho"] = {
           "chapter": 19
         },
         {
+          "when": "1906",
+          "text": "从中西屋独立，迁到现在的铃兰大道一带"
+        },
+        {
           "when": "1922",
           "text": "今天所在位置的楼房落成"
         }
@@ -1840,7 +1839,7 @@ window.BOOK_DATA["jimbocho"] = {
       "visits": [
         {
           "chapter": 19,
-          "text": "早矢仕民治让亲戚池田次吉郎在中西屋一角卖文具，渐渐做成独立的店。作者说它现在的建筑在神保町数一数二地珍贵。"
+          "text": "早矢仕民治让亲戚池田治郎吉在中西屋一角卖文具，渐渐做成独立的店。作者说它现在的建筑在神保町数一数二地珍贵。"
         }
       ],
       "kin": [
@@ -1852,8 +1851,8 @@ window.BOOK_DATA["jimbocho"] = {
       "name_original": "東条書店",
       "country": "JP",
       "kind": "used",
-      "lat": 35.69567,
-      "lng": 139.75836,
+      "lat": 35.69563,
+      "lng": 139.7569,
       "precision": "approx",
       "life": [
         {
@@ -1921,7 +1920,7 @@ window.BOOK_DATA["jimbocho"] = {
       "life": [
         {
           "when": "约 1897",
-          "text": "大云久藏摆过露天书摊后，受东条书店指点开店",
+          "text": "大云久藏摆过露天书摊后，受东条书店指点，在今川小路开店",
           "chapter": 20
         },
         {
@@ -2037,8 +2036,8 @@ window.BOOK_DATA["jimbocho"] = {
       "name_original": "松村書店",
       "country": "JP",
       "kind": "used",
-      "lat": 35.69583,
-      "lng": 139.75924,
+      "lat": 35.69582,
+      "lng": 139.75895,
       "precision": "approx",
       "life": [
         {
@@ -2094,10 +2093,10 @@ window.BOOK_DATA["jimbocho"] = {
       "life": [
         {
           "when": "1875",
-          "text": "在东京创业"
+          "text": "在神田淡路町创业"
         },
         {
-          "when": "1877—1887",
+          "when": "1880—1884",
           "text": "向杨守敬、黎庶昌出售大量汉籍古书",
           "chapter": 23
         }
@@ -2106,7 +2105,7 @@ window.BOOK_DATA["jimbocho"] = {
       "visits": [
         {
           "chapter": 23,
-          "text": "淡路町这家店的创始人斋藤兼藏外号“圣经”。明治十年代（约 1877—1887 年），清国公使馆的杨守敬、黎庶昌惊叹日本的汉籍便宜，大批买走的书就出自他手。"
+          "text": "淡路町这家店的创始人斋藤兼藏外号“圣经”，因为替尼古拉堂卖过圣经。明治十年代（约 1880—1884 年），清国公使馆的杨守敬、黎庶昌惊叹日本的汉籍便宜，大批买走的书就出自他手。"
         }
       ]
     },
@@ -3244,8 +3243,8 @@ window.BOOK_DATA["jimbocho"] = {
     {
       "era": "1903",
       "kind": "new",
-      "lat": 35.69512,
-      "lng": 139.76146,
+      "lat": 35.69497,
+      "lng": 139.76165,
       "name": "中西屋",
       "place": "nakanishiya"
     },
@@ -3468,7 +3467,8 @@ window.BOOK_DATA["jimbocho"] = {
       "lat": 35.69578,
       "lng": 139.75754,
       "side": "S",
-      "row": true
+      "row": true,
+      "name": "岩波书店"
     },
     {
       "era": "1921",
@@ -4233,8 +4233,7 @@ window.BOOK_DATA["jimbocho"] = {
       "lng": 139.75914,
       "name": "松村书店",
       "side": "S",
-      "row": true,
-      "place": "matsumura"
+      "row": true
     },
     {
       "era": "1939",
@@ -4261,7 +4260,8 @@ window.BOOK_DATA["jimbocho"] = {
       "lng": 139.75895,
       "name": "松村书店",
       "side": "S",
-      "row": true
+      "row": true,
+      "place": "matsumura"
     },
     {
       "era": "1939",
@@ -7325,8 +7325,8 @@ window.BOOK_DATA["jimbocho"] = {
       "name": "中西屋",
       "place": "nakanishiya",
       "kind": "new",
-      "lat": 35.69512,
-      "lng": 139.76146
+      "lat": 35.69497,
+      "lng": 139.76165
     },
     {
       "era": "1880",
@@ -7422,24 +7422,24 @@ window.BOOK_DATA["jimbocho"] = {
       "name": "丸善神田支店",
       "place": "nakanishiya",
       "kind": "new",
-      "lat": 35.69512,
-      "lng": 139.76146
+      "lat": 35.69497,
+      "lng": 139.76165
     },
     {
       "era": "1880",
       "name": "文房堂",
       "place": "bunbodo",
       "kind": "other",
-      "lat": 35.69506,
-      "lng": 139.7615
+      "lat": 35.69491,
+      "lng": 139.76169
     },
     {
       "era": "1903",
       "name": "文房堂",
       "place": "bunbodo",
       "kind": "other",
-      "lat": 35.69506,
-      "lng": 139.7615
+      "lat": 35.69491,
+      "lng": 139.76169
     },
     {
       "era": "1939",
@@ -8045,6 +8045,25 @@ window.BOOK_DATA["jimbocho"] = {
       "kind": "school",
       "lat": 35.69987,
       "lng": 139.75622
+    },
+    {
+      "era": "1921",
+      "name": "东条书店",
+      "place": "tojo",
+      "kind": "used",
+      "lat": 35.69563,
+      "lng": 139.7569,
+      "side": "S",
+      "moved": true
+    },
+    {
+      "era": "1921",
+      "name": "文房堂",
+      "place": "bunbodo",
+      "kind": "other",
+      "lat": 35.69527,
+      "lng": 139.76093,
+      "moved": true
     }
   ]
 };
