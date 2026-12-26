@@ -37,7 +37,12 @@
     var column = el('div', 'street-column');
     var bar = el('nav', 'eras');
     var strip = el('section', 'strip');
-    var legend = el('div', 'legend');
+    // On a phone the legend would cover the map, so there it opens on a tap.
+    var legend = el('details', 'legend');
+    var legendItems = el('div', 'legend-items');
+    legend.appendChild(el('summary', '', '图例'));
+    legend.appendChild(legendItems);
+    legend.open = !window.matchMedia('(max-width: 760px)').matches;
     bar.setAttribute('aria-label', '年代');
     wrap.parentNode.insertBefore(column, wrap);
     column.appendChild(bar);
@@ -227,12 +232,12 @@
     }
 
     function drawLegend(era) {
-      legend.textContent = '';
+      legendItems.textContent = '';
       function item(cls, text) {
         var span = el('span');
         span.appendChild(el('i', cls));
         span.appendChild(document.createTextNode(text));
-        legend.appendChild(span);
+        legendItems.appendChild(span);
       }
       book.kinds.forEach(function (k) {
         if (shown.some(function (d) { return d.sign.kind === k.id; })) item('sign kind-' + k.color + ' shape-' + k.shape, k.name);
@@ -241,7 +246,7 @@
       if (unnamed) item('sign unnamed kind-' + kinds[unnamed.sign.kind].color + ' shape-dot', '店名认不出');
       if (BL.movedSigns(book, era).length) item('sign ghost', '搬走前的旧址');
       var source = eraOf(era).source;
-      if (source) legend.appendChild(el('span', 'source', source));
+      if (source) legendItems.appendChild(el('span', 'source', source));
     }
 
     function eraOf(id) { return book.eras.filter(function (e) { return e.id === id; })[0]; }
