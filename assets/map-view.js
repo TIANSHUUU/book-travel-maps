@@ -184,5 +184,5 @@
     return { draw: draw, fitPlaces: fitPlaces, reveal: reveal, resize: resize };
   }
 
-  window.MapView = { create: create };
+  window.MapView = { create: create, BASEMAPS: BASEMAPS };
 })();

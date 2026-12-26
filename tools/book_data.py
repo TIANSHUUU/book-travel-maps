@@ -92,16 +92,53 @@ def _check_fragment(fragment):
         if not isinstance(visits, list) or not all(
                 isinstance(v, dict) and isinstance(v.get("chapter"), int) for v in visits):
             raise ValueError('visits of place "%s" must be a list of objects with an integer "chapter"' % pid)
+    signs = fragment.get("signs", [])
+    if not isinstance(signs, list) or not all(isinstance(s, dict) and s.get("era") and (s.get("place") or s.get("name"))
+                                              for s in signs):
+        raise ValueError('"signs" must be a list of objects with "era" and "place" or "name"')
+
+
+def merge_life(old, new, chapter):
+    """The lines of a shop's history. Those of a chapter replace the ones that
+    chapter gave before; a line without a chapter replaces the one of the same date."""
+    chapters = {line.get("chapter") for line in new} | {chapter}
+    dates = {line.get("when") for line in new if "chapter" not in line}
+    return [line for line in old
+            if (line["chapter"] not in chapters if "chapter" in line else line.get("when") not in dates)] + new
+
+
+def merge_sign(book, sign):
+    """Update the sign of the same place, or of the same name, in that year; else add one."""
+    signs = book.setdefault("signs", [])
+    same_era = [s for s in signs if s["era"] == sign["era"]]
+    found = [s for s in same_era if sign.get("place") and s.get("place") == sign["place"]] or \
+        [s for s in same_era if sign.get("name") and s.get("name") == sign["name"]
+         and s.get("place") in (None, sign.get("place"))]
+    current = found[0] if found else {"era": sign["era"]}
+    if not found:
+        signs.append(current)
+    current.update({k: v for k, v in sign.items() if _filled(v)})
+    place = book["places"].get(current.get("place"), {})
+    for key in ("name", "kind"):
+        if key not in current and key in place:
+            current[key] = place[key]
+
+
+def _first_year(line):
+    found = re.search(r"\d{4}", str(line.get("when", "")))
+    return int(found.group()) if found else 9999
 
 
 def merge_fragment(book, fragment):
     """Merge one chapter's fragment into book (in place) and return book.
 
-    fragment = {"chapter": {...}, "places": {...}, "countries": {...}, "plants": {...}},
-    each key optional.
+    fragment = {"chapter": {...}, "places": {...}, "countries": {...}, "plants": {...},
+    "signs": [...]}, each key optional.
     A chapter replaces the chapter with the same n. An existing place, country
     or plant keeps a field unless the fragment gives a non-empty value for it. Visits are
-    merged by chapter; the fragment's visit wins.
+    merged by chapter; the fragment's visit wins. So are the lines of "life" in a
+    book about a street; they are sorted by the first year in "when". Its "signs" are
+    matched by year and place, or year and name.
     """
     _check_fragment(fragment)
     chapter = fragment.get("chapter")
@@ -117,6 +154,9 @@ def merge_fragment(book, fragment):
                 for visit in value:
                     by_chapter[visit["chapter"]] = visit
                 current["visits"] = [by_chapter[n] for n in sorted(by_chapter)]
+            elif key == "life":
+                lines = merge_life(current.get("life", []), value, chapter and chapter["n"])
+                current["life"] = sorted(lines, key=_first_year)
             elif _filled(value):
                 current[key] = value
 
@@ -131,6 +171,9 @@ def merge_fragment(book, fragment):
         for key, value in plant.items():
             if _filled(value):
                 current[key] = value
+
+    for sign in fragment.get("signs", []):
+        merge_sign(book, sign)
     return book
 
 

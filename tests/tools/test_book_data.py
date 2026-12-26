@@ -165,5 +165,47 @@ class HardeningTest(unittest.TestCase):
         self.assertEqual([v["chapter"] for v in book["places"]["lima"]["visits"]], [1, 3])
 
 
+class StreetTest(unittest.TestCase):
+    """Books about a street: "life" of a shop and the "signs" of each year."""
+
+    def merged(self, *fragments):
+        book = book_data.new_book("demo-trip", "示例", "作者", 1978)
+        for fragment in fragments:
+            book_data.merge_fragment(book, fragment)
+        return book
+
+    def test_life_lines_are_replaced_by_chapter_and_sorted_by_year(self):
+        def life(n, *lines):
+            return {"chapter": {"n": n}, "places": {"ohya": {"life": list(lines)}}}
+        outside = {"when": "1882", "text": "创业"}
+        book = self.merged(
+            life(2, {"when": "约 1921", "text": "旧", "chapter": 2}, outside),
+            life(3, {"when": "1903", "text": "三", "chapter": 3}, {"when": "2020", "text": "外"}),
+            life(2, {"when": "约 1921", "text": "新", "chapter": 2}))
+        self.assertEqual([(line["when"], line["text"]) for line in book["places"]["ohya"]["life"]],
+                         [("1882", "创业"), ("1903", "三"), ("约 1921", "新"), ("2020", "外")])
+
+    def test_a_sign_is_matched_by_year_and_name_and_linked_to_its_place(self):
+        book = self.merged(
+            {"signs": [{"era": "1921", "name": "大屋书房", "kind": "used", "lat": 1, "lng": 2, "row": True}]},
+            {"places": {"ohya": {"name": "大屋书房", "kind": "used"}},
+             "signs": [{"era": "1921", "name": "大屋书房", "place": "ohya", "moved": True},
+                       {"era": "1903", "place": "ohya", "lat": 3, "lng": 4}]})
+        self.assertEqual(book["signs"], [
+            {"era": "1921", "name": "大屋书房", "kind": "used", "lat": 1, "lng": 2, "row": True,
+             "place": "ohya", "moved": True},
+            {"era": "1903", "place": "ohya", "lat": 3, "lng": 4, "name": "大屋书房", "kind": "used"}])
+
+    def test_a_sign_of_another_shop_with_the_same_name_is_left_alone(self):
+        book = self.merged({"signs": [{"era": "1921", "name": "松村", "place": "a"}]},
+                           {"signs": [{"era": "1921", "name": "松村", "place": "b"}]})
+        self.assertEqual([s["place"] for s in book["signs"]], ["a", "b"])
+
+    def test_signs_need_a_year_and_a_name_or_place(self):
+        for signs in ({}, [{"era": "1921"}], [{"name": "松村"}]):
+            with self.subTest(signs=signs), self.assertRaises(ValueError):
+                self.merged({"signs": signs})
+
+
 if __name__ == "__main__":
     unittest.main()

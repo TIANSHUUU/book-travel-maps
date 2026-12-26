@@ -23,11 +23,11 @@
         return [s.chapters + ' 章', s.places + ' 个地点', s.countries + ' 个国家'];
       },
       totalKm: function (km) { return '★ ' + km + ' 公里'; },
-      nums: function (s, km, unit) { return [s.chapters + ' ' + unit, s.places + ' 地点', km + ' km']; },
+      nums: function (s, km, unit) { return [s.chapters + ' ' + unit, s.places + ' 地点', s.eras ? s.eras + ' 个年代' : km + ' km']; },
       countries: function (n) { return n + ' 国'; },
       mapInChinese: '',
       open: '打开地图 →',
-      route: 'Route', altitude: 'Altitude',
+      route: 'Route', altitude: 'Altitude', street: 'Street',
       failed: '这本书的数据没能加载。',
       empty: '书架还是空的。',
       foot: '书的内容是自己写的章节概要和背景介绍，不含原文。地图库 Leaflet；底图 © Esri、OpenTopoMap 和 OpenStreetMap 贡献者。',
@@ -45,11 +45,11 @@
         return [s.chapters + ' chapters', s.places + ' places', s.countries + ' countries'];
       },
       totalKm: function (km) { return '★ ' + km + ' km'; },
-      nums: function (s, km) { return [s.chapters + ' chapters', s.places + ' places', km + ' km']; },
+      nums: function (s, km) { return [s.chapters + ' chapters', s.places + ' places', s.eras ? s.eras + ' periods' : km + ' km']; },
       countries: function (n) { return n + (n === 1 ? ' country' : ' countries'); },
       mapInChinese: 'Map in Chinese',
       open: 'Open map →',
-      route: 'Route', altitude: 'Altitude',
+      route: 'Route', altitude: 'Altitude', street: 'Street',
       failed: "This book's data didn't load.",
       empty: 'The shelf is empty for now.',
       foot: 'Chapter notes and place backgrounds are written afresh, with no text from the books themselves. Maps by Leaflet; tiles © Esri, OpenTopoMap and OpenStreetMap contributors.',
@@ -123,6 +123,15 @@
     return art;
   }
 
+  // The shops along a street, each a book's spine, one shelf per year, and the
+  // crossing they stand either side of.
+  function streetArt(shops, crossing) {
+    var art = svg('svg', { viewBox: '0 0 100 150', role: 'img', 'aria-hidden': 'true' });
+    art.appendChild(svg('line', { x1: crossing, x2: crossing, y1: 10, y2: 140, class: 'crossing' }));
+    shops.forEach(function (d) { art.appendChild(svg('rect', { x: (d.x - .5).toFixed(2), y: (d.y - 6).toFixed(1), width: 1, height: 12, class: 'shop' })); });
+    return art;
+  }
+
   function placeName(entry, id) {
     var p = entry.book && id ? entry.book.places[id] : null;
     if (!p) return '';
@@ -175,8 +184,9 @@
     card.appendChild(main);
 
     var stub = el('div', 'ticket-stub');
-    if (entry.sketch) stub.appendChild(routeArt(entry.sketch));
-    stub.appendChild(el('span', 'stub-label', entry.altitude ? t.altitude : t.route));
+    if (entry.street) stub.appendChild(streetArt(entry.street.shops, entry.street.crossing));
+    else if (entry.sketch) stub.appendChild(routeArt(entry.sketch));
+    stub.appendChild(el('span', 'stub-label', entry.street ? t.street : entry.altitude ? t.altitude : t.route));
     card.appendChild(stub);
     return card;
   }
@@ -273,6 +283,7 @@
   Promise.all(catalog.map(function (meta) {
     return loadBook(meta.id).then(function (book) {
       if (!book || !book.chapters || !book.chapters.length) return { meta: meta, book: null, stats: null, sketch: '' };
+      if (book.eras) return { meta: meta, book: book, stats: BL.bookStats(book), sketch: '', street: BL.streetSketch(book, 100, 150, 8) };
       var altitude = BL.altitudeSketch(book, 100, 150, 8);
       return { meta: meta, book: book, stats: BL.bookStats(book), sketch: altitude || BL.routeSketch(book, 100, 150, 8), altitude: !!altitude };
     });

@@ -138,9 +138,10 @@
 
   // labels: [{id, boxes}], most important first; boxes are the spots where the
   // name may go, best first. Returns {id: index of its box} for the names that
-  // fit without covering an earlier one, at least gap pixels apart.
-  function pickLabels(labels, gap) {
-    var taken = [];
+  // fit without covering an earlier one, at least gap pixels apart, nor the
+  // boxes in `blocked`.
+  function pickLabels(labels, gap, blocked) {
+    var taken = (blocked || []).slice();
     var spots = {};
     function free(b) {
       return !taken.some(function (t) {
@@ -357,6 +358,7 @@
       chapters: chapters.length,
       places: ids.length,
       countries: visibleCountryCodes(book, Infinity),
+      eras: (book.eras || []).length,
       km: km,
       kmByMode: kmByMode,
       topMode: topMode,
@@ -427,6 +429,97 @@
     }).join('');
   }
 
+  // Books about a street have "eras" (years to switch between) and "signs"
+  // (what stood where in each of them) instead of a route.
+
+  // A year opens with the first chapter set in it; "open" ones always are.
+  function openEras(book, progress) {
+    if (!progress) return [];
+    return book.eras.filter(function (era) {
+      return era.open || book.chapters.some(function (ch) { return ch.era === era.id && ch.n <= progress; });
+    }).map(function (era) { return era.id; });
+  }
+
+  function eraOfChapter(book, n) {
+    var ch = book.chapters.filter(function (c) { return c.n === n; })[0];
+    return ch && ch.era || null;
+  }
+
+  function eraSigns(book, era) {
+    return (book.signs || []).filter(function (s) { return s.era === era; });
+  }
+
+  function signOf(book, id, era) {
+    return eraSigns(book, era).filter(function (s) { return s.place === id; })[0] || null;
+  }
+
+  // The year to show a place in: the one on show if it has a sign there, else
+  // the nearest open year, the later one if two are as near.
+  function eraForPlace(book, id, era, progress) {
+    var ids = book.eras.map(function (e) { return e.id; });
+    var at = ids.indexOf(era);
+    var best = null;
+    openEras(book, progress).forEach(function (e) {
+      if (!signOf(book, id, e)) return;
+      if (best === null || Math.abs(ids.indexOf(e) - at) <= Math.abs(ids.indexOf(best) - at)) best = e;
+    });
+    return best;
+  }
+
+  function rowSigns(book, era) {
+    var row = eraSigns(book, era).filter(function (s) { return s.row; })
+      .sort(function (a, b) { return a.lng - b.lng; });
+    var mark = book.row_ends ? book.row_ends.mark_lng : -Infinity;
+    return {
+      west: row.filter(function (s) { return s.lng < mark; }),
+      east: row.filter(function (s) { return s.lng >= mark; })
+    };
+  }
+
+  function movedSigns(book, era) {
+    var ids = book.eras.map(function (e) { return e.id; });
+    var earlier = ids.slice(0, ids.indexOf(era)).reverse();
+    return eraSigns(book, era).filter(function (s) { return s.moved; }).map(function (s) {
+      var from = earlier.map(function (e) { return signOf(book, s.place, e); }).filter(Boolean)[0];
+      return from && { place: s.place, from: [from.lat, from.lng], to: [s.lat, s.lng] };
+    }).filter(Boolean);
+  }
+
+  // Lines of a shop's history told in the chapters read so far; a line without
+  // a chapter comes from outside the book.
+  function visibleLife(place, progress) {
+    return (place.life || []).filter(function (l) { return !l.chapter || l.chapter <= progress; });
+  }
+
+  // Related shops, whichever of the two names the other.
+  function kinOf(book, id, progress) {
+    var kin = (book.places[id].kin || []).slice();
+    Object.keys(book.places).forEach(function (other) {
+      if ((book.places[other].kin || []).indexOf(id) >= 0) kin.push(other);
+    });
+    var visible = visiblePlaceIds(book, progress);
+    return unique(kin).filter(function (k) { return visible.indexOf(k) >= 0; });
+  }
+
+  // For the ticket: the row of shops of each year as points, oldest on top,
+  // and how far along the crossing is.
+  function streetSketch(book, width, height, pad) {
+    var rows = (book.eras || []).map(function (era) {
+      var row = rowSigns(book, era.id);
+      return row.west.concat(row.east).map(function (s) { return s.lng; });
+    }).filter(function (row) { return row.length; });
+    if (!rows.length) return { shops: [], crossing: 0 };
+    var all = [].concat.apply([], rows);
+    var min = Math.min.apply(null, all);
+    var span = Math.max.apply(null, all) - min || 1;
+    function x(lng) { return pad + (width - 2 * pad) * (lng - min) / span; }
+    var shops = [];
+    rows.forEach(function (row, i) {
+      row.forEach(function (lng) { shops.push({ x: x(lng), y: height * (i + 1) / (rows.length + 1) }); });
+    });
+    return { shops: shops, crossing: x(book.row_ends.mark_lng) };
+  }
+
   var api = {
     MODES: MODES,
     parseBookId: parseBookId,
@@ -462,7 +555,17 @@
     haversineKm: haversineKm,
     bookStats: bookStats,
     routeSketch: routeSketch,
-    altitudeSketch: altitudeSketch
+    altitudeSketch: altitudeSketch,
+    openEras: openEras,
+    eraOfChapter: eraOfChapter,
+    eraSigns: eraSigns,
+    signOf: signOf,
+    eraForPlace: eraForPlace,
+    rowSigns: rowSigns,
+    movedSigns: movedSigns,
+    visibleLife: visibleLife,
+    kinOf: kinOf,
+    streetSketch: streetSketch
   };
 
   if (typeof module === 'object' && module.exports) {

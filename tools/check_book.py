@@ -29,6 +29,10 @@ PLACE_TEXT = ("name", "name_original", "country", "about", "then_now")
 COUNTRY_TEXT = ("name", "overview", "food", "peoples", "music", "at_the_time")
 BASEMAPS = {"简洁", "地形", "卫星"}  # names in assets/map-view.js
 PLANT_COLORS = {"white", "yellow", "pink", "red", "purple", "blue", "green"}
+KIND_COLORS = {"orange", "blue", "olive", "purple", "green", "grey"}  # .kind-* in assets/style.css
+KIND_SHAPES = {"dot", "ring", "square"}
+SIGN_SIDES = {"N", "S", "E", "W"}
+STREET_KM = 3  # signs of a street book lie this close to the middle of its frame
 BBOX_TOLERANCE = 0.5
 LONG_LEG_KM = 1500
 SAME_SPOT_KM = 0.5
@@ -174,13 +178,14 @@ def check_book(book, bboxes):
         err("book: chapters must be a list; places and countries must be objects")
         return errors, warnings
 
-    if "fit_zoom" in book and not (_is_int(book["fit_zoom"]) and 5 <= book["fit_zoom"] <= 17):
-        err("book: fit_zoom must be a whole number from 5 to 17")
+    if "fit_zoom" in book and not (_is_int(book["fit_zoom"]) and 5 <= book["fit_zoom"] <= 19):
+        err("book: fit_zoom must be a whole number from 5 to 19")
     if "basemap" in book and book["basemap"] not in BASEMAPS:
         err("book: basemap must be one of %s" % "、".join(sorted(BASEMAPS)))
     if "altitude_zones" in book:
         errors.extend(zone_errors(book["altitude_zones"]))
     errors.extend(plant_errors(book))
+    errors.extend(street_errors(book))
     if "parts" in book:
         errors.extend(part_errors(book["parts"], len(chapters)))
 
@@ -231,6 +236,8 @@ def check_book(book, bboxes):
         if not ID_RE.match(pid):
             err("%s: id must use lowercase letters, digits and hyphens" % where)
         for key in PLACE_TEXT:
+            if key == "about" and "eras" in book:
+                continue  # a street book tells it in "life"
             if not _text(p.get(key)):
                 err("%s: missing %s" % (where, key))
         if p.get("precision") not in PRECISIONS:
@@ -290,6 +297,127 @@ def check_book(book, bboxes):
     if not errors:
         warnings.extend(leg_warnings(book))
     return errors, warnings
+
+
+def _ids(items, what, out):
+    """The ids of a list of objects, reporting missing and repeated ones."""
+    seen = []
+    for i, item in enumerate(items if isinstance(items, list) else [], 1):
+        found = item.get("id") if isinstance(item, dict) else None
+        if not (isinstance(found, str) and ID_RE.match(found)):
+            out.append("%s %d: id must use lowercase letters, digits and hyphens" % (what, i))
+        elif found in seen:
+            out.append("%s %s: listed twice" % (what, found))
+        else:
+            seen.append(found)
+    return seen
+
+
+def street_errors(book):
+    """Errors in a book that shows one street through the years ("eras" and "signs")."""
+    if "eras" not in book:
+        return ["book: %s needs eras" % key for key in ("signs", "kinds") if key in book]
+    out, places = [], book["places"]
+    for key in ("eras", "kinds", "signs"):
+        if not isinstance(book.get(key), list) or not book[key]:
+            return ["book: %s must be a non-empty list in a book with eras" % key]
+    eras, kinds = _ids(book["eras"], "era", out), _ids(book["kinds"], "kind", out)
+    for item in book["eras"] + book["kinds"]:
+        if isinstance(item, dict) and not _text(item.get("label", item.get("name"))):
+            out.append("%s: missing its label or name" % item.get("id"))
+    for kind in book["kinds"]:
+        if isinstance(kind, dict) and (kind.get("color") not in KIND_COLORS or kind.get("shape") not in KIND_SHAPES):
+            out.append("kind %s: color must be one of %s, shape one of %s" % (
+                kind.get("id"), ", ".join(sorted(KIND_COLORS)), ", ".join(sorted(KIND_SHAPES))))
+    frame = book.get("frame")
+    if not (isinstance(frame, list) and len(frame) == 2 and all(_valid_coords(c) for c in frame)):
+        return out + ["book: frame must be two [lat, lng] corners"]
+    ends = book.get("row_ends")
+    if not (isinstance(ends, dict) and all(_text(ends.get(k)) for k in ("west", "east", "mark"))
+            and _num(ends.get("mark_lng"))):
+        out.append("book: row_ends needs west, east, mark and mark_lng")
+    middle = tuple((frame[0][i] + frame[1][i]) / 2 for i in (0, 1))
+
+    first_read, opened = {}, {}
+    for ch in book["chapters"]:
+        if not isinstance(ch, dict):
+            continue
+        if ch.get("era") not in eras:
+            out.append("chapter %s: era %r is not in eras" % (ch.get("n"), ch.get("era")))
+        opened.setdefault(ch.get("era"), ch.get("n"))
+        for stop in ch.get("stops") or []:
+            if isinstance(stop, dict):
+                first_read.setdefault(stop.get("place"), ch.get("n"))
+                if stop.get("mode"):
+                    out.append("chapter %s: a street book draws no route, so stops have no mode" % ch.get("n"))
+    for era in book["eras"]:
+        if isinstance(era, dict) and era.get("open"):
+            opened[era.get("id")] = 0
+
+    names, placed, shown = set(), set(), {}
+    for i, sign in enumerate(book["signs"], 1):
+        if not isinstance(sign, dict):
+            out.append("sign %d: must be an object" % i)
+            continue
+        era, name, pid = sign.get("era"), sign.get("name"), sign.get("place")
+        where = "sign %d (%s, %s)" % (i, era, name or pid or "no name")
+        if era not in eras:
+            out.append("%s: era is not in eras" % where)
+        if sign.get("kind") not in kinds:
+            out.append("%s: kind %r is not in kinds" % (where, sign.get("kind")))
+        if name is not None:
+            if not _text(name):
+                out.append("%s: name must be text (leave it out if it can't be read)" % where)
+            elif (era, name) in names:
+                out.append("%s: this name is already on the map of that year" % where)
+            names.add((era, name))
+        if "side" in sign and sign["side"] not in SIGN_SIDES:
+            out.append("%s: side must be N, S, E or W" % where)
+        for key in ("row", "moved"):
+            if key in sign and sign[key] is not True:
+                out.append("%s: %s must be true (leave it out otherwise)" % (where, key))
+        if not (_num(sign.get("lat")) and _num(sign.get("lng"))):
+            out.append("%s: lat/lng missing" % where)
+        elif haversine_km(middle, (sign["lat"], sign["lng"])) > STREET_KM:
+            out.append("%s: more than %d km from the street" % (where, STREET_KM))
+        if pid is not None:
+            if pid not in places:
+                out.append("%s: place is not in places" % where)
+            elif not name:
+                out.append("%s: a sign with a place needs its name" % where)
+            if (era, pid) in placed:
+                out.append("%s: the place has two signs in that year" % where)
+            placed.add((era, pid))
+            shown.setdefault(pid, []).append(era)
+
+    for sign in book["signs"]:
+        if isinstance(sign, dict) and sign.get("moved") and sign.get("era") in eras:
+            earlier = eras[:eras.index(sign["era"])]
+            if not any(e in earlier for e in shown.get(sign.get("place"), [])):
+                out.append("sign (%s, %s): moved, but it has no sign in an earlier year" % (sign["era"], sign.get("name")))
+
+    for pid, p in places.items():
+        if not isinstance(p, dict):
+            continue
+        if p.get("kind") not in kinds:
+            out.append("place %s: kind %r is not in kinds" % (pid, p.get("kind")))
+        n = first_read.get(pid)
+        if n is not None and not any(opened.get(e) is not None and opened[e] <= n for e in shown.get(pid, [])):
+            out.append("place %s: no sign in a year that is open at chapter %s" % (pid, n))
+        life = p.get("life", [])
+        if not isinstance(life, list) or not life:
+            out.append("place %s: needs life, a list of dated lines" % pid)
+            life = []
+        for line in life:
+            if not (isinstance(line, dict) and _text(line.get("text")) and _text(line.get("when"))
+                    and re.search(r"\d{4}", line["when"])):
+                out.append("place %s: each line of life needs text, and a when with a year in it" % pid)
+            elif "chapter" in line and not (_is_int(line["chapter"]) and 1 <= line["chapter"] <= len(book["chapters"])):
+                out.append("place %s: life line %s has no such chapter" % (pid, line["when"]))
+        for other in p.get("kin", []):
+            if other not in places or other == pid:
+                out.append("place %s: kin %r is not another place" % (pid, other))
+    return out
 
 
 def haversine_km(a, b):

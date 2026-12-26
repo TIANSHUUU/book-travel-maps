@@ -55,7 +55,7 @@
   function renderFirstRun(root, state, h) {
     root.textContent = '';
     var box = el('div', 'first-run');
-    box.appendChild(el('p', null, '你读到哪里了？选好后才画路线，没读到的章节会先藏起来。'));
+    box.appendChild(el('p', null, '你读到哪里了？选好后才' + (state.book.eras ? '显示店铺' : '画路线') + '，没读到的章节会先藏起来。'));
     box.appendChild(button('primary', '我已读完', function () {
       h.onFirstRun(state.book.chapters.length);
     }));
@@ -252,7 +252,7 @@
       ['at_the_time', BL.yearLabel(BL.thenYear(state.book), 'at_the_time')]
     ].forEach(function (field) {
       if (!c[field[0]]) return;
-      panel.appendChild(el('h3', null, field[1]));
+      panel.appendChild(el('h3', null, (state.book.country_titles || {})[field[0]] || field[1]));
       addParagraphs(panel, c[field[0]]);
     });
     root.appendChild(panel);
@@ -351,10 +351,52 @@
     return li;
   }
 
-  // h: { onClose(), onCountry(code) }
+  function closeButton(h) {
+    var close = button('close', '×', h.onClose);
+    close.setAttribute('aria-label', '关闭');
+    return close;
+  }
+
+  function kindChip(book, id) {
+    var kind = book.kinds.filter(function (k) { return k.id === id; })[0];
+    return el('span', 'kind-chip kind-' + kind.color, kind.name);
+  }
+
+  // A sign on the street that has no card, or none that has been read yet.
+  function signCard(box, state, h) {
+    box.textContent = '';
+    box.appendChild(closeButton(h));
+    box.appendChild(el('h2', 'serif', state.sign.name));
+    var meta = el('p', 'meta');
+    meta.appendChild(kindChip(state.book, state.sign.kind));
+    box.appendChild(meta);
+    var era = state.book.eras.filter(function (e) { return e.id === state.sign.era; })[0];
+    box.appendChild(el('p', null, state.sign.place ? '后面的章节会讲到它。' :
+      era.open ? '今天在这里营业的店，书中没有专门写到。' : '出现在' + era.label + '的分布图上，书中没有专门写到。'));
+    box.hidden = false;
+  }
+
+  // The history of a shop as dated lines, ending with what is there today.
+  function lifeList(p, progress) {
+    var list = el('ul', 'life');
+    BL.visibleLife(p, progress).concat([{ when: '今天', text: p.then_now }]).forEach(function (line) {
+      var li = el('li');
+      li.appendChild(el('b', null, line.when));
+      li.appendChild(el('span', null, line.text));
+      list.appendChild(li);
+    });
+    return list;
+  }
+
+  // h: { onClose(), onCountry(code), onPlace(id) }
   var lastPlace = null;
 
   function card(box, state, h) {
+    if (state.sign && state.progress) {
+      lastPlace = null;
+      signCard(box, state, h);
+      return;
+    }
     if (!state.place || !state.progress) {
       lastPlace = null;
       box.hidden = true;
@@ -370,13 +412,13 @@
     var country = state.book.countries[p.country];
     box.textContent = '';
 
-    var close = button('close', '×', h.onClose);
-    close.setAttribute('aria-label', '关闭');
-    box.appendChild(close);
+    box.appendChild(closeButton(h));
     box.appendChild(el('h2', 'serif', p.name));
     if (p.name_original) box.appendChild(el('p', 'orig', p.name_original));
 
+    var street = !!state.book.eras;
     var meta = el('p', 'meta');
+    if (street) meta.appendChild(kindChip(state.book, p.kind));
     if (country) {
       meta.appendChild(button('link-button', country.name, function () { h.onCountry(p.country); }));
     } else {
@@ -395,7 +437,11 @@
       box.appendChild(altitude);
     }
 
-    box.appendChild(el('h3', null, '书中经历'));
+    if (street) {
+      box.appendChild(el('h3', null, '来历'));
+      box.appendChild(lifeList(p, state.progress));
+    }
+    box.appendChild(el('h3', null, street ? '书中' : '书中经历'));
     var visits = BL.visibleVisits(p, state.progress);
     var lead = wholeStory ? null : BL.leadVisit(p, state.progress, state.chapter);
     (lead ? [lead] : visits).forEach(function (v) {
@@ -405,7 +451,7 @@
       box.appendChild(para);
     });
     if (lead) {
-      box.appendChild(button('link-button more', '另外 ' + (visits.length - 1) + ' ' + unit + '的经历', function () {
+      box.appendChild(button('link-button more', '另外 ' + (visits.length - 1) + ' ' + unit + (street ? '讲到这里' : '的经历'), function () {
         var top = box.scrollTop;
         wholeStory = true;
         card(box, state, h);
@@ -425,13 +471,27 @@
         row.parentNode.scrollIntoView({ block: 'nearest' });
       }));
     }
-    box.appendChild(el('h3', null, '这是个什么地方'));
-    addParagraphs(box, p.about);
-    box.appendChild(el('h3', null, BL.yearLabel(BL.thenYear(state.book), 'then_now')));
-    addParagraphs(box, p.then_now);
+    var kin = street ? BL.kinOf(state.book, state.place, state.progress) : [];
+    if (kin.length) {
+      box.appendChild(el('h3', null, '有渊源的店'));
+      var row = el('div', 'kins');
+      kin.forEach(function (id) {
+        row.appendChild(button(null, state.book.places[id].name, function () { h.onPlace(id); }));
+      });
+      box.appendChild(row);
+    }
+    if (p.about) {
+      box.appendChild(el('h3', null, '这是个什么地方'));
+      addParagraphs(box, p.about);
+    }
+    if (!street) {
+      box.appendChild(el('h3', null, BL.yearLabel(BL.thenYear(state.book), 'then_now')));
+      addParagraphs(box, p.then_now);
+    }
 
     var links = el('div', 'links');
-    links.appendChild(link(BL.wikiUrl(p), '维基百科'));
+    // A search for an old shop's name on Wikipedia finds nothing, so no guess.
+    if (p.wiki || !street) links.appendChild(link(BL.wikiUrl(p), '维基百科'));
     links.appendChild(link(BL.googleMapsUrl(p), '在 Google 地图中打开'));
     box.appendChild(links);
     box.hidden = false;

@@ -158,6 +158,70 @@ class CheckTest(unittest.TestCase):
                 change(b)
                 self.assertError(b, fragment)
 
+    def street_book(self):
+        """A valid book that shows one street through the years."""
+        book = valid_book()
+        for ch, era in zip(book["chapters"], ("y1903", "y1921")):
+            ch["era"] = era
+            for stop in ch["stops"]:
+                stop.pop("mode", None)
+        for i, p in enumerate(book["places"].values()):
+            p.update(kind="used", life=[{"when": "1903", "text": "开业。", "chapter": 1}],
+                     lat=-12.05, lng=-77.04 + i / 1000)
+            del p["about"]
+        book.update(
+            eras=[{"id": "y1903", "label": "1903 年"}, {"id": "y1921", "label": "1921 年"}],
+            kinds=[{"id": "used", "name": "旧书店", "color": "orange", "shape": "dot"}],
+            frame=[[-12.051, -77.045], [-12.049, -77.035]],
+            row_ends={"west": "西", "east": "东", "mark": "路口", "mark_lng": -77.04},
+            signs=[{"era": "y1903", "place": "lima", "name": "利马", "kind": "used", "lat": -12.05, "lng": -77.041},
+                   {"era": "y1903", "place": "huancayo", "name": "万卡约", "kind": "used", "lat": -12.05, "lng": -77.04},
+                   {"era": "y1921", "place": "lima", "name": "利马", "kind": "used", "lat": -12.05, "lng": -77.039,
+                    "row": True, "moved": True, "side": "S"},
+                   {"era": "y1921", "place": "cusco", "name": "库斯科", "kind": "used", "lat": -12.05, "lng": -77.038},
+                   {"era": "y1921", "kind": "used", "lat": -12.05, "lng": -77.0385, "row": True}])
+        return book
+
+    def test_a_street_book_with_eras_and_signs_is_valid(self):
+        self.assertEqual(self.errors_of(self.street_book()), [])
+
+    def test_street_book_mistakes_are_errors(self):
+        def broken(change):
+            book = self.street_book()
+            change(book)
+            return book
+        cases = [
+            (lambda b: b["chapters"][0].update(era="y1800"), "is not in eras"),
+            (lambda b: b["chapters"][0].pop("era"), "is not in eras"),
+            (lambda b: b["chapters"][1]["stops"][1].update(mode="walk"), "draws no route"),
+            (lambda b: b["signs"][0].update(kind="cinema"), "is not in kinds"),
+            (lambda b: b["signs"][0].update(place="nowhere"), "is not in places"),
+            (lambda b: b["signs"][0].update(lat=-13), "km from the street"),
+            (lambda b: b["signs"][3].update(place="lima"), "two signs in that year"),
+            (lambda b: b["signs"][3].update(name="利马"), "already on the map"),
+            (lambda b: b["signs"][3].update(moved=True), "no sign in an earlier year"),
+            (lambda b: b["signs"][3].pop("place"), "no sign in a year that is open"),
+            (lambda b: b["signs"][1].update(era="y1921"), "no sign in a year that is open"),
+            (lambda b: b["signs"][0].update(side="left"), "side must be"),
+            (lambda b: b["places"]["lima"].pop("life"), "needs life"),
+            (lambda b: b["places"]["lima"]["life"][0].update(when="明治"), "with a year in it"),
+            (lambda b: b["places"]["lima"]["life"][0].update(chapter=9), "no such chapter"),
+            (lambda b: b["places"]["lima"].update(kin=["lima"]), "is not another place"),
+            (lambda b: b["places"]["lima"].pop("kind"), "is not in kinds"),
+            (lambda b: b["kinds"][0].update(color="gold"), "color must be"),
+            (lambda b: b.pop("frame"), "frame must be"),
+            (lambda b: b.pop("eras"), "needs eras"),
+        ]
+        for change, fragment in cases:
+            with self.subTest(fragment=fragment):
+                self.assertError(broken(change), fragment)
+
+    def test_an_always_open_year_counts_for_every_place(self):
+        book = self.street_book()
+        book["signs"][1]["era"] = "y1921"
+        book["eras"][1]["open"] = True
+        self.assertEqual(self.errors_of(book), [])
+
     def test_horse_is_a_known_mode(self):
         book = valid_book()
         book["chapters"][0]["stops"][1]["mode"] = "horse"

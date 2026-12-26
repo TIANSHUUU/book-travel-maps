@@ -381,3 +381,93 @@ test('plantPhoto builds the image and source links from the photo id', () => {
   assert.equal(BL.plantPhoto(peakBook.plants['松']), null);
   assert.equal(BL.plantPhoto(undefined), null);
 });
+
+// A book about one street, told by years instead of by a route.
+function streetBook() {
+  const visit = n => [{ chapter: n, text: '经历。' }];
+  return {
+    chapters: [
+      { n: 1, era: '1903', stops: [{ place: 'ohya' }] },
+      { n: 2, era: '1921', stops: [{ place: 'isseido' }, { place: 'ohya' }] },
+      { n: 3, era: '1903', stops: [{ place: 'tojo' }] }
+    ],
+    places: {
+      ohya: { visits: visit(1), life: [
+        { when: '1882', text: '创业' },
+        { when: '约 1921', text: '搬到东边', chapter: 2 }
+      ] },
+      isseido: { visits: visit(2), kin: ['jujiya'] },
+      jujiya: { visits: visit(4) },
+      tojo: { visits: visit(3) }
+    },
+    eras: [{ id: '1903' }, { id: '1921', row: {} }, { id: '1939' }, { id: 'now', open: true }],
+    row_ends: { mark_lng: 139.758 },
+    signs: [
+      { era: '1903', name: '大屋书房', place: 'ohya', lat: 35.6958, lng: 139.7553 },
+      { era: '1921', name: '一诚堂', place: 'isseido', lat: 35.6958, lng: 139.7588, row: true },
+      { era: '1921', name: '大屋书房', place: 'ohya', lat: 35.6958, lng: 139.7601, row: true, moved: true },
+      { era: '1921', lat: 35.6958, lng: 139.7585, row: true },
+      { era: '1921', name: '北泽书店', lat: 35.6958, lng: 139.7562, row: true },
+      { era: '1921', name: '东京堂', lat: 35.6953, lng: 139.7601 }
+    ]
+  };
+}
+
+test('openEras opens a year once a chapter set in it has been read', () => {
+  const b = streetBook();
+  assert.deepEqual(BL.openEras(b, null), []);
+  assert.deepEqual(BL.openEras(b, 1), ['1903', 'now']);
+  assert.deepEqual(BL.openEras(b, 2), ['1903', '1921', 'now']);
+});
+
+test('eraOfChapter is the year a chapter is set in', () => {
+  assert.equal(BL.eraOfChapter(streetBook(), 2), '1921');
+  assert.equal(BL.eraOfChapter(streetBook(), null), null);
+});
+
+test('eraForPlace keeps the year on show if the place has a sign in it, else takes the nearest open one', () => {
+  const b = streetBook();
+  assert.equal(BL.eraForPlace(b, 'ohya', '1903', 2), '1903');
+  assert.equal(BL.eraForPlace(b, 'isseido', '1903', 2), '1921');
+  assert.equal(BL.eraForPlace(b, 'ohya', 'now', 2), '1921');
+  assert.equal(BL.eraForPlace(b, 'ohya', 'now', 1), '1903');
+  assert.equal(BL.eraForPlace(b, 'tojo', '1903', 3), null);
+});
+
+test('rowSigns splits the row at the crossing, west to east', () => {
+  const row = BL.rowSigns(streetBook(), '1921');
+  assert.deepEqual(row.west.map(s => s.name), ['北泽书店']);
+  assert.deepEqual(row.east.map(s => s.name), [undefined, '一诚堂', '大屋书房']);
+});
+
+test('movedSigns gives where a shop stood in the last year it had a sign', () => {
+  assert.deepEqual(BL.movedSigns(streetBook(), '1921'), [
+    { place: 'ohya', from: [35.6958, 139.7553], to: [35.6958, 139.7601] }
+  ]);
+  assert.deepEqual(BL.movedSigns(streetBook(), '1903'), []);
+});
+
+test('visibleLife hides what later chapters tell, and keeps facts from outside the book', () => {
+  const p = streetBook().places.ohya;
+  assert.deepEqual(BL.visibleLife(p, 1).map(l => l.when), ['1882']);
+  assert.deepEqual(BL.visibleLife(p, 2).map(l => l.when), ['1882', '约 1921']);
+  assert.deepEqual(BL.visibleLife({}, 2), []);
+});
+
+test('kinOf works both ways and leaves out shops not read about yet', () => {
+  const b = streetBook();
+  b.chapters.push({ n: 4, era: '1921', stops: [{ place: 'jujiya' }] });
+  assert.deepEqual(BL.kinOf(b, 'isseido', 3), []);
+  assert.deepEqual(BL.kinOf(b, 'isseido', 4), ['jujiya']);
+  assert.deepEqual(BL.kinOf(b, 'jujiya', 4), ['isseido']);
+});
+
+test('streetSketch puts one line of shops per year with a row, west on the left', () => {
+  const { shops, crossing } = BL.streetSketch(streetBook(), 100, 150, 8);
+  assert.equal(shops.length, 4);
+  assert.equal(new Set(shops.map(d => d.y)).size, 1);
+  assert.ok(shops[0].x < shops[1].x);
+  assert.ok(shops.every(d => d.x >= 8 && d.x <= 92));
+  assert.ok(crossing > shops[0].x && crossing < shops[1].x);
+  assert.deepEqual(BL.streetSketch(book, 100, 150, 8).shops, []);
+});

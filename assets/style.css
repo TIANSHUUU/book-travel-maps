@@ -114,10 +114,81 @@ button:focus-visible, a:focus-visible, input:focus-visible { outline: 2px solid 
 .show-labels .leaflet-tooltip.place-label { display: block; }
 .leaflet-tooltip.place-label.no-room { visibility: hidden; }
 
+/* Books about a street: a bar of years, a street plan and a row of shops. */
+.street-column { flex: 1; min-width: 0; min-height: 0; display: flex; flex-direction: column; --orange: #d9480f; --blue: #17658a; --olive: #8a7420; --purple: #7a4f94; --green: #3d7a55; --grey: #6d7580; --sand: #cfc6ae; }
+.street-column .map-wrap { min-height: 0; }
+.street-column #map { background: #f1ecdd; }
+.eras { flex: none; display: flex; align-items: flex-start; padding: 10px 20px 8px; overflow-x: auto; scrollbar-width: none; border-bottom: 1px solid var(--line); }
+.eras::-webkit-scrollbar { display: none; }
+.era { flex: none; display: flex; flex-direction: column; align-items: center; gap: 5px; width: 86px; padding: 4px 0 0; border: 0; background: none; color: var(--muted); font-size: 14px; line-height: 1.4; white-space: nowrap; }
+.era::before { content: ""; width: 14px; height: 14px; border: 2px solid #aeb6bf; border-radius: 50%; background: #fff; }
+.era[aria-pressed="true"] { color: var(--ink); font-weight: 600; }
+.era[aria-pressed="true"]::before { border-color: var(--orange); background: var(--orange); box-shadow: 0 0 0 4px #fbe3d8; }
+.era:disabled { color: #7a8592; cursor: default; }
+.era:disabled::before { border-style: dashed; }
+.eras .era-span { flex: 1; min-width: 58px; margin: 10px -30px 0; border-top: 2px solid #d4d9de; text-align: center; }
+.era-span b { display: inline-block; margin-top: 8px; color: #a33; font-size: 12px; font-weight: 500; white-space: nowrap; }
+.eras .era-span:has(b) { min-width: 136px; }
+.today-map { filter: saturate(.4); opacity: .6; }
+.sign { border: 2px solid #fff; border-radius: 50%; box-shadow: 0 0 0 1px rgba(28, 31, 36, .28); }
+.kind-orange { background: var(--orange); }
+.kind-blue { background: var(--blue); }
+.kind-olive { background: var(--olive); }
+.kind-purple { background: var(--purple); }
+.kind-green { background: var(--green); }
+.kind-grey { background: var(--grey); }
+.shape-square { border-radius: 3px; }
+.shape-ring { background: #fff; border-color: var(--orange); box-shadow: none; }
+.sign.unnamed { opacity: .55; }
+.sign.kin { box-shadow: 0 0 0 3px #f2b705; }
+.sign.on { box-shadow: 0 0 0 3px var(--ink); }
+.sign.ghost { border: 2px dashed var(--orange); background: transparent; box-shadow: none; }
+.leaflet-marker-icon.sign:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+.sign-name, .street-name { position: absolute; font-size: 12px; line-height: 14px; white-space: nowrap; }
+.sign-name { color: var(--ink); font-weight: 500; text-shadow: 0 0 3px #fff, 0 0 3px #fff, 0 0 3px #fff; }
+.sign-name.featured { font-weight: 700; }
+.street-name { color: #857b62; font-weight: 500; letter-spacing: .35em; }
+.tall { writing-mode: vertical-rl; }
+.legend { position: absolute; left: 12px; bottom: 12px; z-index: 900; display: flex; flex-wrap: wrap; gap: 2px 12px; max-width: calc(100% - 330px); padding: 6px 10px; border-radius: 8px; background: rgba(255, 255, 255, .92); font-size: 12px; }
+.legend i { display: inline-block; width: 12px; height: 12px; margin-right: 5px; vertical-align: -2px; }
+.legend .source { color: var(--muted); }
+.strip { flex: none; border-top: 1px solid var(--line); background: #fbf9f2; }
+.strip-head { display: flex; justify-content: space-between; gap: 12px; padding: 7px 14px 0; color: var(--muted); font-size: 13px; white-space: nowrap; }
+.strip-head strong { color: var(--ink); font-weight: 600; }
+.strip .row { display: flex; align-items: stretch; height: 124px; padding: 6px 10px 8px; overflow-x: auto; }
+.strip .half { display: flex; flex: 1 0 auto; }
+.shop { flex: 1 0 17px; display: flex; flex-direction: column; align-items: center; min-width: 0; padding: 0; border: 0; border-radius: 5px; background: none; color: var(--ink); font-size: 12px; line-height: 1.12; }
+.shop i { flex: none; width: 13px; height: 13px; margin: 1px 0 4px; }
+.shop span { writing-mode: vertical-rl; letter-spacing: .06em; white-space: nowrap; }
+.shop.featured span { font-weight: 700; }
+.shop:disabled { cursor: default; }
+.shop.kin { background: #fdf0c4; }
+.shop.on { background: #fbe3d8; }
+.strip .sign.kin, .strip .sign.on { box-shadow: 0 0 0 1px rgba(28, 31, 36, .28); }
+.crossing { flex: none; display: grid; place-items: center; width: 38px; margin: 0 5px; border: solid var(--sand); border-width: 0 2px; background: #fff; color: var(--muted); font-size: 12px; }
+.crossing span { writing-mode: vertical-rl; letter-spacing: .1em; }
+.strip .empty { flex: 1; display: grid; place-items: center; min-width: 230px; margin: 0; border: 1.5px dashed var(--sand); border-radius: 8px; color: #756c55; font-size: 14px; }
+.kind-chip { margin-right: 8px; padding: 1px 7px; border-radius: 5px; color: #fff; font-size: 12px; }
+.life { list-style: none; margin: 4px 0 0; padding: 0; }
+.life li { display: grid; grid-template-columns: 78px 1fr; gap: 8px; padding: 3px 0; font-size: 14px; line-height: 1.5; }
+.life b { color: var(--route); font-size: 13px; font-weight: 600; line-height: 1.65; }
+.kins { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; }
+.kins button { padding: 2px 8px; border: 1px solid var(--line); border-radius: 6px; background: var(--paper); font-size: 13px; }
+
 @media (max-width: 760px) {
   .layout { flex-direction: column; height: 100vh; height: 100dvh; }
   .sidebar { width: 100%; max-height: 50%; border-right: 0; border-bottom: 1px solid var(--line); }
   .sidebar.collapsed .sidebar-body { display: none; }
   .drawer-toggle { display: inline-block; float: right; margin-top: 2px; padding: 6px 12px; border: 1px solid var(--line); border-radius: 8px; background: var(--paper); }
   .card { left: 0; right: 0; bottom: 0; width: auto; max-height: 60%; border-radius: 12px 12px 0 0; }
+  .eras { padding: 4px 8px 6px; }
+  .era { width: 78px; font-size: 13px; }
+  .strip-head { padding: 6px 12px 0; font-size: 12px; }
+  .strip-more { display: none; }
+  .strip .row { height: 118px; }
+  .shop { flex-basis: 21px; font-size: 13px; }
+  .strip .empty { place-items: center start; padding: 0 12px; }
+  .strip .empty span { max-width: 9em; }
+  .legend { left: 8px; bottom: 26px; max-width: calc(100% - 16px); padding: 4px 8px; gap: 0 9px; font-size: 11px; }
+  .street-column .card { max-height: 78%; }
 }
