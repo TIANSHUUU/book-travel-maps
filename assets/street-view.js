@@ -363,13 +363,17 @@
         return spots.slice(i + 1).some(function (other) { return s.distanceTo(other) < 14; });
       });
       if (!out && !crowded) return view;
-      var room = narrow() ? L.point(120, 60) : L.point(140, 140); // clear of the buttons
+      // Clear of the buttons; on a wide map also of the legend, below the names.
+      var room = narrow() ? L.point(120, 60) : L.point(140, 190);
+      var lift = narrow() ? 0 : 55;
       function zoomFor(some) { return map.getBoundsZoom(L.latLngBounds(some), false, room); }
       // One place far away would push the others out of view: leave it for its card.
       var near = points.slice().sort(function (a, c) { return map.distance(view.center, a) - map.distance(view.center, c); });
       while (near.length > 1 && zoomFor(near) <= map.getMinZoom()) near.pop();
       var zoom = Math.min(zoomFor(near), crowded ? 19.5 : view.zoom);
-      return out || zoom > view.zoom ? { center: L.latLngBounds(near).getCenter(), zoom: zoom } : view;
+      if (!out && zoom <= view.zoom) return view;
+      var center = map.project(L.latLngBounds(near).getCenter(), zoom).add([0, lift]);
+      return { center: map.unproject(center, zoom), zoom: zoom };
     }
 
     // The card may cover most of a phone's map, so the edges give way until it closes.
