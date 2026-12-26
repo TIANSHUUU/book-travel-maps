@@ -333,8 +333,9 @@ def street_errors(book):
         row = era.get("row") if isinstance(era, dict) else None
         if row is not None and not (isinstance(row, dict) and _text(row.get("title"))
                                     and row.get("count", kinds[0]) in kinds
-                                    and row.get("missing", "west") in ("west", "east")):
-            out.append("era %s: row needs a title; count is a kind, missing is west or east" % era.get("id"))
+                                    and row.get("missing", "west") in ("west", "east")
+                                    and _text(row.get("short", "-"))):
+            out.append("era %s: row needs a title; count is a kind, missing is west or east, short is text" % era.get("id"))
         if isinstance(era, dict) and "frame" in era and not _is_frame(era["frame"]):
             out.append("era %s: frame must be two [lat, lng] corners" % era.get("id"))
     for kind in book["kinds"]:

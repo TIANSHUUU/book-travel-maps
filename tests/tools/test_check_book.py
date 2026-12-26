@@ -196,6 +196,7 @@ class CheckTest(unittest.TestCase):
             (lambda b: b["chapters"][1]["stops"][1].update(mode="walk"), "draws no route"),
             (lambda b: b["signs"][0].update(kind="cinema"), "is not in kinds"),
             (lambda b: b["eras"][0].update(row={"title": "一排", "missing": "north"}), "missing is west or east"),
+            (lambda b: b["eras"][0].update(row={"title": "一排", "short": 3}), "short is text"),
             (lambda b: b["eras"][0].update(frame=[[1, 2]]), "era y1903: frame must be"),
             (lambda b: b["signs"][0].update(place="nowhere"), "is not in places"),
             (lambda b: b["signs"][0].update(lat=-13), "km from the street"),

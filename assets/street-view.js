@@ -50,10 +50,8 @@
     column.appendChild(strip);
     wrap.appendChild(legend);
 
-    var map = L.map(container, {
-      zoomSnap: 0.1, zoomDelta: 0.5, minZoom: 15, maxZoom: 20,
-      maxBounds: L.latLngBounds(plan.bounds).pad(0.1)
-    });
+    var edges = L.latLngBounds(plan.bounds).pad(0.1);
+    var map = L.map(container, { zoomSnap: 0.1, zoomDelta: 0.5, minZoom: narrow() ? 14.5 : 15, maxZoom: 20, maxBounds: edges });
     map.attributionControl.addAttribution('街道 &copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> 贡献者');
     var ground = streetPlan(map, plan);
     var base = window.MapView.BASEMAPS[0];
@@ -79,6 +77,7 @@
     function draw(b, progress, chapter, state) {
       var eraChanged = !current || current.era !== state.era;
       current = { era: state.era };
+      if (!state.place && !map.options.maxBounds) map.setMaxBounds(edges);
       drawBar(progress, state.era, eraChanged);
       ground.showRails(!eraOf(state.era).no_rails);
       moves.clearLayers();
@@ -194,19 +193,19 @@
     // never covered, and street names take what is left.
     function drawNames() {
       names.clearLayers();
-      if (map.getZoom() < LABEL_MIN_ZOOM) return;
+      var far = map.getZoom() < LABEL_MIN_ZOOM; // only the names being read about
       var size = map.getSize();
       function inView(b) { return b.left > 2 && b.right < size.x - 2 && b.top > 2 && b.bottom < size.y - 2; }
       var labels = [];
       var texts = {};
       function rank(d) { return d.on ? 0 : d.featured ? 1 : d.known ? 2 : 3; }
-      shown.filter(function (d) { return d.sign.name; })
+      shown.filter(function (d) { return d.sign.name && (!far || d.on || d.featured); })
         .sort(function (a, b) { return rank(a) - rank(b); })
         .forEach(function (d, i) {
           texts['name' + i] = { text: d.sign.name, cls: 'sign-name' + (d.featured || d.on ? ' featured' : '') };
           labels.push({ id: 'name' + i, boxes: spots(d).filter(inView) });
         });
-      (book.street_names || []).forEach(function (street, i) {
+      (far ? [] : book.street_names || []).forEach(function (street, i) {
         var w = textLength(street.name) * 1.35;
         texts['street' + i] = { text: street.name, cls: 'street-name' };
         labels.push({ id: 'street' + i, boxes: street.spots.map(function (spot) {
@@ -269,8 +268,10 @@
       east.appendChild(el('strong', null, '东段 ' + count('east')));
       east.appendChild(document.createTextNode('　' + book.row_ends.east + ' →'));
       head.appendChild(west);
-      var title = el('span', 'strip-title', row.title);
-      title.appendChild(el('span', 'strip-more', '，沿街一排'));
+      // A phone has room for about six characters between the two counts.
+      var title = el('span', 'strip-title');
+      title.appendChild(el('span', 'strip-more', row.title + '，沿街一排'));
+      title.appendChild(el('span', 'strip-short', row.short || row.title));
       head.appendChild(title);
       head.appendChild(east);
       strip.appendChild(head);
@@ -328,26 +329,52 @@
     // The stretch of street the book is about; on a phone only the middle of
     // it, close enough to read the names. A year with few signs, spread wide,
     // may have a frame of its own.
-    function home(era) {
+    function homeView(era) {
       var own = (eraOf(era || current && current.era) || {}).frame;
       var frame = L.latLngBounds(own || book.frame);
-      if (narrow() && !own) map.setView([frame.getCenter().lat, book.row_ends.mark_lng + 0.0005], 17.9);
-      else map.fitBounds(frame, { padding: [4, 4] });
+      if (narrow() && !own) return { center: L.latLng(frame.getCenter().lat, book.row_ends.mark_lng + 0.0005), zoom: 17.9 };
+      return { center: frame.getCenter(), zoom: map.getBoundsZoom(frame, false, L.point(8, 8)) };
+    }
+
+    function home(era) {
+      var view = homeView(era);
+      map.setView(view.center, view.zoom);
     }
 
     function placeAt(id) {
       return at(BL.signOf(book, id, current && current.era) || book.places[id]);
     }
 
+    // The usual stretch will do, unless it leaves some of the places out or they
+    // stand in one alley and their signs would cover each other.
     function fitPlaces(b, ids) {
       map.invalidateSize({ pan: false });
-      var points = ids.map(placeAt);
-      var frame = L.latLngBounds((current && eraOf(current.era) || {}).frame || book.frame).pad(0.05);
-      if (!current || points.every(function (p) { return frame.contains(p); })) home();
-      else map.fitBounds(points, { padding: [70, 70], maxZoom: options.fitZoom || 18 });
+      var view = homeView();
+      if (current) view = viewOf(ids.map(placeAt), view);
+      map.setView(view.center, view.zoom);
     }
 
+    function viewOf(points, view) {
+      var half = map.getSize().divideBy(2);
+      var middle = map.project(view.center, view.zoom);
+      var spots = points.map(function (p) { return map.project(p, view.zoom).subtract(middle); });
+      var out = spots.some(function (s) { return Math.abs(s.x) > half.x - 20 || Math.abs(s.y) > half.y - 20; });
+      var crowded = spots.some(function (s, i) {
+        return spots.slice(i + 1).some(function (other) { return s.distanceTo(other) < 14; });
+      });
+      if (!out && !crowded) return view;
+      var room = narrow() ? L.point(120, 60) : L.point(140, 140); // clear of the buttons
+      function zoomFor(some) { return map.getBoundsZoom(L.latLngBounds(some), false, room); }
+      // One place far away would push the others out of view: leave it for its card.
+      var near = points.slice().sort(function (a, c) { return map.distance(view.center, a) - map.distance(view.center, c); });
+      while (near.length > 1 && zoomFor(near) <= map.getMinZoom()) near.pop();
+      var zoom = Math.min(zoomFor(near), crowded ? 19.5 : view.zoom);
+      return out || zoom > view.zoom ? { center: L.latLngBounds(near).getCenter(), zoom: zoom } : view;
+    }
+
+    // The card may cover most of a phone's map, so the edges give way until it closes.
     function reveal(b, id, right, bottom) {
+      map.setMaxBounds(null);
       map.panInside(placeAt(id), { paddingTopLeft: [60, 40], paddingBottomRight: [right + 40, bottom + 30] });
     }
 

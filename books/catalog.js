@@ -139,5 +139,21 @@ window.BOOK_CATALOG = [
     "to": "塔什干",
     "from_en": "Ashgabat",
     "to_en": "Tashkent"
+  },
+  {
+    "id": "jimbocho",
+    "title": "漫步神保町",
+    "original_title": "神田神保町書肆街考",
+    "title_en": "A Walk Through Jimbocho",
+    "author": "鹿岛茂",
+    "author_en": "Shigeru Kashima",
+    "travel_year": 2010,
+    "travel_label": "1857–2015",
+    "region": "东京神田",
+    "region_en": "Kanda, Tokyo",
+    "from": "九段",
+    "to": "骏河台下",
+    "from_en": "Kudan",
+    "to_en": "Surugadai-shita"
   }
 ];

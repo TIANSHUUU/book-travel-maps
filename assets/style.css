@@ -156,6 +156,8 @@ button:focus-visible, a:focus-visible, input:focus-visible { outline: 2px solid 
 .legend .source { color: var(--muted); }
 .strip { flex: none; border-top: 1px solid var(--line); background: #fbf9f2; }
 .strip-head { display: flex; justify-content: space-between; gap: 12px; padding: 7px 14px 0; color: var(--muted); font-size: 13px; white-space: nowrap; }
+.strip-title { overflow: hidden; text-overflow: ellipsis; }
+.strip-short { display: none; }
 .strip-head strong { color: var(--ink); font-weight: 600; }
 .strip .row { display: flex; align-items: stretch; height: 124px; padding: 6px 10px 8px; overflow-x: auto; }
 .strip .half { display: flex; flex: 1 0 auto; }
@@ -187,10 +189,12 @@ button:focus-visible, a:focus-visible, input:focus-visible { outline: 2px solid 
   .era { width: 78px; font-size: 13px; }
   .strip-head { padding: 6px 12px 0; font-size: 12px; }
   .strip-more { display: none; }
+  .strip-short { display: inline; }
   .strip .row { height: 118px; }
   .shop { flex-basis: 21px; font-size: 13px; }
   .strip .empty { place-items: center start; padding: 0 12px; }
-  .strip .empty span { max-width: 9em; }
+  .strip .half:first-child .empty { place-items: center end; }
+  .strip .empty span { max-width: 9em; word-break: keep-all; }
   .legend { left: 8px; bottom: 26px; max-width: calc(100% - 16px); padding: 4px 8px; font-size: 11px; }
   .legend summary { display: list-item; font-size: 13px; line-height: 1.7; }
   .legend-items { gap: 0 9px; }

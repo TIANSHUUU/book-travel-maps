@@ -155,9 +155,10 @@ window.BOOK_DATA["jimbocho"] = {
       "source": "位置按书中旧图估算",
       "row": {
         "title": "靖国大道北侧的露天书摊",
+        "short": "北侧露天书摊",
         "count": "stall",
         "missing": "west",
-        "empty_west": "书里的图没有画到这一段"
+        "empty_west": "旧图没有画这一段"
       }
     },
     {
